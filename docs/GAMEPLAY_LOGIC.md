@@ -2,8 +2,13 @@
 
 Sources: `code/il2cpp_dump/dump.cs` (full C#-like dump of all 88 assemblies /
 10,081 types / 66,998 methods), `code/il2cpp_dump/metadata_tables.json`,
-`code/il2cpp_dump/symbols_all.txt` (method → ARM address map, 60,357 entries).
-All class/method references below exist in those files.
+`code/il2cpp_dump/symbols_all.txt` (method → ARM address map, 60,357 entries),
+and — since the Ghidra headless export — the **decompiled bodies of 772
+gameplay methods** under `code/ghidra_project/decompiled/<Class>/` (see that
+directory's `manifest.tsv`; bodies cite their ELF VA in the first comment
+line). Statements below marked **[D]** are confirmed against a decompiled
+body; file references are given inline. Unmarked statements come from the
+metadata/class-surface analysis.
 
 The game code lives in **Assembly-CSharp.dll** (868 types, 4,849 methods),
 split roughly into: player controllers, city systems, story/cutscenes, combat
@@ -32,6 +37,20 @@ cutscenes and teleports (`GameManager.TeleportToWaypoint`).
 ### Web swinging — `FuserSwing` (20 methods / 46 fields)
 
 The signature mechanic, implemented as a pendulum + parabola model:
+
+**[D]** `StartSwingMechanism` (decompiled in
+`code/ghidra_project/decompiled/FuserSwing/StartSwingMechanism__bcca30.c`,
+420 lines) is a pure math/state routine: it clones the player transform data,
+computes the trajectory with `Quaternion.Internal_LookRotation` /
+`Internal_FromEulerRad` / `Internal_ToEulerRad` multiplication chains and
+`Transform.InverseTransformPoint`, projects direction vectors with
+`Utilities.ProjectVectorOnPlane`, fixes angles with
+`Utilities.ExactEulerAngles`, and drives the player transform via
+`set_position` / `set_eulerAngles` — no rigid-body forces. Stats are fed
+through `FuserTracker.Current` / `FuserTracker.IncreaseTrackerValue`.
+`Parabola3D` (decompiled in `FuserSwing/Parabola3D__bcef7c.c`) confirms the
+arc math takes 15 float parameters (start/end/down/height/t/roadHeight/
+groundMargin/softBlend…) and clamps `t` to [0,1] before evaluating.
 
 - `tether`, `sub_tether`, `tetherLength` — the two-line web rig
 - `swingPathCurve`, `swingAnimationCurve`, `swingSpeedCurve`, `maxSwingAngle`,
@@ -63,6 +82,15 @@ ready/_red for miss feedback).
   `HitStopEffect()`, `PerformFinisher_Victim(_finiser)`,
   `ThrowGranade(_to)`, `LookPlayer()`, `GenerateStancePosition()` (arena
   spacing), `SetOutline(enable)` (target highlight).
+  **[D]** `Hit` (`code/ghidra_project/decompiled/EnemyNPC/Hit__bfcf04.c`):
+  damage comes from `FuserSkills.Current` → `FuserSkills.CombatPower`, the
+  reaction is played on the Animator (`Animator.Play`) and an AudioSource
+  (clip swap + pitch variation, i.e. randomized hit SFX), then the
+  hit-freeze coroutine `<HitStop>d__49_0` runs and `Dead` is called when
+  health is gone. `MeleeThug` (decompiled `MeleeThug/*.c`; serialized data in
+  `assets/monobehaviours/MeleeThug/`) picks its attacks from the serialized
+  `_attacks` list — `["Thug_Attack1", "Thug_Attack2", "Thug_Attack3"]` via a
+  `UniqueRandomPicker<string>`.
 - `ManageEnemies` (32M/25F): the encounter director. Tunables:
   `MeleeCooldown`, `ShooterCooldown`, `OffmeshWaitingTime`, `RewardRatio`,
   `MaxOffmeshDistance`, `enemyFindRadius`, layer masks for shooters and
@@ -70,18 +98,33 @@ ready/_red for miss feedback).
   / `MakeEnemyShoot()` / `ShootRecursive()` / `OffMeshGranade()`; enemies
   dodge with `DodgeDirection(_default, _point)`; `SetDifficulty(
   difficultyData)` swaps the tuning set (see `ReloadDifficulty` on
-  GameManager).
+  GameManager). **[D]** `FixedUpdate`
+  (`code/ghidra_project/decompiled/ManageEnemies/FixedUpdate__c016cc.c`):
+  loops the NPC list (`List<object>.get_Item`), filters with
+  `ValidAvailableNPC`, tests line-of-sight with `Physics.Raycast` +
+  `LayerMask.op_Implicit` + `RaycastHit.get_point`, rolls
+  `UnityEngine.Random.Range` for melee/shooter selection, positions
+  attackers on the NavMesh via `GetPositionOnNavMesh`, and dispatches
+  `MakeEnemyAttack` / `MakeEnemyShoot` / `EnemyNPC.ThrowGranade`.
 - `ReptileBoss` (31M/48F): the lizard boss — `MaxHealth`, `RunSpeed`,
   `AttackRange`, `DashSpeed`, tongue rig (`tongueBones`, `tongueFactor`,
   `SpitPoint`, `Siliva`), grenade prefab, `DashArrow` telegraph,
-  `RandomAttack()` selector and `InitiateHealthBar()`.
+  `RandomAttack()` selector (decompiled `ReptileBoss/RandomAttack__*.c` — a
+  17-branch if/else chain over boss-state values) and `InitiateHealthBar()`.
 - Player combat uses `Attack` float param on animator layer 3 (Attack1–6,
   DashAttack, Finisher1/2) with `HitStop` freeze-frames and combo text
   (`GameManager.SetComboText(combo)`).
 
 ## 3. Story & missions
 
-- `StoryProgress` (38 methods) — story gates/flags.
+- `StoryProgress` (38 methods) — story gates/flags. **[D]** `ReceiveSignal`
+  (`code/ghidra_project/decompiled/StoryProgress/ReceiveSignal__c72228.c`,
+  1,622 lines) is the story dispatcher: a long chain of
+  `String.op_Equality` tests (28 call sites) over the incoming signal name —
+  on a match it flips the story flag, persists via `SaveProgress`
+  (`PlayerPrefs.SetString` / `SetInt` are visible in the body) and hands off
+  to `CutsceneManager.CreateAndFadeToCutscene` + `MonoBehaviour.
+  StartCoroutine` for the beat coroutine (e.g. `<ReceiveSignal>g__liveCompleted_53_9`).
 - `CutsceneSequence` (60 methods, 36 instances) + the `<<ReceiveSignal>…>`
   async state machines on the story manager: signal names reveal the mission
   arc — `drugTest`, `hallucinationWorld`, `halluscinationEnd`,
@@ -105,11 +148,20 @@ ready/_red for miss feedback).
   UI, difficulty (`ReloadDifficulty`), NPC hiding volumes
   (`SetNPC_Hider(_pos, _radius)`), camera shake, lens flare, BGM, city
   lighting, time-of-day menu.
-- Save pipeline (local): `PlayerPrefs` with
-  `Sabresaurus.PlayerPrefsExtensions.SimpleEncryption` (obfuscated local
-  saves — key derivation lives in that class in dump.cs).
+- Save pipeline (local): **correction** — the earlier claim that local saves
+  use `Sabresaurus.PlayerPrefsExtensions.SimpleEncryption` was wrong; no such
+  class exists in this build's metadata. The local save stack is
+  **`ProtectedPlayerPrefs`** (GUPS AntiCheat's
+  `GUPS.AntiCheat.Protected.Storage.Prefs.ProtectedPlayerPrefs`, ELF
+  0x1c2f73c+) plus `PlayerPrefsArray` list wrappers; plain `PlayerPrefs`
+  is written directly by `StoryProgress.SaveProgress`. Decompiled bodies:
+  `code/ghidra_project/decompiled/PlayerPrefsArray/` (the GUPS wrapper lives
+  outside the gameplay target set; its decompile is reproducible with the
+  scripts in `code/ghidra_project/README.md`).
 - Save pipeline (cloud): `AuthManager` (25M) — Unity Authentication
-  (`SignInWithUnityAsync(accessToken)`, `TOKEN_KEY`), cloud save with cooldown
+  (`SignInWithUnityAsync(accessToken)` — decompiled in
+  `code/ghidra_project/decompiled/AuthManager/`, a standard async/Task
+  state-machine builder — `TOKEN_KEY`), cloud save with cooldown
   (`SaveCooldownHours`, `ManualSaveCooldownHours`, keys `LastCloudSaveKey` /
   `LastManualCloudSaveKey`, UI shows "Cloud save on cooldown. Remaining:
   {0:F1} hours"). `CloudSaveManager` (11M) — `SAVE_URL`, `GetKeyList()`,
@@ -119,6 +171,12 @@ ready/_red for miss feedback).
   threshold wipes progress and flags the account. String literals also show
   "Exit Game Punisher" and "Flip Camera Punisher" (speedhack/emulator
   countermeasures, backed by GUPS.AntiCheat, 74 types).
+  **[D]** `Punishment` (`code/ghidra_project/decompiled/CloudSaveManager/
+  Punishment__c38644.c`): reads `MetaManager.GetCurrentMoney()`; **if money
+  >= 9,999,999 (the HACK_THRESHOLD) it calls `PunishmentMessage`, resets the
+  wallet to 100 via `MetaManager.SetMoney(100)`, and instantiates the
+  `Resources.Load` punishment prefab referenced by `PUNISHMENT_ID`** —
+  confirmed in the decompiled body, not just the field names.
 - `GameAnalyticsSDK.GameAnalytics` (80M) + `GA_Wrapper` (101M) — telemetry.
 
 ## 5. Suit Studio (character customization)
@@ -129,10 +187,16 @@ Suit): brush templates, accessories (`CreateAccessoryButton`, `OnAccessoryClicke
 download** (`ImportTexture(mode)`, `DownloadTexture()`,
 `DownloadAndSetTexture(url)` — user-supplied suit textures), camera modes with
 thumbnails (`SaveThumbnail`), undo/redo, and `Save()`/`Export(mode)`.
-`SuitMenu` (27M) / `SuitEquip` (26M) equip the results; the decrypted
-character-texture bundle holds the stock suits (AdvancedSuit, HighBolt,
-Homemade, Mr.Fuser, ShockWave, Spikey). Painting uses the third-party
-`Es.InkPainter.InkCanvas` (48 methods).
+**[D]** `DownloadTexture`
+(`code/ghidra_project/decompiled/CYS_Manager/DownloadTexture__be65dc.c`):
+validates the user-supplied URL before touching the network —
+`String.IsNullOrWhiteSpace` → reject, `StartsWith` prefix check, `Trim`,
+`System.Uri.IsWellFormedUriString` — and on failure shows an error via
+`CREATE_MESSAGEBOX` / `MessageBox.SetContent`; valid URLs go to
+`DownloadAndSetTexture`. `SuitMenu` (27M) / `SuitEquip` (26M) equip the
+results; the decrypted character-texture bundle holds the stock suits
+(AdvancedSuit, HighBolt, Homemade, Mr.Fuser, ShockWave, Spikey). Painting uses
+the third-party `Es.InkPainter.InkCanvas` (48 methods).
 
 `PhotoModeCamera` (76M/125F) is the photo mode: orbit camera with collision,
 tilt/FOV/grading controls, logo overlays, **facial puppeteering**
@@ -166,8 +230,13 @@ helpers, and `CityCustomLighting` (66 methods, time-of-day). NavMesh agents
 
 ## 8. Native-code map (libil2cpp.so)
 
-60,357 methods have resolved addresses (see `code/il2cpp_dump/symbols_all.txt`
-and `script.json` for Ghidra import). Examples used in this analysis:
+60,357 methods have resolved addresses in `code/il2cpp_dump/symbols_all.txt`
+(custom Il2CppCodeGenModule recovery); the full Il2CppDumper v39 run resolves
+**135,941** method symbols including generic instantiations
+(`code/il2cpp_dump/il2cppdumper/script.json`), importable into Ghidra with
+`scripts/ghidra/ImportIl2CppSymbols.java`. Examples used in this analysis
+(ELF virtual addresses — note Ghidra loads this .so at image base 0x10000,
+see `code/ghidra_project/README.md`):
 
 | Method | Address (file/VA) |
 | --- | --- |
@@ -177,5 +246,25 @@ and `script.json` for Ghidra import). Examples used in this analysis:
 | `Unloaded::<LoadBundleFiles>b__11_0` (LoadFromMemory) | 0x00beb330 |
 | `Unloaded::Awake` (boot) | 0x00beae7c |
 
-The binary is ARM (not Thumb) code; see FILE_FORMATS.md for the ELF layout
-notes and the Ghidra project export in `code/ghidra_project/`.
+The decompiled bodies of the loader chain live in
+`code/ghidra_project/decompiled/Unloaded/`; the annotated ARM listings remain
+in `code/ghidra_project/disasm_samples/`.
+
+**Spot-check record (5 claims verified against the .c files):**
+1. `Unloaded::LoadBundle` allocates a request object, stores the 5 parameters
+   at offsets 0x18/0x8/0x10/0x14/0x20/0x1c and calls `System.Object::.ctor`
+   — `decompiled/Unloaded/LoadBundle__beb198.c` (matches
+   `disasm_samples/Unloaded_LoadBundle.asm` instruction-for-instruction).
+2. `CloudSaveManager::Punishment` resets money to 100 when
+   `MetaManager.GetCurrentMoney() >= 9,999,999` and loads the
+   `PUNISHMENT_ID` prefab — `decompiled/CloudSaveManager/Punishment__c38644.c`.
+3. `ManageEnemies::FixedUpdate` iterates the NPC list, raycasts for
+   line-of-sight, rolls `Random.Range` and dispatches
+   MakeEnemyAttack/MakeEnemyShoot/ThrowGranade —
+   `decompiled/ManageEnemies/FixedUpdate__c016cc.c`.
+4. `StoryProgress::ReceiveSignal` is a 28-comparison string dispatcher that
+   saves progress and starts cutscene coroutines —
+   `decompiled/StoryProgress/ReceiveSignal__c72228.c`.
+5. `CYS_Manager::DownloadTexture` validates the URL with
+   `Uri.IsWellFormedUriString` before downloading —
+   `decompiled/CYS_Manager/DownloadTexture__be65dc.c`.

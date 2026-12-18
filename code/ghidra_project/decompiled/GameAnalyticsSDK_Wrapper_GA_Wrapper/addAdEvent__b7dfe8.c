@@ -1,0 +1,116 @@
+// GameAnalyticsSDK_Wrapper_GA_Wrapper::addAdEvent
+// ELF VA: 0xb7dfe8  (Ghidra address 0xb8dfe8, image base 0x10000)
+// exported by scripts/ghidra/ExportGameplayDecomp.java (Ghidra headless)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__addAdEvent
+               (undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5,
+               undefined1 param_6)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  char *pcVar4;
+  int *piVar5;
+  int iVar6;
+  int iVar7;
+  undefined1 uStack_29;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  
+  pcVar4 = (char *)(_UNK_00b8e2d0 + 0xb8e008);
+  if (*pcVar4 == '\0') {
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8e2d4 + 0xb8e020));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8e2d8 + 0xb8e02c));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8e2dc + 0xb8e038));
+    *pcVar4 = '\x01';
+  }
+  piVar5 = *(int **)(_UNK_00b8e2e0 + 0xb8e04c);
+  iVar1 = *piVar5;
+  if (*(int *)(iVar1 + 0x74) == 0) {
+    thunk_FUN_00a98308();
+    iVar1 = *piVar5;
+  }
+  iVar6 = **(int **)(iVar1 + 0x5c);
+  piVar5 = (int *)thunk_FUN_00a7d340(**(undefined4 **)(_UNK_00b8e2e4 + 0xb8e070),6);
+  iVar7 = *(int *)(_UNK_00b8e2e8 + 0xb8e090);
+  uStack_24 = param_1;
+  iVar1 = thunk_FUN_00a7de70(*(undefined4 *)(iVar7 + 0x24),&uStack_24);
+  if (piVar5 == (int *)0x0) {
+    thunk_FUN_00a84e44();
+  }
+  if ((iVar1 != 0) &&
+     (iVar2 = thunk_FUN_00a7e138(iVar1,*(undefined4 *)(*piVar5 + 0x20)), iVar2 == 0)) {
+    uVar3 = thunk_FUN_00a86108();
+    FUN_00a41360(uVar3,0);
+  }
+  if (piVar5[3] == 0) {
+    thunk_FUN_00a84e94();
+  }
+  piVar5[4] = iVar1;
+  thunk_FUN_00a42ab8(piVar5 + 4,iVar1);
+  uStack_28 = param_2;
+  iVar1 = thunk_FUN_00a7de70(*(undefined4 *)(iVar7 + 0x24),&uStack_28);
+  if ((iVar1 != 0) &&
+     (iVar2 = thunk_FUN_00a7e138(iVar1,*(undefined4 *)(*piVar5 + 0x20)), iVar2 == 0)) {
+    uVar3 = thunk_FUN_00a86108();
+    FUN_00a41360(uVar3,0);
+  }
+  if ((uint)piVar5[3] < 2) {
+    thunk_FUN_00a84e94();
+  }
+  piVar5[5] = iVar1;
+  thunk_FUN_00a42ab8(piVar5 + 5,iVar1);
+  if ((param_3 != 0) &&
+     (iVar1 = thunk_FUN_00a7e138(param_3,*(undefined4 *)(*piVar5 + 0x20)), iVar1 == 0)) {
+    uVar3 = thunk_FUN_00a86108();
+    FUN_00a41360(uVar3,0);
+  }
+  if ((uint)piVar5[3] < 3) {
+    thunk_FUN_00a84e94();
+  }
+  piVar5[6] = param_3;
+  thunk_FUN_00a42ab8(piVar5 + 6,param_3);
+  if ((param_4 != 0) &&
+     (iVar1 = thunk_FUN_00a7e138(param_4,*(undefined4 *)(*piVar5 + 0x20)), iVar1 == 0)) {
+    uVar3 = thunk_FUN_00a86108();
+    FUN_00a41360(uVar3,0);
+  }
+  if ((uint)piVar5[3] < 4) {
+    thunk_FUN_00a84e94();
+  }
+  piVar5[7] = param_4;
+  thunk_FUN_00a42ab8(piVar5 + 7,param_4);
+  if ((param_5 != 0) &&
+     (iVar1 = thunk_FUN_00a7e138(param_5,*(undefined4 *)(*piVar5 + 0x20)), iVar1 == 0)) {
+    uVar3 = thunk_FUN_00a86108();
+    FUN_00a41360(uVar3,0);
+  }
+  if ((uint)piVar5[3] < 5) {
+    thunk_FUN_00a84e94();
+  }
+  piVar5[8] = param_5;
+  thunk_FUN_00a42ab8(piVar5 + 8,param_5);
+  uStack_29 = param_6;
+  iVar1 = thunk_FUN_00a7de70(*(undefined4 *)(iVar7 + 0x14),&uStack_29);
+  if ((iVar1 != 0) &&
+     (iVar7 = thunk_FUN_00a7e138(iVar1,*(undefined4 *)(*piVar5 + 0x20)), iVar7 == 0)) {
+    uVar3 = thunk_FUN_00a86108();
+    FUN_00a41360(uVar3,0);
+  }
+  if ((uint)piVar5[3] < 6) {
+    thunk_FUN_00a84e94();
+  }
+  piVar5[9] = iVar1;
+  thunk_FUN_00a42ab8(piVar5 + 9,iVar1);
+  if (iVar6 == 0) {
+    thunk_FUN_00a84e44();
+  }
+  il2cpp_UnityEngine_AndroidJavaObject__CallStatic
+            (iVar6,**(undefined4 **)(_UNK_00b8e2ec + 0xb8e2c0),piVar5,0);
+  return;
+}
+
+
