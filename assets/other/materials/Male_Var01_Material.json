@@ -1,0 +1,94 @@
+{
+ "m_Name": "Male_Var01 Material",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 696
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": true,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_AnimTex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 147
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 358
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [],
+  "m_Colors": [
+   [
+    "_AnimAdd",
+    {
+     "r": -0.864047110080719,
+     "g": -0.03779488801956177,
+     "b": -0.5034077167510986,
+     "a": 0.0
+    }
+   ],
+   [
+    "_AnimMul",
+    {
+     "r": 1.290285587310791,
+     "g": 2.0120291709899902,
+     "b": 1.151240587234497,
+     "a": 0.0
+    }
+   ],
+   [
+    "_AnimTime",
+    {
+     "r": 0.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 0.0
+    }
+   ],
+   [
+    "_Data",
+    {
+     "r": 0.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 0.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

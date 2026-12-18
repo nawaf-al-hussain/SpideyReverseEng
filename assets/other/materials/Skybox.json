@@ -1,0 +1,168 @@
+{
+ "m_Name": "Skybox",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 21
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 5,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_AtmosphereThickness",
+    2.7899999618530273
+   ],
+   [
+    "_BumpScale",
+    1.0
+   ],
+   [
+    "_Cutoff",
+    0.5
+   ],
+   [
+    "_DetailNormalMapScale",
+    1.0
+   ],
+   [
+    "_DstBlend",
+    0.0
+   ],
+   [
+    "_EmissionScaleUI",
+    0.0
+   ],
+   [
+    "_Exposure",
+    5.940000057220459
+   ],
+   [
+    "_Glossiness",
+    0.5
+   ],
+   [
+    "_Metallic",
+    0.0
+   ],
+   [
+    "_Mode",
+    0.0
+   ],
+   [
+    "_OcclusionStrength",
+    1.0
+   ],
+   [
+    "_Parallax",
+    0.019999999552965164
+   ],
+   [
+    "_Rotation",
+    0.0
+   ],
+   [
+    "_Scale",
+    0.4000000059604645
+   ],
+   [
+    "_SrcBlend",
+    1.0
+   ],
+   [
+    "_SunSize",
+    0.29499998688697815
+   ],
+   [
+    "_UVSec",
+    0.0
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_Color",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color1",
+    {
+     "r": 0.6499999761581421,
+     "g": 0.6499999761581421,
+     "b": 0.6499999761581421,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color2",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_EmissionColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_EmissionColorUI",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_GroundColor",
+    {
+     "r": 0.07586193084716797,
+     "g": 0.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_SkyTint",
+    {
+     "r": 1.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Tint",
+    {
+     "r": 0.5,
+     "g": 0.5,
+     "b": 0.5,
+     "a": 0.5
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

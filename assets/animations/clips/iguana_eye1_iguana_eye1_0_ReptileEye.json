@@ -1,0 +1,1716 @@
+{
+ "m_Name": "iguana eye1_iguana eye1_0_ReptileEye",
+ "m_Legacy": true,
+ "m_Compressed": false,
+ "m_UseHighQualityCurve": true,
+ "m_RotationCurves": [
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": {
+       "x": 0.007964270189404488,
+       "y": 6.34847892797552e-05,
+       "z": -0.007970858365297318,
+       "w": 0.9999365210533142
+      },
+      "inSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "w": 0.0
+      },
+      "outSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "w": 0.0
+      },
+      "weightedMode": 0,
+      "inWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408,
+       "w": 0.3333333432674408
+      },
+      "outWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408,
+       "w": 0.3333333432674408
+      }
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": {
+       "x": 0.007964270189404488,
+       "y": 6.34847892797552e-05,
+       "z": -0.007970858365297318,
+       "w": 0.9999365210533142
+      },
+      "inSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "w": 0.0
+      },
+      "outSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "w": 0.0
+      },
+      "weightedMode": 0,
+      "inWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408,
+       "w": 0.3333333432674408
+      },
+      "outWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408,
+       "w": 0.3333333432674408
+      }
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "path": "RootNode/iguana eye1/iguana eye1_iguana eye1_0"
+  }
+ ],
+ "m_CompressedRotationCurves": [],
+ "m_EulerCurves": [],
+ "m_PositionCurves": [
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "inSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "outSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "weightedMode": 0,
+      "inWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408
+      },
+      "outWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408
+      }
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "inSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "outSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "weightedMode": 0,
+      "inWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408
+      },
+      "outWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408
+      }
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "path": "RootNode/iguana eye1/iguana eye1_iguana eye1_0"
+  }
+ ],
+ "m_ScaleCurves": [
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      },
+      "inSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "outSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "weightedMode": 0,
+      "inWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408
+      },
+      "outWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408
+      }
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      },
+      "inSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "outSlope": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "weightedMode": 0,
+      "inWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408
+      },
+      "outWeight": {
+       "x": 0.3333333432674408,
+       "y": 0.3333333432674408,
+       "z": 0.3333333432674408
+      }
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "path": "RootNode/iguana eye1/iguana eye1_iguana eye1_0"
+  }
+ ],
+ "m_FloatCurves": [
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.0833333358168602,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.1666666716337204,
+      "value": 0.19381992518901825,
+      "inSlope": 9.214556694030762,
+      "outSlope": 9.214556694030762,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.3333333432674408,
+      "value": 17.313457489013672,
+      "inSlope": 76.43389129638672,
+      "outSlope": 76.43389129638672,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.5833333134651184,
+      "value": 57.142860412597656,
+      "inSlope": 105.1299057006836,
+      "outSlope": 105.1299057006836,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0,
+      "value": 100.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 100.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 1",
+   "path": "RootNode/iguana eye1/iguana eye1_iguana eye1_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  },
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 100.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.1666666716337204,
+      "value": 100.0,
+      "inSlope": -2.6614367961883545,
+      "outSlope": -2.6614367961883545,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.3333333432674408,
+      "value": 75.25518798828125,
+      "inSlope": -95.44184875488281,
+      "outSlope": -95.44184875488281,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.625,
+      "value": 26.646305084228516,
+      "inSlope": -82.52313232421875,
+      "outSlope": -82.52313232421875,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.75,
+      "value": 14.272361755371094,
+      "inSlope": -62.538936614990234,
+      "outSlope": -62.538936614990234,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7916666865348816,
+      "value": 6.067609786987305,
+      "inSlope": -24.930309295654297,
+      "outSlope": -24.930309295654297,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.9166666865348816,
+      "value": 1.8426958322525024,
+      "inSlope": -10.82220458984375,
+      "outSlope": -10.82220458984375,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0416666269302368,
+      "value": 0.3742668330669403,
+      "inSlope": -3.4510817527770996,
+      "outSlope": -3.4510817527770996,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 0.260741651058197,
+      "inSlope": -2.7246148586273193,
+      "outSlope": -2.7246148586273193,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 1",
+   "path": "RootNode/Iguana eye skin1/Iguana eye skin1_Iguana eye skin1_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  },
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 100.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.75,
+      "value": 100.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7916666865348816,
+      "value": 93.62767028808594,
+      "inSlope": -142.01173400878906,
+      "outSlope": -142.01173400878906,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.9166666865348816,
+      "value": 1.6841261386871338,
+      "inSlope": -76.46782684326172,
+      "outSlope": -76.46782684326172,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0,
+      "value": 1.617853172319883e-06,
+      "inSlope": -15.02055835723877,
+      "outSlope": -15.02055835723877,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0416666269302368,
+      "value": 3.686857223510742,
+      "inSlope": 56.258575439453125,
+      "outSlope": 56.258575439453125,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 6.3723273277282715,
+      "inSlope": 64.45153045654297,
+      "outSlope": 64.45153045654297,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 2",
+   "path": "RootNode/Iguana eye skin1/Iguana eye skin1_Iguana eye skin1_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  },
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 1",
+   "path": "RootNode/eye rim 3_1/eye rim 3_1_defaultMat_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  },
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 2",
+   "path": "RootNode/eye rim 3_1/eye rim 3_1_defaultMat_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  },
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 44.217689514160156,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.75,
+      "value": 44.217689514160156,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7916666865348816,
+      "value": 47.87578201293945,
+      "inSlope": -27.156641006469727,
+      "outSlope": -27.156641006469727,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.9166666865348816,
+      "value": 25.16266632080078,
+      "inSlope": -126.23431396484375,
+      "outSlope": -126.23431396484375,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0416666269302368,
+      "value": 6.010995864868164,
+      "inSlope": -86.91416931152344,
+      "outSlope": -86.91416931152344,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 2.8259217739105225,
+      "inSlope": -76.44207000732422,
+      "outSlope": -76.44207000732422,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 3",
+   "path": "RootNode/eye rim 3_1/eye rim 3_1_defaultMat_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  },
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 100.0,
+      "inSlope": -0.1915283203125,
+      "outSlope": -0.1915283203125,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.25,
+      "value": 99.8324203491211,
+      "inSlope": -0.19152836501598358,
+      "outSlope": -0.19152836501598358,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0416666269302368,
+      "value": 1.5278427600860596,
+      "inSlope": -23.74890899658203,
+      "outSlope": -23.74890899658203,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 0.6906509399414062,
+      "inSlope": -20.092679977416992,
+      "outSlope": -20.092679977416992,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 4",
+   "path": "RootNode/eye rim 3_1/eye rim 3_1_defaultMat_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  },
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 12.925200462341309,
+      "inSlope": -0.20766448974609375,
+      "outSlope": -0.20766448974609375,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7916666865348816,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 5",
+   "path": "RootNode/eye rim 3_1/eye rim 3_1_defaultMat_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  },
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 6",
+   "path": "RootNode/eye rim 3_1/eye rim 3_1_defaultMat_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  },
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.375,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.4583333432674408,
+      "value": 3.4293553829193115,
+      "inSlope": 151.44041442871094,
+      "outSlope": 151.44041442871094,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.5,
+      "value": 12.620052337646484,
+      "inSlope": 269.958984375,
+      "outSlope": 269.958984375,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.5833333134651184,
+      "value": 74.07408905029297,
+      "inSlope": 348.9710693359375,
+      "outSlope": 348.9710693359375,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.75,
+      "value": 94.46063995361328,
+      "inSlope": -237.90098571777344,
+      "outSlope": -237.90098571777344,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.7916666865348816,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 7",
+   "path": "RootNode/eye rim 3_1/eye rim 3_1_defaultMat_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  },
+  {
+   "curve": {
+    "m_Curve": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.2916666567325592,
+      "value": 0.052948012948036194,
+      "inSlope": 2.4746177196502686,
+      "outSlope": 2.4746177196502686,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.5416666865348816,
+      "value": 4.0407609939575195,
+      "inSlope": 16.018138885498047,
+      "outSlope": 16.018138885498047,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.8333333134651184,
+      "value": 12.244897842407227,
+      "inSlope": -14.646310806274414,
+      "outSlope": -14.646310806274414,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.875,
+      "value": 7.934681415557861,
+      "inSlope": -79.93472290039062,
+      "outSlope": -79.93472290039062,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 0.9166666865348816,
+      "value": 1.2734657526016235,
+      "inSlope": -51.722354888916016,
+      "outSlope": -51.722354888916016,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": -15.281559944152832,
+      "outSlope": -15.281559944152832,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0416666269302368,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     },
+     {
+      "time": 1.0833333730697632,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0,
+      "weightedMode": 0,
+      "inWeight": 0.3333333432674408,
+      "outWeight": 0.3333333432674408
+     }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+   },
+   "attribute": "blendShape.Key 8",
+   "path": "RootNode/eye rim 3_1/eye rim 3_1_defaultMat_0",
+   "classID": 137,
+   "script": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "flags": 0
+  }
+ ],
+ "m_PPtrCurves": [],
+ "m_SampleRate": 24.0,
+ "m_WrapMode": 0,
+ "m_Bounds": {
+  "m_Center": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "m_Extent": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  }
+ },
+ "m_MuscleClipSize": 0,
+ "m_MuscleClip": {
+  "m_DeltaPose": {
+   "m_RootX": {
+    "t": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "q": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0,
+     "w": 1.0
+    },
+    "s": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 1.0
+    }
+   },
+   "m_LookAtPosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "m_LookAtWeight": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+   },
+   "m_GoalArray": [
+    {
+     "m_X": {
+      "t": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "q": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "w": 1.0
+      },
+      "s": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      }
+     },
+     "m_WeightT": 0.0,
+     "m_WeightR": 0.0,
+     "m_HintT": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_HintWeightT": 0.0
+    },
+    {
+     "m_X": {
+      "t": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "q": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "w": 1.0
+      },
+      "s": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      }
+     },
+     "m_WeightT": 0.0,
+     "m_WeightR": 0.0,
+     "m_HintT": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_HintWeightT": 0.0
+    },
+    {
+     "m_X": {
+      "t": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "q": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "w": 1.0
+      },
+      "s": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      }
+     },
+     "m_WeightT": 0.0,
+     "m_WeightR": 0.0,
+     "m_HintT": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_HintWeightT": 0.0
+    },
+    {
+     "m_X": {
+      "t": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "q": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "w": 1.0
+      },
+      "s": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      }
+     },
+     "m_WeightT": 0.0,
+     "m_WeightR": 0.0,
+     "m_HintT": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_HintWeightT": 0.0
+    }
+   ],
+   "m_LeftHandPose": {
+    "m_GrabX": {
+     "t": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "q": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 1.0
+     },
+     "s": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+     }
+    },
+    "m_DoFArray": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "m_Override": 0.0,
+    "m_CloseOpen": 0.0,
+    "m_InOut": 0.0,
+    "m_Grab": 0.0
+   },
+   "m_RightHandPose": {
+    "m_GrabX": {
+     "t": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "q": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 1.0
+     },
+     "s": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+     }
+    },
+    "m_DoFArray": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "m_Override": 0.0,
+    "m_CloseOpen": 0.0,
+    "m_InOut": 0.0,
+    "m_Grab": 0.0
+   },
+   "m_DoFArray": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "m_TDoFArray": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   ]
+  },
+  "m_StartX": {
+   "t": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "q": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 1.0
+   },
+   "s": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  "m_StopX": {
+   "t": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "q": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 1.0
+   },
+   "s": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  "m_LeftFootStartX": {
+   "t": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "q": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 1.0
+   },
+   "s": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  "m_RightFootStartX": {
+   "t": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "q": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 1.0
+   },
+   "s": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  "m_AverageSpeed": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "m_Clip": {
+   "data": {
+    "m_StreamedClip": {
+     "data": [],
+     "curveCount": 0,
+     "discreteCurveCount": 0
+    },
+    "m_DenseClip": {
+     "m_FrameCount": 0,
+     "m_CurveCount": 0,
+     "m_SampleRate": 0.0,
+     "m_BeginTime": 0.0,
+     "m_SampleArray": []
+    },
+    "m_ConstantClip": {
+     "data": []
+    }
+   }
+  },
+  "m_StartTime": 0.0,
+  "m_StopTime": 1.0,
+  "m_OrientationOffsetY": 0.0,
+  "m_Level": 0.0,
+  "m_CycleOffset": 0.0,
+  "m_AverageAngularSpeed": 0.0,
+  "m_IndexArray": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "m_ValueArrayDelta": [],
+  "m_ValueArrayReferencePose": [],
+  "m_Mirror": false,
+  "m_LoopTime": false,
+  "m_LoopBlend": false,
+  "m_LoopBlendOrientation": false,
+  "m_LoopBlendPositionY": false,
+  "m_LoopBlendPositionXZ": false,
+  "m_StartAtOrigin": true,
+  "m_KeepOriginalOrientation": false,
+  "m_KeepOriginalPositionY": true,
+  "m_KeepOriginalPositionXZ": false,
+  "m_HeightFromFeet": false
+ },
+ "m_ClipBindingConstant": {
+  "genericBindings": [],
+  "pptrCurveMapping": []
+ },
+ "m_HasGenericRootTransform": false,
+ "m_HasMotionFloatCurves": false,
+ "m_Events": [
+  {
+   "time": 3.0,
+   "functionName": "TriggerEvent",
+   "data": "",
+   "objectReferenceParameter": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "floatParameter": 0.0,
+   "intParameter": 2,
+   "messageOptions": 0
+  },
+  {
+   "time": 4.0,
+   "functionName": "EndCutscene",
+   "data": "",
+   "objectReferenceParameter": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "floatParameter": 0.0,
+   "intParameter": 0,
+   "messageOptions": 0
+  }
+ ]
+}

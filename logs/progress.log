@@ -9,3 +9,12 @@
 2026-12-18 09:53 UTC  [+] MAIN DATA: assets/bin/Data/data.unity3d = plaintext UnityFS (94.3 MB). Three StreamingAssets bundles with base64 names (character-texture, animation, environment-texture) are ENCRYPTED (.user files, high-entropy headers, no UnityFS magic, per-file differing headers).
 2026-12-18 09:53 UTC  [+] Ad stack: AdMob, Meta Audience Network, Yandex, Unity Ads, ironSource LevelPlay, AppLovin; UGS CloudSave + Authentication in use. IPA: itch.io uploads only redirect to app stores - no IPA obtainable without Apple account (documented, not analyzed).
 2026-12-18 09:53 UTC  [i] git-lfs NOT installed; XAPK (189 MB) exceeds GitHub's 100 MB blob limit - committing hashes + acquisition script instead of raw container.
+2026-12-18 10:05 UTC  [+] ASSETS EXTRACTED from data.unity3d (plaintext UnityFS, 72,250 objects total in bin/Data):
+      - textures: 557 Texture2D -> PNG (+372 Sprite crops, +12 Cubemaps), 57 MB
+      - audio: 254 AudioClip -> WAV (fsb5-decoded), 321 MB
+      - models: 326 Mesh -> OBJ
+      - animations: 247 AnimationClip -> full typetree JSON; 12 Avatars; (17 AnimatorControllers pending - controllers+overrides in pass 2)
+      - materials: 262 -> JSON; 6 TextAssets -> txt; 2038 MonoScript names indexed in inventory.jsonl
+      - 26 VideoClips: metadata indexed; raw .resource extraction pending
+      - 12,836 MonoBehaviours: typetrees NOT embedded (IL2CPP build) - raw dump + layout parsing scheduled after Il2CppDumper pass
+      - extraction_errors: 3 Texture2D (streamed .resource resolution) + 12,744 MonoBehaviour typetree reads (expected, need dummy DLLs)

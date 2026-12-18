@@ -1,0 +1,155 @@
+{
+ "m_Name": "GE",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 224
+ },
+ "m_ValidKeywords": [
+  "ACES_ON",
+  "Saturation_ON",
+  "Vignette_ON"
+ ],
+ "m_InvalidKeywords": [
+  "FXAA_ON",
+  "SaturN_ON"
+ ],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_BumpScale",
+    1.0
+   ],
+   [
+    "_Contrast",
+    0.8999999761581421
+   ],
+   [
+    "_Cutoff",
+    0.5
+   ],
+   [
+    "_DetailNormalMapScale",
+    1.0
+   ],
+   [
+    "_DstBlend",
+    0.0
+   ],
+   [
+    "_Exposure",
+    0.30000001192092896
+   ],
+   [
+    "_Gamma",
+    0.6499999761581421
+   ],
+   [
+    "_GlossMapScale",
+    1.0
+   ],
+   [
+    "_Glossiness",
+    0.5
+   ],
+   [
+    "_GlossyReflections",
+    1.0
+   ],
+   [
+    "_Metallic",
+    0.0
+   ],
+   [
+    "_Mode",
+    0.0
+   ],
+   [
+    "_OcclusionStrength",
+    1.0
+   ],
+   [
+    "_Parallax",
+    0.019999999552965164
+   ],
+   [
+    "_Saturation",
+    0.15000000596046448
+   ],
+   [
+    "_SmoothnessTextureChannel",
+    0.0
+   ],
+   [
+    "_SpecularHighlights",
+    1.0
+   ],
+   [
+    "_SrcBlend",
+    1.0
+   ],
+   [
+    "_UVSec",
+    0.0
+   ],
+   [
+    "_Vibrance",
+    0.0
+   ],
+   [
+    "_VignetteIntensity",
+    0.20000000298023224
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_Color",
+    {
+     "r": 0.014999999664723873,
+     "g": 0.014999999664723873,
+     "b": 0.014999999664723873,
+     "a": 1.0
+    }
+   ],
+   [
+    "_EmissionColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}
