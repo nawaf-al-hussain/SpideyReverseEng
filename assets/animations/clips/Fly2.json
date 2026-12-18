@@ -1,0 +1,3101 @@
+{
+ "m_Name": "Fly2",
+ "m_Legacy": false,
+ "m_Compressed": false,
+ "m_UseHighQualityCurve": false,
+ "m_RotationCurves": [],
+ "m_CompressedRotationCurves": [],
+ "m_EulerCurves": [],
+ "m_PositionCurves": [],
+ "m_ScaleCurves": [],
+ "m_FloatCurves": [],
+ "m_PPtrCurves": [],
+ "m_SampleRate": 30.0,
+ "m_WrapMode": 0,
+ "m_Bounds": {
+  "m_Center": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "m_Extent": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  }
+ },
+ "m_MuscleClipSize": 4096,
+ "m_MuscleClip": {
+  "m_DeltaPose": {
+   "m_RootX": {
+    "t": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "q": {
+     "x": -0.0,
+     "y": -0.0,
+     "z": -0.0,
+     "w": 1.0
+    },
+    "s": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 1.0
+    }
+   },
+   "m_LookAtPosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "m_LookAtWeight": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+   },
+   "m_GoalArray": [
+    {
+     "m_X": {
+      "t": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "q": {
+       "x": -0.0,
+       "y": -0.0,
+       "z": 7.450580596923828e-09,
+       "w": 0.9999998807907104
+      },
+      "s": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      }
+     },
+     "m_WeightT": 0.0,
+     "m_WeightR": 0.0,
+     "m_HintT": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_HintWeightT": 0.0
+    },
+    {
+     "m_X": {
+      "t": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "q": {
+       "x": -0.0,
+       "y": -0.0,
+       "z": 5.587935447692871e-09,
+       "w": 1.000000238418579
+      },
+      "s": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      }
+     },
+     "m_WeightT": 0.0,
+     "m_WeightR": 0.0,
+     "m_HintT": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_HintWeightT": 0.0
+    },
+    {
+     "m_X": {
+      "t": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "q": {
+       "x": -0.0,
+       "y": -0.0,
+       "z": -0.0,
+       "w": 1.000000238418579
+      },
+      "s": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      }
+     },
+     "m_WeightT": 0.0,
+     "m_WeightR": 0.0,
+     "m_HintT": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_HintWeightT": 0.0
+    },
+    {
+     "m_X": {
+      "t": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      },
+      "q": {
+       "x": -0.0,
+       "y": -0.0,
+       "z": -0.0,
+       "w": 1.0000001192092896
+      },
+      "s": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      }
+     },
+     "m_WeightT": 0.0,
+     "m_WeightR": 0.0,
+     "m_HintT": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "m_HintWeightT": 0.0
+    }
+   ],
+   "m_LeftHandPose": {
+    "m_GrabX": {
+     "t": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "q": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 1.0
+     },
+     "s": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+     }
+    },
+    "m_DoFArray": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "m_Override": 0.0,
+    "m_CloseOpen": 0.0,
+    "m_InOut": 0.0,
+    "m_Grab": 0.0
+   },
+   "m_RightHandPose": {
+    "m_GrabX": {
+     "t": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "q": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 1.0
+     },
+     "s": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+     }
+    },
+    "m_DoFArray": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "m_Override": 0.0,
+    "m_CloseOpen": 0.0,
+    "m_InOut": 0.0,
+    "m_Grab": 0.0
+   },
+   "m_DoFArray": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "m_TDoFArray": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    }
+   ]
+  },
+  "m_StartX": {
+   "t": {
+    "x": 0.0124945268034935,
+    "y": 1.138893723487854,
+    "z": -0.0018671548459678888
+   },
+   "q": {
+    "x": -0.043137893080711365,
+    "y": 0.04419355466961861,
+    "z": -0.005913848523050547,
+    "w": 0.9980736970901489
+   },
+   "s": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  "m_StopX": {
+   "t": {
+    "x": 0.0124945268034935,
+    "y": 1.138893723487854,
+    "z": -0.0018671548459678888
+   },
+   "q": {
+    "x": -0.043137893080711365,
+    "y": 0.04419355466961861,
+    "z": -0.005913848523050547,
+    "w": 0.9980736970901489
+   },
+   "s": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  "m_LeftFootStartX": {
+   "t": {
+    "x": 0.061317749321460724,
+    "y": -0.6999571919441223,
+    "z": -0.4069788157939911
+   },
+   "q": {
+    "x": 0.16330105066299438,
+    "y": 0.5252513885498047,
+    "z": 0.16300280392169952,
+    "w": 0.8190688490867615
+   },
+   "s": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  "m_RightFootStartX": {
+   "t": {
+    "x": -0.05004905164241791,
+    "y": -0.45992013812065125,
+    "z": 0.24496090412139893
+   },
+   "q": {
+    "x": 0.028456179425120354,
+    "y": -0.8448214530944824,
+    "z": 0.299487441778183,
+    "w": -0.44246408343315125
+   },
+   "s": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+   }
+  },
+  "m_AverageSpeed": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "m_Clip": {
+   "data": {
+    "m_StreamedClip": {
+     "data": [
+      2139095040,
+      0
+     ],
+     "curveCount": 0,
+     "discreteCurveCount": 0
+    },
+    "m_DenseClip": {
+     "m_FrameCount": 3,
+     "m_CurveCount": 0,
+     "m_SampleRate": 30.0,
+     "m_BeginTime": 0.0,
+     "m_SampleArray": []
+    },
+    "m_ConstantClip": {
+     "data": [
+      0.0124945268034935,
+      1.138893723487854,
+      -0.0018671548459678888,
+      -0.043137893080711365,
+      0.04419355466961861,
+      -0.005913848523050547,
+      0.9980736970901489,
+      0.061317749321460724,
+      -0.6999571919441223,
+      -0.4069788157939911,
+      0.16330106556415558,
+      0.5252514481544495,
+      0.16300281882286072,
+      0.819068968296051,
+      -0.05004905164241791,
+      -0.45992013812065125,
+      0.24496090412139893,
+      0.028456175699830055,
+      -0.8448213338851929,
+      0.2994874119758606,
+      -0.44246402382850647,
+      -0.3937806785106659,
+      0.25385603308677673,
+      -0.5217435956001282,
+      -0.40577733516693115,
+      -0.39325180649757385,
+      0.767988383769989,
+      -0.3014823794364929,
+      0.4303385317325592,
+      0.2709973454475403,
+      -0.4953097105026245,
+      -0.24815572798252106,
+      -0.46058356761932373,
+      0.26495361328125,
+      -0.8099883794784546,
+      -0.31181150674819946,
+      -0.039687201380729675,
+      -0.03245212137699127,
+      -0.5080239176750183,
+      0.1574549674987793,
+      0.06197412312030792,
+      -1.0198551416397095,
+      0.30626237392425537,
+      0.032261088490486145,
+      -0.199318990111351,
+      -0.04990613833069801,
+      0.04507601633667946,
+      0.1930406391620636,
+      -0.08058679848909378,
+      -0.009663955308496952,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.9859986305236816,
+      0.17849132418632507,
+      0.18763260543346405,
+      0.20420315861701965,
+      0.021498005837202072,
+      1.1157175302505493,
+      -0.07979927211999893,
+      -0.25101780891418457,
+      -0.44035980105400085,
+      0.3652716875076294,
+      0.514766275882721,
+      -0.44228842854499817,
+      0.05281014367938042,
+      0.8575661182403564,
+      -0.5712897777557373,
+      -0.17263375222682953,
+      0.012947035022079945,
+      0.21048526465892792,
+      -0.43977513909339905,
+      0.7315865159034729,
+      0.11620127409696579,
+      0.8427984714508057,
+      -0.11402402073144913,
+      0.0001705839968053624,
+      0.0018530730158090591,
+      0.3865809738636017,
+      0.7438328862190247,
+      -0.25276967883110046,
+      0.6674012541770935,
+      0.16333536803722382,
+      0.9221466183662415,
+      0.0066459570080041885,
+      -0.1555299311876297,
+      0.0014175871619954705,
+      0.1024126261472702,
+      0.10706475377082825,
+      0.6383727788925171,
+      0.8916270732879639,
+      0.6134450435638428,
+      0.19341056048870087,
+      0.6022105813026428,
+      0.6433862447738647,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.9218000769615173,
+      0.10508514940738678,
+      0.6404486298561096,
+      1.3916600942611694,
+      0.5307914614677429,
+      0.02906615100800991,
+      0.8091787695884705,
+      0.9219173789024353,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "m_StartTime": 0.0,
+  "m_StopTime": 0.03333333507180214,
+  "m_OrientationOffsetY": 0.0,
+  "m_Level": 0.0,
+  "m_CycleOffset": 0.0,
+  "m_AverageAngularSpeed": 0.0,
+  "m_IndexArray": [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  "m_ValueArrayDelta": [
+   {
+    "m_Start": 0.0124945268034935,
+    "m_Stop": 0.0124945268034935
+   },
+   {
+    "m_Start": 1.138893723487854,
+    "m_Stop": 1.138893723487854
+   },
+   {
+    "m_Start": -0.0018671548459678888,
+    "m_Stop": -0.0018671548459678888
+   },
+   {
+    "m_Start": -0.043137893080711365,
+    "m_Stop": -0.043137893080711365
+   },
+   {
+    "m_Start": 0.04419355466961861,
+    "m_Stop": 0.04419355466961861
+   },
+   {
+    "m_Start": -0.005913848523050547,
+    "m_Stop": -0.005913848523050547
+   },
+   {
+    "m_Start": 0.9980736970901489,
+    "m_Stop": 0.9980736970901489
+   },
+   {
+    "m_Start": 0.061317749321460724,
+    "m_Stop": 0.061317749321460724
+   },
+   {
+    "m_Start": -0.6999571919441223,
+    "m_Stop": -0.6999571919441223
+   },
+   {
+    "m_Start": -0.4069788157939911,
+    "m_Stop": -0.4069788157939911
+   },
+   {
+    "m_Start": 0.16330106556415558,
+    "m_Stop": 0.16330106556415558
+   },
+   {
+    "m_Start": 0.5252514481544495,
+    "m_Stop": 0.5252514481544495
+   },
+   {
+    "m_Start": 0.16300281882286072,
+    "m_Stop": 0.16300281882286072
+   },
+   {
+    "m_Start": 0.819068968296051,
+    "m_Stop": 0.819068968296051
+   },
+   {
+    "m_Start": -0.05004905164241791,
+    "m_Stop": -0.05004905164241791
+   },
+   {
+    "m_Start": -0.45992013812065125,
+    "m_Stop": -0.45992013812065125
+   },
+   {
+    "m_Start": 0.24496090412139893,
+    "m_Stop": 0.24496090412139893
+   },
+   {
+    "m_Start": 0.028456175699830055,
+    "m_Stop": 0.028456175699830055
+   },
+   {
+    "m_Start": -0.8448213338851929,
+    "m_Stop": -0.8448213338851929
+   },
+   {
+    "m_Start": 0.2994874119758606,
+    "m_Stop": 0.2994874119758606
+   },
+   {
+    "m_Start": -0.44246402382850647,
+    "m_Stop": -0.44246402382850647
+   },
+   {
+    "m_Start": -0.3937806785106659,
+    "m_Stop": -0.3937806785106659
+   },
+   {
+    "m_Start": 0.25385603308677673,
+    "m_Stop": 0.25385603308677673
+   },
+   {
+    "m_Start": -0.5217435956001282,
+    "m_Stop": -0.5217435956001282
+   },
+   {
+    "m_Start": -0.40577733516693115,
+    "m_Stop": -0.40577733516693115
+   },
+   {
+    "m_Start": -0.39325180649757385,
+    "m_Stop": -0.39325180649757385
+   },
+   {
+    "m_Start": 0.767988383769989,
+    "m_Stop": 0.767988383769989
+   },
+   {
+    "m_Start": -0.3014823794364929,
+    "m_Stop": -0.3014823794364929
+   },
+   {
+    "m_Start": 0.4303385317325592,
+    "m_Stop": 0.4303385317325592
+   },
+   {
+    "m_Start": 0.2709973454475403,
+    "m_Stop": 0.2709973454475403
+   },
+   {
+    "m_Start": -0.4953097105026245,
+    "m_Stop": -0.4953097105026245
+   },
+   {
+    "m_Start": -0.24815572798252106,
+    "m_Stop": -0.24815572798252106
+   },
+   {
+    "m_Start": -0.46058356761932373,
+    "m_Stop": -0.46058356761932373
+   },
+   {
+    "m_Start": 0.26495361328125,
+    "m_Stop": 0.26495361328125
+   },
+   {
+    "m_Start": -0.8099883794784546,
+    "m_Stop": -0.8099883794784546
+   },
+   {
+    "m_Start": -0.31181150674819946,
+    "m_Stop": -0.31181150674819946
+   },
+   {
+    "m_Start": -0.039687201380729675,
+    "m_Stop": -0.039687201380729675
+   },
+   {
+    "m_Start": -0.03245212137699127,
+    "m_Stop": -0.03245212137699127
+   },
+   {
+    "m_Start": -0.5080239176750183,
+    "m_Stop": -0.5080239176750183
+   },
+   {
+    "m_Start": 0.1574549674987793,
+    "m_Stop": 0.1574549674987793
+   },
+   {
+    "m_Start": 0.06197412312030792,
+    "m_Stop": 0.06197412312030792
+   },
+   {
+    "m_Start": -1.0198551416397095,
+    "m_Stop": -1.0198551416397095
+   },
+   {
+    "m_Start": 0.30626237392425537,
+    "m_Stop": 0.30626237392425537
+   },
+   {
+    "m_Start": 0.032261088490486145,
+    "m_Stop": 0.032261088490486145
+   },
+   {
+    "m_Start": -0.199318990111351,
+    "m_Stop": -0.199318990111351
+   },
+   {
+    "m_Start": -0.04990613833069801,
+    "m_Stop": -0.04990613833069801
+   },
+   {
+    "m_Start": 0.04507601633667946,
+    "m_Stop": 0.04507601633667946
+   },
+   {
+    "m_Start": 0.1930406391620636,
+    "m_Stop": 0.1930406391620636
+   },
+   {
+    "m_Start": -0.08058679848909378,
+    "m_Stop": -0.08058679848909378
+   },
+   {
+    "m_Start": -0.009663955308496952,
+    "m_Stop": -0.009663955308496952
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.9859986305236816,
+    "m_Stop": 0.9859986305236816
+   },
+   {
+    "m_Start": 0.17849132418632507,
+    "m_Stop": 0.17849132418632507
+   },
+   {
+    "m_Start": 0.18763260543346405,
+    "m_Stop": 0.18763260543346405
+   },
+   {
+    "m_Start": 0.20420315861701965,
+    "m_Stop": 0.20420315861701965
+   },
+   {
+    "m_Start": 0.021498005837202072,
+    "m_Stop": 0.021498005837202072
+   },
+   {
+    "m_Start": 1.1157175302505493,
+    "m_Stop": 1.1157175302505493
+   },
+   {
+    "m_Start": -0.07979927211999893,
+    "m_Stop": -0.07979927211999893
+   },
+   {
+    "m_Start": -0.25101780891418457,
+    "m_Stop": -0.25101780891418457
+   },
+   {
+    "m_Start": -0.44035980105400085,
+    "m_Stop": -0.44035980105400085
+   },
+   {
+    "m_Start": 0.3652716875076294,
+    "m_Stop": 0.3652716875076294
+   },
+   {
+    "m_Start": 0.514766275882721,
+    "m_Stop": 0.514766275882721
+   },
+   {
+    "m_Start": -0.44228842854499817,
+    "m_Stop": -0.44228842854499817
+   },
+   {
+    "m_Start": 0.05281014367938042,
+    "m_Stop": 0.05281014367938042
+   },
+   {
+    "m_Start": 0.8575661182403564,
+    "m_Stop": 0.8575661182403564
+   },
+   {
+    "m_Start": -0.5712897777557373,
+    "m_Stop": -0.5712897777557373
+   },
+   {
+    "m_Start": -0.17263375222682953,
+    "m_Stop": -0.17263375222682953
+   },
+   {
+    "m_Start": 0.012947035022079945,
+    "m_Stop": 0.012947035022079945
+   },
+   {
+    "m_Start": 0.21048526465892792,
+    "m_Stop": 0.21048526465892792
+   },
+   {
+    "m_Start": -0.43977513909339905,
+    "m_Stop": -0.43977513909339905
+   },
+   {
+    "m_Start": 0.7315865159034729,
+    "m_Stop": 0.7315865159034729
+   },
+   {
+    "m_Start": 0.11620127409696579,
+    "m_Stop": 0.11620127409696579
+   },
+   {
+    "m_Start": 0.8427984714508057,
+    "m_Stop": 0.8427984714508057
+   },
+   {
+    "m_Start": -0.11402402073144913,
+    "m_Stop": -0.11402402073144913
+   },
+   {
+    "m_Start": 0.0001705839968053624,
+    "m_Stop": 0.0001705839968053624
+   },
+   {
+    "m_Start": 0.0018530730158090591,
+    "m_Stop": 0.0018530730158090591
+   },
+   {
+    "m_Start": 0.3865809738636017,
+    "m_Stop": 0.3865809738636017
+   },
+   {
+    "m_Start": 0.7438328862190247,
+    "m_Stop": 0.7438328862190247
+   },
+   {
+    "m_Start": -0.25276967883110046,
+    "m_Stop": -0.25276967883110046
+   },
+   {
+    "m_Start": 0.6674012541770935,
+    "m_Stop": 0.6674012541770935
+   },
+   {
+    "m_Start": 0.16333536803722382,
+    "m_Stop": 0.16333536803722382
+   },
+   {
+    "m_Start": 0.9221466183662415,
+    "m_Stop": 0.9221466183662415
+   },
+   {
+    "m_Start": 0.0066459570080041885,
+    "m_Stop": 0.0066459570080041885
+   },
+   {
+    "m_Start": -0.1555299311876297,
+    "m_Stop": -0.1555299311876297
+   },
+   {
+    "m_Start": 0.0014175871619954705,
+    "m_Stop": 0.0014175871619954705
+   },
+   {
+    "m_Start": 0.1024126261472702,
+    "m_Stop": 0.1024126261472702
+   },
+   {
+    "m_Start": 0.10706475377082825,
+    "m_Stop": 0.10706475377082825
+   },
+   {
+    "m_Start": 0.6383727788925171,
+    "m_Stop": 0.6383727788925171
+   },
+   {
+    "m_Start": 0.8916270732879639,
+    "m_Stop": 0.8916270732879639
+   },
+   {
+    "m_Start": 0.6134450435638428,
+    "m_Stop": 0.6134450435638428
+   },
+   {
+    "m_Start": 0.19341056048870087,
+    "m_Stop": 0.19341056048870087
+   },
+   {
+    "m_Start": 0.6022105813026428,
+    "m_Stop": 0.6022105813026428
+   },
+   {
+    "m_Start": 0.6433862447738647,
+    "m_Stop": 0.6433862447738647
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": -0.9218000769615173,
+    "m_Stop": -0.9218000769615173
+   },
+   {
+    "m_Start": 0.10508514940738678,
+    "m_Stop": 0.10508514940738678
+   },
+   {
+    "m_Start": 0.6404486298561096,
+    "m_Stop": 0.6404486298561096
+   },
+   {
+    "m_Start": 1.3916600942611694,
+    "m_Stop": 1.3916600942611694
+   },
+   {
+    "m_Start": 0.5307914614677429,
+    "m_Stop": 0.5307914614677429
+   },
+   {
+    "m_Start": 0.02906615100800991,
+    "m_Stop": 0.02906615100800991
+   },
+   {
+    "m_Start": 0.8091787695884705,
+    "m_Stop": 0.8091787695884705
+   },
+   {
+    "m_Start": 0.9219173789024353,
+    "m_Stop": 0.9219173789024353
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   },
+   {
+    "m_Start": 0.0,
+    "m_Stop": 0.0
+   }
+  ],
+  "m_ValueArrayReferencePose": [],
+  "m_Mirror": false,
+  "m_LoopTime": false,
+  "m_LoopBlend": false,
+  "m_LoopBlendOrientation": true,
+  "m_LoopBlendPositionY": true,
+  "m_LoopBlendPositionXZ": true,
+  "m_StartAtOrigin": true,
+  "m_KeepOriginalOrientation": true,
+  "m_KeepOriginalPositionY": true,
+  "m_KeepOriginalPositionXZ": true,
+  "m_HeightFromFeet": false
+ },
+ "m_ClipBindingConstant": {
+  "genericBindings": [
+   {
+    "path": 0,
+    "attribute": 7,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 8,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 9,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 10,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 11,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 12,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 13,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 14,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 15,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 16,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 17,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 18,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 19,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 20,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 21,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 22,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 23,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 24,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 25,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 26,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 27,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 28,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 29,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 30,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 31,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 32,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 33,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 34,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 35,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 36,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 37,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 38,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 39,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 40,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 41,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 42,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 43,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 44,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 45,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 46,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 47,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 48,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 49,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 50,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 51,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 52,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 53,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 54,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 55,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 56,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 57,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 58,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 59,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 60,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 61,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 62,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 63,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 64,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 65,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 66,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 67,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 68,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 69,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 70,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 71,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 72,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 73,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 74,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 75,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 76,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 77,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 78,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 79,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 80,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 81,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 82,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 83,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 84,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 85,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 86,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 87,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 88,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 89,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 90,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 91,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 92,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 93,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 94,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 95,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 96,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 97,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 98,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 99,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 100,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 101,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 102,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 103,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 104,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 105,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 106,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 107,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 108,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 109,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 110,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 111,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 112,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 113,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 114,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 115,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 116,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 117,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 118,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 119,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 120,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 121,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 122,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 123,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 124,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 125,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 126,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 127,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 128,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 129,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 130,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 131,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 132,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 133,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 134,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 135,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   },
+   {
+    "path": 0,
+    "attribute": 136,
+    "script": {
+     "m_FileID": 0,
+     "m_PathID": 0
+    },
+    "typeID": 95,
+    "customType": 8,
+    "isPPtrCurve": 0,
+    "isIntCurve": 0,
+    "isSerializeReferenceCurve": 0
+   }
+  ],
+  "pptrCurveMapping": []
+ },
+ "m_HasGenericRootTransform": false,
+ "m_HasMotionFloatCurves": false,
+ "m_Events": []
+}

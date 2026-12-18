@@ -1,0 +1,583 @@
+[
+ {
+  "image": "mscorlib.dll",
+  "struct_off": 45115460,
+  "methodPointerCount": 10594,
+  "expected": 10594,
+  "methodPointers_off": 45949212
+ },
+ {
+  "image": "UnityEngine.UIElementsModule.dll",
+  "struct_off": 45173848,
+  "methodPointerCount": 12087,
+  "expected": 12087,
+  "methodPointers_off": 46160952
+ },
+ {
+  "image": "System.Xml.dll",
+  "struct_off": 45133340,
+  "methodPointerCount": 5814,
+  "expected": 5814,
+  "methodPointers_off": 46045928
+ },
+ {
+  "image": "Assembly-CSharp.dll",
+  "struct_off": 44423488,
+  "methodPointerCount": 4849,
+  "expected": 4849,
+  "methodPointers_off": 45373208
+ },
+ {
+  "image": "System.dll",
+  "struct_off": 45134648,
+  "methodPointerCount": 3981,
+  "expected": 3981,
+  "methodPointers_off": 46070520
+ },
+ {
+  "image": "System.Data.dll",
+  "struct_off": 45132052,
+  "methodPointerCount": 3127,
+  "expected": 3127,
+  "methodPointers_off": 46027496
+ },
+ {
+  "image": "UnityEngine.CoreModule.dll",
+  "struct_off": 45147444,
+  "methodPointerCount": 4199,
+  "expected": 4199,
+  "methodPointers_off": 46118304
+ },
+ {
+  "image": "Newtonsoft.Json.dll",
+  "struct_off": 45119116,
+  "methodPointerCount": 2367,
+  "expected": 2367,
+  "methodPointers_off": 45998392
+ },
+ {
+  "image": "System.Core.dll",
+  "struct_off": 45131152,
+  "methodPointerCount": 3149,
+  "expected": 3149,
+  "methodPointers_off": 46014804
+ },
+ {
+  "image": "Unity.TextMeshPro.dll",
+  "struct_off": 45140184,
+  "methodPointerCount": 1382,
+  "expected": 1382,
+  "methodPointers_off": 46103760
+ },
+ {
+  "image": "UnityEngine.TextCoreTextEngineModule.dll",
+  "struct_off": 45156876,
+  "methodPointerCount": 852,
+  "expected": 852,
+  "methodPointers_off": 46156836
+ },
+ {
+  "image": "UnityEngine.UI.dll",
+  "struct_off": 45174560,
+  "methodPointerCount": 1863,
+  "expected": 1863,
+  "methodPointers_off": 46219232
+ },
+ {
+  "image": "PaintIn3D.dll",
+  "struct_off": 45119336,
+  "methodPointerCount": 1543,
+  "expected": 1543,
+  "methodPointers_off": 46008092
+ },
+ {
+  "image": "Unity.Postprocessing.Runtime.dll",
+  "struct_off": 45136180,
+  "methodPointerCount": 532,
+  "expected": 532,
+  "methodPointers_off": 46094020
+ },
+ {
+  "image": "Unity.Services.CloudSave.dll",
+  "struct_off": 45137976,
+  "methodPointerCount": 799,
+  "expected": 799,
+  "methodPointers_off": 46098500
+ },
+ {
+  "image": "Mono.Security.dll",
+  "struct_off": 45097088,
+  "methodPointerCount": 491,
+  "expected": 491,
+  "methodPointers_off": 45947248
+ },
+ {
+  "image": "UnityEngine.IMGUIModule.dll",
+  "struct_off": 45148044,
+  "methodPointerCount": 635,
+  "expected": 635,
+  "methodPointers_off": 46141888
+ },
+ {
+  "image": "UnityEngine.PropertiesModule.dll",
+  "struct_off": 45155744,
+  "methodPointerCount": 657,
+  "expected": 657,
+  "methodPointers_off": 46151840
+ },
+ {
+  "image": "UnityEngine.AndroidJNIModule.dll",
+  "struct_off": 45141372,
+  "methodPointerCount": 599,
+  "expected": 599,
+  "methodPointers_off": 46113332
+ },
+ {
+  "image": "Unity.Timeline.dll",
+  "struct_off": 45140476,
+  "methodPointerCount": 628,
+  "expected": 628,
+  "methodPointers_off": 46109800
+ },
+ {
+  "image": "UnityEngine.Physics2DModule.dll",
+  "struct_off": 45148752,
+  "methodPointerCount": 410,
+  "expected": 410,
+  "methodPointers_off": 46147628
+ },
+ {
+  "image": "Unity.Services.Authentication.dll",
+  "struct_off": 45137532,
+  "methodPointerCount": 433,
+  "expected": 433,
+  "methodPointers_off": 46096704
+ },
+ {
+  "image": "System.Net.Http.dll",
+  "struct_off": 45132812,
+  "methodPointerCount": 398,
+  "expected": 398,
+  "methodPointers_off": 46042416
+ },
+ {
+  "image": "GUPS.AntiCheat.dll",
+  "struct_off": 44424068,
+  "methodPointerCount": 461,
+  "expected": 461,
+  "methodPointers_off": 45394292
+ },
+ {
+  "image": "CW.Common.dll",
+  "struct_off": 44423888,
+  "methodPointerCount": 241,
+  "expected": 241,
+  "methodPointers_off": 45393312
+ },
+ {
+  "image": "UnityEngine.AnimationModule.dll",
+  "struct_off": 45141456,
+  "methodPointerCount": 329,
+  "expected": 329,
+  "methodPointers_off": 46115744
+ },
+ {
+  "image": "Unity.LevelPlay.dll",
+  "struct_off": 45135672,
+  "methodPointerCount": 419,
+  "expected": 419,
+  "methodPointers_off": 46089484
+ },
+ {
+  "image": "System.Drawing.dll",
+  "struct_off": 45132120,
+  "methodPointerCount": 51,
+  "expected": 51,
+  "methodPointers_off": 46041932
+ },
+ {
+  "image": "UnityEngine.InputForUIModule.dll",
+  "struct_off": 45148280,
+  "methodPointerCount": 239,
+  "expected": 239,
+  "methodPointers_off": 46144564
+ },
+ {
+  "image": "UnityEngine.UnityWebRequestModule.dll",
+  "struct_off": 45174704,
+  "methodPointerCount": 165,
+  "expected": 165,
+  "methodPointers_off": 46227360
+ },
+ {
+  "image": "System.Numerics.dll",
+  "struct_off": 45132880,
+  "methodPointerCount": 146,
+  "expected": 146,
+  "methodPointers_off": 46044072
+ },
+ {
+  "image": "UnityEngine.PhysicsModule.dll",
+  "struct_off": 45148820,
+  "methodPointerCount": 199,
+  "expected": 199,
+  "methodPointers_off": 46150708
+ },
+ {
+  "image": "System.Xml.Linq.dll",
+  "struct_off": 45133208,
+  "methodPointerCount": 226,
+  "expected": 226,
+  "methodPointers_off": 46044912
+ },
+ {
+  "image": "Unity.Services.Core.Internal.dll",
+  "struct_off": 45138744,
+  "methodPointerCount": 176,
+  "expected": 176,
+  "methodPointers_off": 46102244
+ },
+ {
+  "image": "UnityEngine.HierarchyCoreModule.dll",
+  "struct_off": 45147840,
+  "methodPointerCount": 292,
+  "expected": 292,
+  "methodPointers_off": 46140148
+ },
+ {
+  "image": "UnityEngine.AudioModule.dll",
+  "struct_off": 45141616,
+  "methodPointerCount": 151,
+  "expected": 151,
+  "methodPointers_off": 46117508
+ },
+ {
+  "image": "Unity.Notifications.Android.dll",
+  "struct_off": 45135808,
+  "methodPointerCount": 155,
+  "expected": 155,
+  "methodPointers_off": 46092448
+ },
+ {
+  "image": "UnityEngine.UIModule.dll",
+  "struct_off": 45173916,
+  "methodPointerCount": 159,
+  "expected": 159,
+  "methodPointers_off": 46218596
+ },
+ {
+  "image": "UnityEngine.TextCoreFontEngineModule.dll",
+  "struct_off": 45156312,
+  "methodPointerCount": 184,
+  "expected": 184,
+  "methodPointers_off": 46155316
+ },
+ {
+  "image": "Unity.Services.Authentication.PlayerAccounts.dll",
+  "struct_off": 45136456,
+  "methodPointerCount": 127,
+  "expected": 127,
+  "methodPointers_off": 46096164
+ },
+ {
+  "image": "HSVPicker.dll",
+  "struct_off": 44424184,
+  "methodPointerCount": 156,
+  "expected": 156,
+  "methodPointers_off": 45396576
+ },
+ {
+  "image": "UnityEngine.AIModule.dll",
+  "struct_off": 45140544,
+  "methodPointerCount": 111,
+  "expected": 111,
+  "methodPointers_off": 46112568
+ },
+ {
+  "image": "UnityEngine.ParticleSystemModule.dll",
+  "struct_off": 45148636,
+  "methodPointerCount": 98,
+  "expected": 98,
+  "methodPointers_off": 46146948
+ },
+ {
+  "image": "UnityEngine.XRModule.dll",
+  "struct_off": 45174976,
+  "methodPointerCount": 73,
+  "expected": 73,
+  "methodPointers_off": 46228264
+ },
+ {
+  "image": "Unity.Burst.dll",
+  "struct_off": 45134924,
+  "methodPointerCount": 94,
+  "expected": 94,
+  "methodPointers_off": 46087916
+ },
+ {
+  "image": "Unity.Collections.dll",
+  "struct_off": 45135536,
+  "methodPointerCount": 137,
+  "expected": 137,
+  "methodPointers_off": 46088428
+ },
+ {
+  "image": "UnityEngine.InputLegacyModule.dll",
+  "struct_off": 45148348,
+  "methodPointerCount": 87,
+  "expected": 87,
+  "methodPointers_off": 46146384
+ },
+ {
+  "image": "Unity.AI.Navigation.dll",
+  "struct_off": 45134716,
+  "methodPointerCount": 146,
+  "expected": 146,
+  "methodPointers_off": 46087332
+ },
+ {
+  "image": "UnityEngine.TerrainModule.dll",
+  "struct_off": 45156156,
+  "methodPointerCount": 43,
+  "expected": 43,
+  "methodPointers_off": 46155136
+ },
+ {
+  "image": "UnityEngine.UnityAnalyticsCommonModule.dll",
+  "struct_off": 45174628,
+  "methodPointerCount": 65,
+  "expected": 65,
+  "methodPointers_off": 46227100
+ },
+ {
+  "image": "RTLTMPro.dll",
+  "struct_off": 45119404,
+  "methodPointerCount": 91,
+  "expected": 91,
+  "methodPointers_off": 46014400
+ },
+ {
+  "image": "UnityEngine.DirectorModule.dll",
+  "struct_off": 45147512,
+  "methodPointerCount": 40,
+  "expected": 40,
+  "methodPointers_off": 46139972
+ },
+ {
+  "image": "Unity.Mathematics.dll",
+  "struct_off": 45135740,
+  "methodPointerCount": 170,
+  "expected": 170,
+  "methodPointers_off": 46091160
+ },
+ {
+  "image": "UnityEngine.SubsystemsModule.dll",
+  "struct_off": 45156088,
+  "methodPointerCount": 32,
+  "expected": 32,
+  "methodPointers_off": 46155008
+ },
+ {
+  "image": "UnityEngine.AssetBundleModule.dll",
+  "struct_off": 45141548,
+  "methodPointerCount": 22,
+  "expected": 22,
+  "methodPointers_off": 46117420
+ },
+ {
+  "image": "UnityEngine.JSONSerializeModule.dll",
+  "struct_off": 45148500,
+  "methodPointerCount": 9,
+  "expected": 9,
+  "methodPointers_off": 46146908
+ },
+ {
+  "image": "UnityEngine.UnityWebRequestTextureModule.dll",
+  "struct_off": 45174772,
+  "methodPointerCount": 16,
+  "expected": 16,
+  "methodPointers_off": 46228020
+ },
+ {
+  "image": "Unity.Services.Core.Registration.dll",
+  "struct_off": 45138812,
+  "methodPointerCount": 49,
+  "expected": 49,
+  "methodPointers_off": 46103164
+ },
+ {
+  "image": "UnityEngine.ImageConversionModule.dll",
+  "struct_off": 45147976,
+  "methodPointerCount": 8,
+  "expected": 8,
+  "methodPointers_off": 46141856
+ },
+ {
+  "image": "UnityEngine.InputModule.dll",
+  "struct_off": 45148416,
+  "methodPointerCount": 8,
+  "expected": 8,
+  "methodPointers_off": 46146876
+ },
+ {
+  "image": "UnityEngine.VRModule.dll",
+  "struct_off": 45174908,
+  "methodPointerCount": 9,
+  "expected": 9,
+  "methodPointers_off": 46228228
+ },
+ {
+  "image": "UnityEngine.SharedInternalsModule.dll",
+  "struct_off": 45155880,
+  "methodPointerCount": 10,
+  "expected": 10,
+  "methodPointers_off": 46154968
+ },
+ {
+  "image": "UnityEngine.ScreenCaptureModule.dll",
+  "struct_off": 45155812,
+  "methodPointerCount": 3,
+  "expected": 3,
+  "methodPointers_off": 46154956
+ },
+ {
+  "image": "UnityEngine.TextRenderingModule.dll",
+  "struct_off": 45156944,
+  "methodPointerCount": 61,
+  "expected": 61,
+  "methodPointers_off": 46160684
+ },
+ {
+  "image": "com.binouze.GoogleUserMessagingPlatform.dll",
+  "struct_off": 44423556,
+  "methodPointerCount": 38,
+  "expected": 38,
+  "methodPointers_off": 45393068
+ },
+ {
+  "image": "MinMaxSlider.dll",
+  "struct_off": 45097020,
+  "methodPointerCount": 34,
+  "expected": 34,
+  "methodPointers_off": 45947096
+ },
+ {
+  "image": "Unity.Services.Core.Scheduler.dll",
+  "struct_off": 45139136,
+  "methodPointerCount": 32,
+  "expected": 32,
+  "methodPointers_off": 46103424
+ },
+ {
+  "image": "Unity.Services.Core.dll",
+  "struct_off": 45139340,
+  "methodPointerCount": 42,
+  "expected": 42,
+  "methodPointers_off": 46103576
+ },
+ {
+  "image": "NativeFilePicker.Runtime.dll",
+  "struct_off": 45115528,
+  "methodPointerCount": 39,
+  "expected": 39,
+  "methodPointers_off": 45998236
+ },
+ {
+  "image": "Unity.Services.Core.Configuration.dll",
+  "struct_off": 45138044,
+  "methodPointerCount": 27,
+  "expected": 27,
+  "methodPointers_off": 46102000
+ },
+ {
+  "image": "Whinarn.UnityMeshSimplifier.Runtime.dll",
+  "struct_off": 45175112,
+  "methodPointerCount": 29,
+  "expected": 29,
+  "methodPointers_off": 46228948
+ },
+ {
+  "image": "com.thenakeddev.sgsr.Runtime.BIRP.dll",
+  "struct_off": 44423624,
+  "methodPointerCount": 13,
+  "expected": 13,
+  "methodPointers_off": 45393220
+ },
+ {
+  "image": "UnityEngine.VideoModule.dll",
+  "struct_off": 45174840,
+  "methodPointerCount": 28,
+  "expected": 28,
+  "methodPointers_off": 46228100
+ },
+ {
+  "image": "Unity.Services.Core.Device.dll",
+  "struct_off": 45138112,
+  "methodPointerCount": 27,
+  "expected": 27,
+  "methodPointers_off": 46102124
+ },
+ {
+  "image": "com.thenakeddev.sgsr.Runtime.dll",
+  "struct_off": 44423692,
+  "methodPointerCount": 10,
+  "expected": 10,
+  "methodPointers_off": 45393272
+ },
+ {
+  "image": "System.Runtime.Serialization.dll",
+  "struct_off": 45132948,
+  "methodPointerCount": 14,
+  "expected": 14,
+  "methodPointers_off": 46044856
+ },
+ {
+  "image": "UnityEngine.MultiplayerModule.dll",
+  "struct_off": 45148568,
+  "methodPointerCount": 1,
+  "expected": 1,
+  "methodPointers_off": 46146944
+ },
+ {
+  "image": "Unity.Services.Core.Telemetry.dll",
+  "struct_off": 45139204,
+  "methodPointerCount": 5,
+  "expected": 5,
+  "methodPointers_off": 46103552
+ },
+ {
+  "image": "Unity.InternalAPIEngineBridge.004.dll",
+  "struct_off": 45135604,
+  "methodPointerCount": 1,
+  "expected": 1,
+  "methodPointers_off": 46089480
+ },
+ {
+  "image": "Unity.Services.Core.Environments.Internal.dll",
+  "struct_off": 45138180,
+  "methodPointerCount": 3,
+  "expected": 3,
+  "methodPointers_off": 46102232
+ },
+ {
+  "image": "Unity.Services.Core.Threading.dll",
+  "struct_off": 45139272,
+  "methodPointerCount": 1,
+  "expected": 1,
+  "methodPointers_off": 46103572
+ },
+ {
+  "image": "UnityEngine.IdentifiersModule.dll",
+  "struct_off": 45147908,
+  "methodPointerCount": 3,
+  "expected": 3,
+  "methodPointers_off": 46141844
+ },
+ {
+  "image": "__Generated",
+  "struct_off": 45175180,
+  "methodPointerCount": 3,
+  "expected": 3,
+  "methodPointers_off": 46229144
+ }
+]

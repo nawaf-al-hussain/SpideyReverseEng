@@ -1,0 +1,29 @@
+{
+ "m_Name": "NPC-Pizza_F2",
+ "m_Controller": {
+  "m_FileID": 0,
+  "m_PathID": 1139
+ },
+ "m_Clips": [
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 725
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 724
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 726
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 727
+   }
+  }
+ ]
+}

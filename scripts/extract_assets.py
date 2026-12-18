@@ -70,7 +70,10 @@ def main():
     for g, t in DATA_TYPES.items():
         if g in wanted:
             if t:
-                groups.setdefault(g, []).append(t)
+                if isinstance(t, tuple):
+                    groups.setdefault(g, []).extend(t)
+                else:
+                    groups.setdefault(g, []).append(t)
 
     env = UnityPy.load(args.data_dir)
     print(f"loaded {args.data_dir}: {len(env.objects)} objects", flush=True)

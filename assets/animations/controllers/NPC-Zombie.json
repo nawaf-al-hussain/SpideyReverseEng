@@ -1,0 +1,139 @@
+{
+ "m_Name": "NPC-Zombie",
+ "m_Controller": {
+  "m_FileID": 0,
+  "m_PathID": 1140
+ },
+ "m_Clips": [
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 753
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 770
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 754
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 771
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 755
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 771
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 756
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 771
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 757
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 771
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 750
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 762
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 751
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 763
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 752
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 764
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 733
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 765
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 734
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 766
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 735
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 767
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 747
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 768
+   }
+  },
+  {
+   "m_OriginalClip": {
+    "m_FileID": 0,
+    "m_PathID": 748
+   },
+   "m_OverrideClip": {
+    "m_FileID": 0,
+    "m_PathID": 769
+   }
+  }
+ ]
+}

@@ -4170,3 +4170,330 @@
 {"type": "MonoScript", "name": "IAdaptivePerformanceSettings", "path_id": 21006, "namespace": "UnityEngine.AdaptivePerformance", "class": "IAdaptivePerformanceSettings", "assembly": "UnityEngine"}
 {"type": "MonoScript", "name": "BasicProviderLoader", "path_id": 21007, "namespace": "UnityEngine.AdaptivePerformance.Basic", "class": "BasicProviderLoader", "assembly": "UnityEngine"}
 {"type": "MonoScript", "name": "BasicProviderSettings", "path_id": 21008, "namespace": "UnityEngine.AdaptivePerformance.Basic", "class": "BasicProviderSettings", "assembly": "UnityEngine"}
+{"type": "Texture2D", "name": "JacksonFuser_N", "path_id": -8940330983282325950, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/JacksonFuser_N.png", "size": 1203092, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "PrototypeSuit", "path_id": -7938403840887092511, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/PrototypeSuit.png", "size": 1214863, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "AdvancedSuit_N", "path_id": -6797242075196655603, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/AdvancedSuit_N_1.png", "size": 322130, "w": 1024, "h": 512}
+{"type": "Texture2D", "name": "ramptex", "path_id": -6205497613294039146, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/ramptex.png", "size": 129, "w": 32, "h": 32}
+{"type": "Texture2D", "name": "MutatedBody", "path_id": -6125548160661565718, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/MutatedBody.png", "size": 277588, "w": 512, "h": 512}
+{"type": "Texture2D", "name": "Undies", "path_id": -5754742317597000244, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Undies.png", "size": 722065, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "ShockWave_N", "path_id": -4816776502938312074, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/ShockWave_N.png", "size": 357342, "w": 1024, "h": 512}
+{"type": "Texture2D", "name": "AdvancedSuit", "path_id": -4780448995944895349, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/AdvancedSuit.png", "size": 286514, "w": 1024, "h": 512}
+{"type": "Texture2D", "name": "SpectacularFuser", "path_id": -4535518036745169743, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/SpectacularFuser.png", "size": 259330, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "FuserClaus_D", "path_id": -3547393613761670473, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/FuserClaus_D.png", "size": 923605, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "JacksonFuser", "path_id": -2494109672435005228, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/JacksonFuser.png", "size": 759678, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "BaggyFit_AtlasD", "path_id": -2247110896043877831, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/BaggyFit_AtlasD.png", "size": 786862, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "ShockWave_D", "path_id": -2058307995953315902, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/ShockWave_D.png", "size": 216959, "w": 1024, "h": 512}
+{"type": "Texture2D", "name": "DamagedSuit_N", "path_id": -1671567048095983932, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/DamagedSuit_N.png", "size": 322130, "w": 1024, "h": 512}
+{"type": "Texture2D", "name": "Spikey_N", "path_id": -909233794780882718, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Spikey_N.png", "size": 630777, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "PrototypeSuit_n", "path_id": 127188309711345342, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/PrototypeSuit_n.png", "size": 1260635, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "HighBolt_D", "path_id": 271742440115272199, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/HighBolt_D.png", "size": 170515, "w": 1024, "h": 512}
+{"type": "Texture2D", "name": "Homemade_D", "path_id": 1417963527375118586, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Homemade_D.png", "size": 598539, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Mr.Fuser_D", "path_id": 1802942074399627177, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Mr.Fuser_D.png", "size": 625737, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Spikey_D", "path_id": 2332503528525563000, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Spikey_D.png", "size": 486452, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Homemade_N", "path_id": 2767518196531930173, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Homemade_N.png", "size": 705994, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "DummyFuser_F", "path_id": 3309208906269435204, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/DummyFuser_F.png", "size": 1629632, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "AgentFuser_D", "path_id": 3445775567080694557, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/AgentFuser_D.png", "size": 65209, "w": 1024, "h": 512}
+{"type": "Texture2D", "name": "FuserClaus_N", "path_id": 3949816714978679969, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/FuserClaus_N.png", "size": 1300379, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "JackoFuser_D", "path_id": 3968828332625445820, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/JackoFuser_D.png", "size": 531605, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "JackoFuser_N", "path_id": 4087617010695783595, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/JackoFuser_N.png", "size": 806846, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "PolyFuser", "path_id": 7566231042559383908, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/PolyFuser.png", "size": 65570, "w": 256, "h": 256}
+{"type": "Texture2D", "name": "HighBolt_N", "path_id": 7797624922938267711, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/HighBolt_N.png", "size": 438627, "w": 1024, "h": 512}
+{"type": "Texture2D", "name": "DamagedSuit", "path_id": 8163956023873904383, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/DamagedSuit.png", "size": 476293, "w": 1024, "h": 512}
+{"type": "Texture2D", "name": "Mr.Fuser_N", "path_id": 8564945560574299723, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Mr.Fuser_N.png", "size": 815781, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Zapster_D", "path_id": 8760820867637031388, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Zapster_D.png", "size": 519304, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Zapster_N", "path_id": 8904667694398989062, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Zapster_N.png", "size": 794180, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Grafitti", "path_id": -8980754202730447523, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Grafitti.png", "size": 2042457, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "SideWall", "path_id": -8336680538879909425, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/SideWall.png", "size": 324493, "w": 256, "h": 1024}
+{"type": "Texture2D", "name": "Pavement", "path_id": -7463043879045284042, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Pavement.png", "size": 170870, "w": 256, "h": 512}
+{"type": "Texture2D", "name": "WaterBump2", "path_id": -6783734719691299007, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/WaterBump2.png", "size": 142862, "w": 256, "h": 256}
+{"type": "Texture2D", "name": "HighRise", "path_id": -6568359085203683881, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/HighRise.png", "size": 1037069, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Downtown_LOD", "path_id": -6335757715681409214, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Downtown_LOD.png", "size": 1412041, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Subway", "path_id": -5015497515284060835, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Subway.png", "size": 255387, "w": 512, "h": 512}
+{"type": "Texture2D", "name": "Props", "path_id": -4447610799276437197, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Props.png", "size": 363052, "w": 512, "h": 512}
+{"type": "Texture2D", "name": "Props2_LOD", "path_id": -3858225413242735895, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Props2_LOD.png", "size": 19812, "w": 128, "h": 128}
+{"type": "Texture2D", "name": "Dirt", "path_id": -3523060695846909530, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Dirt.png", "size": 347424, "w": 512, "h": 512}
+{"type": "Texture2D", "name": "DownTown", "path_id": -3508769240726816094, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/DownTown.png", "size": 1438968, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Water_LOW_Q", "path_id": -3174136544279293303, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Water_LOW_Q.png", "size": 91995, "w": 256, "h": 256}
+{"type": "Texture2D", "name": "Floor", "path_id": -3056003784029095124, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Floor.png", "size": 323211, "w": 512, "h": 512}
+{"type": "Texture2D", "name": "Tree_LOD2", "path_id": -2726490679692098378, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Tree_LOD2.png", "size": 8076, "w": 64, "h": 64}
+{"type": "Texture2D", "name": "StoreFront", "path_id": -2488252202141870354, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/StoreFront.png", "size": 257787, "w": 512, "h": 512}
+{"type": "Texture2D", "name": "BackDropF", "path_id": -1459209273995277830, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/BackDropF.png", "size": 64503, "w": 256, "h": 256}
+{"type": "Texture2D", "name": "PipeTexture", "path_id": -1439554870790346808, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/PipeTexture.png", "size": 90096, "w": 256, "h": 256}
+{"type": "Texture2D", "name": "Props_LOD", "path_id": -775600608011076730, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Props_LOD.png", "size": 25636, "w": 128, "h": 128}
+{"type": "Texture2D", "name": "Bridge", "path_id": -485628093892581988, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Bridge.png", "size": 625644, "w": 512, "h": 1024}
+{"type": "Texture2D", "name": "Tree_LOD", "path_id": 877708645113197523, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Tree_LOD.png", "size": 59770, "w": 256, "h": 128}
+{"type": "Texture2D", "name": "WaterBump", "path_id": 1065942260833163387, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/WaterBump.png", "size": 142862, "w": 256, "h": 256}
+{"type": "Texture2D", "name": "PlayCourtLOD", "path_id": 1245832044232568976, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/PlayCourtLOD.png", "size": 12623, "w": 128, "h": 128}
+{"type": "Texture2D", "name": "PlayCourt", "path_id": 1311875021512845391, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/PlayCourt.png", "size": 217430, "w": 512, "h": 512}
+{"type": "Texture2D", "name": "Terrain", "path_id": 1352243437702571114, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Terrain.png", "size": 71067, "w": 512, "h": 256}
+{"type": "Texture2D", "name": "BillboardAtlas", "path_id": 1477004575867997540, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/BillboardAtlas.png", "size": 1062771, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Radar", "path_id": 2370624157372680245, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Radar.png", "size": 41287, "w": 256, "h": 256}
+{"type": "Texture2D", "name": "Road", "path_id": 2630157613979901894, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Road.png", "size": 155768, "w": 256, "h": 512}
+{"type": "Texture2D", "name": "Roof", "path_id": 2805850367502841651, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Roof_1.png", "size": 349848, "w": 512, "h": 512}
+{"type": "Texture2D", "name": "Highrise_LOD", "path_id": 2979154378481488646, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Highrise_LOD.png", "size": 1219003, "w": 1024, "h": 1024}
+{"type": "Texture2D", "name": "Props2", "path_id": 3757391039645961292, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Props2.png", "size": 308164, "w": 512, "h": 512}
+{"type": "Texture2D", "name": "BridgeLOD", "path_id": 5112137219209979562, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/BridgeLOD.png", "size": 286958, "w": 512, "h": 1024}
+{"type": "Texture2D", "name": "BaseLOD", "path_id": 5173562226440150746, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/BaseLOD.png", "size": 1812, "w": 64, "h": 64}
+{"type": "Texture2D", "name": "Downtown_Highrise_LOD", "path_id": 5336662987698724618, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Downtown_Highrise_LOD.png", "size": 156626, "w": 512, "h": 256}
+{"type": "Texture2D", "name": "Tree3", "path_id": 6075962034344297562, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Tree3.png", "size": 448619, "w": 512, "h": 512}
+{"type": "Texture2D", "name": "Bridge2", "path_id": 7000125755371644463, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/Bridge2.png", "size": 628484, "w": 512, "h": 1024}
+{"type": "Texture2D", "name": "TerrainBaked", "path_id": 8757086462787893594, "file": "/home/z/my-project/SpideyReverseEng/assets/textures/TerrainBaked.png", "size": 62747, "w": 256, "h": 256}
+{"type": "AnimationClip", "name": "Fly2", "path_id": -9205488658569204504, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Fly2.json"}
+{"type": "AnimationClip", "name": "Crouch_Walk", "path_id": -9121101571966409985, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Crouch_Walk.json"}
+{"type": "AnimationClip", "name": "PlayerDeath", "path_id": -8897565401860592683, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/PlayerDeath.json"}
+{"type": "AnimationClip", "name": "Hit_Add", "path_id": -8858559870280286168, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Hit_Add.json"}
+{"type": "AnimationClip", "name": "SelfiePose", "path_id": -8806746866515176942, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SelfiePose.json"}
+{"type": "AnimationClip", "name": "Glide_New", "path_id": -8730008199179056568, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Glide_New.json"}
+{"type": "AnimationClip", "name": "Swing14", "path_id": -8687692680487336776, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing14.json"}
+{"type": "AnimationClip", "name": "CornerDive", "path_id": -8544085824775235736, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CornerDive.json"}
+{"type": "AnimationClip", "name": "Front_Zip_FallBack", "path_id": -8424366778377131024, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Front_Zip_FallBack.json"}
+{"type": "AnimationClip", "name": "DancePose", "path_id": -8043865927726443042, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/DancePose.json"}
+{"type": "AnimationClip", "name": "Hit_R", "path_id": -8033483493568913482, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Hit_R_1.json"}
+{"type": "AnimationClip", "name": "R", "path_id": -8011612372768459255, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/R.json"}
+{"type": "AnimationClip", "name": "Swingfail", "path_id": -8005521765673139586, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swingfail.json"}
+{"type": "AnimationClip", "name": "CarQTE_Fail", "path_id": -7921950931988209537, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CarQTE_Fail.json"}
+{"type": "AnimationClip", "name": "ZipUpF", "path_id": -7891312958168877735, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/ZipUpF.json"}
+{"type": "AnimationClip", "name": "Front_Zip", "path_id": -7747604140661303321, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Front_Zip.json"}
+{"type": "AnimationClip", "name": "AfterFootStop", "path_id": -7719797086926685156, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/AfterFootStop.json"}
+{"type": "AnimationClip", "name": "Seq5_Part2", "path_id": -7655131494319948317, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Seq5_Part2.json"}
+{"type": "AnimationClip", "name": "Zombie", "path_id": -7590954552398852833, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Zombie.json"}
+{"type": "AnimationClip", "name": "SwingEnd8", "path_id": -7433638991897134874, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd8.json"}
+{"type": "AnimationClip", "name": "HoldingTrain_Idle", "path_id": -7323741449188277277, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/HoldingTrain_Idle.json"}
+{"type": "AnimationClip", "name": "CarLift_3", "path_id": -7225257396104754840, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CarLift_3.json"}
+{"type": "AnimationClip", "name": "DashAttack_3", "path_id": -7028992023581995846, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/DashAttack_3.json"}
+{"type": "AnimationClip", "name": "WebShoot_L", "path_id": -6989426146715230340, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WebShoot_L.json"}
+{"type": "AnimationClip", "name": "SwingEnd10", "path_id": -6981820481319888984, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd10.json"}
+{"type": "AnimationClip", "name": "SwingEnd1", "path_id": -6933615933496728164, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd1.json"}
+{"type": "AnimationClip", "name": "WallCrawl", "path_id": -6925779974272133474, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WallCrawl.json"}
+{"type": "AnimationClip", "name": "SwingEnd_S1", "path_id": -6612696448754349436, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd_S1.json"}
+{"type": "AnimationClip", "name": "WakeUpStart", "path_id": -6561880795943265418, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WakeUpStart.json"}
+{"type": "AnimationClip", "name": "DashAttack_2", "path_id": -6448051899693503173, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/DashAttack_2.json"}
+{"type": "AnimationClip", "name": "Seq3_B", "path_id": -6361201075569554237, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Seq3_B.json"}
+{"type": "AnimationClip", "name": "SuitUp_1", "path_id": -6353505649497607480, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SuitUp_1.json"}
+{"type": "AnimationClip", "name": "GroundPoint_Jump", "path_id": -6238858474512335844, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/GroundPoint_Jump.json"}
+{"type": "AnimationClip", "name": "Stand", "path_id": -6219415334510603318, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Stand.json"}
+{"type": "AnimationClip", "name": "WallZip2", "path_id": -6173357723130154139, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WallZip2.json"}
+{"type": "AnimationClip", "name": "GlideR", "path_id": -6166375634781128971, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/GlideR.json"}
+{"type": "AnimationClip", "name": "FootStop_Loop", "path_id": -6108650388892879762, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FootStop_Loop.json"}
+{"type": "AnimationClip", "name": "Seq3_C_1", "path_id": -6091499590145906358, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Seq3_C_1.json"}
+{"type": "AnimationClip", "name": "Crawl_Top", "path_id": -5938637354051998677, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Crawl_Top.json"}
+{"type": "AnimationClip", "name": "Stand", "path_id": -5909923064483000692, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Stand_1.json"}
+{"type": "AnimationClip", "name": "FlipL", "path_id": -5857484520737156050, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FlipL.json"}
+{"type": "AnimationClip", "name": "MoonWalk", "path_id": -5849708820544839253, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/MoonWalk.json"}
+{"type": "AnimationClip", "name": "miles1_Armature_miles1_Armature.001", "path_id": -5833369745931252566, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/miles1_Armature_miles1_Armature.001.json"}
+{"type": "AnimationClip", "name": "Land", "path_id": -5832079546205460769, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Land.json"}
+{"type": "AnimationClip", "name": "Crawl_Off", "path_id": -5823756352507650045, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Crawl_Off.json"}
+{"type": "AnimationClip", "name": "Lean", "path_id": -5776995817902564251, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Lean.json"}
+{"type": "AnimationClip", "name": "SlideDown", "path_id": -5732878222554344967, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SlideDown.json"}
+{"type": "AnimationClip", "name": "Catapull_Hold", "path_id": -5615564562928255877, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Catapull_Hold.json"}
+{"type": "AnimationClip", "name": "SuitUp_2", "path_id": -5611829856807078081, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SuitUp_2.json"}
+{"type": "AnimationClip", "name": "Walk2", "path_id": -5602038951543181656, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Walk2.json"}
+{"type": "AnimationClip", "name": "Finisher2", "path_id": -5577639987728650379, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Finisher2.json"}
+{"type": "AnimationClip", "name": "SwingCutR", "path_id": -5474021973735066466, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingCutR.json"}
+{"type": "AnimationClip", "name": "Bed_Enter", "path_id": -5462035307495969539, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Bed_Enter.json"}
+{"type": "AnimationClip", "name": "Fly", "path_id": -5385990877060394800, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Fly.json"}
+{"type": "AnimationClip", "name": "CornerSitHandUp", "path_id": -5308478789887731273, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CornerSitHandUp.json"}
+{"type": "AnimationClip", "name": "Laying", "path_id": -5256110775625663760, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Laying.json"}
+{"type": "AnimationClip", "name": "Chapter2End", "path_id": -5033850693320563342, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Chapter2End.json"}
+{"type": "AnimationClip", "name": "WallZapEnd", "path_id": -4862362739363985246, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WallZapEnd.json"}
+{"type": "AnimationClip", "name": "L", "path_id": -4861333489366774565, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/L.json"}
+{"type": "AnimationClip", "name": "FuserReturn", "path_id": -4593226732572118027, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FuserReturn.json"}
+{"type": "AnimationClip", "name": "Sequence6", "path_id": -4542100428027533597, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Sequence6.json"}
+{"type": "AnimationClip", "name": "ZipToPointTransition", "path_id": -4482247564344961863, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/ZipToPointTransition.json"}
+{"type": "AnimationClip", "name": "Swing2", "path_id": -4436879572452715572, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing2.json"}
+{"type": "AnimationClip", "name": "Swing5_Fall", "path_id": -4390584957217256274, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing5_Fall.json"}
+{"type": "AnimationClip", "name": "FallBL", "path_id": -4246917265574258902, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FallBL.json"}
+{"type": "AnimationClip", "name": "Front_Zip_Fall", "path_id": -4183494647538163289, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Front_Zip_Fall.json"}
+{"type": "AnimationClip", "name": "FootStop_Transition", "path_id": -4131277164991291610, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FootStop_Transition.json"}
+{"type": "AnimationClip", "name": "Fall_Start", "path_id": -4086533945342429790, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Fall_Start.json"}
+{"type": "AnimationClip", "name": "Glide_New_slow", "path_id": -3904696099708476357, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Glide_New_slow.json"}
+{"type": "AnimationClip", "name": "Wall_Run", "path_id": -3899627141393768563, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Wall_Run.json"}
+{"type": "AnimationClip", "name": "SyringeIn", "path_id": -3833486992322504904, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SyringeIn.json"}
+{"type": "AnimationClip", "name": "PushUpHold", "path_id": -3786803729446878058, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/PushUpHold.json"}
+{"type": "AnimationClip", "name": "SwingEnd7", "path_id": -3767485517865638673, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd7.json"}
+{"type": "AnimationClip", "name": "F", "path_id": -3710496396822107585, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/F.json"}
+{"type": "AnimationClip", "name": "FightEnd", "path_id": -3695443201240502292, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FightEnd.json"}
+{"type": "AnimationClip", "name": "Getup", "path_id": -3649002328423122140, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Getup.json"}
+{"type": "AnimationClip", "name": "Jmp_Base_A_Kee", "path_id": -3643024014597482947, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Jmp_Base_A_Kee.json"}
+{"type": "AnimationClip", "name": "Hit_Car", "path_id": -3574037646087303101, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Hit_Car.json"}
+{"type": "AnimationClip", "name": "ZiptoP", "path_id": -3547865144539288692, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/ZiptoP.json"}
+{"type": "AnimationClip", "name": "Bed_Exit", "path_id": -3460993799612158520, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Bed_Exit.json"}
+{"type": "AnimationClip", "name": "WaterGlide", "path_id": -3449856386384077622, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WaterGlide.json"}
+{"type": "AnimationClip", "name": "Swing11", "path_id": -3408557710435778383, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing11.json"}
+{"type": "AnimationClip", "name": "Pulls", "path_id": -3222972718932088215, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Pulls.json"}
+{"type": "AnimationClip", "name": "Glide_New_fast", "path_id": -3212439099922034850, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Glide_New_fast.json"}
+{"type": "AnimationClip", "name": "HeroLand", "path_id": -3150473002702270145, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/HeroLand.json"}
+{"type": "AnimationClip", "name": "AirDown", "path_id": -3132195761515897955, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/AirDown.json"}
+{"type": "AnimationClip", "name": "LandAdd", "path_id": -2687177771093840726, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/LandAdd.json"}
+{"type": "AnimationClip", "name": "Cutscene5_Start", "path_id": -2661234356522669531, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Cutscene5_Start.json"}
+{"type": "AnimationClip", "name": "WallCrashFall", "path_id": -2530189753070579740, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WallCrashFall.json"}
+{"type": "AnimationClip", "name": "Swim", "path_id": -2320055613376146291, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swim.json"}
+{"type": "AnimationClip", "name": "ChargeJump_Loop", "path_id": -2285353434114642170, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/ChargeJump_Loop.json"}
+{"type": "AnimationClip", "name": "Swing1_Fall", "path_id": -2278358289537153747, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing1_Fall.json"}
+{"type": "AnimationClip", "name": "Crouch_Idle", "path_id": -2212002461619932469, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Crouch_Idle.json"}
+{"type": "AnimationClip", "name": "Seq_2_Loop", "path_id": -2175781029349779565, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Seq_2_Loop.json"}
+{"type": "AnimationClip", "name": "CornerSitLoop", "path_id": -2138498924375138277, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CornerSitLoop.json"}
+{"type": "AnimationClip", "name": "miles1_Armature_miles1_Armature.002", "path_id": -1926142851713117289, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/miles1_Armature_miles1_Armature.002.json"}
+{"type": "AnimationClip", "name": "Explosion", "path_id": -1821783878057014887, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Explosion.json"}
+{"type": "AnimationClip", "name": "CombatRun", "path_id": -1786538723513952433, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CombatRun.json"}
+{"type": "AnimationClip", "name": "Pizza", "path_id": -1673259789871516982, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Pizza.json"}
+{"type": "AnimationClip", "name": "Swing9", "path_id": -1447808167230677856, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing9.json"}
+{"type": "AnimationClip", "name": "Land_F", "path_id": -1432994471061726542, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Land_F.json"}
+{"type": "AnimationClip", "name": "FlipF", "path_id": -1368511818394183777, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FlipF.json"}
+{"type": "AnimationClip", "name": "WallRun_New", "path_id": -1110548767100482543, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WallRun_New.json"}
+{"type": "AnimationClip", "name": "hulk_BaseCombo_Enemy_1", "path_id": -1077640231911115092, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/hulk_BaseCombo_Enemy_1.json"}
+{"type": "AnimationClip", "name": "FlipB", "path_id": -781536543673758360, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FlipB.json"}
+{"type": "AnimationClip", "name": "Swim_L", "path_id": -653127011171897419, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swim_L.json"}
+{"type": "AnimationClip", "name": "Bed_Loop", "path_id": -576319870498479770, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Bed_Loop.json"}
+{"type": "AnimationClip", "name": "DashAttack_1", "path_id": -152767861961566537, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/DashAttack_1.json"}
+{"type": "AnimationClip", "name": "Glide", "path_id": -133208633054441835, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Glide.json"}
+{"type": "AnimationClip", "name": "WallCrawl_Idle", "path_id": -66633370624656138, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WallCrawl_Idle.json"}
+{"type": "AnimationClip", "name": "DashAttack_2B", "path_id": -47403300702228104, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/DashAttack_2B.json"}
+{"type": "AnimationClip", "name": "Glide_Start_Fall", "path_id": -31577657864165888, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Glide_Start_Fall.json"}
+{"type": "AnimationClip", "name": "Crawl_OffL", "path_id": 166602797338335057, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Crawl_OffL.json"}
+{"type": "AnimationClip", "name": "Jump_High", "path_id": 192368277618906960, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Jump_High.json"}
+{"type": "AnimationClip", "name": "Swing7", "path_id": 247466123994578772, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing7.json"}
+{"type": "AnimationClip", "name": "WaterSurf", "path_id": 433313325026202562, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WaterSurf.json"}
+{"type": "AnimationClip", "name": "Hit_F", "path_id": 535987967543210149, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Hit_F.json"}
+{"type": "AnimationClip", "name": "Catapull", "path_id": 555581284860294040, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Catapull.json"}
+{"type": "AnimationClip", "name": "Jump_Charge", "path_id": 840770054433142416, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Jump_Charge.json"}
+{"type": "AnimationClip", "name": "HeavyLand_A", "path_id": 961362456643434044, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/HeavyLand_A.json"}
+{"type": "AnimationClip", "name": "SitLoop", "path_id": 972223538192806837, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SitLoop.json"}
+{"type": "AnimationClip", "name": "Idle", "path_id": 1090862149984195500, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Idle_2.json"}
+{"type": "AnimationClip", "name": "FallL", "path_id": 1155284166202947401, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FallL.json"}
+{"type": "AnimationClip", "name": "SwingFailMid", "path_id": 1264051113012883672, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingFailMid.json"}
+{"type": "AnimationClip", "name": "ChargeJump_Hold", "path_id": 1292507729182657041, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/ChargeJump_Hold.json"}
+{"type": "AnimationClip", "name": "_Seq4_B", "path_id": 1302649960820119557, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/_Seq4_B.json"}
+{"type": "AnimationClip", "name": "Swing1", "path_id": 1315761282356967330, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing1.json"}
+{"type": "AnimationClip", "name": "Sniff", "path_id": 1327911706756188352, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Sniff.json"}
+{"type": "AnimationClip", "name": "FightPose", "path_id": 1438633167710917032, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FightPose.json"}
+{"type": "AnimationClip", "name": "hulk_Fatality01_Strong_F2_Enemy", "path_id": 1513675543965315048, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/hulk_Fatality01_Strong_F2_Enemy.json"}
+{"type": "AnimationClip", "name": "ShoulderWorkout", "path_id": 1522206427404548271, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/ShoulderWorkout.json"}
+{"type": "AnimationClip", "name": "Swing4", "path_id": 1564450368500046088, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing4.json"}
+{"type": "AnimationClip", "name": "DashAttack_3B", "path_id": 1621773988131381389, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/DashAttack_3B.json"}
+{"type": "AnimationClip", "name": "WebShoot_Start", "path_id": 1647180346264668823, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WebShoot_Start.json"}
+{"type": "AnimationClip", "name": "hulk_BaseCombo_Enemy_2", "path_id": 1717688895310918967, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/hulk_BaseCombo_Enemy_2.json"}
+{"type": "AnimationClip", "name": "CornerJump", "path_id": 1796121748035839288, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CornerJump.json"}
+{"type": "AnimationClip", "name": "Swing16", "path_id": 1830460560875793460, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing16.json"}
+{"type": "AnimationClip", "name": "Seq3_C_2", "path_id": 1964528904075302298, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Seq3_C_2.json"}
+{"type": "AnimationClip", "name": "Vault", "path_id": 1987991116913305243, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Vault.json"}
+{"type": "AnimationClip", "name": "SwingEnd4", "path_id": 1995973269666035548, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd4.json"}
+{"type": "AnimationClip", "name": "LandImpact", "path_id": 2022433585442181971, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/LandImpact.json"}
+{"type": "AnimationClip", "name": "SwingEnd3", "path_id": 2093724977123632593, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd3.json"}
+{"type": "AnimationClip", "name": "Sprint", "path_id": 2111736005951170751, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Sprint.json"}
+{"type": "AnimationClip", "name": "AbsWorkout", "path_id": 2161141055602597305, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/AbsWorkout.json"}
+{"type": "AnimationClip", "name": "PizzaStart", "path_id": 2210625729982699403, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/PizzaStart.json"}
+{"type": "AnimationClip", "name": "GlideL", "path_id": 2214974224036098644, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/GlideL.json"}
+{"type": "AnimationClip", "name": "Swing4_Fall", "path_id": 2239250978245000445, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing4_Fall.json"}
+{"type": "AnimationClip", "name": "WindAdd", "path_id": 2255287221842487782, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WindAdd.json"}
+{"type": "AnimationClip", "name": "Walk1", "path_id": 2474499810953216345, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Walk1.json"}
+{"type": "AnimationClip", "name": "Seq3_D", "path_id": 2484000750097557111, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Seq3_D.json"}
+{"type": "AnimationClip", "name": "WebShoot_Loop", "path_id": 2599649673023006798, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WebShoot_Loop.json"}
+{"type": "AnimationClip", "name": "ZipTank", "path_id": 2606037475757994240, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/ZipTank.json"}
+{"type": "AnimationClip", "name": "Glide_R_A", "path_id": 2624718687888404478, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Glide_R_A.json"}
+{"type": "AnimationClip", "name": "CarQte_MC", "path_id": 2830365737194698961, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CarQte_MC.json"}
+{"type": "AnimationClip", "name": "WallCrash", "path_id": 3004335084317475332, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WallCrash.json"}
+{"type": "AnimationClip", "name": "Swing2_Fall", "path_id": 3026262205282786247, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing2_Fall.json"}
+{"type": "AnimationClip", "name": "Crawl_RollLand", "path_id": 3071068322978873034, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Crawl_RollLand.json"}
+{"type": "AnimationClip", "name": "Stand", "path_id": 3133515844279252607, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Stand_2.json"}
+{"type": "AnimationClip", "name": "Hit_B", "path_id": 3202257284634824323, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Hit_B.json"}
+{"type": "AnimationClip", "name": "Swim_Idle", "path_id": 3213860613262783587, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swim_Idle.json"}
+{"type": "AnimationClip", "name": "CarLift_2", "path_id": 3231898678103782347, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CarLift_2.json"}
+{"type": "AnimationClip", "name": "PointLaunch", "path_id": 3349222713415704941, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/PointLaunch.json"}
+{"type": "AnimationClip", "name": "GlideWindAdd", "path_id": 3391991340109041128, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/GlideWindAdd.json"}
+{"type": "AnimationClip", "name": "Seq_2", "path_id": 3547596246770439463, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Seq_2.json"}
+{"type": "AnimationClip", "name": "SyringeOut", "path_id": 3622014829301379058, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SyringeOut.json"}
+{"type": "AnimationClip", "name": "drown", "path_id": 3630530905646026129, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/drown.json"}
+{"type": "AnimationClip", "name": "SwingFailBack", "path_id": 3733891045839026612, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingFailBack.json"}
+{"type": "AnimationClip", "name": "CombatIdle", "path_id": 3753278670039088332, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CombatIdle.json"}
+{"type": "AnimationClip", "name": "WebShoot_R", "path_id": 3807668797135178412, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WebShoot_R.json"}
+{"type": "AnimationClip", "name": "Fall_Front", "path_id": 3853669268638222502, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Fall_Front.json"}
+{"type": "AnimationClip", "name": "Point", "path_id": 3856365096323736764, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Point.json"}
+{"type": "AnimationClip", "name": "FlipR", "path_id": 4134475371467281498, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FlipR.json"}
+{"type": "AnimationClip", "name": "Swing12_Fall", "path_id": 4136144975488380323, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing12_Fall.json"}
+{"type": "AnimationClip", "name": "GlideUp", "path_id": 4555732378094698557, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/GlideUp.json"}
+{"type": "AnimationClip", "name": "Finisher1", "path_id": 4673423046800533539, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Finisher1.json"}
+{"type": "AnimationClip", "name": "Amature _Combo01", "path_id": 4691872086321070842, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Amature__Combo01.json"}
+{"type": "AnimationClip", "name": "DashAttack_1B", "path_id": 4717262141213079896, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/DashAttack_1B.json"}
+{"type": "AnimationClip", "name": "SwingEnd6", "path_id": 4738072473312746095, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd6.json"}
+{"type": "AnimationClip", "name": "FallBR", "path_id": 4982686498564565352, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FallBR.json"}
+{"type": "AnimationClip", "name": "HandsFront", "path_id": 5092639551064184765, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/HandsFront.json"}
+{"type": "AnimationClip", "name": "FallR", "path_id": 5119424282421945360, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/FallR.json"}
+{"type": "AnimationClip", "name": "Walk", "path_id": 5193252515466157112, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Walk_1.json"}
+{"type": "AnimationClip", "name": "Roll_Land_Back", "path_id": 5257654404937543559, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Roll_Land_Back.json"}
+{"type": "AnimationClip", "name": "PeirLive", "path_id": 5381742160836731214, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/PeirLive.json"}
+{"type": "AnimationClip", "name": "WallCrawlL", "path_id": 5526311851404058598, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WallCrawlL.json"}
+{"type": "AnimationClip", "name": "CarLift_1", "path_id": 5564021717525115259, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CarLift_1.json"}
+{"type": "AnimationClip", "name": "Gaming", "path_id": 5705774976580837526, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Gaming.json"}
+{"type": "AnimationClip", "name": "Lay2", "path_id": 5707751715499841358, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Lay2.json"}
+{"type": "AnimationClip", "name": "CornerSit", "path_id": 5763000948310900435, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CornerSit.json"}
+{"type": "AnimationClip", "name": "SwingCutL", "path_id": 5820618542811246107, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingCutL.json"}
+{"type": "AnimationClip", "name": "Air", "path_id": 5843200606324992389, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Air.json"}
+{"type": "AnimationClip", "name": "CornerDive2", "path_id": 5940551137271730103, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/CornerDive2.json"}
+{"type": "AnimationClip", "name": "Swing5", "path_id": 6044095485140560894, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing5.json"}
+{"type": "AnimationClip", "name": "Seq4", "path_id": 6140895311549136273, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Seq4.json"}
+{"type": "AnimationClip", "name": "Swing12", "path_id": 6141452277803447886, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing12.json"}
+{"type": "AnimationClip", "name": "Head", "path_id": 6208222645685042156, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Head.json"}
+{"type": "AnimationClip", "name": "Vault2", "path_id": 6256120628541992267, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Vault2.json"}
+{"type": "AnimationClip", "name": "A_Spider_Fatality_KickTossUkick - Modified", "path_id": 6434857570842649758, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/A_Spider_Fatality_KickTossUkick_-_Modified.json"}
+{"type": "AnimationClip", "name": "TrainJump", "path_id": 6579396933699927251, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/TrainJump.json"}
+{"type": "AnimationClip", "name": "Glide_Start_FallBack", "path_id": 6758674671368738214, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Glide_Start_FallBack.json"}
+{"type": "AnimationClip", "name": "Fighting", "path_id": 6823901277546822155, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Fighting.json"}
+{"type": "AnimationClip", "name": "Glide_Start_New", "path_id": 6862493379019589023, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Glide_Start_New.json"}
+{"type": "AnimationClip", "name": "miles1_Armature_miles1_Armature", "path_id": 6990418246351215732, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/miles1_Armature_miles1_Armature.json"}
+{"type": "AnimationClip", "name": "Pull_Charge", "path_id": 7003966967749985400, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Pull_Charge.json"}
+{"type": "AnimationClip", "name": "Metro", "path_id": 7063473504725817335, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Metro.json"}
+{"type": "AnimationClip", "name": "Fall_Back", "path_id": 7068919079471287592, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Fall_Back.json"}
+{"type": "AnimationClip", "name": "SwingEnd2", "path_id": 7133143629869774652, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd2.json"}
+{"type": "AnimationClip", "name": "Seq6_FightStart", "path_id": 7267241264020971834, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Seq6_FightStart.json"}
+{"type": "AnimationClip", "name": "BeanBag", "path_id": 7275934134487701838, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/BeanBag.json"}
+{"type": "AnimationClip", "name": "Armature_HandPlacement", "path_id": 7302813547104571446, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Armature_HandPlacement.json"}
+{"type": "AnimationClip", "name": "SwingEnd9", "path_id": 7337329244745002348, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd9.json"}
+{"type": "AnimationClip", "name": "Swing10", "path_id": 7375476068768736353, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing10.json"}
+{"type": "AnimationClip", "name": "SuitUp_3", "path_id": 7379418464545204044, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SuitUp_3.json"}
+{"type": "AnimationClip", "name": "Wall_Run_Lf_InPlace", "path_id": 7471540837079015658, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Wall_Run_Lf_InPlace.json"}
+{"type": "AnimationClip", "name": "InjuredWalk", "path_id": 7528087410945995291, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/InjuredWalk.json"}
+{"type": "AnimationClip", "name": "Swing3", "path_id": 7578846695826492651, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing3.json"}
+{"type": "AnimationClip", "name": "SwingFailDown", "path_id": 7636895938771868203, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingFailDown.json"}
+{"type": "AnimationClip", "name": "SwingEnd5", "path_id": 7695214510083853402, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/SwingEnd5.json"}
+{"type": "AnimationClip", "name": "Roll_Land_Back_Turn", "path_id": 7715942841514008187, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Roll_Land_Back_Turn.json"}
+{"type": "AnimationClip", "name": "RollLand", "path_id": 7846672671373985269, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/RollLand.json"}
+{"type": "AnimationClip", "name": "versus_01_1", "path_id": 7880250223942129553, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/versus_01_1.json"}
+{"type": "AnimationClip", "name": "HitDown", "path_id": 7928416976971808526, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/HitDown.json"}
+{"type": "AnimationClip", "name": "WebShootEnd", "path_id": 8079631667476997914, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WebShootEnd.json"}
+{"type": "AnimationClip", "name": "Swing8", "path_id": 8249539770713871198, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing8.json"}
+{"type": "AnimationClip", "name": "WallCrashFalling", "path_id": 8350374952414612256, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/WallCrashFalling.json"}
+{"type": "AnimationClip", "name": "Hit_L", "path_id": 8491589790787147386, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Hit_L_1.json"}
+{"type": "AnimationClip", "name": "Crawl_OffR", "path_id": 8602152981694008040, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Crawl_OffR.json"}
+{"type": "AnimationClip", "name": "Hit_Explosion", "path_id": 8810266694244053476, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Hit_Explosion.json"}
+{"type": "AnimationClip", "name": "Top - Modified", "path_id": 8818663844471235417, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Top_-_Modified.json"}
+{"type": "AnimationClip", "name": "Glide_Speed", "path_id": 8837930918994777603, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Glide_Speed.json"}
+{"type": "AnimationClip", "name": "Amature _Combo03", "path_id": 8934795780845713435, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Amature__Combo03.json"}
+{"type": "AnimationClip", "name": "Swing6", "path_id": 9015694039349321401, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing6.json"}
+{"type": "AnimationClip", "name": "Amature _Combo02", "path_id": 9086065147925475195, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Amature__Combo02.json"}
+{"type": "AnimationClip", "name": "Jump_Low", "path_id": 9128042778639655446, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Jump_Low.json"}
+{"type": "AnimationClip", "name": "Swing13", "path_id": 9180892360513141233, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/clips/Swing13.json"}
+{"type": "AnimatorController", "name": "FuserController", "path_id": -7390126092287842757, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/FuserController.json"}
+{"type": "AnimatorController", "name": "FuserSplash", "path_id": 127, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/FuserSplash.json"}
+{"type": "AnimatorController", "name": "PigeonSpash", "path_id": 128, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/PigeonSpash.json"}
+{"type": "AnimatorController", "name": "CameraMenu", "path_id": 334, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/CameraMenu.json"}
+{"type": "AnimatorController", "name": "FuserMenu", "path_id": 335, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/FuserMenu.json"}
+{"type": "AnimatorController", "name": "Camera", "path_id": 1137, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/Camera.json"}
+{"type": "AnimatorController", "name": "FuserPauseMenu", "path_id": 1138, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/FuserPauseMenu.json"}
+{"type": "AnimatorController", "name": "NPC-Pizza", "path_id": 1139, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Pizza.json"}
+{"type": "AnimatorController", "name": "NPC-Thug", "path_id": 1140, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Thug.json"}
+{"type": "AnimatorController", "name": "NPC-ThugShooter", "path_id": 1141, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-ThugShooter.json"}
+{"type": "AnimatorController", "name": "Reptile", "path_id": 1142, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/Reptile.json"}
+{"type": "AnimatorController", "name": "RysenDawn", "path_id": 1143, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/RysenDawn.json"}
+{"type": "AnimatorController", "name": "NPC-CarLift", "path_id": 1144, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-CarLift.json"}
+{"type": "AnimatorController", "name": "New Animator Controller", "path_id": 1145, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/New_Animator_Controller.json"}
+{"type": "AnimatorController", "name": "MaskTasker", "path_id": 1146, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/MaskTasker.json"}
+{"type": "AnimatorController", "name": "Train", "path_id": 1147, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/Train.json"}
+{"type": "AnimatorController", "name": "Zombie_Rig", "path_id": 1148, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/Zombie_Rig.json"}
+{"type": "AnimatorController", "name": "Zombie_Rig_2", "path_id": 1149, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/Zombie_Rig_2.json"}
+{"type": "AnimatorOverrideController", "name": "NPC-Baton", "path_id": 1343, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Baton.json"}
+{"type": "AnimatorOverrideController", "name": "NPC-Lizards", "path_id": 1344, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Lizards.json"}
+{"type": "AnimatorOverrideController", "name": "NPC-Pizza_F", "path_id": 1345, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Pizza_F.json"}
+{"type": "AnimatorOverrideController", "name": "NPC-Pizza_F2", "path_id": 1346, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Pizza_F2.json"}
+{"type": "AnimatorOverrideController", "name": "NPC-Zombie", "path_id": 1347, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Zombie.json"}
+{"type": "AnimatorOverrideController", "name": "NPC-Zombie_2", "path_id": 1348, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Zombie_2.json"}

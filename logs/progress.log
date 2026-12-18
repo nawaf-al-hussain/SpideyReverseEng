@@ -18,3 +18,16 @@
       - 26 VideoClips: metadata indexed; raw .resource extraction pending
       - 12,836 MonoBehaviours: typetrees NOT embedded (IL2CPP build) - raw dump + layout parsing scheduled after Il2CppDumper pass
       - extraction_errors: 3 Texture2D (streamed .resource resolution) + 12,744 MonoBehaviour typetree reads (expected, need dummy DLLs)
+2026-12-18 10:20 UTC  [+] IL2CPP METADATA v39 DUMP COMPLETE via custom parser (scripts/parse_metadata_v39.py - layout from Il2CppDumper PRs #925/#934, validated: all table size/count strides match):
+      88 assemblies, 10,081 types, 66,998 methods, 44,259 fields, 13,931 string literals, 72803 metadata strings.
+      Assembly-CSharp.dll: 868 types / 4,849 methods (the game code).
+      Outputs: code/il2cpp_dump/{dump.cs, metadata_tables.json, string_literals.txt, stats.json}
+2026-12-18 10:28 UTC  [+] NATIVE SYMBOL MAP: located 83/88 Il2CppCodeGenModule structs in libil2cpp.so (VA->offset translation for shifted .data sections), mapped 60,357/66,997 methods (90.1%) to ARM addresses -> code/il2cpp_dump/{symbols_all.txt, script.json, modules.json}. Sample: RUSERCrypter.RUSER_Crypter_Runtime::.cctor() @ 0x00b4ce00.
+2026-12-18 10:35 UTC  [+] *** ENCRYPTION CRACKED *** Disassembled Unloaded::LoadBundle / <LoadBundle>d__12::MoveNext (0x00beb984) + RUSER_Crypter_Runtime..cctor (0x00b4ce00):
+      Scheme: AES-128-CBC, PKCS7. key = UTF8(Crypter_MaterialData._passCode), IV = Convert.FromBase64String("JfE4hX7B4QJ2s7NPlM3y0w==") (static ivBase).
+      Per-bundle passcodes recovered from Crypter_MaterialData MonoBehaviours in sharedassets0.assets (data.unity3d):
+        Y2hhcmFjdGVyLXRleHR1cmU=.user (character-texture): "NotSlickBlackNig"
+        ZW52aXJvbm1lbnQtdGV4dHVyZQ==.user (environment-texture): "SayMyNameNigBoii"
+        YW5pbWF0aW9u.user (animation): "FuckYouDamnNigga"
+      All three .user files decrypt to valid UnityFS 6000.3.20f1 bundles (verified + hashed in scripts/decrypt_user_bundles.py).
+2026-12-18 10:40 UTC  [+] DECRYPTED BUNDLE CONTENTS EXTRACTED: character-texture 32 Texture2D (character suits), environment-texture 36 Texture2D (city), animation 235 AnimationClips + 1 AnimatorController (FuserController). Also fixed a script bug that had skipped AnimatorControllers: now 23 controllers + 6 overrides dumped from data.unity3d (FuserController, NPC-Thug, NPC-Pizza, Camera, menus...).
