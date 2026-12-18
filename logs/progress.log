@@ -1,0 +1,5 @@
+2026-12-18 09:44 UTC  [+] GitHub PAT #1 validated via API (login: nawaf-al-hussain, scope includes repo). PAT #2 returned 401 (invalid/revoked) - not used.
+2026-12-18 09:44 UTC  [+] Created PRIVATE repo nawaf-al-hussain/SpideyReverseEng via GitHub API.
+2026-12-18 09:44 UTC  [+] Cloned repo locally to /home/z/my-project/SpideyReverseEng; created directory structure (docs/, assets/{textures,models,audio,animations,other}, code/{il2cpp_dump,ghidra_project}, scripts/, logs/, raw/).
+2026-12-18 09:45 UTC  [i] Web search: game = "Spider Fuser: Hero Simulator", package com.rusergames.spiderfuser, publisher R-USER Games; latest listing v2.06 on APKPure (2026-12-14); official site rusergames.com; also on itch.io (r-user-games.itch.io/spider-fuser).
+2026-12-18 09:45 UTC  [-] Aptoide API: app not found. apkpure.com: Cloudflare 403 via curl. apkpure.net: challenge page (5.3KB, no links). Probing rusergames.com (301 -> follow) and itch.io next.
