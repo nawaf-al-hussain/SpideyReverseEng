@@ -31,3 +31,7 @@
         YW5pbWF0aW9u.user (animation): "FuckYouDamnNigga"
       All three .user files decrypt to valid UnityFS 6000.3.20f1 bundles (verified + hashed in scripts/decrypt_user_bundles.py).
 2026-12-18 10:40 UTC  [+] DECRYPTED BUNDLE CONTENTS EXTRACTED: character-texture 32 Texture2D (character suits), environment-texture 36 Texture2D (city), animation 235 AnimationClips + 1 AnimatorController (FuserController). Also fixed a script bug that had skipped AnimatorControllers: now 23 controllers + 6 overrides dumped from data.unity3d (FuserController, NPC-Thug, NPC-Pizza, Camera, menus...).
+2026-12-18 11:00 UTC  [+] Animation analysis complete: all 24 controllers mapped to state-machine tables (docs/animations/*.md); FuserController = 11 layers / 218 states with parameter list; 6 NPC override controllers mapped (original->override clip pairs); 482 clips summarized.
+2026-12-18 11:05 UTC  [+] 26 VideoClips extracted from sharedassets/resources.resource (tutorials + promotions + effects, assets/other/video/).
+2026-12-18 11:10 UTC  [+] Documentation suite written: docs/ASSETS.md, docs/ANIMATIONS.md, docs/GAMEPLAY_LOGIC.md, docs/FILE_FORMATS.md, README.md (final).
+2026-12-18 11:10 UTC  [i] Ghidra 12.2 headless analysis of libil2cpp.so running in background (ARM analysis + 60K symbol import post-script).

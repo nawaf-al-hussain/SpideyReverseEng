@@ -1,0 +1,768 @@
+{
+ "Camera": {
+  "kind": "AnimatorController",
+  "layers": 3,
+  "states": {
+   "0": [
+    "C_Idle",
+    "C_Shake",
+    "C_LightShake"
+   ],
+   "1": [
+    "C_ActionShake"
+   ],
+   "2": [
+    "C_ActionShake"
+   ]
+  },
+  "parameters": {}
+ },
+ "CameraMenu": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "C_Idle",
+    "C_Shake",
+    "C_LightShake",
+    "C_Null"
+   ]
+  },
+  "parameters": {}
+ },
+ "FuserController": {
+  "kind": "AnimatorController",
+  "layers": 11,
+  "states": {
+   "0": [
+    "Locomotion",
+    "Land",
+    "Crawl_RollLand",
+    "Roll_Land_Back_Turn",
+    "Roll_Land_Back",
+    "Roll_Land",
+    "Combat",
+    "Land_Impact"
+   ],
+   "1": [
+    "Air",
+    "Jump_Hold_Loop",
+    "Jump_Front",
+    "Jump_Charge",
+    "Fall",
+    "Fall_Loop",
+    "Jump_Hold",
+    "Null_Air",
+    "Catapull_Hold",
+    "Catapull_Hold_Loop",
+    "Pull_Charge",
+    "Vault",
+    "CornerJump3",
+    "Front_Zip",
+    "Front_Zip_Fall",
+    "Front_Zip_FallBack",
+    "WallCrash",
+    "WallCrashFall",
+    "WallCrashFalling",
+    "ZipUpF",
+    "CornerJump",
+    "CornerJump2",
+    "PointLaunch",
+    "Jump",
+    "Pulls",
+    "Vault2",
+    "SwingCutL",
+    "SwingCutR",
+    "SwingFail",
+    "SwingFailDown",
+    "SwingFailMid",
+    "SwingFailBack",
+    "SwingEnd1",
+    "SwingEnd2",
+    "SwingEnd3",
+    "SwingEnd4",
+    "SwingEnd5",
+    "SwingEnd6",
+    "SwingEnd7",
+    "SwingEnd8",
+    "SwingEnd9",
+    "SwingEnd10",
+    "SwingEnd11",
+    "Crawl_Off",
+    "Crawl_OffL",
+    "Crawl_OffR",
+    "Crawl_Top",
+    "Crawl_Top2 0",
+    "WallZapEnd",
+    "ZipToPointTransition",
+    "CornerSit",
+    "CornerSitLoop",
+    "Crouch",
+    "ZipStand",
+    "ZipAir",
+    "ZipFall",
+    "ZipFallBack",
+    "Point_Jump",
+    "ZipSpin"
+   ],
+   "2": [
+    "Null",
+    "Glide_Start",
+    "Glide",
+    "Glide_End",
+    "Glide_Start_Fall",
+    "Glide_Start_FallBack",
+    "GlideUp"
+   ],
+   "3": [
+    "Null",
+    "Attack2",
+    "Attack1",
+    "Attack3",
+    "DashAttack_1",
+    "DashAttack_1B",
+    "Attack4",
+    "Attack5",
+    "Attack6",
+    "Finisher2",
+    "Finisher1",
+    "Hit1",
+    "Hit2",
+    "Hit3",
+    "Finisher3",
+    "Explosions",
+    "Getup",
+    "Finisher4",
+    "DashAttack_2",
+    "DashAttack_2B",
+    "DashAttack_3",
+    "DashAttack_3B",
+    "FlipB",
+    "FlipF",
+    "FlipL",
+    "FlipR",
+    "Hit_F",
+    "Hit_L",
+    "Hit_R",
+    "Hit_B",
+    "Explosion",
+    "Hit_Car",
+    "Stand",
+    "HitDown",
+    "StandBack"
+   ],
+   "4": [
+    "Null",
+    "Swing1",
+    "Swing2",
+    "Swing3",
+    "Swing4",
+    "Swing5",
+    "Swing6",
+    "Swing7",
+    "Swing8",
+    "Swing9",
+    "Swing10",
+    "Swing11",
+    "Swing12",
+    "Swing13",
+    "Swing14",
+    "Swing16",
+    "Swing1_Fall",
+    "Swing2_Fall",
+    "Swing4_Fall",
+    "Swing5_Fall",
+    "Swing12_Fall"
+   ],
+   "5": [
+    "WallCrawl",
+    "WallZip",
+    "WallSlide"
+   ],
+   "6": [
+    "Blend Tree",
+    "WaterSurf",
+    "WaterSurf 0"
+   ],
+   "7": [
+    "Null_Add",
+    "GlideAdd",
+    "LocomotionAdd",
+    "HandShoot",
+    "Hit_Add",
+    "LandAdd"
+   ],
+   "8": [
+    "Null_Wind",
+    "Glide_Wind",
+    "Fall_Wind",
+    "SurfWindAdd"
+   ],
+   "9": [
+    "Null",
+    "Seq2",
+    "Seq3_A",
+    "Seq3_B",
+    "Seq3_C_1",
+    "Seq3_C_2",
+    "Seq3_D",
+    "Seq2_Loop",
+    "Seq4",
+    "Seq4_B",
+    "SuitUp_1",
+    "SuitUp_2",
+    "SuitUp_3",
+    "HeroLand",
+    "Sniff",
+    "AbsWorkout",
+    "ShoulderWorkout",
+    "WakeUpStart",
+    "PlayerDeath",
+    "Pizza",
+    "PizzaStart",
+    "Zombie",
+    "Metro",
+    "CarLift_1",
+    "CarLift_2",
+    "CarLift_3",
+    "Cutscene5_Start",
+    "Seq5_Part2",
+    "TrainJump",
+    "HoldingTrain_Idle",
+    "FootStop_Transition",
+    "FootStop_Loop",
+    "FootStop_Return",
+    "AfterFootStop",
+    "WebShoot_Loop",
+    "WebShoot_Start",
+    "WebShoot_R",
+    "WebShoot_L",
+    "WebShootEnd",
+    "InjuredWalk",
+    "Bed_Enter",
+    "Bed_Loop",
+    "Bed_Exit",
+    "Gaming",
+    "BeanBag",
+    "FuserReturn",
+    "Sequence6",
+    "CarQte_MC",
+    "Seq6_FightStart",
+    "CarQTE_Fail",
+    "FightEnd",
+    "Drown",
+    "SyringeIn",
+    "SyringeOut",
+    "Chapter2End"
+   ],
+   "10": [
+    "Null",
+    "Fly",
+    "Head",
+    "PushUpHold",
+    "HandsFront",
+    "FightPose",
+    "Fighting",
+    "DancePose",
+    "Fly2",
+    "Laying",
+    "Lay2",
+    "Walk2",
+    "Walk1",
+    "Lean",
+    "Stand",
+    "SelfiePose",
+    "Point"
+   ]
+  },
+  "parameters": {
+   "Speed": 1,
+   "Lean": 1,
+   "AirTime": 1,
+   "Hold": 1,
+   "Fall": 4,
+   "FallBack": 1,
+   "Swing": 1,
+   "SwingMirror": 4,
+   "SwingEndMirror": 4,
+   "WindAdd": 1,
+   "Mode": 3,
+   "Surf": 4,
+   "Attack": 9,
+   "HitStop": 1,
+   "Custom1": 1
+  }
+ },
+ "FuserMenu": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "Armature|MenuPose_Loop",
+    "Intro",
+    "Armature_IntroStartLoop",
+    "LoadingPose1",
+    "LoadingPose2",
+    "LoadingPose3",
+    "LoadingPose4"
+   ]
+  },
+  "parameters": {}
+ },
+ "FuserPauseMenu": {
+  "kind": "AnimatorController",
+  "layers": 2,
+  "states": {
+   "0": [
+    "Idle",
+    "ZapShooter",
+    "ZapShooter2",
+    "OwnSuit"
+   ],
+   "1": [
+    "Add"
+   ]
+  },
+  "parameters": {}
+ },
+ "FuserSplash": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "Intos2"
+   ]
+  },
+  "parameters": {}
+ },
+ "MaskTasker": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "TrainBreakout_E"
+   ]
+  },
+  "parameters": {}
+ },
+ "NPC-Baton": {
+  "kind": "AnimatorOverrideController",
+  "overrides": [
+   [
+    "Thug_Attack1",
+    "Baton_Attack_L"
+   ],
+   [
+    "Thug_Attack2",
+    "Baton_Attack_R"
+   ],
+   [
+    "Thug_Attack3",
+    "Baton_Attack_L"
+   ],
+   [
+    "Thug_Walk_Bwd",
+    "Baton_Walk_B"
+   ],
+   [
+    "Thug_Walk_Fwd",
+    "Baton_Walk_F"
+   ],
+   [
+    "Thug_Idle",
+    "Baton_Idle"
+   ]
+  ]
+ },
+ "NPC-CarLift": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "NPC_Stuck",
+    "NPC_GetUp"
+   ]
+  },
+  "parameters": {}
+ },
+ "NPC-Lizards": {
+  "kind": "AnimatorOverrideController",
+  "overrides": [
+   [
+    "Thug_Idle",
+    "idle"
+   ],
+   [
+    "Thug_Walk_Bwd",
+    "walk-back"
+   ],
+   [
+    "Thug_Walk_Fwd",
+    "walk"
+   ],
+   [
+    "Thug_Walk_Lft",
+    "walk"
+   ],
+   [
+    "Thug_Walk_Rht",
+    "walk"
+   ],
+   [
+    "Thug_Attack1",
+    "attack1"
+   ],
+   [
+    "Thug_Attack2",
+    "attack2"
+   ],
+   [
+    "Thug_Attack3",
+    "attack1"
+   ],
+   [
+    "Death1",
+    "die"
+   ],
+   [
+    "Death2",
+    "die"
+   ],
+   [
+    "Death3",
+    "die"
+   ],
+   [
+    "BaseCombo_Enemy_Hit01",
+    "hit"
+   ],
+   [
+    "BaseCombo_Enemy_Hit02",
+    "hit"
+   ],
+   [
+    "GranadeThrow",
+    "battleidle"
+   ]
+  ]
+ },
+ "NPC-Pizza": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "Idle",
+    "Receive"
+   ]
+  },
+  "parameters": {}
+ },
+ "NPC-Pizza_F": {
+  "kind": "AnimatorOverrideController",
+  "overrides": [
+   [
+    "NPC_Man_Idle",
+    "NPC_Female_Idle"
+   ],
+   [
+    "PizzaReceive",
+    "PizzaReceive_F1"
+   ]
+  ]
+ },
+ "NPC-Pizza_F2": {
+  "kind": "AnimatorOverrideController",
+  "overrides": [
+   [
+    "NPC_Man_Idle",
+    "NPC_Female_Idle"
+   ],
+   [
+    "PizzaReceive",
+    "PizzaReceiveF2"
+   ]
+  ]
+ },
+ "NPC-Thug": {
+  "kind": "AnimatorController",
+  "layers": 2,
+  "states": {
+   "0": [
+    "Locomotion",
+    "Thug_Attack1",
+    "Thug_Attack2",
+    "Thug_Attack3",
+    "GranadeThrow"
+   ],
+   "1": [
+    "Null",
+    "Hit_L",
+    "Hit_R",
+    "Finisher2_Hit",
+    "Finisher1_Hit",
+    "Finisher3_Hit",
+    "Finisher4_Hit",
+    "Death1",
+    "Death2",
+    "Death3"
+   ]
+  },
+  "parameters": {
+   "AxisY": 1,
+   "AxisX": 1,
+   "HitStop": 1,
+   "AttackSlowmo": 1
+  }
+ },
+ "NPC-ThugShooter": {
+  "kind": "AnimatorController",
+  "layers": 4,
+  "states": {
+   "0": [
+    "Locomotion",
+    "Thug_Attack1",
+    "Thug_Attack2",
+    "Thug_Attack3"
+   ],
+   "1": [
+    "Handgun",
+    "GranadeThrow"
+   ],
+   "2": [
+    "Null",
+    "Shoot"
+   ],
+   "3": [
+    "Null",
+    "Hit_L",
+    "Hit_R",
+    "Finisher2_Hit",
+    "Finisher1_Hit",
+    "Finisher3_Hit",
+    "Finisher4_Hit",
+    "Death3",
+    "Death2",
+    "Death1"
+   ]
+  },
+  "parameters": {
+   "AxisY": 1,
+   "AxisX": 1,
+   "HitStop": 1,
+   "AttackSlowmo": 1,
+   "Aim": 1
+  }
+ },
+ "NPC-Zombie": {
+  "kind": "AnimatorOverrideController",
+  "overrides": [
+   [
+    "Thug_Idle",
+    "Zombie_Idle"
+   ],
+   [
+    "Thug_Walk_Bwd",
+    "Zombie_Walk"
+   ],
+   [
+    "Thug_Walk_Fwd",
+    "Zombie_Walk"
+   ],
+   [
+    "Thug_Walk_Lft",
+    "Zombie_Walk"
+   ],
+   [
+    "Thug_Walk_Rht",
+    "Zombie_Walk"
+   ],
+   [
+    "Thug_Attack1",
+    "Zombie_Attack_1"
+   ],
+   [
+    "Thug_Attack2",
+    "Zombie_Attack_2"
+   ],
+   [
+    "Thug_Attack3",
+    "Zombie_Attack_3"
+   ],
+   [
+    "Death1",
+    "Zombie_Death1"
+   ],
+   [
+    "Death2",
+    "Zombie_Death2"
+   ],
+   [
+    "Death3",
+    "Zombie_Death3"
+   ],
+   [
+    "BaseCombo_Enemy_Hit01",
+    "Zombie_Hit_L"
+   ],
+   [
+    "BaseCombo_Enemy_Hit02",
+    "Zombie_Hit_R"
+   ]
+  ]
+ },
+ "NPC-Zombie_2": {
+  "kind": "AnimatorOverrideController",
+  "overrides": [
+   [
+    "Thug_Idle",
+    "Zombie_Idle"
+   ],
+   [
+    "Thug_Walk_Bwd",
+    "Zombie_Walk_2"
+   ],
+   [
+    "Thug_Walk_Fwd",
+    "Zombie_Walk_2"
+   ],
+   [
+    "Thug_Walk_Lft",
+    "Zombie_Walk_2"
+   ],
+   [
+    "Thug_Walk_Rht",
+    "Zombie_Walk_2"
+   ],
+   [
+    "Thug_Attack1",
+    "Zombie_Attack_1"
+   ],
+   [
+    "Thug_Attack2",
+    "Zombie_Attack_2"
+   ],
+   [
+    "Thug_Attack3",
+    "Zombie_Attack_3"
+   ],
+   [
+    "Death1",
+    "Zombie_Death1"
+   ],
+   [
+    "Death2",
+    "Zombie_Death2"
+   ],
+   [
+    "Death3",
+    "Zombie_Death3"
+   ],
+   [
+    "BaseCombo_Enemy_Hit01",
+    "Zombie_Hit_L"
+   ],
+   [
+    "BaseCombo_Enemy_Hit02",
+    "Zombie_Hit_R"
+   ]
+  ]
+ },
+ "New_Animator_Controller": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "3_Cutscene1"
+   ]
+  },
+  "parameters": {}
+ },
+ "PigeonSpash": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "Pigeonsplash"
+   ]
+  },
+  "parameters": {}
+ },
+ "Reptile": {
+  "kind": "AnimatorController",
+  "layers": 3,
+  "states": {
+   "0": [
+    "Idle",
+    "Dash",
+    "SpitLoop",
+    "Jump",
+    "JumpDown",
+    "Attack1",
+    "Attack2",
+    "Run"
+   ],
+   "1": [
+    "Null",
+    "Tongue_Close",
+    "Tongue_Open"
+   ],
+   "2": [
+    "Null",
+    "Hit_L",
+    "Hit_R",
+    "Spit",
+    "Toss",
+    "Death1",
+    "Death2",
+    "Death3"
+   ]
+  },
+  "parameters": {
+   "AxisY": 1,
+   "AxisX": 1,
+   "Dash": 4,
+   "Run": 4,
+   "HitStop": 1
+  }
+ },
+ "RysenDawn": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "RysenDawn_NPC"
+   ]
+  },
+  "parameters": {}
+ },
+ "Train": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "Train"
+   ]
+  },
+  "parameters": {}
+ },
+ "Zombie_Rig": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "Zombie2"
+   ]
+  },
+  "parameters": {}
+ },
+ "Zombie_Rig_2": {
+  "kind": "AnimatorController",
+  "layers": 1,
+  "states": {
+   "0": [
+    "Zombie1"
+   ]
+  },
+  "parameters": {}
+ }
+}

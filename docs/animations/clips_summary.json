@@ -1,0 +1,4876 @@
+[
+ {
+  "name": "10_Cutscene1",
+  "file": "10_Cutscene1.json",
+  "length": 5.0,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "11_Cutscene1",
+  "file": "11_Cutscene1.json",
+  "length": 3.0,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "12_Cutscene1",
+  "file": "12_Cutscene1.json",
+  "length": 5.017,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "14_Cutscene1",
+  "file": "14_Cutscene1.json",
+  "length": 0.75,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "1_Cam",
+  "file": "1_Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "1_Cam",
+  "file": "1_Cam_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "1_Cutscene1",
+  "file": "1_Cutscene1.json",
+  "length": 6.883,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "2_Cam",
+  "file": "2_Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "2_Cam",
+  "file": "2_Cam_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "2_Cutscene1",
+  "file": "2_Cutscene1.json",
+  "length": 7.25,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "3_Cam",
+  "file": "3_Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "3_Cam",
+  "file": "3_Cam_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "3_Cutscene1",
+  "file": "3_Cutscene1.json",
+  "length": 4.833,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "4_Cam",
+  "file": "4_Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "4_Cutscene1",
+  "file": "4_Cutscene1.json",
+  "length": 1.433,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "5_Cam",
+  "file": "5_Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "5_Cutscene1",
+  "file": "5_Cutscene1.json",
+  "length": 3.267,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "6_Cam",
+  "file": "6_Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "6_Cutscene1",
+  "file": "6_Cutscene1.json",
+  "length": 0.667,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "7_Cam",
+  "file": "7_Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "7_Cutscene1",
+  "file": "7_Cutscene1.json",
+  "length": 5.817,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "8_Cam",
+  "file": "8_Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "8_Cutscene1",
+  "file": "8_Cutscene1.json",
+  "length": 3.0,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "9_Cutscene1",
+  "file": "9_Cutscene1.json",
+  "length": 1.833,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "A_Spider_Fatality_KickTossUkick - Modified",
+  "file": "A_Spider_Fatality_KickTossUkick_-_Modified.json",
+  "length": 2.467,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "AbsWorkout",
+  "file": "AbsWorkout.json",
+  "length": 7.033,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "AfterFootStop",
+  "file": "AfterFootStop.json",
+  "length": 5.133,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Air",
+  "file": "Air.json",
+  "length": 1.167,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "AirDown",
+  "file": "AirDown.json",
+  "length": 1.167,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "AirLoop",
+  "file": "AirLoop.json",
+  "length": 2.36,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Airplane1",
+  "file": "Airplane1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Airplane2",
+  "file": "Airplane2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Amature _Combo01",
+  "file": "Amature__Combo01.json",
+  "length": 1.5,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Amature _Combo02",
+  "file": "Amature__Combo02.json",
+  "length": 1.167,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Amature _Combo03",
+  "file": "Amature__Combo03.json",
+  "length": 1.067,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature_First",
+  "file": "Armature_First.json",
+  "length": 3.133,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature_First",
+  "file": "Armature_First_1.json",
+  "length": 6.867,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature_HandPlacement",
+  "file": "Armature_HandPlacement.json",
+  "length": 0.633,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature|MenuPose1",
+  "file": "Armature_MenuPose1.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature_MenuPose_End",
+  "file": "Armature_MenuPose_End.json",
+  "length": 8.433,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature_MenuPose_Loop 1",
+  "file": "Armature_MenuPose_Loop_1.json",
+  "length": 3.3,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature_OwnSuit",
+  "file": "Armature_OwnSuit.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature|Pose2",
+  "file": "Armature_Pose2.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature|Pose3",
+  "file": "Armature_Pose3.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature|Pose4",
+  "file": "Armature_Pose4.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Armature_ZapShooters",
+  "file": "Armature_ZapShooters.json",
+  "length": 0.733,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Attck",
+  "file": "Attck.json",
+  "length": 2.2,
+  "loop": true,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Attck2",
+  "file": "Attck2.json",
+  "length": 3.56,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "AttckTail",
+  "file": "AttckTail.json",
+  "length": 3.04,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "BaseCombo_Enemy_Hit01",
+  "file": "BaseCombo_Enemy_Hit01.json",
+  "length": 0.433,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "BaseCombo_Enemy_Hit02",
+  "file": "BaseCombo_Enemy_Hit02.json",
+  "length": 0.7,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Baton_Attack_L",
+  "file": "Baton_Attack_L.json",
+  "length": 1.15,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Baton_Attack_R",
+  "file": "Baton_Attack_R.json",
+  "length": 0.983,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Baton_Idle",
+  "file": "Baton_Idle.json",
+  "length": 1.133,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Baton_Walk_B",
+  "file": "Baton_Walk_B.json",
+  "length": 1.2,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Baton_Walk_F",
+  "file": "Baton_Walk_F.json",
+  "length": 1.2,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "BeanBag",
+  "file": "BeanBag.json",
+  "length": 2.458,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Bed_Enter",
+  "file": "Bed_Enter.json",
+  "length": 6.167,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Bed_Exit",
+  "file": "Bed_Exit.json",
+  "length": 6.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Bed_Loop",
+  "file": "Bed_Loop.json",
+  "length": 2.5,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "C_ActionShake",
+  "file": "C_ActionShake.json",
+  "length": 2.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "C_Idle(Legacy)",
+  "file": "C_Idle(Legacy).json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "C_Idle",
+  "file": "C_Idle.json",
+  "length": 4.0,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "C_LightShake",
+  "file": "C_LightShake.json",
+  "length": 2.0,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "C_Shake",
+  "file": "C_Shake.json",
+  "length": 2.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Cam1",
+  "file": "Cam1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam1",
+  "file": "Cam1_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Cam1",
+  "file": "Cam1_2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam1",
+  "file": "Cam1_3.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam1",
+  "file": "Cam1_4.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam1",
+  "file": "Cam1_5.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam1",
+  "file": "Cam1_6.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam1",
+  "file": "Cam1_7.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam1",
+  "file": "Cam1_8.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam1",
+  "file": "Cam1_9.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Cam2",
+  "file": "Cam2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam2",
+  "file": "Cam2_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Cam2",
+  "file": "Cam2_2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam2",
+  "file": "Cam2_3.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam2",
+  "file": "Cam2_4.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam2",
+  "file": "Cam2_5.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam2",
+  "file": "Cam2_6.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam2",
+  "file": "Cam2_7.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam2",
+  "file": "Cam2_8.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Cam3",
+  "file": "Cam3.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam3R",
+  "file": "Cam3R.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam3",
+  "file": "Cam3_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam3",
+  "file": "Cam3_2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam3",
+  "file": "Cam3_3.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam3",
+  "file": "Cam3_4.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam3",
+  "file": "Cam3_5.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Cam4",
+  "file": "Cam4.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam4",
+  "file": "Cam4_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam4",
+  "file": "Cam4_2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam5",
+  "file": "Cam5.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam5",
+  "file": "Cam5_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "CamCrash",
+  "file": "CamCrash.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam_1",
+  "file": "Cam_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam_2",
+  "file": "Cam_2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam_3",
+  "file": "Cam_3.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam_AbsWorkout",
+  "file": "Cam_AbsWorkout.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 1,
+  "euler_curves": 1
+ },
+ {
+  "name": "Cam_C6",
+  "file": "Cam_C6.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Cam_Seq_2",
+  "file": "Cam_Seq_2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Cam_Seq_2_A",
+  "file": "Cam_Seq_2_A.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Camera_Intro",
+  "file": "Camera_Intro.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Camera_Intro2",
+  "file": "Camera_Intro2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Camera_Intro_Loop",
+  "file": "Camera_Intro_Loop.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CanvasIn",
+  "file": "CanvasIn.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 5,
+  "euler_curves": 0
+ },
+ {
+  "name": "CanvasOut",
+  "file": "CanvasOut.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 5,
+  "euler_curves": 0
+ },
+ {
+  "name": "Car1",
+  "file": "Car1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Car1",
+  "file": "Car1_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Car1",
+  "file": "Car1_2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Car1",
+  "file": "Car1_3.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Car2",
+  "file": "Car2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Car2",
+  "file": "Car2_1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Car2",
+  "file": "Car2_2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Car2",
+  "file": "Car2_3.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Car3",
+  "file": "Car3.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 1,
+  "euler_curves": 1
+ },
+ {
+  "name": "CarLift_1",
+  "file": "CarLift_1.json",
+  "length": 0.867,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CarLift_2",
+  "file": "CarLift_2.json",
+  "length": 1.133,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CarLift_3",
+  "file": "CarLift_3.json",
+  "length": 5.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CarQTE_Fail",
+  "file": "CarQTE_Fail.json",
+  "length": 0.533,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CarQteFail_Cam",
+  "file": "CarQteFail_Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "CarQte_MC",
+  "file": "CarQte_MC.json",
+  "length": 2.6,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Catapul",
+  "file": "Catapul.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 1,
+  "euler_curves": 0
+ },
+ {
+  "name": "Catapull",
+  "file": "Catapull.json",
+  "length": 2.467,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Catapull_Hold",
+  "file": "Catapull_Hold.json",
+  "length": 1.644,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Chapter2End",
+  "file": "Chapter2End.json",
+  "length": 25.633,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ChargeJump_Hold",
+  "file": "ChargeJump_Hold.json",
+  "length": 0.767,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ChargeJump_Loop",
+  "file": "ChargeJump_Loop.json",
+  "length": 1.967,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ChibbiWave",
+  "file": "ChibbiWave.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 3
+ },
+ {
+  "name": "CombatIdle",
+  "file": "CombatIdle.json",
+  "length": 1.033,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CombatRun",
+  "file": "CombatRun.json",
+  "length": 0.7,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CornerDive",
+  "file": "CornerDive.json",
+  "length": 2.633,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CornerDive2",
+  "file": "CornerDive2.json",
+  "length": 3.733,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CornerJump",
+  "file": "CornerJump.json",
+  "length": 3.033,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CornerSit",
+  "file": "CornerSit.json",
+  "length": 1.367,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CornerSitHandUp",
+  "file": "CornerSitHandUp.json",
+  "length": 8.1,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "CornerSitLoop",
+  "file": "CornerSitLoop.json",
+  "length": 1.967,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Crawl_Off",
+  "file": "Crawl_Off.json",
+  "length": 1.533,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Crawl_OffL",
+  "file": "Crawl_OffL.json",
+  "length": 0.867,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Crawl_OffR",
+  "file": "Crawl_OffR.json",
+  "length": 0.867,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Crawl_RollLand",
+  "file": "Crawl_RollLand.json",
+  "length": 1.067,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Crawl_Top",
+  "file": "Crawl_Top.json",
+  "length": 1.233,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Credits",
+  "file": "Credits.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 5,
+  "euler_curves": 0
+ },
+ {
+  "name": "Crouch_Idle",
+  "file": "Crouch_Idle.json",
+  "length": 1.733,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Crouch_Walk",
+  "file": "Crouch_Walk.json",
+  "length": 1.217,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Cutscene5_Start",
+  "file": "Cutscene5_Start.json",
+  "length": 10.6,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "DancePose",
+  "file": "DancePose.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Dash",
+  "file": "Dash.json",
+  "length": 0.8,
+  "loop": true,
+  "events": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "DashAttack_1",
+  "file": "DashAttack_1.json",
+  "length": 0.283,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "DashAttack_1B",
+  "file": "DashAttack_1B.json",
+  "length": 0.767,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "DashAttack_2",
+  "file": "DashAttack_2.json",
+  "length": 0.367,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "DashAttack_2B",
+  "file": "DashAttack_2B.json",
+  "length": 0.833,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "DashAttack_3",
+  "file": "DashAttack_3.json",
+  "length": 0.183,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "DashAttack_3B",
+  "file": "DashAttack_3B.json",
+  "length": 0.517,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Death1",
+  "file": "Death1.json",
+  "length": 3.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Death2",
+  "file": "Death2.json",
+  "length": 2.6,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Death3",
+  "file": "Death3.json",
+  "length": 2.733,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "DeathAnim",
+  "file": "DeathAnim.json",
+  "length": 2.233,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Die",
+  "file": "Die.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Explosion",
+  "file": "Explosion.json",
+  "length": 3.333,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "F",
+  "file": "F.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FallBL",
+  "file": "FallBL.json",
+  "length": 1.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FallBR",
+  "file": "FallBR.json",
+  "length": 1.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FallL",
+  "file": "FallL.json",
+  "length": 1.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FallR",
+  "file": "FallR.json",
+  "length": 1.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Fall_Back",
+  "file": "Fall_Back.json",
+  "length": 1.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Fall_Front",
+  "file": "Fall_Front.json",
+  "length": 1.0,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Fall_Start",
+  "file": "Fall_Start.json",
+  "length": 2.2,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FastShadowMove",
+  "file": "FastShadowMove.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FightEnd",
+  "file": "FightEnd.json",
+  "length": 29.967,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FightEnd_Iguana",
+  "file": "FightEnd_Iguana.json",
+  "length": 4.627,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FightPose",
+  "file": "FightPose.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FightStartCam",
+  "file": "FightStartCam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Fighting",
+  "file": "Fighting.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Finisher1",
+  "file": "Finisher1.json",
+  "length": 3.567,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Finisher1_Hit",
+  "file": "Finisher1_Hit.json",
+  "length": 3.567,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Finisher1_Hit",
+  "file": "Finisher1_Hit_1.json",
+  "length": 2.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Finisher2",
+  "file": "Finisher2.json",
+  "length": 1.5,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Finisher3_Hit",
+  "file": "Finisher3_Hit.json",
+  "length": 3.267,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FlipB",
+  "file": "FlipB.json",
+  "length": 1.683,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FlipF",
+  "file": "FlipF.json",
+  "length": 1.683,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FlipL",
+  "file": "FlipL.json",
+  "length": 1.633,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FlipR",
+  "file": "FlipR.json",
+  "length": 1.633,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Fly",
+  "file": "Fly.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Fly2",
+  "file": "Fly2.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FootStop_Loop",
+  "file": "FootStop_Loop.json",
+  "length": 0.667,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FootStop_Transition",
+  "file": "FootStop_Transition.json",
+  "length": 0.967,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Front_Zip",
+  "file": "Front_Zip.json",
+  "length": 1.933,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Front_Zip_Fall",
+  "file": "Front_Zip_Fall.json",
+  "length": 2.0,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Front_Zip_FallBack",
+  "file": "Front_Zip_FallBack.json",
+  "length": 2.437,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FuserReturn",
+  "file": "FuserReturn.json",
+  "length": 18.169,
+  "loop": false,
+  "events": [
+   "",
+   "left, -773.320007,99.75,-190.160004, world",
+   "",
+   "",
+   "right, -813.02002,95.0899963,-184.51001, world",
+   "left, -813.02002,95.0899963,-184.51001, world",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "right, -528.460022,82.7099991,30.1000004, world",
+   "",
+   "",
+   "left, -558.72998,82.1299973,122.830002, world",
+   "",
+   "",
+   "right, -527.599976,82.1299973,152.300003, world",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "FuserSplash",
+  "file": "FuserSplash.json",
+  "length": 4.941,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Gaming",
+  "file": "Gaming.json",
+  "length": 20.75,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Getup",
+  "file": "Getup.json",
+  "length": 1.433,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Glide",
+  "file": "Glide.json",
+  "length": 0.333,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "GlideL",
+  "file": "GlideL.json",
+  "length": 0.667,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "GlideR",
+  "file": "GlideR.json",
+  "length": 0.667,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "GlideUp",
+  "file": "GlideUp.json",
+  "length": 2.067,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "GlideWindAdd",
+  "file": "GlideWindAdd.json",
+  "length": 1.333,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Glide_New",
+  "file": "Glide_New.json",
+  "length": 0.333,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Glide_New_fast",
+  "file": "Glide_New_fast.json",
+  "length": 0.333,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Glide_New_slow",
+  "file": "Glide_New_slow.json",
+  "length": 0.333,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Glide_R_A",
+  "file": "Glide_R_A.json",
+  "length": 0.333,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Glide_Speed",
+  "file": "Glide_Speed.json",
+  "length": 0.333,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Glide_Start_Fall",
+  "file": "Glide_Start_Fall.json",
+  "length": 2.133,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Glide_Start_FallBack",
+  "file": "Glide_Start_FallBack.json",
+  "length": 2.467,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Glide_Start_New",
+  "file": "Glide_Start_New.json",
+  "length": 2.133,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "GranadeThrow",
+  "file": "GranadeThrow.json",
+  "length": 0.833,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "GroundPoint_Jump",
+  "file": "GroundPoint_Jump.json",
+  "length": 1.3,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "HandsFront",
+  "file": "HandsFront.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Head",
+  "file": "Head.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "HeavyLand_A",
+  "file": "HeavyLand_A.json",
+  "length": 1.458,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "HeroLand",
+  "file": "HeroLand.json",
+  "length": 1.533,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "HitDown",
+  "file": "HitDown.json",
+  "length": 0.85,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "HitReaction",
+  "file": "HitReaction.json",
+  "length": 0.667,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Hit_Add",
+  "file": "Hit_Add.json",
+  "length": 1.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Hit_B",
+  "file": "Hit_B.json",
+  "length": 1.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Hit_Car",
+  "file": "Hit_Car.json",
+  "length": 0.933,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Hit_Explosion",
+  "file": "Hit_Explosion.json",
+  "length": 2.233,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Hit_F",
+  "file": "Hit_F.json",
+  "length": 1.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Hit_L",
+  "file": "Hit_L.json",
+  "length": 1.28,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Hit_L",
+  "file": "Hit_L_1.json",
+  "length": 1.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Hit_R",
+  "file": "Hit_R.json",
+  "length": 2.24,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Hit_R",
+  "file": "Hit_R_1.json",
+  "length": 1.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "HoldingTrain_Idle",
+  "file": "HoldingTrain_Idle.json",
+  "length": 2.0,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Idle",
+  "file": "Idle.json",
+  "length": 3.967,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Idle2",
+  "file": "Idle2.json",
+  "length": 3.12,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Idle",
+  "file": "Idle_2.json",
+  "length": 3.967,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Idle_prehatch",
+  "file": "Idle_prehatch.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "InjuredWalk",
+  "file": "InjuredWalk.json",
+  "length": 3.5,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Jmp_Base_A_Kee",
+  "file": "Jmp_Base_A_Kee.json",
+  "length": 0.733,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Jump",
+  "file": "Jump.json",
+  "length": 1.36,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Jump",
+  "file": "Jump_1.json",
+  "length": 1.16,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Jump_Charge",
+  "file": "Jump_Charge.json",
+  "length": 1.067,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Jump_High",
+  "file": "Jump_High.json",
+  "length": 1.3,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Jump_Low",
+  "file": "Jump_Low.json",
+  "length": 1.3,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "L",
+  "file": "L.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "L0",
+  "file": "L0.json",
+  "length": 1.167,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "L1",
+  "file": "L1.json",
+  "length": 1.517,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "L2",
+  "file": "L2.json",
+  "length": 3.817,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "L3",
+  "file": "L3.json",
+  "length": 6.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Land",
+  "file": "Land.json",
+  "length": 0.964,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "LandAdd",
+  "file": "LandAdd.json",
+  "length": 1.458,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "LandImpact",
+  "file": "LandImpact.json",
+  "length": 2.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Land_F",
+  "file": "Land_F.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Lay2",
+  "file": "Lay2.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Laying",
+  "file": "Laying.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Lean",
+  "file": "Lean.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "MapTowerCamera",
+  "file": "MapTowerCamera.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Metro",
+  "file": "Metro.json",
+  "length": 8.373,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "MetroMove",
+  "file": "MetroMove.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "MoonWalk",
+  "file": "MoonWalk.json",
+  "length": 1.033,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "NPC_Female_Idle",
+  "file": "NPC_Female_Idle.json",
+  "length": 13.333,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "NPC_GetUp",
+  "file": "NPC_GetUp.json",
+  "length": 16.333,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "NPC_Man_Idle",
+  "file": "NPC_Man_Idle.json",
+  "length": 13.3,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "NPC_PistolAim-Down",
+  "file": "NPC_PistolAim-Down.json",
+  "length": 0.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "NPC_PistolAim-Up",
+  "file": "NPC_PistolAim-Up.json",
+  "length": 0.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "NPC_PistolAim",
+  "file": "NPC_PistolAim.json",
+  "length": 0.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "NPC_Stuck",
+  "file": "NPC_Stuck.json",
+  "length": 1.0,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "NewsFly",
+  "file": "NewsFly.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "PauseFlip",
+  "file": "PauseFlip.json",
+  "length": 0.3,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "PeirLive",
+  "file": "PeirLive.json",
+  "length": 41.833,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "PigeonSplash",
+  "file": "PigeonSplash.json",
+  "length": 5.349,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Pigeon_Fly_Intro",
+  "file": "Pigeon_Fly_Intro.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Pigeon_Fly_Intro_Loop",
+  "file": "Pigeon_Fly_Intro_Loop.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Pistol_Grenade_Throw_Single",
+  "file": "Pistol_Grenade_Throw_Single.json",
+  "length": 1.8,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Pistol_ShootPowerful",
+  "file": "Pistol_ShootPowerful.json",
+  "length": 0.8,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Pizza",
+  "file": "Pizza.json",
+  "length": 13.94,
+  "loop": false,
+  "events": [
+   "right, -167.47, 70.6, 71.76, world",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "PizzaReceive",
+  "file": "PizzaReceive.json",
+  "length": 2.633,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "PizzaReceiveF2",
+  "file": "PizzaReceiveF2.json",
+  "length": 2.633,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "PizzaReceive_F1",
+  "file": "PizzaReceive_F1.json",
+  "length": 2.633,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "PizzaStart",
+  "file": "PizzaStart.json",
+  "length": 8.448,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "PlayerDeath",
+  "file": "PlayerDeath.json",
+  "length": 2.733,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Point",
+  "file": "Point.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "PointLaunch",
+  "file": "PointLaunch.json",
+  "length": 1.3,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Police",
+  "file": "Police.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 1,
+  "euler_curves": 0
+ },
+ {
+  "name": "PoliceCarSkidIntro",
+  "file": "PoliceCarSkidIntro.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 1,
+  "euler_curves": 1
+ },
+ {
+  "name": "PoliceSiren",
+  "file": "PoliceSiren.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 1,
+  "euler_curves": 0
+ },
+ {
+  "name": "Pull_Charge",
+  "file": "Pull_Charge.json",
+  "length": 2.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Pulls",
+  "file": "Pulls.json",
+  "length": 2.917,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "PushUpHold",
+  "file": "PushUpHold.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "R",
+  "file": "R.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ROOT__Iguana",
+  "file": "ROOT__Iguana.json",
+  "length": 6.48,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded",
+  "file": "Recorded.json",
+  "length": 2.333,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (1)",
+  "file": "Recorded_(1).json",
+  "length": 1.067,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (1)",
+  "file": "Recorded_(1)_1.json",
+  "length": 4.683,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (1)",
+  "file": "Recorded_(1)_2.json",
+  "length": 9.333,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (1)",
+  "file": "Recorded_(1)_3.json",
+  "length": 4.983,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (12)",
+  "file": "Recorded_(12).json",
+  "length": 15.517,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (13)",
+  "file": "Recorded_(13).json",
+  "length": 5.633,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (2)",
+  "file": "Recorded_(2).json",
+  "length": 5.867,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (2)",
+  "file": "Recorded_(2)_1.json",
+  "length": 6.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (2)",
+  "file": "Recorded_(2)_2.json",
+  "length": 0.667,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (2)",
+  "file": "Recorded_(2)_3.json",
+  "length": 14.75,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (2)",
+  "file": "Recorded_(2)_4.json",
+  "length": 2.1,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (2)",
+  "file": "Recorded_(2)_5.json",
+  "length": 2.1,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (2)",
+  "file": "Recorded_(2)_6.json",
+  "length": 4.983,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (3)",
+  "file": "Recorded_(3).json",
+  "length": 7.65,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (3)",
+  "file": "Recorded_(3)_1.json",
+  "length": 6.883,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (3)",
+  "file": "Recorded_(3)_2.json",
+  "length": 5.517,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (3)",
+  "file": "Recorded_(3)_3.json",
+  "length": 5.517,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (4)",
+  "file": "Recorded_(4).json",
+  "length": 5.517,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (4)",
+  "file": "Recorded_(4)_1.json",
+  "length": 10.433,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (4)",
+  "file": "Recorded_(4)_2.json",
+  "length": 5.283,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (5)",
+  "file": "Recorded_(5).json",
+  "length": 5.267,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (6)",
+  "file": "Recorded_(6).json",
+  "length": 8.9,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (6)",
+  "file": "Recorded_(6)_1.json",
+  "length": null,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (7)",
+  "file": "Recorded_(7).json",
+  "length": 16.117,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded (9)",
+  "file": "Recorded_(9).json",
+  "length": 6.9,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded",
+  "file": "Recorded_1.json",
+  "length": 1.067,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded",
+  "file": "Recorded_2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "Recorded",
+  "file": "Recorded_3.json",
+  "length": 7.65,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded",
+  "file": "Recorded_4.json",
+  "length": 3.283,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Recorded",
+  "file": "Recorded_5.json",
+  "length": null,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ReptileChase",
+  "file": "ReptileChase.json",
+  "length": 90.25,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ReptileStart",
+  "file": "ReptileStart.json",
+  "length": 5.633,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ReturnCamera",
+  "file": "ReturnCamera.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "RoarLoop",
+  "file": "RoarLoop.json",
+  "length": 2.3,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "RollLand",
+  "file": "RollLand.json",
+  "length": 1.2,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Roll_Land_Back",
+  "file": "Roll_Land_Back.json",
+  "length": 0.7,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Roll_Land_Back_Turn",
+  "file": "Roll_Land_Back_Turn.json",
+  "length": 0.9,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Run",
+  "file": "Run.json",
+  "length": 0.88,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Run - Modified",
+  "file": "Run_-_Modified.json",
+  "length": 0.88,
+  "loop": true,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Run",
+  "file": "Run_1.json",
+  "length": 1.8,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "RysenDawn_NPC",
+  "file": "RysenDawn_NPC.json",
+  "length": 31.167,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SelfiePose",
+  "file": "SelfiePose.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq3_B",
+  "file": "Seq3_B.json",
+  "length": 40.467,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq3_C_1",
+  "file": "Seq3_C_1.json",
+  "length": 15.6,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq3_C_2",
+  "file": "Seq3_C_2.json",
+  "length": 15.1,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq3_D",
+  "file": "Seq3_D.json",
+  "length": 31.167,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq4",
+  "file": "Seq4.json",
+  "length": 15.5,
+  "loop": false,
+  "events": [
+   "left, -8.48, 20, 15.69",
+   "",
+   "",
+   "left, -12.39, -1.39, -19.26",
+   "",
+   "",
+   "left, -11.56, -2.5, -22.59",
+   "",
+   "left, -8.48, 16, 15.69",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq4_Cam1",
+  "file": "Seq4_Cam1.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq4_Cam2",
+  "file": "Seq4_Cam2.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq4_Cam3",
+  "file": "Seq4_Cam3.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq4_Cam4",
+  "file": "Seq4_Cam4.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq5_Part2",
+  "file": "Seq5_Part2.json",
+  "length": 3.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq6_FightStart",
+  "file": "Seq6_FightStart.json",
+  "length": 9.517,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq_2",
+  "file": "Seq_2.json",
+  "length": 19.495,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   "left, -11, 3, 14",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Seq_2_Loop",
+  "file": "Seq_2_Loop.json",
+  "length": 0.667,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Sequence6",
+  "file": "Sequence6.json",
+  "length": 18.336,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "right, -313.89, 64.15, -772.11, world",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ShoulderWorkout",
+  "file": "ShoulderWorkout.json",
+  "length": 4.733,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SitLoop",
+  "file": "SitLoop.json",
+  "length": 0.5,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SlideDown",
+  "file": "SlideDown.json",
+  "length": 2.833,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Sniff",
+  "file": "Sniff.json",
+  "length": 6.333,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SpitLoop",
+  "file": "SpitLoop.json",
+  "length": 2.3,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Sprint",
+  "file": "Sprint.json",
+  "length": 0.6,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Stand",
+  "file": "Stand.json",
+  "length": 1.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Stand",
+  "file": "Stand_1.json",
+  "length": 0.6,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Stand",
+  "file": "Stand_2.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Start2Cam",
+  "file": "Start2Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "StartMC",
+  "file": "StartMC.json",
+  "length": 8.3,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Success_Cam",
+  "file": "Success_Cam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 1
+ },
+ {
+  "name": "SuitUp_1",
+  "file": "SuitUp_1.json",
+  "length": 3.333,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SuitUp_2",
+  "file": "SuitUp_2.json",
+  "length": 4.533,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "right, -16.8, -4.8, 18.7",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SuitUp_3",
+  "file": "SuitUp_3.json",
+  "length": 3.733,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "right, -455.2, 74.31, -268.96, world",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swim",
+  "file": "Swim.json",
+  "length": 1.667,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swim_Idle",
+  "file": "Swim_Idle.json",
+  "length": 1.5,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swim_L",
+  "file": "Swim_L.json",
+  "length": 1.708,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing1",
+  "file": "Swing1.json",
+  "length": 1.733,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing10",
+  "file": "Swing10.json",
+  "length": 2.233,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing11",
+  "file": "Swing11.json",
+  "length": 3.4,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing12",
+  "file": "Swing12.json",
+  "length": 2.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing12_Fall",
+  "file": "Swing12_Fall.json",
+  "length": 2.067,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing13",
+  "file": "Swing13.json",
+  "length": 2.9,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing14",
+  "file": "Swing14.json",
+  "length": 0.533,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing16",
+  "file": "Swing16.json",
+  "length": 0.5,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing1_Fall",
+  "file": "Swing1_Fall.json",
+  "length": 1.567,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing2",
+  "file": "Swing2.json",
+  "length": 1.233,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing2_Fall",
+  "file": "Swing2_Fall.json",
+  "length": 1.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing3",
+  "file": "Swing3.json",
+  "length": 1.1,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing4",
+  "file": "Swing4.json",
+  "length": 2.233,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing4_Fall",
+  "file": "Swing4_Fall.json",
+  "length": 2.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing5",
+  "file": "Swing5.json",
+  "length": 2.3,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing5_Fall",
+  "file": "Swing5_Fall.json",
+  "length": 2.2,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing6",
+  "file": "Swing6.json",
+  "length": 2.733,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing7",
+  "file": "Swing7.json",
+  "length": 2.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing8",
+  "file": "Swing8.json",
+  "length": 4.133,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swing9",
+  "file": "Swing9.json",
+  "length": 4.5,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingCutL",
+  "file": "SwingCutL.json",
+  "length": 1.767,
+  "loop": true,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingCutR",
+  "file": "SwingCutR.json",
+  "length": 1.767,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd1",
+  "file": "SwingEnd1.json",
+  "length": 1.6,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd10",
+  "file": "SwingEnd10.json",
+  "length": 2.5,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd2",
+  "file": "SwingEnd2.json",
+  "length": 1.633,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd3",
+  "file": "SwingEnd3.json",
+  "length": 3.4,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd4",
+  "file": "SwingEnd4.json",
+  "length": 3.033,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd5",
+  "file": "SwingEnd5.json",
+  "length": 1.967,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd6",
+  "file": "SwingEnd6.json",
+  "length": 1.5,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd7",
+  "file": "SwingEnd7.json",
+  "length": 3.967,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd8",
+  "file": "SwingEnd8.json",
+  "length": 2.833,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd9",
+  "file": "SwingEnd9.json",
+  "length": 2.367,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingEnd_S1",
+  "file": "SwingEnd_S1.json",
+  "length": 1.667,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingFailBack",
+  "file": "SwingFailBack.json",
+  "length": 0.767,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingFailDown",
+  "file": "SwingFailDown.json",
+  "length": 0.567,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SwingFailMid",
+  "file": "SwingFailMid.json",
+  "length": 0.9,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Swingfail",
+  "file": "Swingfail.json",
+  "length": 1.067,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SyringeIn",
+  "file": "SyringeIn.json",
+  "length": 17.533,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "SyringeOut",
+  "file": "SyringeOut.json",
+  "length": 12.033,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Thug_Attack1",
+  "file": "Thug_Attack1.json",
+  "length": 0.8,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Thug_Attack2",
+  "file": "Thug_Attack2.json",
+  "length": 0.733,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Thug_Attack3",
+  "file": "Thug_Attack3.json",
+  "length": 0.733,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Thug_Idle",
+  "file": "Thug_Idle.json",
+  "length": 2.833,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Thug_Walk_Bwd",
+  "file": "Thug_Walk_Bwd.json",
+  "length": 0.8,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Thug_Walk_Fwd",
+  "file": "Thug_Walk_Fwd.json",
+  "length": 0.8,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Thug_Walk_Lft",
+  "file": "Thug_Walk_Lft.json",
+  "length": 0.8,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Thug_Walk_Rht",
+  "file": "Thug_Walk_Rht.json",
+  "length": 0.8,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Tongue_Close",
+  "file": "Tongue_Close.json",
+  "length": 0.9,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Tongue_Open",
+  "file": "Tongue_Open.json",
+  "length": 0.733,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Top - Modified",
+  "file": "Top_-_Modified.json",
+  "length": 1.1,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "TossAdd",
+  "file": "TossAdd.json",
+  "length": 0.667,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Train",
+  "file": "Train.json",
+  "length": 41.509,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "TrainBlast",
+  "file": "TrainBlast.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "TrainBreakout_E",
+  "file": "TrainBreakout_E.json",
+  "length": 15.533,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "TrainJump",
+  "file": "TrainJump.json",
+  "length": 3.067,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "TrainRunning",
+  "file": "TrainRunning.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Vault",
+  "file": "Vault.json",
+  "length": 1.8,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Vault2",
+  "file": "Vault2.json",
+  "length": 0.8,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WakeUpStart",
+  "file": "WakeUpStart.json",
+  "length": 4.9,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WakeupCam",
+  "file": "WakeupCam.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 1,
+  "euler_curves": 0
+ },
+ {
+  "name": "Walk1",
+  "file": "Walk1.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Walk2",
+  "file": "Walk2.json",
+  "length": 0.033,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Walk",
+  "file": "Walk_1.json",
+  "length": 1.033,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WallCrash",
+  "file": "WallCrash.json",
+  "length": 0.439,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WallCrashFall",
+  "file": "WallCrashFall.json",
+  "length": 0.867,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WallCrashFalling",
+  "file": "WallCrashFalling.json",
+  "length": 0.2,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WallCrawl",
+  "file": "WallCrawl.json",
+  "length": 1.3,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WallCrawlL",
+  "file": "WallCrawlL.json",
+  "length": 1.3,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WallCrawl_Idle",
+  "file": "WallCrawl_Idle.json",
+  "length": 0.967,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WallEject",
+  "file": "WallEject.json",
+  "length": 0.8,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WallRun_New",
+  "file": "WallRun_New.json",
+  "length": 0.633,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WallZapEnd",
+  "file": "WallZapEnd.json",
+  "length": 1.633,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WallZip2",
+  "file": "WallZip2.json",
+  "length": 3.467,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Wall_Run",
+  "file": "Wall_Run.json",
+  "length": 0.467,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Wall_Run_Lf_InPlace",
+  "file": "Wall_Run_Lf_InPlace.json",
+  "length": 0.6,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WaterGlide",
+  "file": "WaterGlide.json",
+  "length": 1.333,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WaterSurf",
+  "file": "WaterSurf.json",
+  "length": 2.3,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WebAnim",
+  "file": "WebAnim.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WebShootEnd",
+  "file": "WebShootEnd.json",
+  "length": 30.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WebShoot_L",
+  "file": "WebShoot_L.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WebShoot_Loop",
+  "file": "WebShoot_Loop.json",
+  "length": 2.667,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WebShoot_R",
+  "file": "WebShoot_R.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WebShoot_Start",
+  "file": "WebShoot_Start.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "WindAdd",
+  "file": "WindAdd.json",
+  "length": 1.333,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ZipTank",
+  "file": "ZipTank.json",
+  "length": 2.233,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ZipToPointTransition",
+  "file": "ZipToPointTransition.json",
+  "length": 0.9,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ZipUpF",
+  "file": "ZipUpF.json",
+  "length": 2.067,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ZiptoP",
+  "file": "ZiptoP.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie",
+  "file": "Zombie.json",
+  "length": 38.997,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ZombieGetup2",
+  "file": "ZombieGetup2.json",
+  "length": 38.834,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "ZombieGrave1",
+  "file": "ZombieGrave1.json",
+  "length": 28.73,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Attack_1",
+  "file": "Zombie_Attack_1.json",
+  "length": 2.133,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Attack_2",
+  "file": "Zombie_Attack_2.json",
+  "length": 1.867,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Attack_3",
+  "file": "Zombie_Attack_3.json",
+  "length": 2.267,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Death1",
+  "file": "Zombie_Death1.json",
+  "length": 1.333,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Death2",
+  "file": "Zombie_Death2.json",
+  "length": 1.267,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Death3",
+  "file": "Zombie_Death3.json",
+  "length": 2.3,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Hit_L",
+  "file": "Zombie_Hit_L.json",
+  "length": 0.9,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Hit_R",
+  "file": "Zombie_Hit_R.json",
+  "length": 0.4,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Idle",
+  "file": "Zombie_Idle.json",
+  "length": 6.0,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Walk",
+  "file": "Zombie_Walk.json",
+  "length": 1.267,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "Zombie_Walk_2",
+  "file": "Zombie_Walk_2.json",
+  "length": 1.4,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "_Seq4_B",
+  "file": "_Seq4_B.json",
+  "length": 8.029,
+  "loop": false,
+  "events": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "attack1",
+  "file": "attack1.json",
+  "length": 2.167,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "attack2",
+  "file": "attack2.json",
+  "length": 1.167,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "battleidle",
+  "file": "battleidle.json",
+  "length": 1.667,
+  "loop": false,
+  "events": [
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "die",
+  "file": "die_1.json",
+  "length": 3.433,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "drown",
+  "file": "drown.json",
+  "length": 5.333,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "hit",
+  "file": "hit.json",
+  "length": 0.733,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "hulk_BaseCombo_Enemy_1",
+  "file": "hulk_BaseCombo_Enemy_1.json",
+  "length": 0.4,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "hulk_BaseCombo_Enemy_2",
+  "file": "hulk_BaseCombo_Enemy_2.json",
+  "length": 0.667,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "hulk_Fatality01_Strong_F2_Enemy",
+  "file": "hulk_Fatality01_Strong_F2_Enemy.json",
+  "length": 1.167,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "idle",
+  "file": "idle_1.json",
+  "length": 1.967,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "iguana eye1_iguana eye1_0_ReptileEye",
+  "file": "iguana_eye1_iguana_eye1_0_ReptileEye.json",
+  "length": 1.0,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 11,
+  "euler_curves": 0
+ },
+ {
+  "name": "miles1_Armature_miles1_Armature.001",
+  "file": "miles1_Armature_miles1_Armature.001.json",
+  "length": 0.933,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "miles1_Armature_miles1_Armature.002",
+  "file": "miles1_Armature_miles1_Armature.002.json",
+  "length": 1.067,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "miles1_Armature_miles1_Armature",
+  "file": "miles1_Armature_miles1_Armature.json",
+  "length": 0.867,
+  "loop": false,
+  "events": [
+   "",
+   ""
+  ],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "old_ReptileStart",
+  "file": "old_ReptileStart.json",
+  "length": 5.633,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "versus_01_1",
+  "file": "versus_01_1.json",
+  "length": 1.8,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "versus_01_2",
+  "file": "versus_01_2.json",
+  "length": 1.8,
+  "loop": false,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "walk-back",
+  "file": "walk-back.json",
+  "length": 1.233,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ },
+ {
+  "name": "walk",
+  "file": "walk.json",
+  "length": 1.233,
+  "loop": true,
+  "events": [],
+  "float_curves": 0,
+  "euler_curves": 0
+ }
+]

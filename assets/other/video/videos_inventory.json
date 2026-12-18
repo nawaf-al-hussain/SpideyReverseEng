@@ -1,0 +1,262 @@
+[
+ {
+  "name": "FrameRate",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/FrameRate.m4v",
+  "size": 96730,
+  "w": 480,
+  "h": 270,
+  "frames": 180,
+  "src": "sharedassets1.resource",
+  "offset": 6402688
+ },
+ {
+  "name": "sharkrage",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/sharkrage.m4v",
+  "size": 292505,
+  "w": 640,
+  "h": 360,
+  "frames": 280,
+  "src": "sharedassets1.resource",
+  "offset": 6499424
+ },
+ {
+  "name": "rysendawn",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/rysendawn.m4v",
+  "size": 300113,
+  "w": 640,
+  "h": 360,
+  "frames": 315,
+  "src": "sharedassets1.resource",
+  "offset": 6791936
+ },
+ {
+  "name": "Catapull",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Catapull.m4v",
+  "size": 147491,
+  "w": 480,
+  "h": 270,
+  "frames": 514,
+  "src": "sharedassets2.resource",
+  "offset": 10251776
+ },
+ {
+  "name": "Take_Down_2",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Take_Down_2.m4v",
+  "size": 116812,
+  "w": 480,
+  "h": 270,
+  "frames": 384,
+  "src": "sharedassets2.resource",
+  "offset": 10399280
+ },
+ {
+  "name": "Point_Launch_1",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Point_Launch_1.m4v",
+  "size": 46685,
+  "w": 480,
+  "h": 270,
+  "frames": 143,
+  "src": "sharedassets2.resource",
+  "offset": 10516096
+ },
+ {
+  "name": "Wall_Slide",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Wall_Slide.m4v",
+  "size": 52663,
+  "w": 480,
+  "h": 270,
+  "frames": 168,
+  "src": "sharedassets2.resource",
+  "offset": 10562784
+ },
+ {
+  "name": "CornerDive_2",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/CornerDive_2.m4v",
+  "size": 62518,
+  "w": 480,
+  "h": 270,
+  "frames": 197,
+  "src": "sharedassets2.resource",
+  "offset": 10615456
+ },
+ {
+  "name": "Dash_Attack_5",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Dash_Attack_5.m4v",
+  "size": 51370,
+  "w": 480,
+  "h": 270,
+  "frames": 132,
+  "src": "sharedassets2.resource",
+  "offset": 10677984
+ },
+ {
+  "name": "Power_Jump_1",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Power_Jump_1.m4v",
+  "size": 123507,
+  "w": 480,
+  "h": 270,
+  "frames": 402,
+  "src": "sharedassets2.resource",
+  "offset": 10729360
+ },
+ {
+  "name": "CornerDive_1",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/CornerDive_1.m4v",
+  "size": 69623,
+  "w": 480,
+  "h": 270,
+  "frames": 232,
+  "src": "sharedassets2.resource",
+  "offset": 10852880
+ },
+ {
+  "name": "Point_Launch_2",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Point_Launch_2.m4v",
+  "size": 79789,
+  "w": 480,
+  "h": 270,
+  "frames": 275,
+  "src": "sharedassets2.resource",
+  "offset": 10922512
+ },
+ {
+  "name": "Zip",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Zip.m4v",
+  "size": 39329,
+  "w": 480,
+  "h": 270,
+  "frames": 43,
+  "src": "sharedassets2.resource",
+  "offset": 11002304
+ },
+ {
+  "name": "Dodge_Var_2",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Dodge_Var_2.m4v",
+  "size": 89459,
+  "w": 480,
+  "h": 270,
+  "frames": 302,
+  "src": "sharedassets2.resource",
+  "offset": 11041648
+ },
+ {
+  "name": "Water_Surf",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Water_Surf.m4v",
+  "size": 144860,
+  "w": 480,
+  "h": 270,
+  "frames": 258,
+  "src": "sharedassets2.resource",
+  "offset": 11131120
+ },
+ {
+  "name": "Power_Jump_3",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Power_Jump_3.m4v",
+  "size": 87022,
+  "w": 480,
+  "h": 270,
+  "frames": 285,
+  "src": "sharedassets2.resource",
+  "offset": 11275984
+ },
+ {
+  "name": "Combat",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Combat.m4v",
+  "size": 68274,
+  "w": 480,
+  "h": 270,
+  "frames": 112,
+  "src": "sharedassets2.resource",
+  "offset": 11363008
+ },
+ {
+  "name": "CornerDive_3",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/CornerDive_3.m4v",
+  "size": 63160,
+  "w": 480,
+  "h": 270,
+  "frames": 213,
+  "src": "sharedassets2.resource",
+  "offset": 11431296
+ },
+ {
+  "name": "Wall_Zip_1",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Wall_Zip_1.m4v",
+  "size": 74093,
+  "w": 480,
+  "h": 270,
+  "frames": 247,
+  "src": "sharedassets2.resource",
+  "offset": 11494464
+ },
+ {
+  "name": "Swing",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Swing.m4v",
+  "size": 166278,
+  "w": 480,
+  "h": 270,
+  "frames": 305,
+  "src": "sharedassets2.resource",
+  "offset": 11568560
+ },
+ {
+  "name": "Dodge_Var_3",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Dodge_Var_3.m4v",
+  "size": 65280,
+  "w": 480,
+  "h": 270,
+  "frames": 226,
+  "src": "sharedassets2.resource",
+  "offset": 11734848
+ },
+ {
+  "name": "Power_Jump_2",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Power_Jump_2.m4v",
+  "size": 96570,
+  "w": 480,
+  "h": 270,
+  "frames": 331,
+  "src": "sharedassets2.resource",
+  "offset": 11800128
+ },
+ {
+  "name": "Wall_Zip_2",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Wall_Zip_2.m4v",
+  "size": 57147,
+  "w": 480,
+  "h": 270,
+  "frames": 184,
+  "src": "sharedassets2.resource",
+  "offset": 11896704
+ },
+ {
+  "name": "FrameEffect",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/FrameEffect.m4v",
+  "size": 273708,
+  "w": 480,
+  "h": 270,
+  "frames": 353,
+  "src": "resources.resource",
+  "offset": 0
+ },
+ {
+  "name": "Moonwalk",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/Moonwalk.m4v",
+  "size": 317087,
+  "w": 1280,
+  "h": 720,
+  "frames": 217,
+  "src": "resources.resource",
+  "offset": 273712
+ },
+ {
+  "name": "NoirEffect",
+  "file": "/home/z/my-project/SpideyReverseEng/assets/other/video/NoirEffect.m4v",
+  "size": 238719,
+  "w": 480,
+  "h": 270,
+  "frames": 182,
+  "src": "resources.resource",
+  "offset": 590800
+ }
+]

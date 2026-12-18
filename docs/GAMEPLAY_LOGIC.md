@@ -1,0 +1,181 @@
+# GAMEPLAY_LOGIC.md — Core Mechanics (recovered from IL2CPP metadata v39)
+
+Sources: `code/il2cpp_dump/dump.cs` (full C#-like dump of all 88 assemblies /
+10,081 types / 66,998 methods), `code/il2cpp_dump/metadata_tables.json`,
+`code/il2cpp_dump/symbols_all.txt` (method → ARM address map, 60,357 entries).
+All class/method references below exist in those files.
+
+The game code lives in **Assembly-CSharp.dll** (868 types, 4,849 methods),
+split roughly into: player controllers, city systems, story/cutscenes, combat
+AI, economy/UI, and integrations (ads, analytics, Unity Gaming Services).
+
+## 1. Player systems
+
+`FuserController` (39 methods / 36 fields) is the player hub MonoBehaviour. Its
+serialized components map the whole move set:
+
+| Field | System |
+| --- | --- |
+| `anim`, `characterController`, `root` | locomotion + Animator (see ANIMATIONS.md) |
+| `webLine`, `zipToPoint` | web-swing / zip-to-point |
+| `cam`, `camControl`, `minimap` | camera + minimap |
+| `suit` | suit customization state |
+| `movement`, `glide`, `wallCrawl` | traversal subsystems |
+| `inverseKinematics`, `interations` | IK + interaction handling |
+
+Key flow: `Awake → Start → Update` (input) → `FixedUpdate` (physics) →
+`OnAnimatorMove` (root motion) → `LateUpdate`, with `OnAnimatorIK(layerIndex)`
+driving IK per animator layer and `AnimLayerControl()` toggling layer weights.
+`SetCooldown(_cooldown)`/`SetPositionForced`/`SetRotationForced` are used by
+cutscenes and teleports (`GameManager.TeleportToWaypoint`).
+
+### Web swinging — `FuserSwing` (20 methods / 46 fields)
+
+The signature mechanic, implemented as a pendulum + parabola model:
+
+- `tether`, `sub_tether`, `tetherLength` — the two-line web rig
+- `swingPathCurve`, `swingAnimationCurve`, `swingSpeedCurve`, `maxSwingAngle`,
+  `swingTime`, `swingAssist` — trajectory shaping (animation curves as
+  designer-tuned physics)
+- `swingGroundSafe`, `groundSafeCastHeight`, `groundSafeMask` — safety checks
+  against ground clipping
+- `_currentSwingStyles` — the 13 procedural styles that map to
+  FuserController's Swing1–13 states, selected by `PickRandomStyle()`
+- `StartSwingMechanism(from, webPoint)` → `SwingMechanism(from, pos, rot, time,
+  inputDir, inputMag, previousTime, speedMultiplier)` — the per-frame state
+  machine
+- `AirZipTo(_to, _tether)` / `UpdateAirZip()` / `ZipForce(lastVelocity,
+  _rightHand, _abs)` — the zip-to-point move (also `FuserZipPoints` scene
+  markers, 2,853 of them, and `UpdateWallCrash(_input)`)
+- `Parabola3D(start, end, down, height, t, roadHeight, groundMargin,
+  softBlend)` — the flight arc math
+
+Other traversal: `Glide` (FuserController layer 2), wall crawl (`wallCrawl`,
+layer 5), water surf (layer 6), plus `ChallengeCheckpoint` (203 instances —
+timed challenges with `OnCheckpointReached` events and material color states
+ready/_red for miss feedback).
+
+## 2. Combat
+
+- `EnemyNPC` (31M/39F): per-enemy state — `enemyType`, `state`, `isDead`,
+  `attackPower`, `canAttack`, `canWebZip`, `attackRadius`, `HitBoxIndex`.
+  Methods: `Attack()`, `Hit(_right, _finisherWait)`, `Dead(finisherWait)`,
+  `HitStopEffect()`, `PerformFinisher_Victim(_finiser)`,
+  `ThrowGranade(_to)`, `LookPlayer()`, `GenerateStancePosition()` (arena
+  spacing), `SetOutline(enable)` (target highlight).
+- `ManageEnemies` (32M/25F): the encounter director. Tunables:
+  `MeleeCooldown`, `ShooterCooldown`, `OffmeshWaitingTime`, `RewardRatio`,
+  `MaxOffmeshDistance`, `enemyFindRadius`, layer masks for shooters and
+  grenades. Flow: `FixedUpdate` → `_attackCondition()` → `MakeEnemyAttack()`
+  / `MakeEnemyShoot()` / `ShootRecursive()` / `OffMeshGranade()`; enemies
+  dodge with `DodgeDirection(_default, _point)`; `SetDifficulty(
+  difficultyData)` swaps the tuning set (see `ReloadDifficulty` on
+  GameManager).
+- `ReptileBoss` (31M/48F): the lizard boss — `MaxHealth`, `RunSpeed`,
+  `AttackRange`, `DashSpeed`, tongue rig (`tongueBones`, `tongueFactor`,
+  `SpitPoint`, `Siliva`), grenade prefab, `DashArrow` telegraph,
+  `RandomAttack()` selector and `InitiateHealthBar()`.
+- Player combat uses `Attack` float param on animator layer 3 (Attack1–6,
+  DashAttack, Finisher1/2) with `HitStop` freeze-frames and combo text
+  (`GameManager.SetComboText(combo)`).
+
+## 3. Story & missions
+
+- `StoryProgress` (38 methods) — story gates/flags.
+- `CutsceneSequence` (60 methods, 36 instances) + the `<<ReceiveSignal>…>`
+  async state machines on the story manager: signal names reveal the mission
+  arc — `drugTest`, `hallucinationWorld`, `halluscinationEnd`,
+  `reptileFight1`, `reptileDefeated1`, `thugsDefeated`, `trainCompleted`,
+  `liveCompleted`, `swingUpgraded`, `swingSkillDialogue`, `suitUpCompleted`,
+  `combatCompleted`. The narrative: the player character is a live-streaming
+  hero whose audience engagement (`Attention`/followers) grows with stylish
+  play — the publisher's own description confirms: every clean swing/takedown
+  boosts viewer engagement.
+- `UnlockMapTower`, `MovementSwingTutorial`, `OpenSuitStudio`,
+  `StartLevel`, `FadeToCutscene`, `EndCutscene`, `SwitchLighting` async
+  machines handle the beats; `TranslationManager` (27M) handles localization.
+- `SubtitleData` (63 instances) — cutscene subtitles.
+
+## 4. Progression, economy & save system
+
+- `GameManager` (51M/80F) — god object: money (`UpdateMoneyText`,
+  `NotEnoughMoney`), waypoints (`TeleportToWaypoint`, `SaveWaypointsAndUnMark`,
+  `UndoWaypointMark`), tutorials (`CreateTutorial(_type)` + the 26 tutorial
+  videos), ads (`CreateAdReward(_reward)`, `_rewardedAd`), celebration/mission
+  UI, difficulty (`ReloadDifficulty`), NPC hiding volumes
+  (`SetNPC_Hider(_pos, _radius)`), camera shake, lens flare, BGM, city
+  lighting, time-of-day menu.
+- Save pipeline (local): `PlayerPrefs` with
+  `Sabresaurus.PlayerPrefsExtensions.SimpleEncryption` (obfuscated local
+  saves — key derivation lives in that class in dump.cs).
+- Save pipeline (cloud): `AuthManager` (25M) — Unity Authentication
+  (`SignInWithUnityAsync(accessToken)`, `TOKEN_KEY`), cloud save with cooldown
+  (`SaveCooldownHours`, `ManualSaveCooldownHours`, keys `LastCloudSaveKey` /
+  `LastManualCloudSaveKey`, UI shows "Cloud save on cooldown. Remaining:
+  {0:F1} hours"). `CloudSaveManager` (11M) — `SAVE_URL`, `GetKeyList()`,
+  `SaveData(silentMode)`, `LoadData()`, `AlreadySaved()`, plus the anti-cheat
+  side: `HACK_THRESHOLD`, `PUNISHMENT_ID`, `Punishment()`,
+  `PunishmentMessage()`, `DELETE_SAVE_DATA()` — save tampering beyond the
+  threshold wipes progress and flags the account. String literals also show
+  "Exit Game Punisher" and "Flip Camera Punisher" (speedhack/emulator
+  countermeasures, backed by GUPS.AntiCheat, 74 types).
+- `GameAnalyticsSDK.GameAnalytics` (80M) + `GA_Wrapper` (101M) — telemetry.
+
+## 5. Suit Studio (character customization)
+
+`CYS_Manager` (58M/63F) is the in-game paint studio (the "CYS" = Create Your
+Suit): brush templates, accessories (`CreateAccessoryButton`, `OnAccessoryClicked`,
+`RemoveAccessory`), color picker, mirror symmetry, texture import **and
+download** (`ImportTexture(mode)`, `DownloadTexture()`,
+`DownloadAndSetTexture(url)` — user-supplied suit textures), camera modes with
+thumbnails (`SaveThumbnail`), undo/redo, and `Save()`/`Export(mode)`.
+`SuitMenu` (27M) / `SuitEquip` (26M) equip the results; the decrypted
+character-texture bundle holds the stock suits (AdvancedSuit, HighBolt,
+Homemade, Mr.Fuser, ShockWave, Spikey). Painting uses the third-party
+`Es.InkPainter.InkCanvas` (48 methods).
+
+`PhotoModeCamera` (76M/125F) is the photo mode: orbit camera with collision,
+tilt/FOV/grading controls, logo overlays, **facial puppeteering**
+(`InitFace(_fuser)`, `Get/SetShape` blendshape indexes, `CycleEyes`,
+`CycleMouth`) and poses (matching animator layer 10 poses: DancePose, Laying,
+PushUpHold…), then `Snap()`/`SaveScreenshot(_shot)` with a JPEG quality
+setting and gallery (`GalleryViewer`, 41M, with favorites persisted).
+
+## 6. City simulation
+
+`RUSERUtilities.*` namespace (the publisher's shared toolkit): `NPC` (3,566
+scene instances) with `NPCRenderer`, `SingleNPC`, LOD jobs
+(`TrafficLODJob`, `CommonLODJob`, `BoundsVisibilityJob` — Unity Jobs/Burst),
+`TrafficPath`/`TrafficPathSample`/`TrafficRenderer` for cars,
+`BlockManager`/`SingleBlock` for the city blocks, `GPUAnim.GPUAnimationData`
+(GPU-skinned crowds), `Ambience`, `RUSER_FOG`/`RUSER_CineCam` cinematic
+helpers, and `CityCustomLighting` (66 methods, time-of-day). NavMesh agents
+(`NavMeshAgent` 46 components) drive ground NPCs.
+
+## 7. Anti-tamper & network surface
+
+- `GUPS.AntiCheat` (74 types: `AndroidDeviceCheatingDetector`,
+  `AndroidInstalledApplicationMonitor`, `AndroidCheatingDetectionStatus`…).
+- Unity Coherence (`libunitycoherencenative.so`) + UGS CloudSave
+  (`/v1/data/projects/`, `/players/protected/query`, `/protected/items/…`
+  literal URLs) — server-authoritative items/progress.
+- Ad mediation: AppLovin MAX (`ads-mobile-sdk` 1.4.0), ironSource LevelPlay,
+  Unity Ads, Meta Audience Network, Yandex, AdMob — `AdsManager` +
+  `ShowInterstitialAd`/`ShowRewardedAd` state machines gate rewards.
+- Google Play licensing (`com.android.vending.CHECK_LICENSE`) on the Java side.
+
+## 8. Native-code map (libil2cpp.so)
+
+60,357 methods have resolved addresses (see `code/il2cpp_dump/symbols_all.txt`
+and `script.json` for Ghidra import). Examples used in this analysis:
+
+| Method | Address (file/VA) |
+| --- | --- |
+| `RUSERCrypter.RUSER_Crypter_Runtime::.cctor` | 0x00b4ce00 |
+| `Unloaded::LoadBundleFiles` / `LoadBundle` | 0x00beb104 / 0x00beb198 |
+| `<LoadBundle>d__12::MoveNext` (AES decrypt) | 0x00beb984 |
+| `Unloaded::<LoadBundleFiles>b__11_0` (LoadFromMemory) | 0x00beb330 |
+| `Unloaded::Awake` (boot) | 0x00beae7c |
+
+The binary is ARM (not Thumb) code; see FILE_FORMATS.md for the ELF layout
+notes and the Ghidra project export in `code/ghidra_project/`.

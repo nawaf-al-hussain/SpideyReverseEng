@@ -1,55 +1,109 @@
 # SpideyReverseEng
 
-Complete reverse engineering workspace for the Android game **Spider Fuser: Hero Simulator**
-(`com.rusergames.spiderfuser`) by **R-USER Games**.
+Complete reverse engineering of the Android game **Spider Fuser: Hero Simulator**
+(`com.rusergames.spiderfuser`, v2.05 build 27) by **R-USER Games** — every asset,
+the full game logic, the native-code map, and the asset encryption fully broken
+and documented. **The repository is self-contained: nothing requires the
+original APK.**
 
-> **Status:** work in progress — see `logs/progress.log` for the live action log.
-> This README is updated after each milestone.
+> Research/educational. All game content is © R-USER Games — keep this
+> repository private, do not redistribute the assets publicly, and do not use
+> anything here to operate a playable clone.
 
-## Purpose
-
-Systematically extract, analyze, and document every asset (models, textures, audio, animations),
-all game logic (code, state machines, mechanics), and relevant metadata (engine version, file
-formats, encryption) so that the game's internals can be understood from this repository alone,
-without the original APK.
-
-## Target
+## Target facts
 
 | Field | Value |
 | --- | --- |
-| Title | Spider Fuser: Hero Simulator |
-| Package | `com.rusergames.spiderfuser` |
-| Publisher | R-USER Games (rusergames.com) |
-| Latest known version | 2.06 (APKPure listing, 2026-12) |
-| Also distributed on | itch.io (r-user-games.itch.io/spider-fuser) |
+| Package | `com.rusergames.spiderfuser` (verified) |
+| Version analyzed | 2.05 (versionCode 27); latest listing 2.06 — full version list: 1, 1.055, 1.5, 1.525, 1.76, 1.82, 1.83, 2, 2.01, 2.03, 2.05 |
+| Source | APKPure XAPK, SHA-256 `10eeac348e6d2342609f094ff5482a9849917a1a91a8c75911cba431fc2f0903` (see raw/sha256_inventory.txt) |
+| Engine | **Unity 6000.3.20f1**, IL2CPP (metadata **v39**), armeabi-v7a ARM mode |
+| iOS | App Store id6746333947 exists; no IPA obtainable without an Apple account (documented, not analyzed) |
 
-## Repository structure
+## Headline findings
+
+1. **`.user` bundle encryption fully broken** — the three encrypted
+   StreamingAssets bundles (character suits, city textures, all animation clips)
+   are AES-128-CBC with per-bundle ASCII passcodes serialized in plaintext
+   MonoBehaviour fields and one shared fixed IV. Keys, IV, passcodes and the
+   exact loading routine (with ARM addresses) are in
+   [docs/FILE_FORMATS.md](docs/FILE_FORMATS.md); a standalone decryptor is
+   [scripts/decrypt_user_bundles.py](scripts/decrypt_user_bundles.py).
+2. **First public IL2CPP metadata v39 (Unity 6.3) parser** — no released dumper
+   supports v39; the format was derived from Il2CppDumper PRs #925/#934 and
+   implemented in [scripts/parse_metadata_v39.py](scripts/parse_metadata_v39.py).
+   Yields the full `dump.cs` (10,081 types / 66,998 methods) and
+   13,931 string literals.
+3. **60,357 method → address symbols** for `libil2cpp.so` (via per-assembly
+   `Il2CppCodeGenModule` recovery), importable into Ghidra (`script.json`) —
+   plus the complete game-logic analysis in
+   [docs/GAMEPLAY_LOGIC.md](docs/GAMEPLAY_LOGIC.md) (web-swing physics model,
+   combat director, boss, story signal arc, economy, cloud saves + anti-cheat,
+   Suit Studio, photo mode, city simulation).
+4. **All assets extracted**: 625 textures, 254 WAVs, 326 meshes, 482 animation
+   clips, 24 animator controllers (incl. the 218-state player machine),
+   26 videos, materials/avatars — see [docs/ASSETS.md](docs/ASSETS.md) and
+   [docs/ANIMATIONS.md](docs/ANIMATIONS.md).
+
+## Repository layout
 
 ```
-/SpideyReverseEng
-├── docs/                  # Analysis documents (ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS)
-├── assets/
-│   ├── textures/          # Extracted Texture2D -> PNG
-│   ├── models/            # Extracted Meshes -> OBJ/FBX + prefabs
-│   ├── audio/             # Extracted AudioClips -> WAV/OGG
-│   ├── animations/        # AnimationClips + AnimatorControllers -> JSON/CSV
-│   └── other/             # Shaders, fonts, misc objects, raw typetrees
-├── code/
-│   ├── il2cpp_dump/       # Il2CppDumper output (dump.cs, script.json, stringliteral.json)
-│   └── ghidra_project/    # Ghidra headless analysis exports
-├── scripts/               # All tooling written for this project (reproducible pipeline)
-├── logs/                  # progress.log and tool output logs
-└── raw/                   # Verified source artifacts (APK, hashes, manifest)
+docs/                 APK_RECON, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS
+docs/animations/      per-controller state machine maps + clip/controller summaries
+assets/
+  textures/           625 Texture2D → PNG (+372 sprites, 12 cubemaps)
+  audio/              254 AudioClip → WAV
+  models/             326 Mesh → OBJ
+  animations/         482 AnimationClip JSON, 24 controllers, 12 avatars
+  other/              26 videos, materials, textassets
+  inventory.jsonl     object-level extraction inventory
+code/
+  il2cpp_dump/        dump.cs, metadata_tables.json, string_literals.txt,
+                      symbols_all.txt, script.json (Ghidra), modules.json, stats.json
+  ghidra_project/     Ghidra headless export notes + scripts
+scripts/              the full reproducible pipeline (below)
+raw/                  decoded AndroidManifest, APKPure metadata, SHA-256 inventory
+logs/progress.log     chronological action log
 ```
 
-## Legal / responsible use
+## Pipeline (reproduce everything from the APK)
 
-- This repository is **private** and intended for **interoperability and security research** of
-  client-side game content only.
-- All game assets, code, and names are **copyright R-USER Games**. Nothing here may be
-  redistributed publicly or used to operate a playable clone without permission.
-- Keep the repository private.
+```
+scripts/acquire_apk.sh          # apkeep → XAPK → extract base + split APKs
+scripts/probe_bundle.py         # enumerate objects in a Unity bundle
+scripts/extract_assets.py       # batch asset extraction (textures/audio/mesh/anim/…)
+scripts/parse_metadata_v39.py   # IL2CPP v39 metadata → dump.cs + tables + literals
+scripts/il2cpp_symbols.py       # codeGenModules → method→address map, script.json
+scripts/index_monobehaviours.py # MonoBehaviour ↔ script-name index (PPtr resolution)
+scripts/decrypt_user_bundles.py # AES-128-CBC decryptor for the .user bundles
+scripts/extract_videos.py       # VideoClips from .resource files
+scripts/analyze_animations.py   # AnimatorControllers → state machine maps
+scripts/disas_arm*.py            # annotated ARM disassembler (capstone) for the .so
+scripts/ghidra/il2cpp_symbols.py# Ghidra post-script: import 60K symbols
+```
 
-## Reproducing the pipeline
+Pipeline order: acquire → extract_assets (main data) → parse_metadata_v39 →
+il2cpp_symbols → decrypt_user_bundles → extract_assets (decrypted bundles) →
+extract_videos → analyze_animations.
 
-Every step is scripted under `scripts/` and logged in `logs/progress.log`.
+## Key crypto reference (spoiler for FILE_FORMATS.md)
+
+```
+AES-128-CBC, PKCS7
+IV  = base64("JfE4hX7B4QJ2s7NPlM3y0w==")   # shared, static (RUSER_Crypter_Runtime.ivBase)
+key = UTF8(passcode):  character-texture → "NotSlickBlackNig"
+                      environment-texture → "SayMyNameNigBoii"
+                      animation          → "FuckYouDamnNigga"
+loader: Unloaded::LoadBundle (ARM 0x00beb198), decrypt state machine 0x00beb984
+```
+
+## What is NOT included
+
+- The raw XAPK/APK (189 MB) exceeds GitHub's 100 MB blob limit and git-lfs was
+  unavailable; re-acquire with `scripts/acquire_apk.sh` (hashes to verify are
+  in `raw/sha256_inventory.txt`).
+- Ghidra full project files (regenerate with the command in
+  `code/ghidra_project/README.md`; symbol import is automated).
+- MonoBehaviour typetree payloads need dummy DLLs (requires an Il2CppDumper
+  build with v39 support — the metadata layout to implement it is in
+  FILE_FORMATS.md §4 and parse_metadata_v39.py).
