@@ -1,0 +1,214 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="27" android:versionName="2.05" android:installLocation="2" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:requiredSplitTypes="base__abi" android:splitTypes="" package="com.rusergames.spiderfuser" platformBuildVersionCode="36" platformBuildVersionName="16">
+  <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36"/>
+  <supports-screens android:anyDensity="true" android:smallScreens="true" android:normalScreens="true" android:largeScreens="true" android:xlargeScreens="true"/>
+  <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <uses-feature android:glEsVersion="0x00030000"/>
+  <uses-feature android:name="android.hardware.vulkan.version" android:required="false"/>
+  <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+  <uses-feature android:name="android.hardware.touchscreen.multitouch" android:required="false"/>
+  <uses-feature android:name="android.hardware.touchscreen.multitouch.distinct" android:required="false"/>
+  <queries>
+    <package android:name="com.cheating.app"/>
+    <package android:name="catch_.me_.if_.you_.can_"/>
+    <package android:name="com.facebook.katana"/>
+    <intent>
+      <action android:name="android.support.customtabs.action.CustomTabsService"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW"/>
+      <category android:name="android.intent.category.BROWSABLE"/>
+      <data android:scheme="https"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.INSERT"/>
+      <data android:mimeType="vnd.android.cursor.dir/event"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW"/>
+      <data android:scheme="sms"/>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.DIAL"/>
+      <data android:path="tel:"/>
+    </intent>
+    <package android:name="com.android.vending"/>
+    <intent>
+      <action android:name="ru.vk.store.sdk.install.referrer.InstallReferrerProvider"/>
+    </intent>
+    <intent>
+      <action android:name="com.attribution.REFERRAL_PROVIDER"/>
+    </intent>
+    <package android:name="com.google.market"/>
+    <package android:name="com.amazon.venezia"/>
+    <package android:name="com.sec.android.app.samsungapps"/>
+    <package android:name="com.xiaomi.market"/>
+    <package android:name="com.huawei.appmarket"/>
+    <package android:name="com.oppo.market"/>
+    <package android:name="com.bbk.appstore"/>
+  </queries>
+  <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE"/>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
+  <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+  <uses-permission android:name="com.amazon.privacypass.ATTEST"/>
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <uses-permission android:name="android.permission.WAKE_LOCK"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <permission android:name="com.rusergames.spiderfuser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="0x00000002"/>
+  <uses-permission android:name="com.rusergames.spiderfuser.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+  <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+  <application android:label="@7F100023" android:icon="@7F0E0000" android:name="com.pairip.application.Application" android:hardwareAccelerated="true" android:extractNativeLibs="true" android:appCategory="0" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:enableOnBackInvokedCallback="false">
+    <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:exported="true" android:value="ca-app-pub-4039430987368607~8599914124"/>
+    <meta-data android:name="unity.splash-mode" android:value="0"/>
+    <meta-data android:name="unity.splash-enable" android:value="true"/>
+    <meta-data android:name="unity.launch-fullscreen" android:value="true"/>
+    <meta-data android:name="unity.render-outside-safearea" android:value="true"/>
+    <meta-data android:name="notch.config" android:value="portrait|landscape"/>
+    <meta-data android:name="unity.auto-report-fully-drawn" android:value="true"/>
+    <meta-data android:name="unity.strip-engine-code" android:value="true"/>
+    <meta-data android:name="unity.run-without-focus" android:value="true"/>
+    <meta-data android:name="unity.auto-set-game-state" android:value="true"/>
+    <activity android:theme="@7F110151" android:name="com.unity3d.player.UnityPlayerActivity" android:enabled="true" android:exported="true" android:launchMode="2" android:screenOrientation="11" android:configChanges="0x40003FFF" android:hardwareAccelerated="false" android:resizeableActivity="false">
+      <intent-filter>
+        <category android:name="android.intent.category.LAUNCHER"/>
+        <action android:name="android.intent.action.MAIN"/>
+      </intent-filter>
+      <intent-filter>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="spiderfuser"/>
+        <action android:name="android.intent.action.VIEW"/>
+      </intent-filter>
+      <meta-data android:name="unityplayer.UnityActivity" android:value="true"/>
+      <meta-data android:name="notch_support" android:value="true"/>
+      <layout android:minWidth="400.000000px" android:minHeight="300.000000px"/>
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="unitydl" android:host="com.unityplayeraccounts.e90f20c5-568c-40cc-bae1-fe9e3042e363"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@android:0103000F" android:name="com.google.android.gms.ads.AdActivity" android:configChanges="0x00000FB0"/>
+    <activity android:theme="@android:01030010" android:name="com.facebook.ads.AudienceNetworkActivity" android:exported="false" android:configChanges="0x00000DA0"/>
+    <provider android:name="com.facebook.ads.AudienceNetworkContentProvider" android:exported="false" android:authorities="com.rusergames.spiderfuser.AudienceNetworkContentProvider"/>
+    <activity android:theme="@7F110145" android:name="com.google.android.libraries.ads.mobile.sdk.common.AdActivity" android:exported="false" android:configChanges="0x00000FB0"/>
+    <activity android:theme="@7F1100AC" android:name="com.yandex.mobile.ads.common.AdActivity" android:configChanges="0x00001FB0" android:enableOnBackInvokedCallback="false"/>
+    <provider android:name="com.yandex.mobile.ads.core.initializer.YandexAdsInitializeProvider" android:exported="false" android:authorities="com.rusergames.spiderfuser.YandexAdsInitializeProvider"/>
+    <activity android:theme="@7F1100A9" android:name="com.yandex.mobile.ads.features.debugpanel.ui.IntegrationInspectorActivity" android:exported="false" android:enableOnBackInvokedCallback="false"/>
+    <provider android:name="com.yandex.mobile.ads.features.debugpanel.data.local.DebugPanelFileProvider" android:exported="false" android:authorities="com.rusergames.spiderfuser.monetization.ads.inspector.fileprovider" android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@7F130000"/>
+    </provider>
+    <service android:name="io.appmetrica.analytics.internal.AppMetricaService" android:enabled="true" android:exported="false">
+      <intent-filter>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <action android:name="io.appmetrica.analytics.IAppMetricaService"/>
+        <data android:scheme="appmetrica"/>
+      </intent-filter>
+    </service>
+    <provider android:name="io.appmetrica.analytics.internal.PreloadInfoContentProvider" android:enabled="true" android:exported="true" android:authorities="com.rusergames.spiderfuser.appmetrica.preloadinfo.retail"/>
+    <meta-data android:name="aia-compat-api-min-version" android:value="1"/>
+    <activity android:theme="@android:01030007" android:name="com.unity3d.ads.adplayer.FullScreenWebViewDisplay" android:exported="false" android:configChanges="0x40000FFF" android:hardwareAccelerated="true" android:enableOnBackInvokedCallback="false"/>
+    <provider android:name="androidx.startup.InitializationProvider" android:exported="false" android:authorities="com.rusergames.spiderfuser.androidx-startup">
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="com.unity3d.services.core.configuration.AdsSdkInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+    </provider>
+    <activity android:theme="@android:01030006" android:name="com.ironsource.sdk.controller.ControllerActivity" android:configChanges="0x00000480" android:hardwareAccelerated="true"/>
+    <activity android:theme="@android:01030010" android:name="com.ironsource.sdk.controller.InterstitialActivity" android:configChanges="0x00000480" android:hardwareAccelerated="true"/>
+    <activity android:theme="@android:01030010" android:name="com.ironsource.sdk.controller.OpenUrlActivity" android:configChanges="0x00000480" android:hardwareAccelerated="true"/>
+    <activity android:theme="@android:01030010" android:name="com.unity3d.ironsourceads.internal.services.InlineStoreActivity" android:configChanges="0x00000480" android:hardwareAccelerated="true"/>
+    <activity android:theme="@android:01030006" android:name="com.ironsource.mediationsdk.testSuite.TestSuiteActivity" android:exported="false" android:configChanges="0x00000480" android:hardwareAccelerated="true">
+      <meta-data android:name="android.webkit.WebView.EnableSafeBrowsing" android:value="true"/>
+    </activity>
+    <provider android:name="com.ironsource.lifecycle.IronsourceLifecycleProvider" android:exported="false" android:authorities="com.rusergames.spiderfuser.IronsourceLifecycleProvider"/>
+    <provider android:name="com.ironsource.lifecycle.LevelPlayActivityLifecycleProvider" android:exported="false" android:authorities="com.rusergames.spiderfuser.LevelPlayActivityLifecycleProvider"/>
+    <activity android:theme="@android:01030007" android:name="com.vungle.ads.internal.ui.VungleActivity" android:launchMode="1" android:configChanges="0x00000FA0" android:hardwareAccelerated="true"/>
+    <provider android:name="com.vungle.ads.VungleProvider" android:exported="false" android:authorities="com.rusergames.spiderfuser.vungle-provider" android:initOrder="102"/>
+    <uses-library android:name="com.amazon.privacypass" android:required="false"/>
+    <service android:name="com.gameanalytics.sdk.errorreporter.GameAnalyticsExceptionReportService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":gameAnalyticsExceptionReporter"/>
+    <receiver android:name="com.unity.androidnotifications.UnityNotificationManager" android:exported="false"/>
+    <receiver android:name="com.unity.androidnotifications.UnityNotificationRestartReceiver" android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED"/>
+      </intent-filter>
+    </receiver>
+    <meta-data android:name="com.unity.androidnotifications.exact_scheduling" android:value="0"/>
+    <service android:name="androidx.work.impl.background.systemalarm.SystemAlarmService" android:enabled="@7F050003" android:exported="false" android:directBootAware="false"/>
+    <service android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:enabled="@7F050005" android:exported="true" android:directBootAware="false"/>
+    <service android:name="androidx.work.impl.foreground.SystemForegroundService" android:enabled="@7F050004" android:exported="false" android:directBootAware="false"/>
+    <receiver android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver" android:enabled="true" android:exported="false" android:directBootAware="false"/>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+        <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BATTERY_OKAY"/>
+        <action android:name="android.intent.action.BATTERY_LOW"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+        <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver" android:enabled="false" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED"/>
+        <action android:name="android.intent.action.TIME_SET"/>
+        <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver" android:enabled="@7F050003" android:exported="false" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP" android:enabled="true" android:exported="true" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+      </intent-filter>
+    </receiver>
+    <activity android:theme="@7F110146" android:name="com.google.android.play.core.hsdp.service.HsdpShimActivity" android:exported="false" android:excludeFromRecents="true" android:launchMode="1" android:configChanges="0x000005A0"/>
+    <activity android:theme="@android:01030010" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:exported="false"/>
+    <meta-data android:name="com.google.android.gms.version" android:value="@7F0B0004"/>
+    <uses-library android:name="androidx.window.extensions" android:required="false"/>
+    <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP" android:enabled="true" android:exported="true" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="androidx.room.MultiInstanceInvalidationService" android:exported="false" android:directBootAware="true"/>
+    <activity android:name="com.pairip.licensecheck.LicenseActivity" android:exported="false"/>
+    <meta-data android:name="com.android.vending.splits.required" android:value="true"/>
+    <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+    <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+    <meta-data android:name="com.android.vending.splits" android:resource="@7F130002"/>
+    <meta-data android:name="com.android.vending.derived.apk.id" android:value="3"/>
+  </application>
+  <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+</manifest>
