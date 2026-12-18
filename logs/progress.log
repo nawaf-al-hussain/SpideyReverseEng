@@ -35,3 +35,6 @@
 2026-12-18 11:05 UTC  [+] 26 VideoClips extracted from sharedassets/resources.resource (tutorials + promotions + effects, assets/other/video/).
 2026-12-18 11:10 UTC  [+] Documentation suite written: docs/ASSETS.md, docs/ANIMATIONS.md, docs/GAMEPLAY_LOGIC.md, docs/FILE_FORMATS.md, README.md (final).
 2026-12-18 11:10 UTC  [i] Ghidra 12.2 headless analysis of libil2cpp.so running in background (ARM analysis + 60K symbol import post-script).
+2026-12-18 11:10 UTC  [+] Disassembly evidence saved: code/ghidra_project/disasm_samples/ (4 annotated ARM listings of the crypter cctor, LoadBundle, AES MoveNext, LoadFromMemory callback).
+2026-12-18 11:20 UTC  [i] Ghidra 12.2 headless run (JDK 25, ARM:LE:32:v8, symbol import post-script) was still in the decompiler/repair phase when this session ended; regeneration is one command - see code/ghidra_project/README.md. All its inputs (symbols_all.txt, script.json, post-script) are committed.
+2026-12-18 11:20 UTC  [+] FINAL STATE: repo self-contained (dump.cs, metadata tables, symbols, all decrypted+extracted assets, animation maps, docs). Raw APK not committed (189MB > GitHub blob limit, git-lfs unavailable) - hashes + acquire script provided.
