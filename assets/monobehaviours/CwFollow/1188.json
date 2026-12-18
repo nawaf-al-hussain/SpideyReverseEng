@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 253
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5419040768
+ },
+ "m_Name": "",
+ "follow": 1,
+ "target": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "damping": -1.0,
+ "rotate": 0,
+ "ignoreZ": 0,
+ "followIn": 1,
+ "localPosition": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "localRotation": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1744830464
+ },
+ "m_Name": "Tree_LOD0",
+ "mesh": {
+  "m_FileID": 6,
+  "m_PathID": 197
+ },
+ "material": {
+  "m_FileID": 5,
+  "m_PathID": 57
+ },
+ "shadowCasting": 1,
+ "receiveShadows": 1
+}

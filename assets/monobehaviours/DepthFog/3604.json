@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 184
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32212254720
+ },
+ "m_Name": "",
+ "_base": 0.0,
+ "_height": {
+  "x": 80.0,
+  "y": 200.0
+ },
+ "_cameraHeight": 150.0,
+ "_invert": 0.0
+}

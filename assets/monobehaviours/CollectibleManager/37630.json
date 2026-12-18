@@ -1,0 +1,123 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 534
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29779558400
+ },
+ "m_Name": "",
+ "collectibles": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 7499
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3201
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3204
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3198
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3193
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3195
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3200
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3203
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3202
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3196
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3205
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3194
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3199
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3192
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3197
+  }
+ ],
+ "onAllCollected": {
+  "m_PersistentCalls": {
+   "m_Calls": [
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 36776
+     },
+     "m_TargetAssemblyTypeName": "GameManager, Assembly-CSharp",
+     "m_MethodName": "CreateCelebrationBox",
+     "m_Mode": 5,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "FuserClaus SUIT</size>\\n<color=white><size=60%> AVAILABLE IN SUITMENU",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    },
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 37180
+     },
+     "m_TargetAssemblyTypeName": "SuitEquip, Assembly-CSharp",
+     "m_MethodName": "UnlockSuit",
+     "m_Mode": 5,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "Fuser Claus",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    }
+   ]
+  }
+ },
+ "saveKey": "_FUSER_CLAUS_COLLECTIBLES"
+}

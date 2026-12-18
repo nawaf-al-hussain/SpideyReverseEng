@@ -1,0 +1,242 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 620
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12381585408
+ },
+ "m_Name": "",
+ "_speed": 4.0,
+ "_fastMultiplier": 3.0,
+ "_radius": 0.30000001192092896,
+ "_maxDistance": 20.0,
+ "_collision": {
+  "m_Bits": 4215
+ },
+ "_mouseSensitivity": 3.0,
+ "_touchSensitivity": 0.15000000596046448,
+ "_pitchClamp": 85.0,
+ "_rotationSmooth": 12.0,
+ "_maxRoll": 45.0,
+ "_rollSpeed": 40.0,
+ "_fovRange": {
+  "x": 15.0,
+  "y": 90.0
+ },
+ "_fovSpeed": 30.0,
+ "_poses": [
+  "SelfiePose",
+  "Point",
+  "Fly2",
+  "Fly",
+  "FightPose",
+  "Head",
+  "HandsFront",
+  "PushUpHold",
+  "Laying",
+  "Fighting",
+  "DancePose",
+  "Lay2",
+  "Walk1",
+  "Walk2",
+  "Lean",
+  "Stand"
+ ],
+ "_poseNullState": "Null",
+ "_ui": {
+  "m_FileID": 0,
+  "m_PathID": 142
+ },
+ "_controlsGroup": {
+  "m_FileID": 0,
+  "m_PathID": 36678
+ },
+ "_exitButton": {
+  "m_FileID": 0,
+  "m_PathID": 37686
+ },
+ "_resetButton": {
+  "m_FileID": 0,
+  "m_PathID": 37644
+ },
+ "_hideUIButton": {
+  "m_FileID": 0,
+  "m_PathID": 37789
+ },
+ "_snapButton": {
+  "m_FileID": 0,
+  "m_PathID": 38120
+ },
+ "_hint": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_panel": {
+  "m_FileID": 0,
+  "m_PathID": 35460
+ },
+ "_panelToggle": {
+  "m_FileID": 0,
+  "m_PathID": 38150
+ },
+ "_panelToggleIcon": {
+  "m_FileID": 0,
+  "m_PathID": 35591
+ },
+ "_tabButtons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 38310
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38336
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38121
+  }
+ ],
+ "_tabPages": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1058
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 773
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 821
+  }
+ ],
+ "_fovSlider": {
+  "m_FileID": 0,
+  "m_PathID": 38364
+ },
+ "_rollSlider": {
+  "m_FileID": 0,
+  "m_PathID": 37979
+ },
+ "_logoPrev": {
+  "m_FileID": 0,
+  "m_PathID": 37138
+ },
+ "_logoNext": {
+  "m_FileID": 0,
+  "m_PathID": 38273
+ },
+ "_logoText": {
+  "m_FileID": 0,
+  "m_PathID": 36823
+ },
+ "_logo": {
+  "m_FileID": 0,
+  "m_PathID": 36315
+ },
+ "_logoMargin": 15.0,
+ "_brightnessSlider": {
+  "m_FileID": 0,
+  "m_PathID": 38202
+ },
+ "_contrastSlider": {
+  "m_FileID": 0,
+  "m_PathID": 37102
+ },
+ "_saturationSlider": {
+  "m_FileID": 0,
+  "m_PathID": 37939
+ },
+ "_sharpnessSlider": {
+  "m_FileID": 0,
+  "m_PathID": 37854
+ },
+ "_imageResetButton": {
+  "m_FileID": 0,
+  "m_PathID": 38090
+ },
+ "_hidePlayerButton": {
+  "m_FileID": 0,
+  "m_PathID": 38130
+ },
+ "_hidePlayerText": {
+  "m_FileID": 0,
+  "m_PathID": 36950
+ },
+ "_posePrev": {
+  "m_FileID": 0,
+  "m_PathID": 37203
+ },
+ "_poseNext": {
+  "m_FileID": 0,
+  "m_PathID": 37745
+ },
+ "_poseReset": {
+  "m_FileID": 0,
+  "m_PathID": 37945
+ },
+ "_poseText": {
+  "m_FileID": 0,
+  "m_PathID": 36763
+ },
+ "_eyesPrev": {
+  "m_FileID": 0,
+  "m_PathID": 38156
+ },
+ "_eyesNext": {
+  "m_FileID": 0,
+  "m_PathID": 38112
+ },
+ "_eyesText": {
+  "m_FileID": 0,
+  "m_PathID": 36786
+ },
+ "_mouthPrev": {
+  "m_FileID": 0,
+  "m_PathID": 38030
+ },
+ "_mouthNext": {
+  "m_FileID": 0,
+  "m_PathID": 38213
+ },
+ "_mouthText": {
+  "m_FileID": 0,
+  "m_PathID": 36835
+ },
+ "_leftEyeShapes": [
+  "Blink_L",
+  "BlinkL",
+  "Blink.L",
+  "Blink_Left",
+  "BlinkLeft",
+  "Wink_L",
+  "WinkL",
+  "WinkLeft"
+ ],
+ "_rightEyeShapes": [
+  "Blink_R",
+  "BlinkR",
+  "Blink.R",
+  "Blink_Right",
+  "BlinkRight",
+  "Wink_R",
+  "WinkR",
+  "WinkRight"
+ ],
+ "_shutterSound": {
+  "m_FileID": 2,
+  "m_PathID": 1113
+ },
+ "_flash": {
+  "m_FileID": 0,
+  "m_PathID": 36693
+ },
+ "_savedText": {
+  "m_FileID": 0,
+  "m_PathID": 36829
+ }
+}

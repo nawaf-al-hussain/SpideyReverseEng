@@ -1,0 +1,102 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6277
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 318767104
+ },
+ "m_Name": "",
+ "CurrentQuality": 3,
+ "bounds": {
+  "m_Center": {
+   "x": -0.205596923828125,
+   "y": 19.328670501708984,
+   "z": 0.18768310546875
+  },
+  "m_Extent": {
+   "x": 62.0,
+   "y": 32.1856689453125,
+   "z": 65.0
+  }
+ },
+ "LOW_ID": -1,
+ "BASE_ID": -1,
+ "LOD0": {
+  "m_FileID": 0,
+  "m_PathID": 4014
+ },
+ "LOD1": {
+  "m_FileID": 0,
+  "m_PathID": 5295
+ },
+ "LOD2": {
+  "m_FileID": 0,
+  "m_PathID": 4961
+ },
+ "DATA": {
+  "m_FileID": 0,
+  "m_PathID": 4779
+ },
+ "LIGHTS": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TreePoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 25347
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16670
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 15547
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14804
+  }
+ ],
+ "ParkedPoints": [],
+ "GraffitiPoints": [],
+ "BillboardPoints": [],
+ "NPC": [],
+ "BirdsPoint": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 16705
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18179
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26470
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19927
+  }
+ ],
+ "BirdFlock": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TrafficPath": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TrafficId": -1,
+ "CullTraffic": 0,
+ "EnemySpawnPoints": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "PizzaSpawnPoints": []
+}

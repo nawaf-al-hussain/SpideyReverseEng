@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "5-PowerJump",
+ "_title": "Power Jump",
+ "_identifier": "PowerJump",
+ "_description": "Up, up, and okay, wrong guy. But still, <color=#ffc600>leavin\u2019 gravity behind</color>.\nWithout it? Hope you like <color=#ffc600>stairs</color>.",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1356
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1368
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1362
+  }
+ ],
+ "_cost": [
+  200,
+  500,
+  1250
+ ],
+ "_type": 0
+}

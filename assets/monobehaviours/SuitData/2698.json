@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "SpectacularFuser",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2478
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 52
+  }
+ ],
+ "UnlockMethod": 0,
+ "Amount": 25000,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 316
+ },
+ "SuitName": "Spectacular Fuser",
+ "SuitDescription": "A <color=#ffc600>classic look with a cartoon twist</color>, bringing Spider Fuser\u2019s original suit into a whole new style.\r\nSame suit, different body. Spectacular Fuser keeps the <color=#ffc600>iconic design</color> while giving it a fun, animated look built to stand out.",
+ "AbilityIndex": 0
+}

@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ICantThinkStraight",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 274
+ },
+ "subtitles": [
+  {
+   "_time": 0.2045779675245285,
+   "_subtitle": "What.."
+  },
+  {
+   "_time": 0.367668092250824,
+   "_subtitle": "What did it do to me?!"
+  },
+  {
+   "_time": 0.6795421838760376,
+   "_subtitle": "I can't think straight.."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

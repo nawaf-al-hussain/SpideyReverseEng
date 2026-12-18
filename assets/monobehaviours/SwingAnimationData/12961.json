@@ -1,0 +1,88 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7029653504
+ },
+ "m_Name": "Swing2",
+ "SwingAnimation": "Swing2",
+ "FallBack": 0,
+ "StartTransition": 2,
+ "HandIK": {
+  "m_Curve": [
+   {
+    "time": 0.5,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -13.024481773376465,
+    "outSlope": -13.024481773376465,
+    "weightedMode": 0,
+    "inWeight": 0.05839419364929199,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "PlayHandStart": 1,
+ "SwapHand": 0,
+ "SwapTime": {
+  "x": 0.4000000059604645,
+  "y": 1.0
+ },
+ "SwingEnds": [
+  {
+   "name": "SwingEnd2",
+   "fallType": 0,
+   "mirror": 0
+  },
+  {
+   "name": "SwingEnd3",
+   "fallType": 0,
+   "mirror": 0
+  },
+  {
+   "name": "SwingEnd4",
+   "fallType": 1,
+   "mirror": 0
+  },
+  {
+   "name": "SwingEnd6",
+   "fallType": 0,
+   "mirror": 0
+  },
+  {
+   "name": "SwingEnd8",
+   "fallType": 2,
+   "mirror": 0
+  },
+  {
+   "name": "SwingEnd9",
+   "fallType": 2,
+   "mirror": 0
+  },
+  {
+   "name": "SwingEnd10",
+   "fallType": 2,
+   "mirror": 0
+  },
+  {
+   "name": "SwingEnd11",
+   "fallType": 0,
+   "mirror": 0
+  }
+ ]
+}

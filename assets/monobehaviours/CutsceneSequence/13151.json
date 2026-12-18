@@ -1,0 +1,1017 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3013
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30568087552
+ },
+ "m_Name": "",
+ "_startEvent": {
+  "_name": "Start",
+  "_event": {
+   "m_PersistentCalls": {
+    "m_Calls": [
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13151
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "ActionCameraShake",
+      "m_Mode": 4,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.5,
+       "m_StringArgument": "",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     },
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13151
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "SwitchCustomLighting",
+      "m_Mode": 2,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 12952
+       },
+       "m_ObjectArgumentAssemblyTypeName": "CustomLighting, Assembly-CSharp",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.5,
+       "m_StringArgument": "",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     },
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13151
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "SetFade",
+      "m_Mode": 6,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.5,
+       "m_StringArgument": "",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     },
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13151
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "SetSubObjective",
+      "m_Mode": 3,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 1,
+       "m_FloatArgument": 0.5,
+       "m_StringArgument": "",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     }
+    ]
+   }
+  }
+ },
+ "_triggerPlayerSequnceOnStartEvent": 1,
+ "_autoPlayOnStart": 1,
+ "_destroyCreatedCrimes": 1,
+ "_triggerEvents": [
+  {
+   "_name": "PlayerPivot1",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "ChangePlayerPivot",
+       "m_Mode": 2,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 6189
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Transform, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      },
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13729
+       },
+       "m_TargetAssemblyTypeName": "RandomAudioClip, Assembly-CSharp",
+       "m_MethodName": "FadeInAudio",
+       "m_Mode": 4,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 2.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      },
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "PlayCombatBGM",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 2.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "CameraPivot1",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "ChangeCameraPivot",
+       "m_Mode": 2,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 6481
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Transform, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "PlayerPivot2",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "ChangePlayerPivot",
+       "m_Mode": 2,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 6882
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Transform, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "QTE1",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 4176
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "QTE2",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 1591
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "PlaceSwap",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 1661
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      },
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 2111
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "SlowFadein",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "SetFade",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      },
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "SetFadeSpeed",
+       "m_Mode": 4,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 2.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "FadeOut",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "SetFade",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "PlayerPivot3",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "ChangePlayerPivot",
+       "m_Mode": 2,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 7830
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Transform, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "CameraShakeOff",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "ActionCameraShake",
+       "m_Mode": 4,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "CameraShakeOn",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "ActionCameraShake",
+       "m_Mode": 4,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.5,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "InstanceWeb",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "ClearAllAdditionalTethers",
+       "m_Mode": 1,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.5,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      },
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 3720
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.5,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      },
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 1396
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.5,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      },
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "PlaySubtitle",
+       "m_Mode": 3,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.5,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "ClearWeb",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "ClearAllAdditionalTethers",
+       "m_Mode": 1,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.5,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      },
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 3720
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.5,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "FastViewMetroDisable",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 4070
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.5,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "CrashExplosives",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 4734
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.5,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "FastFadeIn",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "SetFade",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.5,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      },
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "SetFadeSpeed",
+       "m_Mode": 4,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 6.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "AudioFadeout1",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13729
+       },
+       "m_TargetAssemblyTypeName": "RandomAudioClip, Assembly-CSharp",
+       "m_MethodName": "FadeOutAudio",
+       "m_Mode": 4,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 2.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "FadeIn_Tunnel",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "SetFade",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 2.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      },
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "SetFadeSpeed",
+       "m_Mode": 4,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 1.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "End",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13151
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "EndCutscene",
+       "m_Mode": 1,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 2.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "_endEvent": {
+  "_name": "",
+  "_event": {
+   "m_PersistentCalls": {
+    "m_Calls": [
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13151
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "Enable_SubBG_Elements",
+      "m_Mode": 3,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.0,
+       "m_StringArgument": "",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     },
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13151
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "SwitchLighting",
+      "m_Mode": 3,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 2,
+       "m_FloatArgument": 0.0,
+       "m_StringArgument": "Start4",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     },
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13151
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "SendSignalToStory",
+      "m_Mode": 5,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.0,
+       "m_StringArgument": "Train-Completed",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     },
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13151
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "PlayAnotherCutsceneSudden",
+      "m_Mode": 5,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.0,
+       "m_StringArgument": "Start4",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     }
+    ]
+   }
+  }
+ },
+ "manualEnd": 0,
+ "duration": 10.0,
+ "_pivot": {
+  "m_FileID": 0,
+  "m_PathID": 7531
+ },
+ "_manualResetAnimationOnEnd": 1,
+ "_yOffset": 1.0,
+ "_transitionSmooth": 3.0,
+ "_matchHipsOnEnd": 1,
+ "_hipsDrive": {
+  "m_FileID": 0,
+  "m_PathID": 7254
+ },
+ "_camDrive": {
+  "m_FileID": 0,
+  "m_PathID": 6609
+ },
+ "_fov": {
+  "m_FileID": 0,
+  "m_PathID": 7049
+ },
+ "_blender": 0,
+ "_autoExposure": 0,
+ "_liveCamera": 0,
+ "_subtitles": [
+  {
+   "m_FileID": 6,
+   "m_PathID": 774
+  }
+ ],
+ "_props": [],
+ "LetterBox_onStart": 1,
+ "LetterBox_onEnd": 1
+}

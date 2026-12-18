@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4966055936
+ },
+ "m_Name": "Easy",
+ "RewardRatio": 0.5,
+ "MeleeCooldown": {
+  "x": 4.0,
+  "y": 6.0
+ },
+ "ShooterCooldown": {
+  "x": 6.0,
+  "y": 11.0
+ },
+ "OffmeshWaitingTime": 5.0,
+ "OffmeshCooldown": 15.0
+}

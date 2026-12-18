@@ -1,0 +1,174 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1159
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27648851968
+ },
+ "m_Name": "",
+ "_group": {
+  "m_FileID": 0,
+  "m_PathID": 2680
+ },
+ "_gridArea": {
+  "m_FileID": 0,
+  "m_PathID": 2653
+ },
+ "_grid": {
+  "m_FileID": 0,
+  "m_PathID": 2848
+ },
+ "_cells": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2942
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2736
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2724
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2861
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2743
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2768
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2813
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2840
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2866
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2763
+  }
+ ],
+ "_gridSize": {
+  "x": 5,
+  "y": 2
+ },
+ "_emptyState": {
+  "m_FileID": 0,
+  "m_PathID": 897
+ },
+ "_emptyText": {
+  "m_FileID": 0,
+  "m_PathID": 2778
+ },
+ "_closeButton": {
+  "m_FileID": 0,
+  "m_PathID": 2761
+ },
+ "_favFilterButton": {
+  "m_FileID": 0,
+  "m_PathID": 2820
+ },
+ "_favFilterBackground": {
+  "m_FileID": 0,
+  "m_PathID": 2760
+ },
+ "_favFilterIcon": {
+  "m_FileID": 0,
+  "m_PathID": 2718
+ },
+ "_countText": {
+  "m_FileID": 0,
+  "m_PathID": 2793
+ },
+ "_prevPage": {
+  "m_FileID": 0,
+  "m_PathID": 2857
+ },
+ "_nextPage": {
+  "m_FileID": 0,
+  "m_PathID": 2926
+ },
+ "_pageText": {
+  "m_FileID": 0,
+  "m_PathID": 2946
+ },
+ "_viewer": {
+  "m_FileID": 0,
+  "m_PathID": 1125
+ },
+ "_viewerImage": {
+  "m_FileID": 0,
+  "m_PathID": 2843
+ },
+ "_viewerFitter": {
+  "m_FileID": 0,
+  "m_PathID": 2927
+ },
+ "_viewerLoading": {
+  "m_FileID": 0,
+  "m_PathID": 896
+ },
+ "_viewerInfo": {
+  "m_FileID": 0,
+  "m_PathID": 2921
+ },
+ "_viewerClose": {
+  "m_FileID": 0,
+  "m_PathID": 2877
+ },
+ "_viewerPrev": {
+  "m_FileID": 0,
+  "m_PathID": 2717
+ },
+ "_viewerNext": {
+  "m_FileID": 0,
+  "m_PathID": 2715
+ },
+ "_favButton": {
+  "m_FileID": 0,
+  "m_PathID": 2790
+ },
+ "_favIcon": {
+  "m_FileID": 0,
+  "m_PathID": 2889
+ },
+ "_exportButton": {
+  "m_FileID": 0,
+  "m_PathID": 2726
+ },
+ "_deleteButton": {
+  "m_FileID": 0,
+  "m_PathID": 2776
+ },
+ "_starFilled": {
+  "m_FileID": 0,
+  "m_PathID": 300
+ },
+ "_starOutline": {
+  "m_FileID": 0,
+  "m_PathID": 312
+ },
+ "_messageBoxPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 2753
+ },
+ "_toast": {
+  "m_FileID": 0,
+  "m_PathID": 2910
+ }
+}

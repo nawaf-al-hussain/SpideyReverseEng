@@ -1,0 +1,131 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2988
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30568087552
+ },
+ "m_Name": "",
+ "_startEvent": {
+  "_name": "",
+  "_event": {
+   "m_PersistentCalls": {
+    "m_Calls": [
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13524
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "PlaySubtitle",
+      "m_Mode": 3,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.0,
+       "m_StringArgument": "",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     },
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13524
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "SetFade",
+      "m_Mode": 6,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.0,
+       "m_StringArgument": "",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     }
+    ]
+   }
+  }
+ },
+ "_triggerPlayerSequnceOnStartEvent": 1,
+ "_autoPlayOnStart": 0,
+ "_destroyCreatedCrimes": 1,
+ "_triggerEvents": [],
+ "_endEvent": {
+  "_name": "",
+  "_event": {
+   "m_PersistentCalls": {
+    "m_Calls": [
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13524
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "PlayAnotherCutsceneSudden",
+      "m_Mode": 5,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.0,
+       "m_StringArgument": "Cutscene_4End",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     }
+    ]
+   }
+  }
+ },
+ "manualEnd": 1,
+ "duration": 14.800000190734863,
+ "_pivot": {
+  "m_FileID": 0,
+  "m_PathID": 7665
+ },
+ "_manualResetAnimationOnEnd": 1,
+ "_yOffset": 1.0,
+ "_transitionSmooth": 0.0,
+ "_matchHipsOnEnd": 1,
+ "_hipsDrive": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_camDrive": {
+  "m_FileID": 0,
+  "m_PathID": 5437
+ },
+ "_fov": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_blender": 0,
+ "_autoExposure": 1,
+ "_liveCamera": 1,
+ "_subtitles": [
+  {
+   "m_FileID": 6,
+   "m_PathID": 772
+  }
+ ],
+ "_props": [],
+ "LetterBox_onStart": 0,
+ "LetterBox_onEnd": 0
+}

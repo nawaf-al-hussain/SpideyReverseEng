@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "KindOfMess",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 309
+ },
+ "subtitles": [
+  {
+   "_time": 0.01326259970664978,
+   "_subtitle": "Well, duty calls\u2026"
+  },
+  {
+   "_time": 0.4655172526836395,
+   "_subtitle": "let\u2019s go see what kind of mess this is."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 32
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33420214272
+ },
+ "m_Name": "",
+ "_fillImage": {
+  "m_FileID": 0,
+  "m_PathID": 437
+ },
+ "_speed": 1.0
+}

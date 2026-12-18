@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ItWorked",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 315
+ },
+ "subtitles": [
+  {
+   "_time": 0.0071530756540596485,
+   "_subtitle": "...yeah, it worked."
+  },
+  {
+   "_time": 0.2403433471918106,
+   "_subtitle": "I can handle the gas now."
+  },
+  {
+   "_time": 0.4792560935020447,
+   "_subtitle": "If it\u2019s anywhere\u2026 it might be in the sewers."
+  },
+  {
+   "_time": 0.8412017226219177,
+   "_subtitle": "So let\u2019s check it out."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

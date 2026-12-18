@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ThisCitysMyResponsibility",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 258
+ },
+ "subtitles": [
+  {
+   "_time": 0.033826638013124466,
+   "_subtitle": "This city\u2019s my responsibility."
+  },
+  {
+   "_time": 0.5446428656578064,
+   "_subtitle": " I can\u2019t turn my back now."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

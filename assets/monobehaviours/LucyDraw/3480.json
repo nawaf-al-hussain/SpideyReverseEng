@@ -1,0 +1,149 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 86
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29007806464
+ },
+ "m_Name": "",
+ "_ad": {
+  "m_FileID": 0,
+  "m_PathID": 3923
+ },
+ "_rewardName": "LuckyDraw",
+ "_tabIndex": 4,
+ "_freeDaily": 0,
+ "LAST_CLAIM_KEY": "_FUSERCLAUS_LUCKYDRAW",
+ "_backButton": {
+  "m_FileID": 0,
+  "m_PathID": 340
+ },
+ "_rewards": [
+  {
+   "rewardName": "Fuser Claus",
+   "sprite": {
+    "m_FileID": 5,
+    "m_PathID": 306
+   },
+   "container": {
+    "m_FileID": 0,
+    "m_PathID": 3399
+   },
+   "coinReward": 0,
+   "amount": 0,
+   "rewardKey": "_Suit_Fuser Claus",
+   "boughtIcon": {
+    "m_FileID": 0,
+    "m_PathID": 318
+   },
+   "weight": 15
+  },
+  {
+   "rewardName": "Credits 5,000",
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 433
+   },
+   "container": {
+    "m_FileID": 0,
+    "m_PathID": 4026
+   },
+   "coinReward": 1,
+   "amount": 5000,
+   "rewardKey": "",
+   "boughtIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "weight": 30
+  },
+  {
+   "rewardName": "Credits 1,500",
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 433
+   },
+   "container": {
+    "m_FileID": 0,
+    "m_PathID": 3557
+   },
+   "coinReward": 1,
+   "amount": 1500,
+   "rewardKey": "",
+   "boughtIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "weight": 75
+  },
+  {
+   "rewardName": "Credits 750",
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 433
+   },
+   "container": {
+    "m_FileID": 0,
+    "m_PathID": 3728
+   },
+   "coinReward": 1,
+   "amount": 750,
+   "rewardKey": "",
+   "boughtIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "weight": 200
+  },
+  {
+   "rewardName": "Credits 250",
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 433
+   },
+   "container": {
+    "m_FileID": 0,
+    "m_PathID": 4061
+   },
+   "coinReward": 1,
+   "amount": 250,
+   "rewardKey": "",
+   "boughtIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "weight": 217
+  },
+  {
+   "rewardName": "Credits 50",
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 433
+   },
+   "container": {
+    "m_FileID": 0,
+    "m_PathID": 3896
+   },
+   "coinReward": 1,
+   "amount": 50,
+   "rewardKey": "",
+   "boughtIcon": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "weight": 250
+  }
+ ],
+ "_drawButton": {
+  "m_FileID": 0,
+  "m_PathID": 3710
+ },
+ "_chanceToGrandPrice": {
+  "m_FileID": 2,
+  "m_PathID": 498
+ },
+ "priority": 3
+}

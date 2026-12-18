@@ -1,0 +1,58 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 450
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17666408448
+ },
+ "m_Name": "",
+ "_active": 0,
+ "EnemyPrefab": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 4093
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4091
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4090
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4094
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4092
+  }
+ ],
+ "ReptileFriesPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 3922
+ },
+ "CarLift_Prefab": {
+  "m_FileID": 2,
+  "m_PathID": 1952
+ },
+ "CurrentlySpawned": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "CurrentlySpawnedCarLift": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "SpawnPoints": [],
+ "CarLiftPoints": [],
+ "SpawnInterval": {
+  "x": 30,
+  "y": 100
+ },
+ "AlreadySpawned": 0
+}

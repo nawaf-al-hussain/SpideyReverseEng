@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "2_MoretoGo 1",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 324
+ },
+ "subtitles": [
+  {
+   "_time": 0.01604278013110161,
+   "_subtitle": "Alright, another one down."
+  },
+  {
+   "_time": 0.6109625697135925,
+   "_subtitle": "Just 2 left."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

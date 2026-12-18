@@ -1,0 +1,220 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 955
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13673431040
+ },
+ "m_Name": "",
+ "Brightness": {
+  "m_FileID": 0,
+  "m_PathID": 3257
+ },
+ "BrightnessSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4332
+ },
+ "Contrast": {
+  "m_FileID": 0,
+  "m_PathID": 3349
+ },
+ "ContrastSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4330
+ },
+ "Saturation": {
+  "m_FileID": 0,
+  "m_PathID": 3307
+ },
+ "SaturationSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4370
+ },
+ "Sharpen": {
+  "m_FileID": 0,
+  "m_PathID": 3330
+ },
+ "SharpenSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4510
+ },
+ "Resolution": {
+  "m_FileID": 0,
+  "m_PathID": 3341
+ },
+ "ResolutionSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4520
+ },
+ "Upscaler": {
+  "m_FileID": 0,
+  "m_PathID": 3306
+ },
+ "FrameRate": {
+  "m_FileID": 0,
+  "m_PathID": 3315
+ },
+ "ControlOpacity": {
+  "m_FileID": 0,
+  "m_PathID": 3344
+ },
+ "ControlOpacitySlider": {
+  "m_FileID": 0,
+  "m_PathID": 4152
+ },
+ "MasterVolume": {
+  "m_FileID": 0,
+  "m_PathID": 3309
+ },
+ "MasterVolumeSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4216
+ },
+ "MusicVolume": {
+  "m_FileID": 0,
+  "m_PathID": 3322
+ },
+ "MusicVolumeSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4302
+ },
+ "SFXVolume": {
+  "m_FileID": 0,
+  "m_PathID": 3258
+ },
+ "SFXVolumeSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4322
+ },
+ "TextureQuality": {
+  "m_FileID": 0,
+  "m_PathID": 3239
+ },
+ "InteriorMapping": {
+  "m_FileID": 0,
+  "m_PathID": 3183
+ },
+ "ShadowQuality": {
+  "m_FileID": 0,
+  "m_PathID": 3312
+ },
+ "ShadowResolution": {
+  "m_FileID": 0,
+  "m_PathID": 3333
+ },
+ "ShadowDistance": {
+  "m_FileID": 0,
+  "m_PathID": 3265
+ },
+ "ShadowsOffGroup": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3106
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3105
+  }
+ ],
+ "LOD": {
+  "m_FileID": 0,
+  "m_PathID": 3251
+ },
+ "DrawDistance": {
+  "m_FileID": 0,
+  "m_PathID": 3339
+ },
+ "AntiAliasing": {
+  "m_FileID": 0,
+  "m_PathID": 3351
+ },
+ "Bloom": {
+  "m_FileID": 0,
+  "m_PathID": 3262
+ },
+ "MotionBlur": {
+  "m_FileID": 0,
+  "m_PathID": 3241
+ },
+ "AmbientOcculsion": {
+  "m_FileID": 0,
+  "m_PathID": 3171
+ },
+ "MotionBlurSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4071
+ },
+ "Subtitle": {
+  "m_FileID": 0,
+  "m_PathID": 3286
+ },
+ "Difficulty": {
+  "m_FileID": 0,
+  "m_PathID": 3327
+ },
+ "SwingAssist": {
+  "m_FileID": 0,
+  "m_PathID": 3320
+ },
+ "Sensitivity": {
+  "m_FileID": 0,
+  "m_PathID": 3275
+ },
+ "SensitivitySlider": {
+  "m_FileID": 0,
+  "m_PathID": 4261
+ },
+ "FOV": {
+  "m_FileID": 0,
+  "m_PathID": 3313
+ },
+ "FOVSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4469
+ },
+ "Population": {
+  "m_FileID": 0,
+  "m_PathID": 3233
+ },
+ "NPCVariation": {
+  "m_FileID": 0,
+  "m_PathID": 3299
+ },
+ "SpecialNPC": {
+  "m_FileID": 0,
+  "m_PathID": 3269
+ },
+ "WaterQuality": {
+  "m_FileID": 0,
+  "m_PathID": 3311
+ },
+ "_presets": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 912
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 909
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 911
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 913
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 910
+  }
+ ],
+ "_presetText": {
+  "m_FileID": 0,
+  "m_PathID": 3334
+ }
+}

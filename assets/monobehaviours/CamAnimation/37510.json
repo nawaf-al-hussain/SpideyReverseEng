@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 421
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15602810880
+ },
+ "m_Name": "",
+ "SpeedShake": 0.3499999940395355,
+ "ActionShake": 0.0,
+ "ShakeWeight": 0.0
+}

@@ -1,0 +1,59 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1211
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18035507200
+ },
+ "m_Name": "",
+ "applyInstant": 1,
+ "currentLanguage": "English",
+ "onLanguageChange": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "_currentLangText": {
+  "m_FileID": 0,
+  "m_PathID": 36782
+ },
+ "_languageSelectionScreen": {
+  "m_FileID": 0,
+  "m_PathID": 4207
+ },
+ "_container": {
+  "m_FileID": 0,
+  "m_PathID": 36474
+ },
+ "_instance": {
+  "m_FileID": 0,
+  "m_PathID": 3011
+ },
+ "_refresh": {
+  "m_FileID": 0,
+  "m_PathID": 7956
+ },
+ "holder": {
+  "m_FileID": 5,
+  "m_PathID": 719
+ },
+ "_txtFG": {
+  "m_FileID": 0,
+  "m_PathID": 40309
+ },
+ "_txtBG": {
+  "m_FileID": 0,
+  "m_PathID": 41119
+ },
+ "additional_currentLangText": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_savedLanguagesData": {
+  "fontURL": "",
+  "languages": []
+ }
+}

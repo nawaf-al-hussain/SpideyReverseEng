@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "RepChase3",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 319
+ },
+ "subtitles": [
+  {
+   "_time": 0.03433476388454437,
+   "_subtitle": "One sip made me a hero.."
+  },
+  {
+   "_time": 0.3247496485710144,
+   "_subtitle": "One careless spit created a monster."
+  },
+  {
+   "_time": 0.8168812394142151,
+   "_subtitle": "Story of my life."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

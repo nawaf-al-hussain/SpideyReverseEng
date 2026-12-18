@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24394072064
+ },
+ "m_Name": "UnityPlayerAccountSettings",
+ "clientId": "aecec174-f1d5-49eb-bbd4-2490accf2078",
+ "scopeMask": 7,
+ "useCustomDeepLinkUri": 0,
+ "customScheme": "",
+ "customHost": ""
+}

@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "3-WallSlideDown",
+ "_title": "Wall Slide",
+ "_identifier": "WallSlideDown",
+ "_description": "Slide down any surface like a <color=#ffc600>rockstar</color> defying gravity.\nSkip it and just keep <color=#ffc600>running up walls</color> with no way down.",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1353
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1353
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1353
+  }
+ ],
+ "_cost": [
+  1100
+ ],
+ "_type": 0
+}

@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "7-Dodge",
+ "_title": "Dodge",
+ "_identifier": "Dodge",
+ "_description": "Move smooth, <color=#ffc600>dodge in style</color>, and leave enemies whiffing air.\nNo dodge? Prepare for <color=#ffc600>cheap hits</color> every fight.",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1360
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1367
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1367
+  }
+ ],
+ "_cost": [
+  800,
+  2000
+ ],
+ "_type": 0
+}

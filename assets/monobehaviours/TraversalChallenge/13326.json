@@ -1,0 +1,73 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2176
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18656264192
+ },
+ "m_Name": "",
+ "fused": 45,
+ "good": 65,
+ "reward": 1170,
+ "_spawnPoint": {
+  "m_FileID": 0,
+  "m_PathID": 6207
+ },
+ "_checkpoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 13904
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13393
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13197
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14235
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14242
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13878
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13227
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14197
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13581
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13849
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13907
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13977
+  }
+ ],
+ "currentCheckpoint": 0,
+ "timeElapsed": 0.0,
+ "saveIndex": 0,
+ "index": 0
+}

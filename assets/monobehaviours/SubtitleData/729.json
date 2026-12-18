@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "DayOff",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 275
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "Trouble never takes a day off, huh?"
+  },
+  {
+   "_time": 0.6763925552368164,
+   "_subtitle": "Guess I don\u2019t either."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

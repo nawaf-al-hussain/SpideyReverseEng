@@ -1,0 +1,117 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 277
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31927042048
+ },
+ "m_Name": "",
+ "_pivot": {
+  "m_FileID": 0,
+  "m_PathID": 17236
+ },
+ "_yawPitch": {
+  "x": -5.0,
+  "y": 175.0
+ },
+ "_offset": {
+  "x": 0.0,
+  "y": 1.0499999523162842,
+  "z": -7.460000038146973
+ },
+ "_orthoSize": 1.2000000476837158,
+ "_camera": {
+  "m_FileID": 0,
+  "m_PathID": 27056
+ },
+ "_senarios": [
+  {
+   "_animationName": "Idle",
+   "_orthoSize": 0.6499999761581421,
+   "_yawPitch": {
+    "x": -10.0,
+    "y": 175.0
+   },
+   "_offset": {
+    "x": -0.6000000238418579,
+    "y": 1.3700000047683716,
+    "z": -7.460000038146973
+   },
+   "_spin": 1
+  },
+  {
+   "_animationName": "OwnSuit",
+   "_orthoSize": 0.550000011920929,
+   "_yawPitch": {
+    "x": 5.0,
+    "y": 175.0
+   },
+   "_offset": {
+    "x": -0.5,
+    "y": 1.5,
+    "z": -7.460000038146973
+   },
+   "_spin": 1
+  },
+  {
+   "_animationName": "Idle",
+   "_orthoSize": 1.2000000476837158,
+   "_yawPitch": {
+    "x": -5.0,
+    "y": 175.0
+   },
+   "_offset": {
+    "x": 0.0,
+    "y": 1.0499999523162842,
+    "z": -7.460000038146973
+   },
+   "_spin": 1
+  },
+  {
+   "_animationName": "ZapShooter",
+   "_orthoSize": 0.20000000298023224,
+   "_yawPitch": {
+    "x": -20.0,
+    "y": 175.0
+   },
+   "_offset": {
+    "x": -0.18000000715255737,
+    "y": 0.8999999761581421,
+    "z": -7.460000038146973
+   },
+   "_spin": 1
+  }
+ ],
+ "currentSenario": 2,
+ "_zoomSenario": {
+  "_animationName": "",
+  "_orthoSize": 0.3499999940395355,
+  "_yawPitch": {
+   "x": -5.0,
+   "y": 175.0
+  },
+  "_offset": {
+   "x": 0.0,
+   "y": 1.600000023841858,
+   "z": -7.460000038146973
+  },
+  "_spin": 0
+ },
+ "_character": {
+  "m_FileID": 0,
+  "m_PathID": 34044
+ },
+ "_texture": {
+  "m_FileID": 2,
+  "m_PathID": 1123
+ },
+ "DragArea": {
+  "m_FileID": 0,
+  "m_PathID": 35816
+ },
+ "_dragZoom": 0.0,
+ "_dragRotate": 0.0
+}

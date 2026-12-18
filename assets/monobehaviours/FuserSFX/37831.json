@@ -1,0 +1,60 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 727
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15401484288
+ },
+ "m_Name": "",
+ "_controller": {
+  "m_FileID": 0,
+  "m_PathID": 37858
+ },
+ "_FootStep": {
+  "m_FileID": 0,
+  "m_PathID": 33986
+ },
+ "_pitch": {
+  "x": 0.8999999761581421,
+  "y": 1.5
+ },
+ "_Landing": {
+  "m_FileID": 0,
+  "m_PathID": 33996
+ },
+ "_WaterLapping": {
+  "m_FileID": 0,
+  "m_PathID": 34009
+ },
+ "w_pitch": {
+  "x": 0.75,
+  "y": 1.5
+ },
+ "_ClothWind": {
+  "m_FileID": 0,
+  "m_PathID": 34002
+ },
+ "_GlideStart": {
+  "m_FileID": 0,
+  "m_PathID": 33990
+ },
+ "_Stretching": {
+  "m_FileID": 0,
+  "m_PathID": 33999
+ },
+ "_WallRun": {
+  "m_FileID": 0,
+  "m_PathID": 33995
+ },
+ "wr_pitch": {
+  "x": 0.6000000238418579,
+  "y": 1.0
+ },
+ "_grunt": {
+  "m_FileID": 0,
+  "m_PathID": 38132
+ }
+}

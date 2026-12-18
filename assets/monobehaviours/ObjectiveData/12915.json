@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25602031616
+ },
+ "m_Name": "4-BloomStream",
+ "_title": "Bloomstream",
+ "_objective": "Go live near the giant\nflower sculpture.\r",
+ "_subObjective": [],
+ "_color": {
+  "r": 0.7137255072593689,
+  "g": 1.0,
+  "b": 0.30980393290519714,
+  "a": 1.0
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 1219
+ }
+}

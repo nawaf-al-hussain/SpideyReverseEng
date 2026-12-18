@@ -1,0 +1,92 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Shipyard",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 281
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "Yo! Check it out."
+  },
+  {
+   "_time": 0.05431310087442398,
+   "_subtitle": "This is the spot where "
+  },
+  {
+   "_time": 0.09424920380115509,
+   "_subtitle": "Rysen Dawn shoots his parkour videos."
+  },
+  {
+   "_time": 0.18690095841884613,
+   "_subtitle": "If you know, you know."
+  },
+  {
+   "_time": 0.24760383367538452,
+   "_subtitle": "Ayy... There he is"
+  },
+  {
+   "_time": 0.292332261800766,
+   "_subtitle": "Just out here movin' like always."
+  },
+  {
+   "_time": 0.35962653160095215,
+   "_subtitle": "That kind of confidence only comes from doing it a thousand times."
+  },
+  {
+   "_time": 0.4728434383869171,
+   "_subtitle": "Mad props!!"
+  },
+  {
+   "_time": 0.5127795338630676,
+   "_subtitle": "It's crazy seeing it in person."
+  },
+  {
+   "_time": 0.5862619876861572,
+   "_subtitle": "Looks just like the videos,"
+  },
+  {
+   "_time": 0.6277955174446106,
+   "_subtitle": "but being here hits different."
+  },
+  {
+   "_time": 0.6884983777999878,
+   "_subtitle": "It's rough out here.."
+  },
+  {
+   "_time": 0.7380191683769226,
+   "_subtitle": "Mad respect to him for making it look easy"
+  },
+  {
+   "_time": 0.835463285446167,
+   "_subtitle": "And anyways..."
+  },
+  {
+   "_time": 0.8833865523338318,
+   "_subtitle": "just had to show y'all."
+  },
+  {
+   "_time": 0.9185303449630737,
+   "_subtitle": "I'mma keep movin'."
+  },
+  {
+   "_time": 0.9648562073707581,
+   "_subtitle": "Catch you in a bit!"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

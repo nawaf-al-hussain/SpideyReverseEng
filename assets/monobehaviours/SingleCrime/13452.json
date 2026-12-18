@@ -1,0 +1,67 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1894
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12213813248
+ },
+ "m_Name": "",
+ "storyCrime": 0,
+ "_onEnd": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "waypoint": 0,
+ "dialogue": 0,
+ "slowmoFinal": 1,
+ "_npcs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 13802
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13951
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13868
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13303
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13612
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14058
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13897
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14031
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14106
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13920
+  }
+ ],
+ "defeated": 0,
+ "radius": 100.0,
+ "PedestrianHideRadius": 150.0,
+ "CombatZoneRadius": 100.0
+}

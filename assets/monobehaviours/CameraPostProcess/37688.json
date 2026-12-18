@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 595
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17817403392
+ },
+ "m_Name": "",
+ "_colorCorrection": {
+  "m_FileID": 0,
+  "m_PathID": 37706
+ },
+ "NoirEffect": 0,
+ "BlackAndWhiteEffect": 0
+}

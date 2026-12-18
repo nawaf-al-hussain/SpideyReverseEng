@@ -1,0 +1,126 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 637
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24259854336
+ },
+ "m_Name": "",
+ "_pauseMenu": {
+  "m_FileID": 0,
+  "m_PathID": 37199
+ },
+ "_optionBackTitle": {
+  "m_FileID": 0,
+  "m_PathID": 311
+ },
+ "_timeofDayMenu": {
+  "m_FileID": 0,
+  "m_PathID": 37998
+ },
+ "_mainMenu": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_optionGenricTitle": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_home": {
+  "m_FileID": 0,
+  "m_PathID": 1245
+ },
+ "_languageSelectionScreen": {
+  "m_FileID": 0,
+  "m_PathID": 4207
+ },
+ "_audioTrackSelectionScreen": {
+  "m_FileID": 0,
+  "m_PathID": 242
+ },
+ "_tabs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 12021
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 843
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 971
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 748
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 9272
+  }
+ ],
+ "_preview": {
+  "m_FileID": 0,
+  "m_PathID": 36404
+ },
+ "_controlsTabs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 282
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 9860
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7311
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3964
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 9022
+  }
+ ],
+ "_correspondingControlsTab": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 41209
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36982
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37001
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36990
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36993
+  }
+ ],
+ "_controlHeader": {
+  "m_FileID": 0,
+  "m_PathID": 36092
+ },
+ "_descriptor": {
+  "m_FileID": 0,
+  "m_PathID": 37879
+ }
+}

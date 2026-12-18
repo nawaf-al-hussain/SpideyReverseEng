@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 194
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30870077440
+ },
+ "m_Name": "",
+ "unscaledTime": 0,
+ "randomStart": 0,
+ "Degree": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": -35.0
+ },
+ "Translate": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "Space": 0,
+ "axis": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "rotateLength": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "move": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "moveLength": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "scale": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "scaleLength": {
+  "x": 0.0,
+  "y": 0.0
+ }
+}

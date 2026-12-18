@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "Arc-01",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2475
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 38
+  }
+ ],
+ "UnlockMethod": 0,
+ "Amount": 20000,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 1,
+ "AbilityName": "Frame Effect",
+ "AbilityDescription": "A stylized frame-drop effect that gives characters a snappy, comic-like motion.\nIt recreates low-frame animation for a dynamic and visually striking cinematic style.",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 322
+ },
+ "AbilityAmount": 10000,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 301
+ },
+ "SuitName": "Arc-01",
+ "SuitDescription": "Built to survive extreme heat, this <color=#ffc600>fireproof suit</color> won\u2019t back down. Its <color=#ffc600>comic-style</color> finish makes every detail impossible to ignore. \nIt is a blaze of style and power.",
+ "AbilityIndex": 0
+}

@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "HighBolt",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2470
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 45
+  }
+ ],
+ "UnlockMethod": 5,
+ "Amount": 0,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 308
+ },
+ "SuitName": "High Bolt",
+ "SuitDescription": "Forged through <color=#ffc600>skill and style</color>, this suit is a reward for those who master the city\u2019s skies. High Bolt stands as a <color=#ffc600>traversal exclusive suit</color> a symbol of movement, energy, and unshakable momentum.\u201d",
+ "AbilityIndex": 0
+}

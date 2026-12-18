@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ShouldveStreched",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 321
+ },
+ "subtitles": [
+  {
+   "_time": 0.013368983753025532,
+   "_subtitle": "Man... I should\u2019ve stretched before that."
+  },
+  {
+   "_time": 0.6764705777168274,
+   "_subtitle": "Rookie mistake."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

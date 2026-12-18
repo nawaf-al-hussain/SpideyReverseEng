@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 417
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 22330474496
+ },
+ "m_Name": "",
+ "_subtitle": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_txtBG": {
+  "m_FileID": 0,
+  "m_PathID": 41119
+ },
+ "_txtFG": {
+  "m_FileID": 0,
+  "m_PathID": 40309
+ },
+ "_source": {
+  "m_FileID": 0,
+  "m_PathID": 33993
+ },
+ "enable": 0,
+ "background": 0,
+ "isPlaying": 0
+}

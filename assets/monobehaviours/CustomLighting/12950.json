@@ -1,0 +1,115 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3271557120
+ },
+ "m_Name": "SunSet",
+ "Skybox": {
+  "m_FileID": 0,
+  "m_PathID": 141
+ },
+ "AmbientColor": {
+  "r": 0.9150943160057068,
+  "g": 0.8589800596237183,
+  "b": 0.8826131820678711,
+  "a": 1.0
+ },
+ "SunColor": {
+  "r": 1.0,
+  "g": 0.9080219268798828,
+  "b": 0.8745098114013672,
+  "a": 1.0
+ },
+ "SunRotation": {
+  "x": 34.99998474121094,
+  "y": 312.77301025390625,
+  "z": 9.99000358581543
+ },
+ "SunIntensity": 0.800000011920929,
+ "Flare": {
+  "m_FileID": 0,
+  "m_PathID": 1150
+ },
+ "FlareOffset": {
+  "x": 0.42000171542167664,
+  "y": 356.1300048828125,
+  "z": 1.6675714142877496e-09
+ },
+ "FlareColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 0.0
+ },
+ "FlareBrightness": 0.3499999940395355,
+ "FlareFadeSpeed": 10.0,
+ "FogColor": {
+  "r": 0.7613452672958374,
+  "g": 0.6949536800384521,
+  "b": 0.9150943160057068,
+  "a": 1.0
+ },
+ "FogDistance": {
+  "x": -100,
+  "y": 1300
+ },
+ "HeightFogIntensity": 0.800000011920929,
+ "HeightFogOpacity": 0.6000000238418579,
+ "HightFogDistance": {
+  "x": 60,
+  "y": 150
+ },
+ "DirectionalFogColor": {
+  "r": 1.0,
+  "g": 0.7803922295570374,
+  "b": 0.8980392813682556,
+  "a": 1.0
+ },
+ "DirectionalFogDir": {
+  "x": 345.0,
+  "y": 115.00000762939453,
+  "z": -4.4194575821165927e-07
+ },
+ "DirectionalFallOff": 8.420000076293945,
+ "NightWindowEmission": 0.0,
+ "Puddles": 0,
+ "_PuddleStrength": 0.0,
+ "_PuddleSize": 0.014999999664723873,
+ "Snow": 0,
+ "Rain": 0,
+ "Lights": 0,
+ "TreeColor": {
+  "r": 0.5333333611488342,
+  "g": 0.5764706134796143,
+  "b": 0.20392157137393951,
+  "a": 1.0
+ },
+ "TreeColorVariation": {
+  "r": 0.6431372761726379,
+  "g": 0.6039215922355652,
+  "b": 0.1921568661928177,
+  "a": 0.20000000298023224
+ },
+ "Sprite_Sky": {
+  "m_FileID": 0,
+  "m_PathID": 1322
+ },
+ "Sprite_Buildings": {
+  "m_FileID": 0,
+  "m_PathID": 1176
+ },
+ "ExtraEffects_Index": -1,
+ "Temperature": {
+  "x": 20,
+  "y": 26
+ },
+ "Sprite_Icon": {
+  "m_FileID": 0,
+  "m_PathID": 1159
+ }
+}

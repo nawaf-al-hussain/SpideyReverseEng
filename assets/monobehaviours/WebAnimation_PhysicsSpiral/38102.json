@@ -1,0 +1,122 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1006
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29259464704
+ },
+ "m_Name": "",
+ "lineRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 34079
+ },
+ "animationProgress": 0.0,
+ "animate": 0,
+ "mirror": 0,
+ "quality": 55,
+ "extraQuality": 5,
+ "damper": 10.0,
+ "strength": 800.0,
+ "moveStrength": 5.0,
+ "velocity": 15.0,
+ "waveCount": 3.0,
+ "waveHeight": 3.0,
+ "extraHeight": 0.25,
+ "affectCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 6.828662872314453,
+    "outSlope": 6.828662872314453,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.04755043238401413
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "moveCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 2.0,
+    "outSlope": 2.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "extraCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 41.43012237548828,
+    "outSlope": 41.43012237548828,
+    "weightedMode": 3,
+    "inWeight": 0.0,
+    "outWeight": 0.03745926171541214
+   },
+   {
+    "time": 0.5007900595664978,
+    "value": 1.0032827854156494,
+    "inSlope": -0.005606947001069784,
+    "outSlope": -0.005606947001069784,
+    "weightedMode": 3,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0014541149139404,
+    "value": -0.016508210450410843,
+    "inSlope": -36.89103698730469,
+    "outSlope": -36.89103698730469,
+    "weightedMode": 3,
+    "inWeight": 0.043233077973127365,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "webEnd": {
+  "m_FileID": 0,
+  "m_PathID": 193
+ },
+ "SPIRAL_WIDTH": 1.5,
+ "webEndMultiplier": 1.0,
+ "webEndLengthMultiplier": 1.0,
+ "isReached": 0,
+ "isReachedFully": 0,
+ "physicsBased": 1
+}

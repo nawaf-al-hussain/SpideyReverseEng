@@ -1,0 +1,47 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4476
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20082327552
+ },
+ "m_Name": "",
+ "_marker": {
+  "m_FileID": 0,
+  "m_PathID": 13454
+ },
+ "_logo": {
+  "m_FileID": 0,
+  "m_PathID": 5314
+ },
+ "saveIndexID": 1,
+ "_challenges": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 13692
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14146
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13817
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13232
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13603
+  }
+ ],
+ "_currentChallenges": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

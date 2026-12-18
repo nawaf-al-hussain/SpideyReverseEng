@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 10
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16710107136
+ },
+ "m_Name": "",
+ "_loading": 0,
+ "_debugTxt": {
+  "m_FileID": 0,
+  "m_PathID": 414
+ },
+ "_progressBar": {
+  "m_FileID": 0,
+  "m_PathID": 424
+ },
+ "controller": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "properties": {
+  "m_FileID": 2,
+  "m_PathID": 148
+ },
+ "loadedTextures": []
+}

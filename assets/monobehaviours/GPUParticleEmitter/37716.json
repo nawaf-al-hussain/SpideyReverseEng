@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 626
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 22028484608
+ },
+ "m_Name": "",
+ "particleMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 129
+ },
+ "quadMesh": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "followTransform": {
+  "m_FileID": 0,
+  "m_PathID": 14286
+ },
+ "batchSize": 500,
+ "unscaledTime": 1,
+ "particleCount": 1000,
+ "emitterSize": {
+  "x": 30.0,
+  "y": 25.0,
+  "z": 30.0
+ },
+ "fallSpeed": 15.0,
+ "windSpeed": 0.0,
+ "noise": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "speedRange": {
+  "x": 0.800000011920929,
+  "y": 1.0
+ },
+ "sizeRange": {
+  "x": 0.4000000059604645,
+  "y": 1.0
+ }
+}

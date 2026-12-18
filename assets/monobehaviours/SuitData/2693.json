@@ -1,0 +1,60 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "Jack O'Fuser",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2468
+ },
+ "SuitAttachments": [
+  {
+   "_attachment": {
+    "m_FileID": 0,
+    "m_PathID": 1347
+   },
+   "_attachedBone": 10,
+   "_position": {
+    "x": 0.0,
+    "y": -0.05999999865889549,
+    "z": 0.0
+   },
+   "_rotation": {
+    "x": -90.0,
+    "y": 0.0,
+    "z": 145.89999389648438
+   }
+  }
+ ],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 47
+  }
+ ],
+ "UnlockMethod": 1,
+ "Amount": 0,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 319
+ },
+ "SuitName": "Jack O'Fuser",
+ "SuitDescription": "Born from the spirit of Halloween, this <color=#ffc600>haunting suit</color> glows with fiery energy. The <color=#ffc600>pumpkin head</color> burns bright through the darkness, turning every fight into a spectacle. <color=#ffc600>only the bold can become Jack O\u2019Fuser.</color>",
+ "AbilityIndex": 0
+}

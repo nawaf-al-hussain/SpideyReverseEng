@@ -1,0 +1,78 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 441
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1442840576
+ },
+ "m_Name": "",
+ "_optionManager": {
+  "m_FileID": 0,
+  "m_PathID": 4352
+ },
+ "_presets": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3354
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3342
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3285
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3249
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3314
+  }
+ ],
+ "BrightnessSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4167
+ },
+ "ContrastSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4395
+ },
+ "SaturationSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4076
+ },
+ "SharpenSlider": {
+  "m_FileID": 0,
+  "m_PathID": 4371
+ },
+ "SubtitleButton": {
+  "m_FileID": 0,
+  "m_PathID": 3292
+ },
+ "SubtitleBGButton": {
+  "m_FileID": 0,
+  "m_PathID": 3245
+ },
+ "SubtitleBGGroup": {
+  "m_FileID": 0,
+  "m_PathID": 3107
+ },
+ "subtitleData": {
+  "m_FileID": 2,
+  "m_PathID": 765
+ },
+ "Subtitle": {
+  "m_FileID": 0,
+  "m_PathID": 110
+ },
+ "SubtitleBG": {
+  "m_FileID": 0,
+  "m_PathID": 419
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4487
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1275068416
+ },
+ "m_Name": "",
+ "_Foam": {
+  "m_FileID": 0,
+  "m_PathID": 10905
+ },
+ "_WaterSplash": {
+  "m_FileID": 0,
+  "m_PathID": 11092
+ },
+ "_JetFoam": {
+  "m_FileID": 0,
+  "m_PathID": 10925
+ }
+}

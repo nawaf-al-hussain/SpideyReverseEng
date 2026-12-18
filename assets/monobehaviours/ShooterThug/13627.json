@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2837
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20887633920
+ },
+ "m_Name": "",
+ "RaycastPivot": {
+  "x": 0.0,
+  "y": 1.2699999809265137,
+  "z": 0.0
+ },
+ "AimShootSpeed": 0.5,
+ "Line": {
+  "m_FileID": 0,
+  "m_PathID": 14220
+ },
+ "Muzzle": {
+  "m_FileID": 0,
+  "m_PathID": 10703
+ }
+}

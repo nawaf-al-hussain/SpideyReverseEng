@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1268
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27078426624
+ },
+ "m_Name": "",
+ "DpadAxis": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 37089
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37946
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37885
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37264
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37991
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38373
+  }
+ ]
+}

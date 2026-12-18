@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 9772
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18958254080
+ },
+ "m_Name": "",
+ "hue": 0.0,
+ "Randomize": 1,
+ "_explosionSound": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1055
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 956
+  }
+ ],
+ "_explosionPitchMax": 1.25,
+ "_explosionPitchMin": 0.75,
+ "_explosionVolumeMax": 0.75,
+ "_explosionVolumeMin": 0.25,
+ "_crackleSound": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1045
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1094
+  }
+ ],
+ "_crackleDelay": 0.5,
+ "_crackleMultiplier": 10,
+ "_cracklePitchMax": 1.25,
+ "_cracklePitchMin": 0.75,
+ "_crackleVolumeMax": 0.75,
+ "_crackleVolumeMin": 0.10000000149011612,
+ "poolCount": 4,
+ "audioDistance": 600.0,
+ "master": {
+  "m_FileID": 4,
+  "m_PathID": 142
+ }
+}

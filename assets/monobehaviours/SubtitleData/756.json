@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "HurtBit",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 283
+ },
+ "subtitles": [
+  {
+   "_time": 0.014970059506595135,
+   "_subtitle": "Ow\u2026"
+  },
+  {
+   "_time": 0.4071856141090393,
+   "_subtitle": "okay, that hurt a bit."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

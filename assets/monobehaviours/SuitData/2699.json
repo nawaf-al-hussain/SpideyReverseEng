@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "Spikey",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2472
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 53
+  }
+ ],
+ "UnlockMethod": 0,
+ "Amount": 18000,
+ "MouthIndex": -1,
+ "BlinkIndex": -1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 299
+ },
+ "SuitName": "Spikey",
+ "SuitDescription": "A fierce biker\u2019s wear with a <color=#ffc600>spiked mohawk helmet</color>, heavy riding gear, and the bold <color=#ffc600>anarchy emblem</color> stamped on the back. Every  jagged line screams <color=#ffc600>power in motion</color>, a <color=#ffc600>rolling warning</color> for anyone who dares to cross him.",
+ "AbilityIndex": 0
+}

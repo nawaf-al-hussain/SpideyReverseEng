@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "GonnaPutSomeDirt",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 310
+ },
+ "subtitles": [
+  {
+   "_time": 0.018581081181764603,
+   "_subtitle": "A crime spotted..."
+  },
+  {
+   "_time": 0.22635135054588318,
+   "_subtitle": "I'm gonna put some dirt in their eyes."
+  },
+  {
+   "_time": 0.5895270109176636,
+   "_subtitle": "OK, let's cut it out."
+  },
+  {
+   "_time": 0.8344594836235046,
+   "_subtitle": "I'm not a bully."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "HopeNobodySawThat",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 284
+ },
+ "subtitles": [
+  {
+   "_time": 0.014970059506595135,
+   "_subtitle": "Ouch\u2026"
+  },
+  {
+   "_time": 0.371257483959198,
+   "_subtitle": "Hope nobody saw that\u2026"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

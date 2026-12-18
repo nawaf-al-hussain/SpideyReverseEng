@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25602031616
+ },
+ "m_Name": "9-SwingSkillReq",
+ "_title": "Swing Proficiency",
+ "_objective": "Reach Swing Skill Level 3\nor higher to continue.",
+ "_subObjective": [],
+ "_color": {
+  "r": 1.0,
+  "g": 0.7764706015586853,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 1271
+ }
+}

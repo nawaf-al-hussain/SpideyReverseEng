@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "IStink",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 261
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "*sniffs*"
+  },
+  {
+   "_time": 0.2514970004558563,
+   "_subtitle": "Aughh..."
+  },
+  {
+   "_time": 0.359281450510025,
+   "_subtitle": "I stink..."
+  },
+  {
+   "_time": 0.6032934188842773,
+   "_subtitle": "maybe I should try the new suit."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

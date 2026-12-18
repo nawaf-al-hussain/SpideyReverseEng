@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ShouldBeEnough",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 326
+ },
+ "subtitles": [
+  {
+   "_time": 0.05714285746216774,
+   "_subtitle": "Should be enough\u2026"
+  },
+  {
+   "_time": 0.39228296279907227,
+   "_subtitle": "Let\u2019s get back to the house and see if it works."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3922
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23555211264
+ },
+ "m_Name": "",
+ "Lizard": {
+  "m_FileID": 0,
+  "m_PathID": 13905
+ },
+ "Egg": {
+  "m_FileID": 0,
+  "m_PathID": 3530
+ },
+ "EggEffect": {
+  "m_FileID": 0,
+  "m_PathID": 2142
+ },
+ "SpawnedEggs": [],
+ "SpawnedEggsCooldown": [],
+ "maxSpawn": 4
+}

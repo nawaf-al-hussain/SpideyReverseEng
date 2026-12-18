@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "LetsTrySwing",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 300
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "Okay"
+  },
+  {
+   "_time": 0.200598806142807,
+   "_subtitle": "maybe I should try livestreaming while swinging\u2026"
+  },
+  {
+   "_time": 0.811377227306366,
+   "_subtitle": "let\u2019s try it."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

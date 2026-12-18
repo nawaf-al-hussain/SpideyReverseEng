@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Finished",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 271
+ },
+ "subtitles": [
+  {
+   "_time": 0.014705882407724857,
+   "_subtitle": "That\u2019s it!"
+  },
+  {
+   "_time": 0.3917112350463867,
+   "_subtitle": "Whole map\u2019s unlocked."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

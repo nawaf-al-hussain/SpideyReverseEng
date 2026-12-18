@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4014
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30366760960
+ },
+ "m_Name": "",
+ "m_Events": {
+  "m_Signals": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 12985
+   }
+  ],
+  "m_Events": [
+   {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13984
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "EndCutscene",
+       "m_Mode": 1,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

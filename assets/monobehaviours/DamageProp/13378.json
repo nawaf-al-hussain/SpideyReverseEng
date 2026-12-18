@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4795
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6308233216
+ },
+ "m_Name": "",
+ "DamagedMesh": [],
+ "DamageParticle": {
+  "m_FileID": 0,
+  "m_PathID": 2319
+ },
+ "DestroyAfterHit": 1,
+ "MinMagnitude": 15.0
+}

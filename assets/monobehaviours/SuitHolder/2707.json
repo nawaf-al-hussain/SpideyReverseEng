@@ -1,0 +1,197 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26944208896
+ },
+ "m_Name": "Suit",
+ "SuitStudioSuit": {
+  "m_FileID": 0,
+  "m_PathID": 2700
+ },
+ "SuitStudioAccessories": [
+  {
+   "Name": "Beanie",
+   "Thumbnail": {
+    "m_FileID": 0,
+    "m_PathID": 296
+   },
+   "CYS_Mesh": {
+    "m_FileID": 0,
+    "m_PathID": 2443
+   },
+   "CYS_Skin": {
+    "m_FileID": 0,
+    "m_PathID": 2482
+   }
+  },
+  {
+   "Name": "Cap",
+   "Thumbnail": {
+    "m_FileID": 0,
+    "m_PathID": 292
+   },
+   "CYS_Mesh": {
+    "m_FileID": 0,
+    "m_PathID": 2445
+   },
+   "CYS_Skin": {
+    "m_FileID": 0,
+    "m_PathID": 2488
+   }
+  },
+  {
+   "Name": "Hoodie",
+   "Thumbnail": {
+    "m_FileID": 0,
+    "m_PathID": 289
+   },
+   "CYS_Mesh": {
+    "m_FileID": 0,
+    "m_PathID": 2440
+   },
+   "CYS_Skin": {
+    "m_FileID": 0,
+    "m_PathID": 2477
+   }
+  },
+  {
+   "Name": "Slipper",
+   "Thumbnail": {
+    "m_FileID": 0,
+    "m_PathID": 307
+   },
+   "CYS_Mesh": {
+    "m_FileID": 0,
+    "m_PathID": 2444
+   },
+   "CYS_Skin": {
+    "m_FileID": 0,
+    "m_PathID": 2486
+   }
+  },
+  {
+   "Name": "Shoe",
+   "Thumbnail": {
+    "m_FileID": 0,
+    "m_PathID": 311
+   },
+   "CYS_Mesh": {
+    "m_FileID": 0,
+    "m_PathID": 2441
+   },
+   "CYS_Skin": {
+    "m_FileID": 0,
+    "m_PathID": 2483
+   }
+  },
+  {
+   "Name": "Pixel Glass",
+   "Thumbnail": {
+    "m_FileID": 0,
+    "m_PathID": 315
+   },
+   "CYS_Mesh": {
+    "m_FileID": 0,
+    "m_PathID": 2446
+   },
+   "CYS_Skin": {
+    "m_FileID": 0,
+    "m_PathID": 2487
+   }
+  },
+  {
+   "Name": "PaperBag",
+   "Thumbnail": {
+    "m_FileID": 0,
+    "m_PathID": 317
+   },
+   "CYS_Mesh": {
+    "m_FileID": 0,
+    "m_PathID": 2442
+   },
+   "CYS_Skin": {
+    "m_FileID": 0,
+    "m_PathID": 2473
+   }
+  }
+ ],
+ "AllSuits": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2691
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2685
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2690
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2695
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2697
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2699
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2702
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2684
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2693
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2687
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2688
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2701
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2694
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2696
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2689
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2686
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2698
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2692
+  }
+ ]
+}

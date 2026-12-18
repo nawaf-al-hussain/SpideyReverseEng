@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "WaterBreak",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 299
+ },
+ "subtitles": [
+  {
+   "_time": 0.013368983753025532,
+   "_subtitle": "Uhh\u2026"
+  },
+  {
+   "_time": 0.36229947209358215,
+   "_subtitle": "can I get a water break or something?"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

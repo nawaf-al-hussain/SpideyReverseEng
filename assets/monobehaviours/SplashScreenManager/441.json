@@ -1,0 +1,60 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 31
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18018729984
+ },
+ "m_Name": "",
+ "_pigeons": {
+  "m_FileID": 0,
+  "m_PathID": 171
+ },
+ "_fuser": {
+  "m_FileID": 0,
+  "m_PathID": 44
+ },
+ "_foleySFX": {
+  "m_FileID": 0,
+  "m_PathID": 306
+ },
+ "_wooshSFX": {
+  "m_FileID": 0,
+  "m_PathID": 307
+ },
+ "_walkSFX": {
+  "m_FileID": 0,
+  "m_PathID": 308
+ },
+ "_rusergames": {
+  "m_FileID": 0,
+  "m_PathID": 2
+ },
+ "_yperstudios": {
+  "m_FileID": 0,
+  "m_PathID": 13
+ },
+ "_bundleLoader": {
+  "m_FileID": 0,
+  "m_PathID": 26
+ },
+ "_privacy": {
+  "m_FileID": 0,
+  "m_PathID": 404
+ },
+ "_fader": {
+  "m_FileID": 0,
+  "m_PathID": 403
+ },
+ "_dnsDetected": {
+  "m_FileID": 0,
+  "m_PathID": 35
+ },
+ "_dnsLoader": {
+  "m_FileID": 0,
+  "m_PathID": 423
+ }
+}

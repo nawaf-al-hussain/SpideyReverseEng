@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "10-DashAttack",
+ "_title": "Dash Attack",
+ "_identifier": "DashAttack",
+ "_description": "Close the gap fast with a <color=#ffc600>dash strike</color>.\nWithout it, every fight\u2019s just a <color=#ffc600>stumble fest.</color>",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1355
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1355
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1355
+  }
+ ],
+ "_cost": [
+  280,
+  700,
+  1750
+ ],
+ "_type": 2
+}

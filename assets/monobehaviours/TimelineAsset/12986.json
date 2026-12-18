@@ -1,0 +1,101 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25820135424
+ },
+ "m_Name": "Reptile_Flashback",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 13066
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13009
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12814
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12719
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12702
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13011
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12835
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12739
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13091
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12834
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13069
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13021
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12847
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12740
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12836
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13013
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12742
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12700
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12736
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

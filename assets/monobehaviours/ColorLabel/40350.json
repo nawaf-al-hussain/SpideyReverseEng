@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4381
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13941866496
+ },
+ "m_Name": "",
+ "picker": {
+  "m_FileID": 0,
+  "m_PathID": 37484
+ },
+ "type": 6,
+ "prefix": "",
+ "minValue": 0.0,
+ "maxValue": 255.0,
+ "precision": 0,
+ "label": {
+  "m_FileID": 0,
+  "m_PathID": 36984
+ }
+}

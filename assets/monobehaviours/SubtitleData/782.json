@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ForThePastTwoWeek",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 282
+ },
+ "subtitles": [
+  {
+   "_time": 0.014306151308119297,
+   "_subtitle": "For the past two weeks\u2026"
+  },
+  {
+   "_time": 0.2804005742073059,
+   "_subtitle": "I\u2019ve been researching how to resist that poison gas."
+  },
+  {
+   "_time": 0.6824034452438354,
+   "_subtitle": "Now\u2026 I need samples to make it work."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

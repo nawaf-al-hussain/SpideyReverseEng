@@ -1,0 +1,187 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14277410816
+ },
+ "m_Name": "Settings",
+ "TotalMessagesSubmitted": 0,
+ "TotalMessagesFailed": 0,
+ "DesignMessagesSubmitted": 0,
+ "DesignMessagesFailed": 0,
+ "QualityMessagesSubmitted": 0,
+ "QualityMessagesFailed": 0,
+ "ErrorMessagesSubmitted": 0,
+ "ErrorMessagesFailed": 0,
+ "BusinessMessagesSubmitted": 0,
+ "BusinessMessagesFailed": 0,
+ "UserMessagesSubmitted": 0,
+ "UserMessagesFailed": 0,
+ "CustomArea": "",
+ "gameKey": [
+  "13cde76bc39946afe64e9558f949dd0e",
+  "a46656fa14772677dbaf7224d6170aa7"
+ ],
+ "secretKey": [
+  "59b8535b156cb593a9a1ae299b68031a638d7a08",
+  "0b55749676fe2c5fac3c3281d88d62bab1af5a0d"
+ ],
+ "Build": [
+  "1.525",
+  "1.525"
+ ],
+ "SelectedPlatformOrganization": [
+  "Rahul",
+  "Rahul"
+ ],
+ "SelectedPlatformStudio": [
+  "R-USER Games",
+  "R-USER Games"
+ ],
+ "SelectedPlatformGame": [
+  "Spider Fuser",
+  "Spider Fuser"
+ ],
+ "SelectedPlatformGameID": [
+  336100,
+  336111
+ ],
+ "SelectedOrganization": [
+  1,
+  1
+ ],
+ "SelectedStudio": [
+  1,
+  1
+ ],
+ "SelectedGame": [
+  2,
+  1
+ ],
+ "NewVersion": "",
+ "Changes": "",
+ "SignUpOpen": 0,
+ "StudioName": "R-USER Games",
+ "GameName": "Spider Fuser",
+ "OrganizationName": "",
+ "OrganizationIdentifier": "",
+ "EmailGA": "rahuluser123@gmail.com",
+ "IntroScreen": 0,
+ "InfoLogEditor": 1,
+ "InfoLogBuild": 1,
+ "VerboseLogBuild": 0,
+ "UseManualSessionHandling": 0,
+ "SendExampleGameDataToMyGame": 0,
+ "InternetConnectivity": 0,
+ "CustomDimensions01": [],
+ "CustomDimensions02": [],
+ "CustomDimensions03": [],
+ "ResourceItemTypes": [
+  "Skill",
+  "Mission",
+  "Rewarded",
+  "Suit",
+  "Ability",
+  "Unlocked"
+ ],
+ "ResourceCurrencies": [
+  "Credits",
+  "Suits"
+ ],
+ "LastCreatedGamePlatform": -1,
+ "Platforms": [
+  11,
+  8
+ ],
+ "CurrentInspectorState": 1,
+ "ClosedHints": [],
+ "DisplayHints": 0,
+ "DisplayHintsScrollState": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "Logo": {
+  "m_FileID": 0,
+  "m_PathID": 60
+ },
+ "UpdateIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "InfoIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "DeleteIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "GameIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "HomeIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "InstrumentIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "QuestionIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "UserIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AmazonIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "GooglePlayIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "iosIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "macIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "windowsPhoneIcon": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "UsePlayerSettingsBuildNumber": 1,
+ "SubmitErrors": 1,
+ "NativeErrorReporting": 1,
+ "MaxErrorCount": 10,
+ "SubmitFpsAverage": 0,
+ "SubmitFpsCritical": 0,
+ "IncludeGooglePlay": 1,
+ "FpsCriticalThreshold": 20,
+ "FpsCirticalSubmitInterval": 1,
+ "PlatformFoldOut": [
+  1,
+  1
+ ],
+ "CustomDimensions01FoldOut": 1,
+ "CustomDimensions02FoldOut": 0,
+ "CustomDimensions03FoldOut": 0,
+ "ResourceItemTypesFoldOut": 1,
+ "ResourceCurrenciesFoldOut": 1,
+ "EnableMemoryHistogram": 0,
+ "EnableHealthEvent": 0,
+ "EnableFPSHistogram": 0,
+ "EnableSDKInitEvent": 0,
+ "EnableHardwareTracking": 0,
+ "EnableMemoryTracking": 0
+}

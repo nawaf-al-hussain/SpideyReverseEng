@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ThisisNotNormal",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 286
+ },
+ "subtitles": [
+  {
+   "_time": 0.2360514998435974,
+   "_subtitle": "Okay.."
+  },
+  {
+   "_time": 0.552217423915863,
+   "_subtitle": "yeah, this is.."
+  },
+  {
+   "_time": 0.8440629243850708,
+   "_subtitle": "not normal."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "13-SlingShot",
+ "_title": "Sling Shot",
+ "_identifier": "SlingShot",
+ "_description": "Pull, hold, and <color=#ffc600>unleash pure kinetic chaos</color>.\nMess it up and <color=#ffc600>watch grandmas with walkers outrun you</color>.",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1350
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1350
+  }
+ ],
+ "_cost": [
+  8500
+ ],
+ "_type": 0
+}

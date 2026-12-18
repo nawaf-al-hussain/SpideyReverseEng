@@ -1,0 +1,177 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25820135424
+ },
+ "m_Name": "Sequence",
+ "m_Version": 0,
+ "m_Tracks": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 13065
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13006
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12763
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12712
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13019
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12809
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12846
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13087
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12827
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12792
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13101
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12825
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12698
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12841
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12867
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12839
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12853
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12762
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12731
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13104
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12741
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13035
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12857
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13126
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13058
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12730
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13111
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13112
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12799
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12769
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13076
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12706
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12721
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12850
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12724
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13072
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12773
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12856
+  }
+ ],
+ "m_FixedDuration": 0.0,
+ "m_EditorSettings": {
+  "m_Framerate": 60.0,
+  "m_ScenePreview": 1
+ },
+ "m_DurationMode": 0,
+ "m_MarkerTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

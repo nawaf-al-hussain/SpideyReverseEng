@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2764
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15804137472
+ },
+ "m_Name": "",
+ "_cutscene": "Chapter2EndSQ",
+ "onStart": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "_destroyDelay": 0.0,
+ "_waypoint": {
+  "m_FileID": 0,
+  "m_PathID": 5994
+ },
+ "_radius": 5.0,
+ "_marker": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "onEnter": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "_waypointID": 9,
+ "_waypointColor": {
+  "r": 0.0,
+  "g": 1.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "_marked": 1
+}

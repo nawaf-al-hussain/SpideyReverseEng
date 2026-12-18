@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "WooHooo",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 323
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "WOOHOOO"
+  },
+  {
+   "_time": 0.22604790329933167,
+   "_subtitle": "HAHA!!"
+  },
+  {
+   "_time": 0.42664670944213867,
+   "_subtitle": "This suit is INSANE!!"
+  },
+  {
+   "_time": 0.7320359349250793,
+   "_subtitle": "I gotta flex this on stream!"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

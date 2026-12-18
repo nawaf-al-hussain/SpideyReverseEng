@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 7064
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19763560448
+ },
+ "m_Name": "",
+ "_particleSystem": {
+  "m_FileID": 0,
+  "m_PathID": 34184
+ },
+ "vignette": {
+  "m_FileID": 0,
+  "m_PathID": 36700
+ },
+ "Weight": 0.0
+}

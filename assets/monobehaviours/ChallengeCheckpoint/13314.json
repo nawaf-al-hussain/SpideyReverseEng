@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4764
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6241124352
+ },
+ "m_Name": "",
+ "particles": {
+  "m_FileID": 0,
+  "m_PathID": 10840
+ },
+ "checkpointObject": {
+  "m_FileID": 0,
+  "m_PathID": 3160
+ },
+ "logoObject": {
+  "m_FileID": 0,
+  "m_PathID": 2802
+ },
+ "rotateSpeed": 50.0,
+ "ready": 0
+}

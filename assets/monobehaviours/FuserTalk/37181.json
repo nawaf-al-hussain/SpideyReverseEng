@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 149
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21038628864
+ },
+ "m_Name": "",
+ "audioSource": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "sensitivity": 40.0,
+ "smoothing": 5.0,
+ "sample": 64,
+ "_mouthBlendshapeMesh": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_blendshapeIndex": 0,
+ "_head": {
+  "m_FileID": 0,
+  "m_PathID": 24166
+ },
+ "_headWobbleSmooth": 0.5,
+ "_headWobbleAmplitude": 15.0
+}

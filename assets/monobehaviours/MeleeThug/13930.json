@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1674
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31423725568
+ },
+ "m_Name": "",
+ "_attacks": [
+  "Thug_Attack1",
+  "Thug_Attack2",
+  "Thug_Attack3"
+ ]
+}

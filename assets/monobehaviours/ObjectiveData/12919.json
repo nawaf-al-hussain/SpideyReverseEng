@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25602031616
+ },
+ "m_Name": "8-Thugs1",
+ "_title": "Thugs Unleashed ",
+ "_objective": "Reach the crime area. Neutralize\narmed thugs before chaos spreads.\r",
+ "_subObjective": [],
+ "_color": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 1297
+ }
+}

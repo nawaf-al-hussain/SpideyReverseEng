@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1030
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 13774094336
+ },
+ "m_Name": "",
+ "isActive": 1,
+ "threatRating": 500,
+ "OnCheatingDetectionEvent": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "useInternetTime": 1,
+ "serverAddress": "https://google.com",
+ "serverCertificateHash": ""
+}

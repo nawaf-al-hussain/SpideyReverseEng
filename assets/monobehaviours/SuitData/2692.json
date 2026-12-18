@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "HoodFuser",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2467
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 37
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 39
+  }
+ ],
+ "UnlockMethod": 1,
+ "Amount": 0,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 310
+ },
+ "SuitName": "Hood Fuser",
+ "SuitDescription": "A <color=#ffc600>relaxed streetwear fit</color>, with an oversized black top and loose pant for a more laid back look.\nSimple, clean, and easygoing, with a <color=#ffc600>bold lightning mark</color> that keeps the whole outfit standing out.",
+ "AbilityIndex": 0
+}

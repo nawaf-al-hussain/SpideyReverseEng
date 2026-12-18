@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "PolyFuser",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2480
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 50
+  }
+ ],
+ "UnlockMethod": 0,
+ "Amount": 30000,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 314
+ },
+ "SuitName": "Poly Fuser",
+ "SuitDescription": "A blast from the past, <color=#ffc600>Poly Fuser</color> brings back the classic PSX era with its low poly style and retro vibes. Inspired by the old generation of games, this suit captures the nostalgic look of classic gaming.",
+ "AbilityIndex": 0
+}

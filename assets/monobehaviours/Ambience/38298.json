@@ -1,0 +1,110 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1191
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 2499805184
+ },
+ "m_Name": "",
+ "_masterVolume": 1.0,
+ "_cityBounds": {
+  "m_FileID": 0,
+  "m_PathID": 38065
+ },
+ "_cityAmbience": {
+  "m_FileID": 0,
+  "m_PathID": 34004
+ },
+ "_cityAltitude": {
+  "x": 30.0,
+  "y": 200.0
+ },
+ "_cityAltitudePitch": {
+  "x": 0.75,
+  "y": 1.0
+ },
+ "_cityAmbienceMaxVolume": 0.699999988079071,
+ "_rooftopAmbience": {
+  "m_FileID": 0,
+  "m_PathID": 33989
+ },
+ "_rooftopAmbienceMaxVolume": 0.5,
+ "_parkBounds": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 37752
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38098
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38031
+  }
+ ],
+ "_parkAmbience": {
+  "m_FileID": 0,
+  "m_PathID": 34003
+ },
+ "_parkAmbienceMaxVolume": 0.5,
+ "_windAmbience": {
+  "m_FileID": 0,
+  "m_PathID": 33991
+ },
+ "_windMaxVolume": 0.5,
+ "_windPitch": {
+  "x": 1.0,
+  "y": 1.2000000476837158
+ },
+ "_windVelocityMultiplier": 0.05000000074505806,
+ "_raining": 0,
+ "_rainAmbience": {
+  "m_FileID": 0,
+  "m_PathID": 34014
+ },
+ "_rainMaxVolume": 0.4000000059604645,
+ "_rainFloorFallOff": 20.0,
+ "_thunder": {
+  "m_FileID": 0,
+  "m_PathID": 33998
+ },
+ "_thunderSFX": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 963
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1035
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1018
+  }
+ ],
+ "_passbySFX": {
+  "m_FileID": 0,
+  "m_PathID": 34000
+ },
+ "_passbyAltitude": {
+  "x": 35.0,
+  "y": 100.0
+ },
+ "_passbyMinDistance": 35.0,
+ "_passbyMaxVolume": 0.30000001192092896,
+ "_passbyWeight": 0.0,
+ "_waterAmbience": {
+  "m_FileID": 0,
+  "m_PathID": 33987
+ },
+ "_waterAmbienceMaxVolume": 0.30000001192092896,
+ "_waterAltitude": {
+  "x": 30.0,
+  "y": 55.0
+ },
+ "_altitude": 33.04560470581055
+}

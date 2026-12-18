@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 620
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30517755904
+ },
+ "m_Name": "",
+ "qualityLevel": 4,
+ "edgeSharpness": 0.5,
+ "m_mainCamera": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "autoTextureUpdate": 1,
+ "mipmapBiasOverride": 0.5,
+ "mipMapUpdateFrequency": 2.0
+}

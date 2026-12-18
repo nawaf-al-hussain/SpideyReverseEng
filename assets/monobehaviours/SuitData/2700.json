@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "SuitStudio",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2485
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 21
+  }
+ ],
+ "UnlockMethod": 3,
+ "Amount": 0,
+ "MouthIndex": -1,
+ "BlinkIndex": -1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 295
+ },
+ "SuitName": "*Imported Suit",
+ "SuitDescription": "<color=#ffc600>Disclaimer:</color> Textures used in this suit are provided by players. We do not own, host, or claim rights to these textures. By using this feature, you confirm that you have the necessary rights or permissions to use any textures you import.",
+ "AbilityIndex": 0
+}

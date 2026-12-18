@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "GottaGetThereQuick",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 312
+ },
+ "subtitles": [
+  {
+   "_time": 0.025198938325047493,
+   "_subtitle": "Oh, crime spotted..."
+  },
+  {
+   "_time": 0.5981432199478149,
+   "_subtitle": "gotta get there quick."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

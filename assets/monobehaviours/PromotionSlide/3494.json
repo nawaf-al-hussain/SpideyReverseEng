@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 97
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12029263872
+ },
+ "m_Name": "",
+ "show": 0,
+ "_container": {
+  "m_FileID": 0,
+  "m_PathID": 2207
+ },
+ "_group": {
+  "m_FileID": 0,
+  "m_PathID": 3096
+ },
+ "_videoPlayer": {
+  "m_FileID": 0,
+  "m_PathID": 115
+ },
+ "android_url": "https://play.google.com/store/apps/details?id=com.rusergames.rysendawn",
+ "ios_url": "https://apps.apple.com/st/app/rysen-dawn/id6745735948"
+}

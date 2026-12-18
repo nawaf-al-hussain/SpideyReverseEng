@@ -1,0 +1,264 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14059307008
+ },
+ "m_Name": "",
+ "CamControl": {
+  "m_FileID": 0,
+  "m_PathID": 904
+ },
+ "Painter": {
+  "m_FileID": 0,
+  "m_PathID": 949
+ },
+ "Suit": {
+  "m_FileID": 0,
+  "m_PathID": 277
+ },
+ "MirrorSymmetry": {
+  "m_FileID": 0,
+  "m_PathID": 219
+ },
+ "ThumbnailCam": {
+  "m_FileID": 0,
+  "m_PathID": 276
+ },
+ "Fader": {
+  "m_FileID": 0,
+  "m_PathID": 744
+ },
+ "CameraMode": 1,
+ "ModeButton": {
+  "m_FileID": 0,
+  "m_PathID": 941
+ },
+ "ModesIcon": [
+  {
+   "m_FileID": 7,
+   "m_PathID": 1256
+  },
+  {
+   "m_FileID": 7,
+   "m_PathID": 1302
+  }
+ ],
+ "UndoRedo": {
+  "m_FileID": 0,
+  "m_PathID": 48
+ },
+ "CameraReset": {
+  "m_FileID": 0,
+  "m_PathID": 886
+ },
+ "Mirror": {
+  "m_FileID": 0,
+  "m_PathID": 853
+ },
+ "ShowContainer": 0,
+ "Container": {
+  "m_FileID": 0,
+  "m_PathID": 705
+ },
+ "ShowContainerButton": {
+  "m_FileID": 0,
+  "m_PathID": 1101
+ },
+ "CurrentTab": 0,
+ "HideContainerButton": {
+  "m_FileID": 0,
+  "m_PathID": 1109
+ },
+ "Tab_Buttons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 956
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 962
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 860
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 916
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1140
+  }
+ ],
+ "Tabs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 741
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 747
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 751
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 746
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 745
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 749
+  }
+ ],
+ "BrushButton": {
+  "m_FileID": 0,
+  "m_PathID": 965
+ },
+ "ShowBrushPanel": 0,
+ "BrushPanel": {
+  "m_FileID": 0,
+  "m_PathID": 750
+ },
+ "BrushContainer": {
+  "m_FileID": 0,
+  "m_PathID": 700
+ },
+ "BrushTemplate": {
+  "m_FileID": 0,
+  "m_PathID": 842
+ },
+ "Brushes": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 26
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 35
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 36
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 24
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 25
+  }
+ ],
+ "UnEquipedAccessories": [],
+ "EquipedAccessories": [],
+ "EquipedAccessoriesObject": [],
+ "SelectedAccessory": 0,
+ "AccessoryIsolated": 0,
+ "SelectedAccessoryName": {
+  "m_FileID": 0,
+  "m_PathID": 766
+ },
+ "SelectedAccessoryThumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 1092
+ },
+ "AccessoryButtons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 820
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 977
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1132
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 925
+  }
+ ],
+ "ShowEquipAccPanel": 0,
+ "EquipAccPanel": {
+  "m_FileID": 0,
+  "m_PathID": 742
+ },
+ "EquipedAccessoriesContainer": {
+  "m_FileID": 0,
+  "m_PathID": 543
+ },
+ "ShowUnequipAccPanel": 0,
+ "UnequipAccPanel": {
+  "m_FileID": 0,
+  "m_PathID": 748
+ },
+ "UnEquipedAccessoriesContainer": {
+  "m_FileID": 0,
+  "m_PathID": 527
+ },
+ "AccessoryTemplate": {
+  "m_FileID": 0,
+  "m_PathID": 920
+ },
+ "CameraSensitivity": {
+  "m_FileID": 0,
+  "m_PathID": 840
+ },
+ "BrushSize": {
+  "m_FileID": 0,
+  "m_PathID": 864
+ },
+ "BrushAngle": {
+  "m_FileID": 0,
+  "m_PathID": 1083
+ },
+ "DownloadURL": {
+  "m_FileID": 0,
+  "m_PathID": 868
+ },
+ "ShowSavePanel": 0,
+ "SavePanel": {
+  "m_FileID": 0,
+  "m_PathID": 739
+ },
+ "SaveInputField": {
+  "m_FileID": 0,
+  "m_PathID": 953
+ },
+ "MessageContainer": {
+  "m_FileID": 0,
+  "m_PathID": 600
+ },
+ "MessageBoxTemplate": {
+  "m_FileID": 2,
+  "m_PathID": 2753
+ },
+ "_uiSFX": [
+  {
+   "m_FileID": 6,
+   "m_PathID": 308
+  },
+  {
+   "m_FileID": 7,
+   "m_PathID": 1104
+  },
+  {
+   "m_FileID": 6,
+   "m_PathID": 301
+  }
+ ]
+}

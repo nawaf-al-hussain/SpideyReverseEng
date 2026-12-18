@@ -1,0 +1,140 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 286
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17683185664
+ },
+ "m_Name": "",
+ "defaultTab": 0,
+ "_tabs": [
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 3702
+   },
+   "_buttonColor": {
+    "r": 1.0,
+    "g": 0.7764706015586853,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "_tab": {
+    "m_FileID": 0,
+    "m_PathID": 255
+   },
+   "_lucyDraw": {
+    "m_FileID": 0,
+    "m_PathID": 3904
+   }
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 3784
+   },
+   "_buttonColor": {
+    "r": 1.0,
+    "g": 0.7764706015586853,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "_tab": {
+    "m_FileID": 0,
+    "m_PathID": 64
+   },
+   "_lucyDraw": {
+    "m_FileID": 0,
+    "m_PathID": 3836
+   }
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 3847
+   },
+   "_buttonColor": {
+    "r": 1.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "_tab": {
+    "m_FileID": 0,
+    "m_PathID": 39
+   },
+   "_lucyDraw": {
+    "m_FileID": 0,
+    "m_PathID": 3884
+   }
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 3501
+   },
+   "_buttonColor": {
+    "r": 1.0,
+    "g": 0.7764706015586853,
+    "b": 0.0,
+    "a": 1.0
+   },
+   "_tab": {
+    "m_FileID": 0,
+    "m_PathID": 183
+   },
+   "_lucyDraw": {
+    "m_FileID": 0,
+    "m_PathID": 3365
+   }
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 3418
+   },
+   "_buttonColor": {
+    "r": 0.0,
+    "g": 0.5568627715110779,
+    "b": 0.9921569228172302,
+    "a": 1.0
+   },
+   "_tab": {
+    "m_FileID": 0,
+    "m_PathID": 42
+   },
+   "_lucyDraw": {
+    "m_FileID": 0,
+    "m_PathID": 3480
+   }
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 3997
+   },
+   "_buttonColor": {
+    "r": 0.6823529601097107,
+    "g": 0.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "_tab": {
+    "m_FileID": 0,
+    "m_PathID": 406
+   },
+   "_lucyDraw": {
+    "m_FileID": 0,
+    "m_PathID": 3644
+   }
+  }
+ ],
+ "promotionPriority": 0,
+ "moneyText": {
+  "m_FileID": 0,
+  "m_PathID": 3157
+ }
+}

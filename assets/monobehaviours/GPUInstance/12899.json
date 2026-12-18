@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1744830464
+ },
+ "m_Name": "Path_1_END",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 563
+ },
+ "material": {
+  "m_FileID": 0,
+  "m_PathID": 33
+ },
+ "shadowCasting": 0,
+ "receiveShadows": 1
+}

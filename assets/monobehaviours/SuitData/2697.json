@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "ShockWave",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2464
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 51
+  }
+ ],
+ "UnlockMethod": 0,
+ "Amount": 15000,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 303
+ },
+ "SuitName": "ShockWave",
+ "SuitDescription": "A sleek <color=#ffc600>tactile suit</color> with energy lines that <color=#ffc600>absorb raw power</color>. The vents release <color=#ffc600>magnetic bursts</color> to balance the charge. Built for battle and comfort.<color=#ffc600> Shockwave</color> awaits, if luck\u2019s on your side.",
+ "AbilityIndex": 0
+}

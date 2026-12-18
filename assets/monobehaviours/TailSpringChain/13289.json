@@ -1,0 +1,61 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2222
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19411238912
+ },
+ "m_Name": "",
+ "bones": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 5014
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7652
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7942
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7821
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5830
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5411
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7351
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7433
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5469
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 8080
+  }
+ ],
+ "boneAxis": {
+  "x": -1.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "stiffness": 0.20000000298023224,
+ "drag": 0.4000000059604645
+}

@@ -1,0 +1,75 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 316
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17246978048
+ },
+ "m_Name": "",
+ "currentNotice": {
+  "title": "",
+  "content": "",
+  "media": "",
+  "more_info": "",
+  "button_text": "",
+  "show_always": "",
+  "created_at": "",
+  "created_at_formatted": ""
+ },
+ "cooldown": 60,
+ "cooldownInterval": 120,
+ "show": 0,
+ "canvas": {
+  "m_FileID": 0,
+  "m_PathID": 38
+ },
+ "container": {
+  "m_FileID": 0,
+  "m_PathID": 2510
+ },
+ "loader": {
+  "m_FileID": 0,
+  "m_PathID": 244
+ },
+ "noAnnouncement": {
+  "m_FileID": 0,
+  "m_PathID": 444
+ },
+ "refresh": {
+  "m_FileID": 0,
+  "m_PathID": 3581
+ },
+ "titleText": {
+  "m_FileID": 0,
+  "m_PathID": 3216
+ },
+ "contentText": {
+  "m_FileID": 0,
+  "m_PathID": 3214
+ },
+ "timeText": {
+  "m_FileID": 0,
+  "m_PathID": 3221
+ },
+ "mediaImage": {
+  "m_FileID": 0,
+  "m_PathID": 3652
+ },
+ "actionButton": {
+  "m_FileID": 0,
+  "m_PathID": 375
+ },
+ "actionButtonText": {
+  "m_FileID": 0,
+  "m_PathID": 3156
+ },
+ "hideWhenShow": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3099
+  }
+ ]
+}

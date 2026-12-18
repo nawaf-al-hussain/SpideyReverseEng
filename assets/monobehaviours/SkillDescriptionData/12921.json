@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "1-Swing",
+ "_title": "Swing",
+ "_identifier": "Swing",
+ "_description": "Master the iconic <color=#ffc600>swing</color> across the skyline.\nOtherwise\u2026 enjoy the world\u2019s longest <color=#ffc600>walkathon</color>.",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1366
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1366
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1366
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1366
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1366
+  }
+ ],
+ "_cost": [
+  400,
+  1000,
+  2500,
+  6000,
+  10000
+ ],
+ "_type": 3
+}

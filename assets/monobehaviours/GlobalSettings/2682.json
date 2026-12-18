@@ -1,0 +1,55 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5972688896
+ },
+ "m_Name": "GlobalSettings",
+ "PlayerPreferences_Verify_Integrity": 1,
+ "PlayerPreferences_Hash_Key": 1,
+ "PlayerPreferences_Value_Encryption_Key": "",
+ "PlayerPreferences_Allow_Read_Any_Owner": 1,
+ "Android_Enable_Development": 0,
+ "Android_AllowAllAppStores": 1,
+ "Android_AllowedAppStores": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "Android_AllowedCustomAppStores": [],
+ "Android_VerifyAppHash": 0,
+ "Android_AppHashAlgorithm": 3,
+ "Android_AppHashEndpoint": "https://your-server.com/hash?version={version}",
+ "Android_VerifyAppFingerprint": 1,
+ "Android_AppFingerprintAlgorithm": 3,
+ "Android_AppFingerprint": "5B:B9:43:EA:16:4A:1B:94:9E:84:AA:3E:5F:8B:E8:7D:C4:C2:BF:DF:A3:05:39:9A:9A:AB:01:5F:98:5A:D7:E7",
+ "Android_UseWhitelistingForLibraries": 1,
+ "Android_WhitelistedLibraries": [
+  "libmain.so",
+  "libmono-native.so",
+  "libmonobdwgc-2.0.so",
+  "libMonoPosixHelper.so",
+  "libunity.so"
+ ],
+ "Android_BlacklistedLibraries": [],
+ "Android_UseBlacklistingforApplication": 0,
+ "Android_BlacklistedApplications": [
+  "com.cheating.app",
+  "catch_.me_.if_.you_.can_"
+ ]
+}

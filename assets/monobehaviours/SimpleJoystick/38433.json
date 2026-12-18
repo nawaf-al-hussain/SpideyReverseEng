@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1308
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16508780544
+ },
+ "m_Name": "",
+ "MovementRange": 50.0,
+ "HorizontalAxisName": "Horizontal",
+ "VerticalAxisName": "Vertical",
+ "HideOnRelease": 1,
+ "MoveBase": 0,
+ "SnapsToFinger": 1,
+ "JoystickMoveAxis": -1,
+ "JoystickBase": {
+  "m_FileID": 0,
+  "m_PathID": 38435
+ },
+ "Stick": {
+  "m_FileID": 0,
+  "m_PathID": 38445
+ },
+ "TouchZone": {
+  "m_FileID": 0,
+  "m_PathID": 36432
+ },
+ "released": 0,
+ "magnitude_": {
+  "x": 0.0,
+  "y": 0.0
+ }
+}

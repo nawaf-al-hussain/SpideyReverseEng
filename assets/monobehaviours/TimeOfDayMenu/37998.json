@@ -1,0 +1,169 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 895
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21927821312
+ },
+ "m_Name": "",
+ "cityLighting": {
+  "m_FileID": 0,
+  "m_PathID": 37277
+ },
+ "_lightings": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 12951
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12950
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12945
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12946
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12947
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12953
+  }
+ ],
+ "currentLighting": 0,
+ "_buttons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 40960
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41724
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41698
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38864
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37792
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38805
+  }
+ ],
+ "_extraEffects": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 36681
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36688
+  }
+ ],
+ "_loadingBar": {
+  "m_FileID": 0,
+  "m_PathID": 37576
+ },
+ "OnLightingChanged": {
+  "m_PersistentCalls": {
+   "m_Calls": [
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 321
+     },
+     "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+     "m_MethodName": "SetActive",
+     "m_Mode": 6,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    }
+   ]
+  }
+ },
+ "_shine": {
+  "m_FileID": 0,
+  "m_PathID": 36392
+ },
+ "_pickText": {
+  "m_FileID": 0,
+  "m_PathID": 36629
+ },
+ "_Sky1": {
+  "m_FileID": 0,
+  "m_PathID": 39904
+ },
+ "_Sky2": {
+  "m_FileID": 0,
+  "m_PathID": 38649
+ },
+ "_FG1": {
+  "m_FileID": 0,
+  "m_PathID": 39366
+ },
+ "_FG2": {
+  "m_FileID": 0,
+  "m_PathID": 40210
+ },
+ "_Effects": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_options": {
+  "m_FileID": 0,
+  "m_PathID": 37731
+ },
+ "_customLightingManager": {
+  "m_FileID": 0,
+  "m_PathID": 37119
+ },
+ "_customLightingMenu": {
+  "m_FileID": 0,
+  "m_PathID": 415
+ },
+ "_customLightingFadeGroup": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 36684
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36691
+  }
+ ],
+ "_unknownSky": {
+  "m_FileID": 2,
+  "m_PathID": 1166
+ },
+ "_unknownFG": {
+  "m_FileID": 2,
+  "m_PathID": 1183
+ },
+ "openedByApp": 0
+}

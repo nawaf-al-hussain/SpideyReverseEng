@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9529458688
+ },
+ "m_Name": "LevelPlayMediationSettings",
+ "EnableIronsourceSDKInitAPI": 1,
+ "AndroidAppKey": "239dcde05",
+ "IOSAppKey": "23a45d11d",
+ "DeclareAD_IDPermission": 1,
+ "EnableAdapterDebug": 1,
+ "EnableIntegrationHelper": 0
+}

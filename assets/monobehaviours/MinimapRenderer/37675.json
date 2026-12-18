@@ -1,0 +1,120 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 586
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15770583040
+ },
+ "m_Name": "",
+ "_minimapCamera": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_layerMask": {
+  "m_Bits": 2147483648
+ },
+ "_minimapTexture": {
+  "m_FileID": 2,
+  "m_PathID": 1124
+ },
+ "_minimapMesh": {
+  "m_FileID": 0,
+  "m_PathID": 1101
+ },
+ "_rotationOffset": {
+  "x": 90.0,
+  "y": 90.0,
+  "z": 0.0
+ },
+ "_zoomMinMax": {
+  "x": 300.0,
+  "y": 750.0
+ },
+ "_zoomOut": 0.0,
+ "_miniMode": 1,
+ "_miniModeSize": 100.0,
+ "_marker": {
+  "m_FileID": 0,
+  "m_PathID": 35417
+ },
+ "_waypointMarker": {
+  "m_FileID": 0,
+  "m_PathID": 35519
+ },
+ "_activeWaypoints": [],
+ "minimapTouchRegion": {
+  "m_FileID": 0,
+  "m_PathID": 625
+ },
+ "_mainElements": {
+  "m_FileID": 0,
+  "m_PathID": 36667
+ },
+ "zoomSpeed": -0.10000000149011612,
+ "panSpeed": 0.10000000149011612,
+ "_pan": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "panBounds": {
+  "m_Center": {
+   "x": -318.0299987792969,
+   "y": 0.0,
+   "z": -91.56999969482422
+  },
+  "m_Extent": {
+   "x": 2250.0,
+   "y": 0.0,
+   "z": 1500.0
+  }
+ },
+ "_material": {
+  "m_FileID": 2,
+  "m_PathID": 15
+ },
+ "_unlockPoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 14257
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14249
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14195
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14373
+  }
+ ],
+ "_unlockRadius": [
+  2000.0,
+  2000.0,
+  2000.0,
+  2000.0
+ ],
+ "_unlockAlpha": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "waypointWorldPos": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "dontControl": 0,
+ "waypointWorldPosDebug": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ }
+}

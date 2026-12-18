@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 137
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29460791296
+ },
+ "m_Name": "",
+ "fuser": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "camControl": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "backgroundMusic": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_currentSequence": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_list": {
+  "m_FileID": 0,
+  "m_PathID": 37174
+ },
+ "_canvas": {
+  "m_FileID": 0,
+  "m_PathID": 36684
+ },
+ "_liveOverlay": {
+  "m_FileID": 0,
+  "m_PathID": 538
+ },
+ "_fader": {
+  "m_FileID": 0,
+  "m_PathID": 36674
+ },
+ "_fade": 0
+}

@@ -1,0 +1,77 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4059
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29561454592
+ },
+ "m_Name": "",
+ "Waypoint": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "Waypoint3D": {
+  "m_FileID": 0,
+  "m_PathID": 6118
+ },
+ "Waypoint2D": {
+  "m_FileID": 0,
+  "m_PathID": 12565
+ },
+ "WaypointMesh": {
+  "m_FileID": 0,
+  "m_PathID": 7749
+ },
+ "WaypointIcons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1276
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1219
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1218
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1297
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1271
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1216
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1227
+  },
+  {
+   "m_FileID": 6,
+   "m_PathID": 430
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1298
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1295
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1260
+  }
+ ],
+ "Marked": 0,
+ "Visible": 0
+}

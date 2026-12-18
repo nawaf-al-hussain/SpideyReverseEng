@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ThugsMessingAround",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 262
+ },
+ "subtitles": [
+  {
+   "_time": 0.02122015878558159,
+   "_subtitle": "Seems like thugs messing around again..."
+  },
+  {
+   "_time": 0.6763925552368164,
+   "_subtitle": "time to stop \u2019em."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

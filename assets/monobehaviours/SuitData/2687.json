@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "Dummy",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2489
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 41
+  }
+ ],
+ "UnlockMethod": 0,
+ "Amount": 25000,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 294
+ },
+ "SuitName": "Dummy Fuser",
+ "SuitDescription": "Identical to the classic suit, except it\u2019s mounted on a robotic body. This robotic version is referred to as the <color=#ffc600>Dummy Fuser</color>.",
+ "AbilityIndex": 0
+}

@@ -1,0 +1,111 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2222
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3774873600
+ },
+ "m_Name": "",
+ "SpitSFX": {
+  "m_FileID": 0,
+  "m_PathID": 9480
+ },
+ "SpitPoint": {
+  "m_FileID": 0,
+  "m_PathID": 5555
+ },
+ "tongueLoop": {
+  "m_FileID": 0,
+  "m_PathID": 9567
+ },
+ "tongueBones": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 7139
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6869
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5629
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 6121
+  }
+ ],
+ "tongueFactor": 0.0,
+ "Siliva": {
+  "m_FileID": 0,
+  "m_PathID": 11107
+ },
+ "RunSpeed": 12.0,
+ "AttackRange": 10.0,
+ "AttackTime": {
+  "x": 3.0,
+  "y": 5.0
+ },
+ "GranadePrefab": {
+  "m_FileID": 0,
+  "m_PathID": 13536
+ },
+ "GranadePoint": {
+  "m_FileID": 0,
+  "m_PathID": 7686
+ },
+ "DashSpeed": 35.0,
+ "DashArrow": {
+  "m_FileID": 0,
+  "m_PathID": 5346
+ },
+ "combatBounds": {
+  "m_FileID": 0,
+  "m_PathID": 13546
+ },
+ "excludeBounds": {
+  "m_FileID": 0,
+  "m_PathID": 14098
+ },
+ "Egg": {
+  "m_FileID": 0,
+  "m_PathID": 3530
+ },
+ "SmallFries": {
+  "m_FileID": 0,
+  "m_PathID": 13905
+ },
+ "EggEffect": {
+  "m_FileID": 0,
+  "m_PathID": 2142
+ },
+ "HealthBar": {
+  "m_FileID": 0,
+  "m_PathID": 12337
+ },
+ "HealthBarValue": {
+  "m_FileID": 0,
+  "m_PathID": 13503
+ },
+ "Hurt": {
+  "m_FileID": 0,
+  "m_PathID": 9825
+ },
+ "Claw": {
+  "m_FileID": 0,
+  "m_PathID": 9911
+ },
+ "ClawSwipe": {
+  "m_FileID": 0,
+  "m_PathID": 9955
+ },
+ "Footstep": {
+  "m_FileID": 0,
+  "m_PathID": 9730
+ },
+ "currentSpawn": 0
+}

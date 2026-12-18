@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 550
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8053063680
+ },
+ "m_Name": "",
+ "MasterVolume": 1.0,
+ "_loop": {
+  "m_FileID": 0,
+  "m_PathID": 33983
+ },
+ "_tail": {
+  "m_FileID": 0,
+  "m_PathID": 33997
+ },
+ "_forceFade": 0,
+ "swing_start": {
+  "m_FileID": 2,
+  "m_PathID": 1052
+ },
+ "swing_loop": {
+  "m_FileID": 2,
+  "m_PathID": 1008
+ },
+ "swing_volume": 0.03500000014901161,
+ "swing_cutscene_volume": 0.10000000149011612,
+ "_forceSwing": 0,
+ "_swingPlaying": 0,
+ "combat_loop": {
+  "m_FileID": 2,
+  "m_PathID": 961
+ },
+ "combat_volume": 0.30000001192092896,
+ "combat_cutscene_volume": 0.6000000238418579,
+ "_forceCombat": 0,
+ "_combatPlaying": 0,
+ "sequencial_loop": {
+  "m_FileID": 0,
+  "m_PathID": 34006
+ },
+ "sequential_volume": 0.20000000298023224,
+ "sequencial_clips": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 967
+  }
+ ],
+ "_playSequencial": 0
+}

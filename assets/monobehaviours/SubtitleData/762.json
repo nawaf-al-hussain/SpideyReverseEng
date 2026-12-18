@@ -1,0 +1,144 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Cutscene_1",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 265
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "Hey everyone!"
+  },
+  {
+   "_time": 0.019999999552965164,
+   "_subtitle": "I'm Fin Flowman."
+  },
+  {
+   "_time": 0.043130990117788315,
+   "_subtitle": "Just your regular college dude, nothing fancy."
+  },
+  {
+   "_time": 0.08146964758634567,
+   "_subtitle": "I'm the type of guy who's just quiet, y'know?"
+  },
+  {
+   "_time": 0.12939296662807465,
+   "_subtitle": "Bullied often, kinda outcast,"
+  },
+  {
+   "_time": 0.15974441170692444,
+   "_subtitle": "typical 'background character' vibes."
+  },
+  {
+   "_time": 0.194888174533844,
+   "_subtitle": "So it was just another day."
+  },
+  {
+   "_time": 0.2352406233549118,
+   "_subtitle": "I was feelin' super drained"
+  },
+  {
+   "_time": 0.25399360060691833,
+   "_subtitle": "and just sittin' on this old campus bench with my energy drink."
+  },
+  {
+   "_time": 0.30479055643081665,
+   "_subtitle": "Thought I'd just chug it and, y'know, power through like always."
+  },
+  {
+   "_time": 0.35782748460769653,
+   "_subtitle": "But here's where it gets weird."
+  },
+  {
+   "_time": 0.3838038146495819,
+   "_subtitle": "Out of nowhere, someone freaks out"
+  },
+  {
+   "_time": 0.41054314374923706,
+   "_subtitle": " and throws this alien spider."
+  },
+  {
+   "_time": 0.43450480699539185,
+   "_subtitle": "can you believe that?"
+  },
+  {
+   "_time": 0.45527157187461853,
+   "_subtitle": "And guess where it lands?"
+  },
+  {
+   "_time": 0.47514745593070984,
+   "_subtitle": "Yep, right into my drink."
+  },
+  {
+   "_time": 0.5031948685646057,
+   "_subtitle": "Like, seriously?"
+  },
+  {
+   "_time": 0.5206080079078674,
+   "_subtitle": "Perfect aim, huh?"
+  },
+  {
+   "_time": 0.5399361252784729,
+   "_subtitle": "Me? Totally clueless."
+  },
+  {
+   "_time": 0.5686901211738586,
+   "_subtitle": "Took a big sip"
+  },
+  {
+   "_time": 0.5814696550369263,
+   "_subtitle": "and something's wrong like, really wrong."
+  },
+  {
+   "_time": 0.6485623121261597,
+   "_subtitle": "My whole body felt like it was glitching."
+  },
+  {
+   "_time": 0.6805111765861511,
+   "_subtitle": " Like I short-circuited or something."
+  },
+  {
+   "_time": 0.7120043039321899,
+   "_subtitle": "Muscles tensed, hands twitching, chest pounding."
+  },
+  {
+   "_time": 0.7648506164550781,
+   "_subtitle": "Blood, DNA, weird visuals, all messed up."
+  },
+  {
+   "_time": 0.8060986995697021,
+   "_subtitle": "Yep, I know it's super gross, but that's how it happened."
+  },
+  {
+   "_time": 0.8541730642318726,
+   "_subtitle": "That's how I became..."
+  },
+  {
+   "_time": 0.8785942196846008,
+   "_subtitle": "well, not *BEEP*. "
+  },
+  {
+   "_time": 0.8993610143661499,
+   "_subtitle": "But I'm kinda the fused version"
+  },
+  {
+   "_time": 0.9297124743461609,
+   "_subtitle": "The Spider Fuser."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

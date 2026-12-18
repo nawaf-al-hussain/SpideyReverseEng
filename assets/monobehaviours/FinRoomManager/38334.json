@@ -1,0 +1,84 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1222
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30467424256
+ },
+ "m_Name": "",
+ "FuserRoom": {
+  "m_FileID": 0,
+  "m_PathID": 12649
+ },
+ "_apartment_entry": {
+  "m_FileID": 0,
+  "m_PathID": 14306
+ },
+ "_apartment_exit": {
+  "m_FileID": 0,
+  "m_PathID": 14258
+ },
+ "_radius": 1.0,
+ "isInside": 0,
+ "_interval": 0.20000000298023224,
+ "marker": {
+  "m_FileID": 0,
+  "m_PathID": 5147
+ },
+ "roomLighting": {
+  "m_FileID": 2,
+  "m_PathID": 12943
+ },
+ "closet": {
+  "m_FileID": 0,
+  "m_PathID": 14411
+ },
+ "bed": {
+  "m_FileID": 0,
+  "m_PathID": 14261
+ },
+ "beanbag": {
+  "m_FileID": 0,
+  "m_PathID": 14262
+ },
+ "fan": {
+  "m_FileID": 0,
+  "m_PathID": 38595
+ },
+ "hologram": {
+  "m_FileID": 0,
+  "m_PathID": 39020
+ },
+ "chair": {
+  "m_FileID": 0,
+  "m_PathID": 14401
+ },
+ "joystick": {
+  "m_FileID": 2,
+  "m_PathID": 1415
+ },
+ "gamingLight": {
+  "m_FileID": 0,
+  "m_PathID": 34052
+ },
+ "backButtonCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 182
+ },
+ "isNight": 0,
+ "DayColor": {
+  "r": 0.29019609093666077,
+  "g": 0.2862745225429535,
+  "b": 0.3019607961177826,
+  "a": 1.0
+ },
+ "NightColor": {
+  "r": 0.15294118225574493,
+  "g": 0.15294118225574493,
+  "b": 0.2078431397676468,
+  "a": 1.0
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Released_Im_Cooked",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 314
+ },
+ "subtitles": [
+  {
+   "_time": 0.035114504396915436,
+   "_subtitle": "Man..."
+  },
+  {
+   "_time": 0.1389313042163849,
+   "_subtitle": "I really should delete this video soon."
+  },
+  {
+   "_time": 0.5709923505783081,
+   "_subtitle": "If it leaks..."
+  },
+  {
+   "_time": 0.8244274854660034,
+   "_subtitle": "I'm cooked."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

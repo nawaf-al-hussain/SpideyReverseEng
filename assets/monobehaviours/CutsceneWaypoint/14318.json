@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3392
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15804137472
+ },
+ "m_Name": "",
+ "_cutscene": "Cutscene_3_C_1",
+ "onStart": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "_destroyDelay": 0.0,
+ "_waypoint": {
+  "m_FileID": 0,
+  "m_PathID": 5201
+ },
+ "_radius": 20.0,
+ "_marker": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "onEnter": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "_waypointID": 1,
+ "_waypointColor": {
+  "r": 0.7137255072593689,
+  "g": 1.0,
+  "b": 0.30980393290519714,
+  "a": 1.0
+ },
+ "_marked": 1
+}

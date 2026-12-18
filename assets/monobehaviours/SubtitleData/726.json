@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ThatwasWorkout",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 313
+ },
+ "subtitles": [
+  {
+   "_time": 0.013368983753025532,
+   "_subtitle": "Whoo\u2026"
+  },
+  {
+   "_time": 0.39839571714401245,
+   "_subtitle": "alright, that was a workout."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

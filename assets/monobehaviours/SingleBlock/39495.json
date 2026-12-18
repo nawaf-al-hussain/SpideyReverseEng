@@ -1,0 +1,302 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8916
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 318767104
+ },
+ "m_Name": "",
+ "CurrentQuality": 3,
+ "bounds": {
+  "m_Center": {
+   "x": 60.895751953125,
+   "y": 22.038284301757812,
+   "z": -74.3914794921875
+  },
+  "m_Extent": {
+   "x": 60.895751953125,
+   "y": 22.044204711914062,
+   "z": 74.3914794921875
+  }
+ },
+ "LOW_ID": 1,
+ "BASE_ID": 0,
+ "LOD0": {
+  "m_FileID": 0,
+  "m_PathID": 12097
+ },
+ "LOD1": {
+  "m_FileID": 0,
+  "m_PathID": 1753
+ },
+ "LOD2": {
+  "m_FileID": 0,
+  "m_PathID": 1431
+ },
+ "DATA": {
+  "m_FileID": 0,
+  "m_PathID": 7855
+ },
+ "LIGHTS": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TreePoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 25940
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22096
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16202
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 15800
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16766
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20236
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23867
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18730
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24638
+  }
+ ],
+ "ParkedPoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 17680
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16585
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23900
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17247
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17147
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18882
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23225
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20863
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24649
+  }
+ ],
+ "GraffitiPoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 23764
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16793
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22642
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22124
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 15622
+  }
+ ],
+ "BillboardPoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 21106
+  }
+ ],
+ "NPC": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 43930
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42055
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42989
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42132
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43499
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43970
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42126
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43176
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44695
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43360
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43394
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44144
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42036
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43141
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43624
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42407
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44361
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45407
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45271
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43569
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43793
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43276
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42559
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43561
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42343
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44294
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43102
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44387
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44565
+  }
+ ],
+ "BirdsPoint": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 14602
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 15358
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19443
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21621
+  }
+ ],
+ "BirdFlock": {
+  "m_FileID": 0,
+  "m_PathID": 19308
+ },
+ "TrafficPath": {
+  "m_FileID": 0,
+  "m_PathID": 21550
+ },
+ "TrafficId": 0,
+ "CullTraffic": 0,
+ "EnemySpawnPoints": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "PizzaSpawnPoints": []
+}

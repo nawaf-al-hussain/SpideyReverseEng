@@ -1,0 +1,49 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4442
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8891924480
+ },
+ "m_Name": "",
+ "_current": 0,
+ "_swingTutorial": {
+  "m_FileID": 0,
+  "m_PathID": 12668
+ },
+ "_moveTutorial": {
+  "m_FileID": 0,
+  "m_PathID": 12656
+ },
+ "_notGettingThereFast": {
+  "m_FileID": 6,
+  "m_PathID": 764
+ },
+ "_openPhoneTutorial": {
+  "m_FileID": 0,
+  "m_PathID": 12661
+ },
+ "_openSkillTutorial": {
+  "m_FileID": 0,
+  "m_PathID": 12630
+ },
+ "_skillMenuTutorial": {
+  "m_FileID": 0,
+  "m_PathID": 12616
+ },
+ "_airZipTutorial": {
+  "m_FileID": 0,
+  "m_PathID": 12647
+ },
+ "_combatTutorial": {
+  "m_FileID": 0,
+  "m_PathID": 12660
+ },
+ "_dodgeTutorial": {
+  "m_FileID": 0,
+  "m_PathID": 12650
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1924
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26977763328
+ },
+ "m_Name": "",
+ "Type": 1,
+ "speed": 35.0,
+ "arcHeight": 5.0,
+ "blastTime": 1.0,
+ "_timeBeat": 0.0,
+ "_granadeFill": {
+  "m_FileID": 0,
+  "m_PathID": 13512
+ }
+}

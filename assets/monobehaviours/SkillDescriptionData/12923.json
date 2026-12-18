@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "11-CornerDive",
+ "_title": "Corner Dive",
+ "_identifier": "CornerDive",
+ "_description": "Corner Dive \u2013 Leap off edges and <color=#ffc600>dive with style</color>.\nSkip it, and you\u2019ll just <color=#ffc600>faceplant in Starfall</color>.",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1357
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1354
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1364
+  }
+ ],
+ "_cost": [
+  650,
+  1300,
+  2600
+ ],
+ "_type": 0
+}

@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "TimeToTakeDown",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 276
+ },
+ "subtitles": [
+  {
+   "_time": 0.007957560010254383,
+   "_subtitle": "Guess it\u2019s time to take down some bad guys."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

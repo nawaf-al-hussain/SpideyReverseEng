@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 448
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15183380480
+ },
+ "m_Name": "",
+ "applyInstant": 0,
+ "currentDub": "English",
+ "_currentLangText": {
+  "m_FileID": 0,
+  "m_PathID": 3151
+ },
+ "_dubSelectionScreen": {
+  "m_FileID": 0,
+  "m_PathID": 125
+ },
+ "_container": {
+  "m_FileID": 0,
+  "m_PathID": 2445
+ },
+ "_instance": {
+  "m_FileID": 0,
+  "m_PathID": 133
+ },
+ "_refresh": {
+  "m_FileID": 0,
+  "m_PathID": 274
+ },
+ "holder": {
+  "m_FileID": 2,
+  "m_PathID": 719
+ }
+}

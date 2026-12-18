@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ImproveMySwing",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 304
+ },
+ "subtitles": [
+  {
+   "_time": 0.014285714365541935,
+   "_subtitle": "I should improve my swinging skills."
+  },
+  {
+   "_time": 0.5673469305038452,
+   "_subtitle": "So I can live stream my swings."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

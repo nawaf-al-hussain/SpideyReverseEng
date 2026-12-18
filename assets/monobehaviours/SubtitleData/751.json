@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "DidMeDirty",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 303
+ },
+ "subtitles": [
+  {
+   "_time": 0.038922157138586044,
+   "_subtitle": "Ahh!"
+  },
+  {
+   "_time": 0.3502993881702423,
+   "_subtitle": "That wall did me dirty."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

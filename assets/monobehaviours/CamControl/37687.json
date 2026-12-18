@@ -1,0 +1,280 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 595
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19629342720
+ },
+ "m_Name": "",
+ "_deadCam": 0,
+ "_cutscene": 0,
+ "_disableFOV": 0,
+ "ignoreColliders": 0,
+ "fuser": {
+  "m_FileID": 0,
+  "m_PathID": 37858
+ },
+ "pitchClamp": {
+  "x": -75.0,
+  "y": 75.0
+ },
+ "sensitive": 1.0,
+ "collision": {
+  "method": 3,
+  "factorPI": 0.10000000149011612,
+  "mask": {
+   "m_Bits": 4215
+  },
+  "debug": 0,
+  "colliding": 0
+ },
+ "DynamicFOV": {
+  "pulseEvents": [],
+  "lerpSpeed": 15.0,
+  "onValueChanged": {
+   "m_PersistentCalls": {
+    "m_Calls": []
+   }
+  }
+ },
+ "ParallelTarget": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "currentProperties": {
+  "name": "",
+  "offset": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "fov": 55.0,
+  "fov_velocity_multiplier": 1.0,
+  "additionalValues": []
+ },
+ "properties": [
+  {
+   "name": "Movement",
+   "offset": {
+    "x": 0.0,
+    "y": -0.5,
+    "z": 4.0
+   },
+   "fov": 45.0,
+   "fov_velocity_multiplier": 1.0,
+   "additionalValues": []
+  },
+  {
+   "name": "Swing",
+   "offset": {
+    "x": 0.0,
+    "y": -1.3808274269104004,
+    "z": 5.800000190734863
+   },
+   "fov": 55.0,
+   "fov_velocity_multiplier": 1.0,
+   "additionalValues": [
+    -0.20000000298023224,
+    -0.800000011920929,
+    50.0,
+    70.0
+   ]
+  },
+  {
+   "name": "Air",
+   "offset": {
+    "x": 0.0,
+    "y": -0.6000000238418579,
+    "z": 5.25
+   },
+   "fov": 55.0,
+   "fov_velocity_multiplier": 0.5,
+   "additionalValues": [
+    5.25,
+    7.0
+   ]
+  },
+  {
+   "name": "Wall Crawling",
+   "offset": {
+    "x": 0.0,
+    "y": 0.2433333396911621,
+    "z": 2.5
+   },
+   "fov": 55.0,
+   "fov_velocity_multiplier": 0.5,
+   "additionalValues": []
+  },
+  {
+   "name": "Fall",
+   "offset": {
+    "x": 0.0,
+    "y": -0.5,
+    "z": 3.0
+   },
+   "fov": 45.0,
+   "fov_velocity_multiplier": 0.5,
+   "additionalValues": []
+  },
+  {
+   "name": "Cit",
+   "offset": {
+    "x": 0.699999988079071,
+    "y": -0.800000011920929,
+    "z": 3.0
+   },
+   "fov": 40.0,
+   "fov_velocity_multiplier": 0.5,
+   "additionalValues": []
+  },
+  {
+   "name": "Slingshot",
+   "offset": {
+    "x": 0.0,
+    "y": -0.8500000238418579,
+    "z": 4.0
+   },
+   "fov": 45.0,
+   "fov_velocity_multiplier": 0.5,
+   "additionalValues": [
+    35.0,
+    55.0,
+    3.700000047683716,
+    2.5
+   ]
+  },
+  {
+   "name": "Car Chasing (Stopping)",
+   "offset": {
+    "x": 0.5,
+    "y": -0.699999988079071,
+    "z": 3.0
+   },
+   "fov": 18.0,
+   "fov_velocity_multiplier": 0.5,
+   "additionalValues": []
+  },
+  {
+   "name": "Combat",
+   "offset": {
+    "x": 0.0,
+    "y": -0.5,
+    "z": 7.0
+   },
+   "fov": 45.0,
+   "fov_velocity_multiplier": 0.5,
+   "additionalValues": [
+    7.0,
+    5.0,
+    45.0,
+    35.0,
+    -0.5,
+    -0.699999988079071
+   ]
+  },
+  {
+   "name": "Swim",
+   "offset": {
+    "x": 0.0,
+    "y": -1.5,
+    "z": 5.5
+   },
+   "fov": 45.0,
+   "fov_velocity_multiplier": 1.0,
+   "additionalValues": []
+  },
+  {
+   "name": "AirTrick",
+   "offset": {
+    "x": 0.0,
+    "y": -1.0,
+    "z": 5.0
+   },
+   "fov": 55.0,
+   "fov_velocity_multiplier": 0.5,
+   "additionalValues": []
+  },
+  {
+   "name": "Glide",
+   "offset": {
+    "x": 0.0,
+    "y": 0.20000000298023224,
+    "z": 4.5
+   },
+   "fov": 60.0,
+   "fov_velocity_multiplier": 1.0,
+   "additionalValues": [
+    50.0,
+    70.0
+   ]
+  },
+  {
+   "name": "ZipToPoint",
+   "offset": {
+    "x": 0.0,
+    "y": -0.8500000238418579,
+    "z": 4.0
+   },
+   "fov": 45.0,
+   "fov_velocity_multiplier": 0.5,
+   "additionalValues": [
+    45.0,
+    30.0
+   ]
+  },
+  {
+   "name": "Room",
+   "offset": {
+    "x": 0.20000000298023224,
+    "y": -0.375,
+    "z": 1.2000000476837158
+   },
+   "fov": 65.0,
+   "fov_velocity_multiplier": 4.0,
+   "additionalValues": []
+  }
+ ],
+ "SwingCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 2.0,
+    "outSlope": 2.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_cameraAnimator": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "camModType": 0,
+ "_finisherDrive": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "camAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_optionSensitivity": 0.0,
+ "_optionFOV": 0.0
+}

@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 801
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 22565355520
+ },
+ "m_Name": "",
+ "scrollRect": {
+  "m_FileID": 0,
+  "m_PathID": 4470
+ },
+ "autoScroll": 1,
+ "autoScrollSpeed": 60.0,
+ "touchStopsAutoScroll": 1,
+ "draggable": 1,
+ "loop": 1,
+ "loopDelay": 0.0,
+ "OnCreditsComplete": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

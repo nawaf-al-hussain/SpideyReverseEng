@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "TimeToCook",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 266
+ },
+ "subtitles": [
+  {
+   "_time": 0.007957560010254383,
+   "_subtitle": "Trouble\u2019s on the street\u2026"
+  },
+  {
+   "_time": 0.6007957458496094,
+   "_subtitle": "It's time to cook."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

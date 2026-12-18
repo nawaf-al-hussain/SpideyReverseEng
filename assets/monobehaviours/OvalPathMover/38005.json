@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2444
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33269219328
+ },
+ "m_Name": "",
+ "plane": 1,
+ "center": {
+  "m_FileID": 0,
+  "m_PathID": 14240
+ },
+ "majorRadius": 1000.0,
+ "minorRadius": 500.0,
+ "angularSpeedDegrees": 0.5,
+ "clockwise": 0,
+ "rotateAlongTangent": 1,
+ "useLocalSpace": 1
+}

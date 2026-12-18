@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 151
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7633633280
+ },
+ "m_Name": "",
+ "_clips": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 987
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1089
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 995
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1274
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31910264832
+ },
+ "m_Name": "",
+ "_pauseMenu": {
+  "m_FileID": 0,
+  "m_PathID": 37199
+ },
+ "_home": {
+  "m_FileID": 0,
+  "m_PathID": 1093
+ },
+ "_tabs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 579
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 752
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 969
+  }
+ ],
+ "_abilityTab": {
+  "m_FileID": 0,
+  "m_PathID": 452
+ },
+ "_suitName": {
+  "m_FileID": 0,
+  "m_PathID": 35987
+ },
+ "_renderer": {
+  "m_FileID": 0,
+  "m_PathID": 37331
+ },
+ "_suitRendererContainer": {
+  "m_FileID": 0,
+  "m_PathID": 1234
+ },
+ "_mainSuit": {
+  "m_FileID": 0,
+  "m_PathID": 37180
+ },
+ "_previewSuit": {
+  "m_FileID": 0,
+  "m_PathID": 40620
+ },
+ "_hologramSuit": {
+  "m_FileID": 0,
+  "m_PathID": 39971
+ },
+ "_container": {
+  "m_FileID": 0,
+  "m_PathID": 35814
+ },
+ "_prefab": {
+  "m_FileID": 2,
+  "m_PathID": 13854
+ },
+ "_equipEffect": {
+  "m_FileID": 0,
+  "m_PathID": 36412
+ },
+ "EquipButton": {
+  "m_FileID": 0,
+  "m_PathID": 37676
+ },
+ "AbilityButton": {
+  "m_FileID": 0,
+  "m_PathID": 37518
+ },
+ "_abilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 36705
+ },
+ "_abilityTitle": {
+  "m_FileID": 0,
+  "m_PathID": 36912
+ },
+ "_abilityDescription": {
+  "m_FileID": 0,
+  "m_PathID": 36872
+ },
+ "AbilityEquipButton": {
+  "m_FileID": 0,
+  "m_PathID": 37307
+ },
+ "_SuitNameTxt": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 36726
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36905
+  }
+ ],
+ "_SuitDescriptionTxt": {
+  "m_FileID": 0,
+  "m_PathID": 36855
+ },
+ "_deleteButton": {
+  "m_FileID": 0,
+  "m_PathID": 38346
+ },
+ "_suitStudioPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 1687
+ },
+ "_noSuitsText": {
+  "m_FileID": 0,
+  "m_PathID": 152
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1115
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 285212672
+ },
+ "m_Name": "",
+ "currentTarget": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_npcs": [],
+ "_outlinedNPC": [],
+ "enemyFindRadius": 10.0,
+ "m_LayerMask": {
+  "m_Bits": 128
+ },
+ "m_ShooterMask": {
+  "m_Bits": 127
+ },
+ "m_GranadeMask": {
+  "m_Bits": 87
+ },
+ "_hitBoxs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 38328
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37968
+  }
+ ],
+ "_fuser": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Dodged": 0,
+ "_thugVariations": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 180
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 261
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 373
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 252
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 297
+  }
+ ]
+}

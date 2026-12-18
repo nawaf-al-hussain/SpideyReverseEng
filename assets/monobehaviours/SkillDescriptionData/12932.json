@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "8-TakeDown",
+ "_title": "Takedown",
+ "_identifier": "Takedown",
+ "_description": "Strike fear and <color=#ffc600>take down</color> enemies like it\u2019s nothing.\nSkip it, and you\u2019ll just <color=#ffc600>keep throwing punches</color> like you forgot karate class.",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1351
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1351
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1351
+  }
+ ],
+ "_cost": [
+  280,
+  840,
+  2500
+ ],
+ "_type": 1
+}

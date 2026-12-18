@@ -1,0 +1,532 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 409
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 973078528
+ },
+ "m_Name": "",
+ "Minimap": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "PauseMenu": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "OptionMenu": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "ChallengeMenu": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "NPC": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Birds": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TrafficRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "BGM": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "CityLighting": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TimeOfDayMenu": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "FinRoom": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_rewardedAd": {
+  "m_FileID": 0,
+  "m_PathID": 37128
+ },
+ "TimeScale": 1.0,
+ "_overallCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 36692
+ },
+ "_gameplayCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 36684
+ },
+ "_pauseCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 36691
+ },
+ "_fader": {
+  "m_FileID": 0,
+  "m_PathID": 36668
+ },
+ "_babySwingText": {
+  "m_FileID": 0,
+  "m_PathID": 1237
+ },
+ "_moddedSuitText": {
+  "m_FileID": 0,
+  "m_PathID": 1154
+ },
+ "speedLines": {
+  "m_FileID": 0,
+  "m_PathID": 41344
+ },
+ "_waypointPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 13185
+ },
+ "_messageBox": {
+  "m_FileID": 3,
+  "m_PathID": 2753
+ },
+ "_glideBox": {
+  "m_FileID": 2,
+  "m_PathID": 14196
+ },
+ "_adRewardBox": {
+  "m_FileID": 2,
+  "m_PathID": 13659
+ },
+ "_celebBox": {
+  "m_FileID": 2,
+  "m_PathID": 13860
+ },
+ "_tutorial": {
+  "m_FileID": 2,
+  "m_PathID": 13562
+ },
+ "wallHitParticle": {
+  "m_FileID": 0,
+  "m_PathID": 34208
+ },
+ "hitParticle": {
+  "m_FileID": 0,
+  "m_PathID": 34220
+ },
+ "explosion": {
+  "m_FileID": 2,
+  "m_PathID": 4033
+ },
+ "greenExplosion": {
+  "m_FileID": 2,
+  "m_PathID": 2142
+ },
+ "groundImpact": {
+  "m_FileID": 2,
+  "m_PathID": 4548
+ },
+ "playerHurtAudio": {
+  "m_FileID": 0,
+  "m_PathID": 39367
+ },
+ "bulletTrail": {
+  "m_FileID": 2,
+  "m_PathID": 14300
+ },
+ "_granade": {
+  "m_FileID": 2,
+  "m_PathID": 14305
+ },
+ "_lizardGranade": {
+  "m_FileID": 2,
+  "m_PathID": 13535
+ },
+ "SkillDataInOrder": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 12921
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12926
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12927
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12928
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12929
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12930
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12931
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12932
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12933
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12922
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12923
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12924
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12925
+  }
+ ],
+ "lensflare": {
+  "m_FileID": 0,
+  "m_PathID": 213
+ },
+ "_sfx_master": {
+  "m_FileID": 4,
+  "m_PathID": 142
+ },
+ "_muffle": 0.0,
+ "_bgm_master": {
+  "m_FileID": 5,
+  "m_PathID": 456
+ },
+ "_genericWoosh": {
+  "m_FileID": 2,
+  "m_PathID": 13346
+ },
+ "_combatWoosh": {
+  "m_FileID": 2,
+  "m_PathID": 13555
+ },
+ "_honk": {
+  "m_FileID": 2,
+  "m_PathID": 13554
+ },
+ "_carImpact": {
+  "m_FileID": 0,
+  "m_PathID": 34001
+ },
+ "_slomoEffect": {
+  "m_FileID": 2,
+  "m_PathID": 13347
+ },
+ "_foleyEffect": {
+  "m_FileID": 2,
+  "m_PathID": 13348
+ },
+ "_miscsEffect": {
+  "m_FileID": 0,
+  "m_PathID": 37186
+ },
+ "_uiSFX": [
+  {
+   "m_FileID": 5,
+   "m_PathID": 308
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 301
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 979
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1081
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 975
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1104
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1112
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1030
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 988
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 996
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 968
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1091
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1070
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1062
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 997
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1044
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1111
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1043
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 947
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1049
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1007
+  }
+ ],
+ "_outOfBounds": [
+  {
+   "m_FileID": 5,
+   "m_PathID": 746
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 747
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 745
+  }
+ ],
+ "_crimeSpotted": [
+  {
+   "m_FileID": 5,
+   "m_PathID": 728
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 729
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 731
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 732
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 733
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 734
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 735
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 736
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 737
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 738
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 739
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 740
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 730
+  }
+ ],
+ "_crimeCompleted": [
+  {
+   "m_FileID": 5,
+   "m_PathID": 722
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 723
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 724
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 725
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 726
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 727
+  }
+ ],
+ "_wallHit": [
+  {
+   "m_FileID": 5,
+   "m_PathID": 751
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 752
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 753
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 754
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 755
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 756
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 757
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 758
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 759
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 760
+  }
+ ],
+ "_startUp": [
+  {
+   "m_FileID": 5,
+   "m_PathID": 748
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 749
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 750
+  }
+ ],
+ "fuser": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "fuserSuit": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "CameraControl": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "BlockManager": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_subtitle": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_specialNPCs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 11602
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 247
+  }
+ ],
+ "_subSpecialNPCs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 886
+  }
+ ],
+ "_difficulties": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 12934
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12936
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12935
+  }
+ ],
+ "CurrentPopulationDensity": 0,
+ "CurrentPopulationVariation": 0
+}

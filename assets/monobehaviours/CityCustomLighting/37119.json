@@ -1,0 +1,280 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 71
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10989076480
+ },
+ "m_Name": "",
+ "_customSkybox": {
+  "m_FileID": 2,
+  "m_PathID": 8
+ },
+ "_internal_skybox": [
+  {
+   "m_FileID": 5,
+   "m_PathID": 20
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 141
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 139
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 136
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 137
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 140
+  }
+ ],
+ "_directionalLight": {
+  "m_FileID": 0,
+  "m_PathID": 34051
+ },
+ "_fog": {
+  "m_FileID": 0,
+  "m_PathID": 38356
+ },
+ "_baseColor": {
+  "r": 0.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "_downloadedHDRI_URL": "",
+ "_tabs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1098
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 84
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1127
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 910
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 220
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 49
+  }
+ ],
+ "currentTab": 0,
+ "_pivot": {
+  "m_FileID": 0,
+  "m_PathID": 14233
+ },
+ "_offset": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "_pitchClamp": {
+  "x": -55.0,
+  "y": 55.0
+ },
+ "_gimbal": {
+  "m_FileID": 0,
+  "m_PathID": 14336
+ },
+ "_points": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 14243
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14419
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14221
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14394
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14169
+  }
+ ],
+ "currentPoint": 0,
+ "_container": {
+  "m_FileID": 0,
+  "m_PathID": 36679
+ },
+ "_editModeContainer": {
+  "m_FileID": 0,
+  "m_PathID": 23
+ },
+ "_colorPicker": {
+  "m_FileID": 0,
+  "m_PathID": 37484
+ },
+ "_colorPickDone": {
+  "m_FileID": 0,
+  "m_PathID": 37872
+ },
+ "_editModeExit": {
+  "m_FileID": 0,
+  "m_PathID": 38360
+ },
+ "_hdri_url": {
+  "m_FileID": 0,
+  "m_PathID": 37356
+ },
+ "_hdri_downloadButton": {
+  "m_FileID": 0,
+  "m_PathID": 38117
+ },
+ "_hdri_cycleButton": {
+  "m_FileID": 0,
+  "m_PathID": 37087
+ },
+ "_hdri_exposure": {
+  "m_FileID": 0,
+  "m_PathID": 37376
+ },
+ "_hdri_rotation": {
+  "m_FileID": 0,
+  "m_PathID": 37908
+ },
+ "_directionalLightColor": {
+  "m_FileID": 0,
+  "m_PathID": 37750
+ },
+ "_directionalRotate": {
+  "m_FileID": 0,
+  "m_PathID": 37504
+ },
+ "_directionalLightX": {
+  "m_FileID": 0,
+  "m_PathID": 37193
+ },
+ "_directionalLightY": {
+  "m_FileID": 0,
+  "m_PathID": 37329
+ },
+ "_directionalLightIntensity": {
+  "m_FileID": 0,
+  "m_PathID": 37295
+ },
+ "_ambientSource": {
+  "m_FileID": 0,
+  "m_PathID": 37113
+ },
+ "_ambientIntensitySlider": {
+  "m_FileID": 0,
+  "m_PathID": 38145
+ },
+ "_ambientColorPicker": {
+  "m_FileID": 0,
+  "m_PathID": 37212
+ },
+ "_fogColorPicker": {
+  "m_FileID": 0,
+  "m_PathID": 37720
+ },
+ "_fogFetchColor": {
+  "m_FileID": 0,
+  "m_PathID": 37811
+ },
+ "_fogDistance": {
+  "m_FileID": 0,
+  "m_PathID": 37536
+ },
+ "_fogHeightIntensitySlider": {
+  "m_FileID": 0,
+  "m_PathID": 37509
+ },
+ "_heightFogDistance": {
+  "m_FileID": 0,
+  "m_PathID": 38025
+ },
+ "_particles": {
+  "m_FileID": 0,
+  "m_PathID": 37512
+ },
+ "_emissionIntensity": {
+  "m_FileID": 0,
+  "m_PathID": 37761
+ },
+ "_lights": {
+  "m_FileID": 0,
+  "m_PathID": 38105
+ },
+ "_puddleIntensity": {
+  "m_FileID": 0,
+  "m_PathID": 38175
+ },
+ "_puddleSize": {
+  "m_FileID": 0,
+  "m_PathID": 38279
+ },
+ "_snowIntensity": {
+  "m_FileID": 0,
+  "m_PathID": 37041
+ },
+ "_presetInstance": {
+  "m_FileID": 2,
+  "m_PathID": 3353
+ },
+ "_presetContainer": {
+  "m_FileID": 0,
+  "m_PathID": 36097
+ },
+ "_noPreset": {
+  "m_FileID": 0,
+  "m_PathID": 611
+ },
+ "_saveButton": {
+  "m_FileID": 0,
+  "m_PathID": 37662
+ },
+ "_savePreset": {
+  "m_FileID": 0,
+  "m_PathID": 692
+ },
+ "_savePresetName": {
+  "m_FileID": 0,
+  "m_PathID": 37808
+ },
+ "_savePresetButton": {
+  "m_FileID": 0,
+  "m_PathID": 39474
+ },
+ "_importField": {
+  "m_FileID": 0,
+  "m_PathID": 38409
+ },
+ "_importButton": {
+  "m_FileID": 0,
+  "m_PathID": 37961
+ },
+ "_active": 0
+}

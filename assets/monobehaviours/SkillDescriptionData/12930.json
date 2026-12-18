@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "6-PointLaunch",
+ "_title": "Point Launch",
+ "_identifier": "PointLaunch",
+ "_description": "Catapult yourself and <color=#ffc600>swing through the city</color> with style.\nMiss it and you\u2019ll sit crying on the <color=#ffc600>ledge.</color>",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1352
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1358
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1358
+  }
+ ],
+ "_cost": [
+  650,
+  1750
+ ],
+ "_type": 0
+}

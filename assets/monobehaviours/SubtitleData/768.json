@@ -1,0 +1,104 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Peir",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 305
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "Alright, alright, we're live"
+  },
+  {
+   "_time": 0.04325437545776367,
+   "_subtitle": "yo, what\u2019s up guys,"
+  },
+  {
+   "_time": 0.06900102645158768,
+   "_subtitle": " it\u2019s your boy, Spider-Fuser."
+  },
+  {
+   "_time": 0.11740473657846451,
+   "_subtitle": "Just hopped on real quick"
+  },
+  {
+   "_time": 0.15447992086410522,
+   "_subtitle": "'cause I came across this really nice spot"
+  },
+  {
+   "_time": 0.22610922157764435,
+   "_subtitle": "and, yeah, had to share it with you guys."
+  },
+  {
+   "_time": 0.28583618998527527,
+   "_subtitle": "Look, How cool is that?"
+  },
+  {
+   "_time": 0.335324227809906,
+   "_subtitle": "Giant flower in the middle of this open space."
+  },
+  {
+   "_time": 0.3983122408390045,
+   "_subtitle": "it\u2019s like the city\u2019s way of reminding us to just\u2026"
+  },
+  {
+   "_time": 0.4726962447166443,
+   "_subtitle": "breathe a little, y\u2019know?"
+  },
+  {
+   "_time": 0.5102388858795166,
+   "_subtitle": " Kinda love it."
+  },
+  {
+   "_time": 0.5358361601829529,
+   "_subtitle": "Alright, Anyway, just wanted to share a peaceful moment with y\u2019all."
+  },
+  {
+   "_time": 0.6194539070129395,
+   "_subtitle": "No big announcements,"
+  },
+  {
+   "_time": 0.6569966077804565,
+   "_subtitle": "No chaos!"
+  },
+  {
+   "_time": 0.6894514560699463,
+   "_subtitle": "Just fresh air and flower vibes."
+  },
+  {
+   "_time": 0.76450514793396,
+   "_subtitle": "Hope you\u2019re having a good one, wherever you are."
+  },
+  {
+   "_time": 0.8220000267028809,
+   "_subtitle": " I\u2019m gonna soak this in for a bit longer."
+  },
+  {
+   "_time": 0.8788396120071411,
+   "_subtitle": " Catch you in the next stream"
+  },
+  {
+   "_time": 0.9092105031013489,
+   "_subtitle": "and hey, don\u2019t forget to pause and enjoy the little things. "
+  },
+  {
+   "_time": 0.9789776802062988,
+   "_subtitle": "Peace!"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

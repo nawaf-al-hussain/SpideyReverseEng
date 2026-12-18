@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 263
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8724152320
+ },
+ "m_Name": "",
+ "Sharpness": 0.20000000298023224,
+ "material": {
+  "m_FileID": 2,
+  "m_PathID": 3
+ }
+}

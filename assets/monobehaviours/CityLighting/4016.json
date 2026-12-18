@@ -1,0 +1,159 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 504
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29360128000
+ },
+ "m_Name": "",
+ "DefaultLighting": {
+  "m_FileID": 2,
+  "m_PathID": 718
+ },
+ "CurrentLightingPreset": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_useTimeBased": 0,
+ "TimeBased": 0,
+ "DirectionalLight": {
+  "m_FileID": 0,
+  "m_PathID": 1335
+ },
+ "LensFlare": {
+  "m_FileID": 0,
+  "m_PathID": 1349
+ },
+ "Fog": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "NightEmissionMaterials": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 14
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 15
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 16
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 17
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 18
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 27
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 36
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12
+  }
+ ],
+ "CurrentNightEmission": 0.0,
+ "CurrentSnowIntensity": 0.0,
+ "CurrentLightsOn": 0,
+ "Halo": [],
+ "Trees": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 57
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 58
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 59
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 18
+  }
+ ],
+ "Miscs": [],
+ "MiscsMap": {
+  "m_FileID": 2,
+  "m_PathID": 41
+ },
+ "SnowParticles": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "RainLighting": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "MiscsMaterials": [
+  {
+   "m_FileID": 3,
+   "m_PathID": 4
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 6
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 7
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 26
+  },
+  {
+   "m_FileID": 3,
+   "m_PathID": 5
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13
+  }
+ ],
+ "DepthFog": {
+  "m_FileID": 0,
+  "m_PathID": 3604
+ },
+ "BlockRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "PuddleRef": {
+  "m_FileID": 2,
+  "m_PathID": 191
+ },
+ "PuddleProperties": {
+  "x": 0.44999998807907104,
+  "y": 0.15000000596046448,
+  "z": 0.009999999776482582
+ },
+ "WaterMesh": [],
+ "Water_High": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "Water_Low": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

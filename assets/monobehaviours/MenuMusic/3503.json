@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 108
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28638707712
+ },
+ "m_Name": "",
+ "currentScene": 0,
+ "audio": {
+  "m_FileID": 0,
+  "m_PathID": 1329
+ },
+ "volume": 0.10000000149011612,
+ "_fadeSpeed": 0.05000000074505806,
+ "fadeNow": 0
+}

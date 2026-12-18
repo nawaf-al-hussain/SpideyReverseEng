@@ -1,0 +1,59 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2041
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4479516672
+ },
+ "m_Name": "",
+ "InitialPoint": 0,
+ "Points": [
+  {
+   "Point": {
+    "m_FileID": 0,
+    "m_PathID": 6810
+   },
+   "LocalOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "Point": {
+    "m_FileID": 0,
+    "m_PathID": 6803
+   },
+   "LocalOffset": {
+    "x": -0.0006000000284984708,
+    "y": -0.0010000000474974513,
+    "z": 0.0
+   }
+  },
+  {
+   "Point": {
+    "m_FileID": 0,
+    "m_PathID": 6533
+   },
+   "LocalOffset": {
+    "x": 0.0,
+    "y": -0.0020000000949949026,
+    "z": 0.0
+   }
+  },
+  {
+   "Point": {
+    "m_FileID": 0,
+    "m_PathID": 7567
+   },
+   "LocalOffset": {
+    "x": -0.019999999552965164,
+    "y": -0.00800000037997961,
+    "z": 0.4000000059604645
+   }
+  }
+ ]
+}

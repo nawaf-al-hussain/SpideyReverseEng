@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 73
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6610223104
+ },
+ "m_Name": "",
+ "target": {
+  "m_FileID": 0,
+  "m_PathID": 269
+ },
+ "overallSensitivity": 1.0,
+ "lookSensitivity": 5.0,
+ "rotationClampMin": -90.0,
+ "rotationClampMax": 90.0,
+ "RotationLocked": 0,
+ "panSpeed": 2.0,
+ "zoomSpeed": 5.0,
+ "maxDistance": 10.0,
+ "rotationX": 180.0,
+ "rotationY": 15.0,
+ "orbitDistance": 3.5
+}

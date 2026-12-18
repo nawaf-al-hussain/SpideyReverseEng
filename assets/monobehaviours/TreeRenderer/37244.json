@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 210
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25300041728
+ },
+ "m_Name": "",
+ "Tree": {
+  "m_FileID": 2,
+  "m_PathID": 12901
+ },
+ "Tree_LOD": {
+  "m_FileID": 2,
+  "m_PathID": 12902
+ },
+ "Tree_LOD2": {
+  "m_FileID": 2,
+  "m_PathID": 12903
+ },
+ "lod1Distance": 90.0,
+ "safeZoneDistance": 15.0,
+ "_coordinates": [],
+ "_colliderPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 14005
+ },
+ "_leaves": {
+  "m_FileID": 0,
+  "m_PathID": 34210
+ },
+ "_rustleSFX": {
+  "m_FileID": 0,
+  "m_PathID": 34038
+ }
+}

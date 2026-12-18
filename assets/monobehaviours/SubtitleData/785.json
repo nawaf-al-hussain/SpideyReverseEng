@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "HolyCrap",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 294
+ },
+ "subtitles": [
+  {
+   "_time": 0.016925247386097908,
+   "_subtitle": "Holy Crap!"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

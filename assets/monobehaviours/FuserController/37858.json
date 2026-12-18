@@ -1,0 +1,634 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2437
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30601641984
+ },
+ "m_Name": "",
+ "anim": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "characterController": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "webLine": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "cam": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "camControl": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "minimap": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "suit": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "root": {
+  "m_FileID": 0,
+  "m_PathID": 26614
+ },
+ "movement": {
+  "JogSpeed": 2.0,
+  "SprintSpeed": 9.0,
+  "CrouchSpeed": 4.0,
+  "SwimSpeed": 7.0,
+  "JumpHeight": {
+   "x": 7.0,
+   "y": 25.0
+  },
+  "PointLaunchHeight": 16.0,
+  "PointLaunchForce": 60.0,
+  "JumpHoldTime": 2.0,
+  "JumpHoldStart": 0.20000000298023224,
+  "force": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "GravitySpeedFallOff": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 1.0,
+     "inSlope": 0.9018878936767578,
+     "outSlope": 0.9018878936767578,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.12408757954835892
+    },
+    {
+     "time": 1.0,
+     "value": 1.649999976158142,
+     "inSlope": 2.299309015274048,
+     "outSlope": 2.299309015274048,
+     "weightedMode": 0,
+     "inWeight": 0.03357672691345215,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "_gravity": 0.0,
+  "rollLand": 0
+ },
+ "inverseKinematics": {
+  "swingIk": {
+   "m_Curve": [
+    {
+     "time": 0.5,
+     "value": 0.0,
+     "inSlope": -0.00804429966956377,
+     "outSlope": -0.00804429966956377,
+     "weightedMode": 3,
+     "inWeight": 0.0,
+     "outWeight": 0.48012059926986694
+    },
+    {
+     "time": 0.9999892711639404,
+     "value": -0.016508210450410843,
+     "inSlope": -6.742616176605225,
+     "outSlope": -6.742616176605225,
+     "weightedMode": 1,
+     "inWeight": 1.0,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "mirror": 0,
+  "smooth": 3.0,
+  "maxYaw": 60.0,
+  "maxPitch": 30.0,
+  "neckRatio": 0.30000001192092896,
+  "headRatio": 0.699999988079071
+ },
+ "glide": {
+  "glider": {
+   "m_FileID": 0,
+   "m_PathID": 37183
+  },
+  "momentum": 0.0,
+  "momentumNormalized": 0.0,
+  "downFall": 0.0,
+  "pitchErrorFix": -15.0,
+  "minimumGlideHeight": 5.0
+ },
+ "interations": {
+  "vault_height": 3.0,
+  "vault_front": 1.5,
+  "vault_checkMask": {
+   "m_Bits": 321
+  },
+  "vaultBolaCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 154.08740234375,
+     "outSlope": 154.08740234375,
+     "weightedMode": 3,
+     "inWeight": 0.0,
+     "outWeight": 0.01459670439362526
+    },
+    {
+     "time": 0.5007900595664978,
+     "value": 1.0032827854156494,
+     "inSlope": 0.005291271954774857,
+     "outSlope": 0.005291271954774857,
+     "weightedMode": 3,
+     "inWeight": 0.7372593283653259,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 1.0014541149139404,
+     "value": -0.016508210450410843,
+     "inSlope": -36.89103698730469,
+     "outSlope": -36.89103698730469,
+     "weightedMode": 3,
+     "inWeight": 0.043233077973127365,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "PullHoldTime": 4.0,
+  "PullReleaseDelay": 1.600000023841858,
+  "PullJumpForce": {
+   "x": 8.0,
+   "y": 15.0
+  },
+  "PullForce": {
+   "x": 30.0,
+   "y": 60.0
+  },
+  "currentCutapull": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "_diveData": [
+   {
+    "m_FileID": 2,
+    "m_PathID": 12941
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12940
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12942
+   }
+  ],
+  "corner_checkMask": {
+   "m_Bits": 65
+  },
+  "liftCar": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "wallCrawl": {
+  "layerMask": {
+   "m_Bits": 1
+  },
+  "CrawlSpeed": 4.0,
+  "RunSpeed": 15.0,
+  "rotationSmoothness": 8.0,
+  "topCheckHeight": 1.5,
+  "bottomCheckHeight": 0.5,
+  "checkLength": 1.0,
+  "wallZapCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": -0.5780332684516907,
+     "outSlope": 0.0,
+     "weightedMode": 3,
+     "inWeight": 0.0,
+     "outWeight": 0.8953896164894104
+    },
+    {
+     "time": 0.3620111644268036,
+     "value": 23.45142364501953,
+     "inSlope": 21.494319915771484,
+     "outSlope": 21.494319915771484,
+     "weightedMode": 3,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.3859938681125641
+    },
+    {
+     "time": 1.0,
+     "value": 5.0,
+     "inSlope": -32.99051284790039,
+     "outSlope": -32.99051284790039,
+     "weightedMode": 0,
+     "inWeight": 0.02650386467576027,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "slideSmoke": {
+   "m_FileID": 0,
+   "m_PathID": 34217
+  },
+  "debug": 1,
+  "slideDown": 0,
+  "forceCrawl": 0
+ },
+ "zipToPoint": {
+  "Radius": 1.0,
+  "MaxDistance": 70.0,
+  "CurrentActivePoint": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "layerMask": {
+   "m_Bits": 2113
+  },
+  "_pointJumpForce": 40.0,
+  "_CornerIdleCooldown": 5.0,
+  "_debug": 0
+ },
+ "combat": {
+  "_hitboxes": [
+   {
+    "m_FileID": 0,
+    "m_PathID": 37861
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 37139
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 38251
+   },
+   {
+    "m_FileID": 0,
+    "m_PathID": 38361
+   }
+  ],
+  "m_layerMask": {
+   "m_Bits": 128
+  },
+  "_manager": {
+   "m_FileID": 0,
+   "m_PathID": 38228
+  },
+  "_enemySnap": {
+   "x": 0.800000011920929,
+   "y": 5.0
+  },
+  "_enemyDashDistance": 15.0,
+  "_dashCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 2.0,
+     "outSlope": 2.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "_finisherMoves": [
+   {
+    "m_FileID": 2,
+    "m_PathID": 12937
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12938
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12939
+   }
+  ],
+  "_combatDashCooldown": 0.0,
+  "_debug": 1,
+  "_attackingNPC": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "groundCheckHeight": 0.5,
+ "ground": {
+  "transform": {
+   "m_FileID": 0,
+   "m_PathID": 15295
+  },
+  "offset": 0.4000000059604645,
+  "radius": 0.30000001192092896,
+  "distance": 100.0,
+  "layers": {
+   "m_Bits": 7159
+  },
+  "height": 0.0,
+  "_hitPoint": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "_hitNormal": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "_groundAngle": 0.0,
+  "_hitTransform": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "grappleSearch": {
+  "webSearchCount": 10,
+  "webAttachMask": {
+   "m_Bits": 2065
+  },
+  "minSearchLength": 10.0,
+  "maxSearchLength": 75.0,
+  "maxZipSearchLength": 120.0,
+  "_debug": 0
+ },
+ "swing": {
+  "tether": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "sub_tether": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "tetherLength": 5.0,
+  "swingPathCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 3.8531596660614014,
+     "outSlope": 3.8531596660614014,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.06249213591217995
+    },
+    {
+     "time": 0.5007900595664978,
+     "value": 1.0032827854156494,
+     "inSlope": 0.03373882174491882,
+     "outSlope": 0.03373882174491882,
+     "weightedMode": 3,
+     "inWeight": 0.6615009307861328,
+     "outWeight": 0.7187145948410034
+    },
+    {
+     "time": 1.0014541149139404,
+     "value": -0.016508210450410843,
+     "inSlope": -4.296895503997803,
+     "outSlope": -4.296895503997803,
+     "weightedMode": 0,
+     "inWeight": 0.02737749181687832,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "swingAnimationCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 1.1195690631866455,
+     "outSlope": 1.1195690631866455,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 0.8714871406555176,
+     "value": 0.9756900072097778,
+     "inSlope": 0.6543664932250977,
+     "outSlope": 0.6543664932250977,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 0.18916389346122742,
+     "outSlope": 0.18916389346122742,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "maxSwingAngle": 75.0,
+  "swingSpeed": 1.0,
+  "swingTime": 0.0,
+  "swingSpeedCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.75,
+     "inSlope": 1.9108903408050537,
+     "outSlope": 1.9108903408050537,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.030759040266275406
+    },
+    {
+     "time": 1.0,
+     "value": 1.0,
+     "inSlope": 1.3994942903518677,
+     "outSlope": 1.3994942903518677,
+     "weightedMode": 0,
+     "inWeight": 0.07925069332122803,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "swingAssist": 0.75,
+  "swingGroundSafe": 3.5,
+  "groundSafeCastHeight": 8.0,
+  "groundSafeMask": {
+   "m_Bits": 369
+  },
+  "_currentSwingStyles": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "_swingStyles": [
+   {
+    "m_FileID": 2,
+    "m_PathID": 12954
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12961
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12962
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12963
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12964
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12965
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12966
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12967
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12968
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12955
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12957
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12958
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12959
+   },
+   {
+    "m_FileID": 2,
+    "m_PathID": 12960
+   }
+  ],
+  "_backSwingStyles": [
+   {
+    "m_FileID": 2,
+    "m_PathID": 12956
+   }
+  ],
+  "airZipForce": 65.0,
+  "airZipHeight": 2.0,
+  "airZipJumpForce": 6.0,
+  "_SwingPath_Debug": 1,
+  "swingVelocity": 0.0,
+  "swingDirection": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "_rawSwingTime": 0.0,
+  "webAttachPoint": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "rotationClamp": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "tetherLengthNormalized": 0.0,
+  "swingAnimMultiplier": 0.0,
+  "swingIKLerp": 0.0,
+  "inSafeGroundMode": 0
+ },
+ "_overallCooldown": 0.0,
+ "_speedLines": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "sfx": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_hips": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_rightHand": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_leftHand": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_skills": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_blink": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_hitCapsule": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_waterManager": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

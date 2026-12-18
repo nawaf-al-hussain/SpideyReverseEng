@@ -1,0 +1,84 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9915334656
+ },
+ "m_Name": "GameSettingsDescriptions",
+ "_titles": [
+  "Subtitle Language",
+  "Subtitles",
+  "Difficulty",
+  "Swing Assist",
+  "Sensitivity",
+  "Field of view",
+  "Population Density",
+  "NPC Variation",
+  "Special NPC",
+  "Water Quality",
+  "Swing Assist"
+ ],
+ "_descriptions": [
+  "Choose your preferred language for the subtitles.  \r\n<color=#ffc600>This feature is experimental. Please report bugs on contact@rusergames.com</color>",
+  "Toggle subtitles for cutscenes and dialogues.  \r\n<color=#ffc600>Off = No subs | Text = Plain text | Text + BG = With background</color>",
+  "Set the overall difficulty of the game. \n<color=#ffc600>Low = Chill Enemies | High = Aggressive Enemies",
+  "Adds assistance when swinging or grappling for smoother control.",
+  "Adjust the slider to set how fast the camera responds to your input.\n<color=#ffc600>Low = Slower responds | Mid = Balanced control | High = Quicker response",
+  "Change how wide the camera view is. \n<color=#ffc600>Lower = Zoom in | Higher = Zoom out",
+  "Controls how many NPCs spawn in game.\n<color=#ffc600>Low = Fewer NPCs | Mid = Lively | High = Crowded ",
+  "Adjust the variations of the NPCs.\n<color=#ffc600>Low = Standard | High = Diverse",
+  "Enable or Disable unique background elements.\n<color=#ffc600>Off = No unique objects | On = Features unique elements and cameo.",
+  "Change the detail of the water. \n<color=#ffc600>High = Realistic | Low = Flat",
+  "Adds assistance when swinging or grappling for smoother control.\n<color=#ffc600>No Assist = Raw Skill, or faceplant | Baby Swing = Safety Guarenteed"
+ ],
+ "_previews": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 420
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 381
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 384
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 389
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 394
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 425
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 413
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 416
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 405
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 400
+  }
+ ]
+}

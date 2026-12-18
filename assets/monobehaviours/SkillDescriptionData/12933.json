@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "9-Combat",
+ "_title": "Power",
+ "_identifier": "Combat",
+ "_description": "Unlock raw <color=#ffc600>power</color> and dominate every battle you enter.\nMiss this, stay weak, stay irrelevant <color=#ffc600>powerless.</color>",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1363
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1363
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1363
+  }
+ ],
+ "_cost": [
+  300,
+  750,
+  1875
+ ],
+ "_type": 5
+}

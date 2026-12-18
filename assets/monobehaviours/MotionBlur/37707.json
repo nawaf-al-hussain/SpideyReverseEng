@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 620
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14344519680
+ },
+ "m_Name": "",
+ "_settings": {
+  "shutterAngle": 245.0,
+  "sampleCount": 10,
+  "frameBlending": 0.0
+ },
+ "_reconstructionShader": {
+  "m_FileID": 3,
+  "m_PathID": 177
+ },
+ "_frameBlendingShader": {
+  "m_FileID": 3,
+  "m_PathID": 180
+ }
+}

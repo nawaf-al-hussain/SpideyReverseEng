@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 702
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 11257511936
+ },
+ "m_Name": "",
+ "_descText": {
+  "m_FileID": 0,
+  "m_PathID": 3287
+ },
+ "_titleText": {
+  "m_FileID": 0,
+  "m_PathID": 3237
+ },
+ "_previewImage": {
+  "m_FileID": 0,
+  "m_PathID": 4079
+ },
+ "_frameRatePreview": {
+  "m_FileID": 0,
+  "m_PathID": 905
+ },
+ "_gameSettingsData": {
+  "m_FileID": 2,
+  "m_PathID": 716
+ },
+ "_displaySettingsData": {
+  "m_FileID": 2,
+  "m_PathID": 715
+ },
+ "_audioSettingsData": {
+  "m_FileID": 2,
+  "m_PathID": 714
+ },
+ "_graphicsSettingsData": {
+  "m_FileID": 2,
+  "m_PathID": 717
+ }
+}

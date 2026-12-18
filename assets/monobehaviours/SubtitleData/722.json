@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "HadFun",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 285
+ },
+ "subtitles": [
+  {
+   "_time": 0.013368983753025532,
+   "_subtitle": "Hope you guys had fun,"
+  },
+  {
+   "_time": 0.5975936055183411,
+   "_subtitle": "\u2018cause I sure did."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Park2_2",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 277
+ },
+ "subtitles": [
+  {
+   "_time": 0.017571885138750076,
+   "_subtitle": "And BOOM! \"NO\" Same sculpture, completely different words."
+  },
+  {
+   "_time": 0.2955271601676941,
+   "_subtitle": "Funny how just walking a few steps can flip what you see completely."
+  },
+  {
+   "_time": 0.5383386611938477,
+   "_subtitle": "Not much else to say."
+  },
+  {
+   "_time": 0.6613418459892273,
+   "_subtitle": "Just thought it was cool."
+  },
+  {
+   "_time": 0.7603833675384521,
+   "_subtitle": "And That's it."
+  },
+  {
+   "_time": 0.8322683572769165,
+   "_subtitle": "Alright, I'm heading out."
+  },
+  {
+   "_time": 0.920127809047699,
+   "_subtitle": "Catch you later!"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

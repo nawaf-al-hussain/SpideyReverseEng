@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1218
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12348030976
+ },
+ "m_Name": "",
+ "prefab": {
+  "m_FileID": 2,
+  "m_PathID": 10618
+ },
+ "initialSize": 5
+}

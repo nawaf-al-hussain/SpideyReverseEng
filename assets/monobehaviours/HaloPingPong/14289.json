@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4418
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25853689856
+ },
+ "m_Name": "",
+ "enableSizeControl": 0,
+ "minSize": 1.0,
+ "maxSize": 3.0,
+ "sizeSpeed": 1.0,
+ "sizeOffset": 0.0,
+ "enableBlink": 1,
+ "blinkSpeed": 3.0,
+ "blinkOffset": 1.0
+}

@@ -1,0 +1,304 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 671088640
+ },
+ "m_Name": "Environment",
+ "_bundleName": "ZW52aXJvbm1lbnQtdGV4dHVyZQ==",
+ "_passCode": "SayMyNameNigBoii",
+ "materials": [
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 14
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "DownTown"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 15
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "HighRise"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 16
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Downtown_Highrise_LOD"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 17
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Downtown_LOD"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 18
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Highrise_LOD"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 19
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "PlayCourt"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 20
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "PlayCourtLOD"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 21
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Props"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 22
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Props2"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 23
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Props2_LOD"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 24
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Props_LOD"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 25
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Radar"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 26
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Roof"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 27
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "StoreFront"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 4
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Road"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 5
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "BaseLOD"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 6
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Floor"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 7
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Pavement"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 9
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "SideWall"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 10
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "BillboardAtlas"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 29
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Grafitti"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 34
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Water_LOW_Q"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 32
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "WaterBump"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 11
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Bridge"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 12
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Bridge2"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 13
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "BridgeLOD"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 30
+   },
+   "_textureField": "_Tex",
+   "_textureName": "Dirt"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 30
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Terrain"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 57
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Tree3"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 58
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Tree_LOD"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 59
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Tree_LOD2"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 36
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "BackDropF"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 31
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "TerrainBaked"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 28
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Subway"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 33
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "WaterBump2"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 8
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "PipeTexture"
+  }
+ ]
+}

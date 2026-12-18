@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 941
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20367540224
+ },
+ "m_Name": "",
+ "npcVarients": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 38280
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37140
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37602
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38010
+  }
+ ],
+ "NPCBoundSize": 2.0,
+ "NPCSafeZone": 10.0,
+ "lod1Distance": 35.0,
+ "pushRadius": 0.5,
+ "pushStrength": 0.25,
+ "_playerPOINT": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "scareTimer": 0.0,
+ "walkSpeed": 0.019999999552965164,
+ "walkTimer": 0.0,
+ "waveDistance": 25.0,
+ "scareDistance": 4.0,
+ "scareTime": 1.0,
+ "Hider": {
+  "m_FileID": 0,
+  "m_PathID": 14180
+ },
+ "hiderRadius": 0.0
+}

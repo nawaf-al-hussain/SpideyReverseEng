@@ -1,0 +1,116 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Park1",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 320
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "Hey, what's up guys!"
+  },
+  {
+   "_time": 0.03099999949336052,
+   "_subtitle": " It\u2019s your boy, Spider-Fuser."
+  },
+  {
+   "_time": 0.07999999821186066,
+   "_subtitle": "Just out here in the park today,"
+  },
+  {
+   "_time": 0.12300000339746475,
+   "_subtitle": "and i came across something i wanted to show you."
+  },
+  {
+   "_time": 0.1923990547657013,
+   "_subtitle": "So yeah, The sculpture right here"
+  },
+  {
+   "_time": 0.244655579328537,
+   "_subtitle": "kinda looks like two people hugging."
+  },
+  {
+   "_time": 0.2992874085903168,
+   "_subtitle": "That's what it looks like to me"
+  },
+  {
+   "_time": 0.3482428193092346,
+   "_subtitle": "But i feel like everyone sees something different from in it."
+  },
+  {
+   "_time": 0.4180522561073303,
+   "_subtitle": "That's what i like about it."
+  },
+  {
+   "_time": 0.44888177514076233,
+   "_subtitle": "It doesn't really explain itself."
+  },
+  {
+   "_time": 0.5,
+   "_subtitle": "It just kind of makes you pause"
+  },
+  {
+   "_time": 0.5350000262260437,
+   "_subtitle": "and think for a second."
+  },
+  {
+   "_time": 0.5686901211738586,
+   "_subtitle": "And..."
+  },
+  {
+   "_time": 0.5879999995231628,
+   "_subtitle": "the whole area's just peaceful."
+  },
+  {
+   "_time": 0.6261980533599854,
+   "_subtitle": "Clean, open, quiet."
+  },
+  {
+   "_time": 0.6728613376617432,
+   "_subtitle": "One of those spots that feels like a little break from everything."
+  },
+  {
+   "_time": 0.7476038336753845,
+   "_subtitle": "Not much else to say, really."
+  },
+  {
+   "_time": 0.7939296960830688,
+   "_subtitle": "Just a nice place to sit for a bit."
+  },
+  {
+   "_time": 0.8472833037376404,
+   "_subtitle": "Clear your head..."
+  },
+  {
+   "_time": 0.8769968152046204,
+   "_subtitle": "And yeah. That's it."
+  },
+  {
+   "_time": 0.8993610143661499,
+   "_subtitle": "Just felt like sharing it."
+  },
+  {
+   "_time": 0.9345048069953918,
+   "_subtitle": "Hope you're good today!"
+  },
+  {
+   "_time": 0.9680511355400085,
+   "_subtitle": "Catch you in the next one!!"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

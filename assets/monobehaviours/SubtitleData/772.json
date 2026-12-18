@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Seq4",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 268
+ },
+ "subtitles": [
+  {
+   "_time": 0.010570824146270752,
+   "_subtitle": "Uh, yo, what\u2019s good guys."
+  },
+  {
+   "_time": 0.11123944073915482,
+   "_subtitle": "It\u2019s your boy Spider-Fuser."
+  },
+  {
+   "_time": 0.23044396936893463,
+   "_subtitle": "So this is kinda wild,"
+  },
+  {
+   "_time": 0.310782253742218,
+   "_subtitle": "first time I\u2019m trying to swing"
+  },
+  {
+   "_time": 0.429175466299057,
+   "_subtitle": "and stream at the same time."
+  },
+  {
+   "_time": 0.5475687384605408,
+   "_subtitle": "Starfall\u2019s looking sharp as ever"
+  },
+  {
+   "_time": 0.646934449672699,
+   "_subtitle": "and uh perfect test run for this whole livestream thing."
+  },
+  {
+   "_time": 0.8668076395988464,
+   "_subtitle": "so yeah, hope it goes well."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

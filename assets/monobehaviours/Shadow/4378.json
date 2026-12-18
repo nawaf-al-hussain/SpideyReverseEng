@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 699
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27598520320
+ },
+ "m_Name": "",
+ "m_EffectColor": {
+  "r": 0.3176470696926117,
+  "g": 0.26274511218070984,
+  "b": 0.062745101749897,
+  "a": 1.0
+ },
+ "m_EffectDistance": {
+  "x": 5.0,
+  "y": -2.819999933242798
+ },
+ "m_UseGraphicAlpha": 1
+}

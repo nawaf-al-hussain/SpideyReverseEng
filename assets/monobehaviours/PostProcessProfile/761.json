@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19075694592
+ },
+ "m_Name": "PostProcessing",
+ "settings": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 713
+  }
+ ]
+}

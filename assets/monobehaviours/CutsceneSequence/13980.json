@@ -1,0 +1,195 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4147
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30568087552
+ },
+ "m_Name": "",
+ "_startEvent": {
+  "_name": "",
+  "_event": {
+   "m_PersistentCalls": {
+    "m_Calls": [
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 13980
+      },
+      "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+      "m_MethodName": "ChangeCameraPivot",
+      "m_Mode": 2,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 6877
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Transform, UnityEngine",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.0,
+       "m_StringArgument": "",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     },
+     {
+      "m_Target": {
+       "m_FileID": 0,
+       "m_PathID": 9915
+      },
+      "m_TargetAssemblyTypeName": "UnityEngine.AudioSource, UnityEngine",
+      "m_MethodName": "PlayDelayed",
+      "m_Mode": 4,
+      "m_Arguments": {
+       "m_ObjectArgument": {
+        "m_FileID": 0,
+        "m_PathID": 0
+       },
+       "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+       "m_IntArgument": 0,
+       "m_FloatArgument": 0.05000000074505806,
+       "m_StringArgument": "",
+       "m_BoolArgument": 0
+      },
+      "m_CallState": 2
+     }
+    ]
+   }
+  }
+ },
+ "_triggerPlayerSequnceOnStartEvent": 0,
+ "_autoPlayOnStart": 1,
+ "_destroyCreatedCrimes": 1,
+ "_triggerEvents": [
+  {
+   "_name": "QTE",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 2980
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "EndCutscene",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13980
+       },
+       "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+       "m_MethodName": "EndCutscene",
+       "m_Mode": 1,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "_name": "Explosion",
+   "_event": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 3708
+       },
+       "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+       "m_MethodName": "SetActive",
+       "m_Mode": 6,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 0,
+         "m_PathID": 0
+        },
+        "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 1
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "_endEvent": {
+  "_name": "",
+  "_event": {
+   "m_PersistentCalls": {
+    "m_Calls": []
+   }
+  }
+ },
+ "manualEnd": 0,
+ "duration": 10.0,
+ "_pivot": {
+  "m_FileID": 0,
+  "m_PathID": 6237
+ },
+ "_manualResetAnimationOnEnd": 1,
+ "_yOffset": 0.0,
+ "_transitionSmooth": 2.0,
+ "_matchHipsOnEnd": 1,
+ "_hipsDrive": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_camDrive": {
+  "m_FileID": 0,
+  "m_PathID": 5268
+ },
+ "_fov": {
+  "m_FileID": 0,
+  "m_PathID": 6107
+ },
+ "_blender": 0,
+ "_autoExposure": 0,
+ "_liveCamera": 0,
+ "_subtitles": [],
+ "_props": [],
+ "LetterBox_onStart": 0,
+ "LetterBox_onEnd": 0
+}

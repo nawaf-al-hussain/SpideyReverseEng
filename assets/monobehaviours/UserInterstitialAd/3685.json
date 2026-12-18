@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 243
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 22615687168
+ },
+ "m_Name": "",
+ "interstitialAdUnitId": "ynr5996rlqratny1",
+ "interstitialAdUnitId_IOS": "s198pbed4eid3zg6",
+ "QuietMode": 1
+}

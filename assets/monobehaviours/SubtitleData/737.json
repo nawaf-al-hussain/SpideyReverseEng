@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "ThugsWildin",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 327
+ },
+ "subtitles": [
+  {
+   "_time": 0.007957560010254383,
+   "_subtitle": "Oh nah..."
+  },
+  {
+   "_time": 0.2572944164276123,
+   "_subtitle": "thugs wildin\u2019 again."
+  },
+  {
+   "_time": 0.5915119647979736,
+   "_subtitle": "Lemme go humble \u2018em real quick."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

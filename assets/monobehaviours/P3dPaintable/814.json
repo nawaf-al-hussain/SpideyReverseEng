@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 5
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30031216640
+ },
+ "m_Name": "",
+ "paintable": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "includeScale": 1,
+ "useMesh": 0,
+ "hash": {
+  "v": 67
+ },
+ "activation": 2,
+ "baseScale": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "otherRenderers": [],
+ "onActivating": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "onActivated": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "activated": 0
+}

@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 768
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6945767424
+ },
+ "m_Name": "",
+ "pressedScale": {
+  "x": 1.4199999570846558,
+  "y": 1.4199999570846558,
+  "z": 1.4199999570846558
+ },
+ "animationSpeed": 15.0,
+ "_overrideTransform": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "WobbleStrength": 0.0,
+ "WobbleTime": 0.0
+}

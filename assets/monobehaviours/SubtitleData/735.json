@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "StopItBeforeItGetsWorse",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 279
+ },
+ "subtitles": [
+  {
+   "_time": 0.02122015878558159,
+   "_subtitle": "Looks like trouble\u2019s up ahead."
+  },
+  {
+   "_time": 0.4774535894393921,
+   "_subtitle": "I need to stop it before it gets worse."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

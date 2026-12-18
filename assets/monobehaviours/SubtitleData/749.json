@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "BackToWork",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 280
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "Break\u2019s over..."
+  },
+  {
+   "_time": 0.4748520851135254,
+   "_subtitle": "Let\u2019s get back to work."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

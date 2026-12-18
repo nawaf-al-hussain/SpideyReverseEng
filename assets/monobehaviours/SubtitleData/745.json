@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "NeedsItsProtector",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 295
+ },
+ "subtitles": [
+  {
+   "_time": 0.033826638013124466,
+   "_subtitle": "This city needs its protector "
+  },
+  {
+   "_time": 0.511904776096344,
+   "_subtitle": "and I won\u2019t turn my back on it."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25602031616
+ },
+ "m_Name": "12-The Fused Reptile",
+ "_title": "The Fused Reptile",
+ "_objective": "Don\u2019t let it get away\nand stay on its trail.",
+ "_subObjective": [],
+ "_color": {
+  "r": 0.0,
+  "g": 1.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "_icon": {
+  "m_FileID": 0,
+  "m_PathID": 1295
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "PeopleNeedme",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 317
+ },
+ "subtitles": [
+  {
+   "_time": 0.0431547611951828,
+   "_subtitle": "No matter the cost, I\u2019ll stay. "
+  },
+  {
+   "_time": 0.6393936276435852,
+   "_subtitle": "The people here need me."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

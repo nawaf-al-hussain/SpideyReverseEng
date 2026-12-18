@@ -1,0 +1,84 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9915334656
+ },
+ "m_Name": "GraphicsSettingsDescriptions",
+ "_titles": [
+  "Texture Quality",
+  "Shadows",
+  "Shadow Resolution",
+  "Shadow Distance",
+  "Level of Detail",
+  "Draw Distance",
+  "Anti Aliasing",
+  "Motion Blur",
+  "Bloom",
+  "Interior Mapping",
+  "Ambient Occlusion"
+ ],
+ "_descriptions": [
+  "Adjust the detail level of surface textures. \n<color=#ffc600>High = Detailed textures | Low = Saves VRAM",
+  "Toggle shadow rendering.\n<color=#ffc600>Smooth/Hard = Adds depth | Off = Fast FPS but flat visuals",
+  "Set the resolution and accuracy of shadows.\n<color=#ffc600>High = Soft shadows | Low = Pixelated shadows",
+  "Change how far shadows are drawn from the player\u2019s view.\n<color=#ffc600>High = Realistic long shadows | Low = Better FPS",
+  "Controls the complexity of objects at a distance. \n<color=#ffc600>High = Better object quality | Low = Faster rendering",
+  "Adjust how far into the world objects are rendered.\n<color=#ffc600>High = See farther | Low = Saves performance ",
+  "Smooth jagged edges on objects for a cleaner look.\n<color=#ffc600>On = Clean edges | Off = Jagged edges",
+  "Adds blur to fast camera movements for a cinematic feel.\n<color=#ffc600>On = Better sense of speed | Off = Clearer vision in action",
+  "Adds a soft glow around bright areas.\n<color=#ffc600>On = Soft Glow | Off = Hard Lights",
+  "Enables 3D interior mapping for windows.\n<color=#ffc600>On = Adds fake room depth | Off = Flat window texture</color>",
+  "Enhances shadows in corners and between objects for better depth.\n<color=#ffc600>On = Better visuals | Off = Better performance"
+ ],
+ "_previews": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 427
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 371
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 380
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 365
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 402
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 401
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 390
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 438
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 417
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 376
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 407
+  }
+ ]
+}

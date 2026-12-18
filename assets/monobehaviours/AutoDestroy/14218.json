@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2969
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26759659520
+ },
+ "m_Name": "",
+ "lifetime": 3.0,
+ "WhenNotLooking": 0,
+ "distance": 10.0
+}

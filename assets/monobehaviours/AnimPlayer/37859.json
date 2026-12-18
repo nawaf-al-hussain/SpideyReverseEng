@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2437
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24343740416
+ },
+ "m_Name": "",
+ "_anims": [
+  "SwingCutL",
+  "SwingFail",
+  "SwingFailDown",
+  "SwingFailMid",
+  "SwingFailBack",
+  "ZipUpF",
+  "Vault",
+  "Front_Zip",
+  "Jump_Charge",
+  "ZipToPointTransitionT",
+  "CornerJump21",
+  "CornerJump22",
+  "CornerJump23"
+ ]
+}

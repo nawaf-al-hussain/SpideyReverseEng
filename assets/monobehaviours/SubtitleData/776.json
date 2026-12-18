@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "RepChase1",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 325
+ },
+ "subtitles": [
+  {
+   "_time": 0.014306151308119297,
+   "_subtitle": "WHAT THE.."
+  },
+  {
+   "_time": 0.40772533416748047,
+   "_subtitle": "A reptile?"
+  },
+  {
+   "_time": 0.7081544995307922,
+   "_subtitle": "outta nowhere?!!"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "GeneFuser",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2465
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 43
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 44
+  }
+ ],
+ "UnlockMethod": 1,
+ "Amount": 0,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 304
+ },
+ "SuitName": "Gene Fuser",
+ "SuitDescription": "A <color=#ffc600>half-human, half-spider form</color>, forged through an irreversible mutation. Gene Fuser is <color=#ffc600>evolution in motion</color>, climbing higher and striking faster with every hunt.\nThe city isn't his home anymore.. it's his hunting ground.",
+ "AbilityIndex": 0
+}

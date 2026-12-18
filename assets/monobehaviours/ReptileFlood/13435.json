@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4499
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28319940608
+ },
+ "m_Name": "",
+ "Eggs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2623
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3768
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1542
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2338
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1933
+  }
+ ],
+ "Lizards": {
+  "m_FileID": 0,
+  "m_PathID": 13905
+ },
+ "EggEffect": {
+  "m_FileID": 0,
+  "m_PathID": 2142
+ },
+ "WaterLevel": {
+  "m_FileID": 0,
+  "m_PathID": 9406
+ }
+}

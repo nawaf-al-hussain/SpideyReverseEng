@@ -1,0 +1,64 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Cutscene_5Start",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 278
+ },
+ "subtitles": [
+  {
+   "_time": 0.013490725308656693,
+   "_subtitle": "Finally..."
+  },
+  {
+   "_time": 0.043844856321811676,
+   "_subtitle": "a quiet moment.. "
+  },
+  {
+   "_time": 0.09608843177556992,
+   "_subtitle": "Just me, the city, and a little time to relax."
+  },
+  {
+   "_time": 0.24620573222637177,
+   "_subtitle": "Wait.."
+  },
+  {
+   "_time": 0.28667789697647095,
+   "_subtitle": "I can see someone."
+  },
+  {
+   "_time": 0.3607717454433441,
+   "_subtitle": ""
+  },
+  {
+   "_time": 0.4300168752670288,
+   "_subtitle": "Why is he on top of the train?!"
+  },
+  {
+   "_time": 0.49241146445274353,
+   "_subtitle": "The seats weren\u2019t good enough?!"
+  },
+  {
+   "_time": 0.5851601958274841,
+   "_subtitle": ""
+  },
+  {
+   "_time": 0.9274873733520508,
+   "_subtitle": "and now... I HAVE A TRAIN TO CATCH?!"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

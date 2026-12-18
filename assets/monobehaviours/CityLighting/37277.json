@@ -1,0 +1,199 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 238
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29360128000
+ },
+ "m_Name": "",
+ "DefaultLighting": {
+  "m_FileID": 2,
+  "m_PathID": 12951
+ },
+ "CurrentLightingPreset": {
+  "m_FileID": 2,
+  "m_PathID": 12951
+ },
+ "_useTimeBased": 1,
+ "TimeBased": 1,
+ "DirectionalLight": {
+  "m_FileID": 0,
+  "m_PathID": 34051
+ },
+ "LensFlare": {
+  "m_FileID": 0,
+  "m_PathID": 34135
+ },
+ "Fog": {
+  "m_FileID": 0,
+  "m_PathID": 38356
+ },
+ "NightEmissionMaterials": [
+  {
+   "m_FileID": 4,
+   "m_PathID": 14
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 15
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 16
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 17
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 18
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 27
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 36
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 12
+  }
+ ],
+ "CurrentNightEmission": 0.0,
+ "CurrentSnowIntensity": 0.0,
+ "CurrentLightsOn": 0,
+ "Halo": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 10143
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 5146
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 551
+  }
+ ],
+ "Trees": [
+  {
+   "m_FileID": 4,
+   "m_PathID": 57
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 58
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 59
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 18
+  }
+ ],
+ "Miscs": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 47
+  }
+ ],
+ "MiscsMap": {
+  "m_FileID": 5,
+  "m_PathID": 41
+ },
+ "SnowParticles": {
+  "m_FileID": 0,
+  "m_PathID": 37192
+ },
+ "RainLighting": {
+  "m_FileID": 0,
+  "m_PathID": 37717
+ },
+ "MiscsMaterials": [
+  {
+   "m_FileID": 4,
+   "m_PathID": 4
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 6
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 7
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 26
+  },
+  {
+   "m_FileID": 4,
+   "m_PathID": 5
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 14
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 13
+  }
+ ],
+ "DepthFog": {
+  "m_FileID": 0,
+  "m_PathID": 37528
+ },
+ "BlockRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 37039
+ },
+ "PuddleRef": {
+  "m_FileID": 5,
+  "m_PathID": 191
+ },
+ "PuddleProperties": {
+  "x": 0.0,
+  "y": 0.15000000596046448,
+  "z": 0.014999999664723873
+ },
+ "WaterMesh": [
+  {
+   "_renderer": {
+    "m_FileID": 0,
+    "m_PathID": 27257
+   },
+   "_materialIndex": 0
+  },
+  {
+   "_renderer": {
+    "m_FileID": 0,
+    "m_PathID": 27887
+   },
+   "_materialIndex": 1
+  },
+  {
+   "_renderer": {
+    "m_FileID": 0,
+    "m_PathID": 27597
+   },
+   "_materialIndex": 1
+  }
+ ],
+ "Water_High": {
+  "m_FileID": 4,
+  "m_PathID": 32
+ },
+ "Water_Low": {
+  "m_FileID": 4,
+  "m_PathID": 34
+ }
+}

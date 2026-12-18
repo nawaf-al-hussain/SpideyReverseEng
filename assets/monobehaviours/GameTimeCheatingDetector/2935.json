@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 935
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20535312384
+ },
+ "m_Name": "",
+ "isActive": 1,
+ "threatRating": 25,
+ "DetectDeltaTimeCheating": 1,
+ "OnCheatingDetectionEvent": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

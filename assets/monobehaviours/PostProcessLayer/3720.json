@@ -1,0 +1,76 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 263
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20099104768
+ },
+ "m_Name": "",
+ "volumeTrigger": {
+  "m_FileID": 0,
+  "m_PathID": 1128
+ },
+ "volumeLayer": {
+  "m_Bits": 268435456
+ },
+ "stopNaNPropagation": 0,
+ "finalBlitToCameraTarget": 0,
+ "antialiasingMode": 0,
+ "temporalAntialiasing": {
+  "jitterSpread": 0.75,
+  "sharpness": 0.25,
+  "stationaryBlending": 0.949999988079071,
+  "motionBlending": 0.8500000238418579
+ },
+ "subpixelMorphologicalAntialiasing": {
+  "quality": 2
+ },
+ "fastApproximateAntialiasing": {
+  "fastMode": 0,
+  "keepAlpha": 0
+ },
+ "fog": {
+  "enabled": 1,
+  "excludeSkybox": 1
+ },
+ "debugLayer": {
+  "lightMeter": {
+   "width": 512,
+   "height": 256,
+   "showCurves": 1
+  },
+  "histogram": {
+   "width": 512,
+   "height": 256,
+   "channel": 3
+  },
+  "waveform": {
+   "exposure": 0.11999999731779099,
+   "height": 256
+  },
+  "vectorscope": {
+   "size": 256,
+   "exposure": 0.11999999731779099
+  },
+  "overlaySettings": {
+   "linearDepth": 0,
+   "motionColorIntensity": 4.0,
+   "motionGridSize": 64,
+   "colorBlindnessType": 0,
+   "colorBlindnessStrength": 1.0
+  }
+ },
+ "m_Resources": {
+  "m_FileID": 2,
+  "m_PathID": 786
+ },
+ "m_ShowToolkit": 0,
+ "m_ShowCustomSorter": 0,
+ "breakBeforeColorGrading": 0,
+ "m_BeforeTransparentBundles": [],
+ "m_BeforeStackBundles": [],
+ "m_AfterStackBundles": []
+}

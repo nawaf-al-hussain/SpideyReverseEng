@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6784
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19579011072
+ },
+ "m_Name": "",
+ "animator": {
+  "m_FileID": 0,
+  "m_PathID": 34042
+ },
+ "Default_SkinnedMeshRender": {
+  "m_FileID": 0,
+  "m_PathID": 34156
+ },
+ "Created_SkinnedMeshRender": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "EffectMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 134
+ },
+ "_main": 0,
+ "_autoLoad": 0,
+ "_equipedAbility": "",
+ "_abilities": [],
+ "_props": []
+}

@@ -1,0 +1,61 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3922
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12213813248
+ },
+ "m_Name": "",
+ "storyCrime": 1,
+ "_onEnd": {
+  "m_PersistentCalls": {
+   "m_Calls": [
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 10838
+     },
+     "m_TargetAssemblyTypeName": "UnityEngine.ParticleSystem, UnityEngine",
+     "m_MethodName": "Stop",
+     "m_Mode": 1,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    }
+   ]
+  }
+ },
+ "waypoint": 1,
+ "dialogue": 1,
+ "slowmoFinal": 1,
+ "_npcs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 14006
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13909
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 13789
+  }
+ ],
+ "defeated": 100,
+ "radius": 50.0,
+ "PedestrianHideRadius": 150.0,
+ "CombatZoneRadius": 80.0
+}

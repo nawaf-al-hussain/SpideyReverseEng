@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 3434
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24612175872
+ },
+ "m_Name": "",
+ "_marker": {
+  "m_FileID": 0,
+  "m_PathID": 14298
+ },
+ "_sequence": {
+  "m_FileID": 0,
+  "m_PathID": 13272
+ },
+ "_color": {
+  "r": 0.3529411852359772,
+  "g": 0.8823529481887817,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "ID": 1,
+ "_autoPin": 1
+}

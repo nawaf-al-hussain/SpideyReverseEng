@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "3_MoretoGo",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 293
+ },
+ "subtitles": [
+  {
+   "_time": 0.0075872535817325115,
+   "_subtitle": "Nice!"
+  },
+  {
+   "_time": 0.2914438545703888,
+   "_subtitle": "Got one unlocked."
+  },
+  {
+   "_time": 0.6804812550544739,
+   "_subtitle": "3 more to go."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

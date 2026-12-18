@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 149
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12851347456
+ },
+ "m_Name": "",
+ "skinnedMesh": {
+  "m_FileID": 0,
+  "m_PathID": 34155
+ },
+ "blinkBlendshapeIndex": 1,
+ "blinkDuration": 0.15000000596046448,
+ "minBlinkDelay": 2.0,
+ "maxBlinkDelay": 5.0
+}

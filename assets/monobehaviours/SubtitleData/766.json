@@ -1,0 +1,56 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Park2_1",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 316
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "Yo! what's up everyone,"
+  },
+  {
+   "_time": 0.10543131083250046,
+   "_subtitle": " it\u2019s your boy, Spider-Fuser."
+  },
+  {
+   "_time": 0.2284345030784607,
+   "_subtitle": "I'm just out here walking through the park "
+  },
+  {
+   "_time": 0.35463258624076843,
+   "_subtitle": "and saw something I thought was pretty cool."
+  },
+  {
+   "_time": 0.49520766735076904,
+   "_subtitle": "Check this out, guys!"
+  },
+  {
+   "_time": 0.5974441170692444,
+   "_subtitle": "From here, it says \"YES\"."
+  },
+  {
+   "_time": 0.7060703039169312,
+   "_subtitle": "looks super positive, even has this green-ish vibe to it"
+  },
+  {
+   "_time": 0.9137380123138428,
+   "_subtitle": "But then... hold up..."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

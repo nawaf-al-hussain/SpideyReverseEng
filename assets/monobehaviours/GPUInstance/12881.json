@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1744830464
+ },
+ "m_Name": "Downtown_Sg2",
+ "mesh": {
+  "m_FileID": 0,
+  "m_PathID": 663
+ },
+ "material": {
+  "m_FileID": 5,
+  "m_PathID": 16
+ },
+ "shadowCasting": 1,
+ "receiveShadows": 1
+}

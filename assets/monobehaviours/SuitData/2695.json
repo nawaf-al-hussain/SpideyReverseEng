@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "Mr.Fuser",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2481
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 49
+  }
+ ],
+ "UnlockMethod": 0,
+ "Amount": 17000,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 1,
+ "AbilityName": "Noir Effect",
+ "AbilityDescription": "A cinematic Noir effect that converts visuals to stark black and white, emphasizing shadows and high-contrast lighting for a dramatic, moody atmosphere.",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 324
+ },
+ "AbilityAmount": 8000,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 297
+ },
+ "SuitName": "Mr.Fuser",
+ "SuitDescription": "A nice suit paired with a sleek fedora hat, giving <color=#ffc600>Spider-Fuser</color> a refined presence. \r\nWith clean cuts and a silhouette built for the shadows of <color=#ffc600>Starfall</color>, this suit embodies the essence of a true gentleman. \r\n",
+ "AbilityIndex": 0
+}

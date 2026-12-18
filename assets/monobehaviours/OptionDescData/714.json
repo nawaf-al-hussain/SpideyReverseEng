@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9915334656
+ },
+ "m_Name": "AudioSettingsDescriptions",
+ "_titles": [
+  "Master Volume",
+  "Music Volume",
+  "SFX Volume",
+  "Audio Track"
+ ],
+ "_descriptions": [
+  "Adjust the slider to change the <color=#ffc600>Overall Volume</color>",
+  "Adjust the slider to change the <color=#ffc600>Music Volume</color>",
+  "Adjust the slider to change the <color=#ffc600>SFX Volume</color>",
+  "Choose your preferred language for in-game voices.  \r\n<color=#ffc600>This is an Experimental feature. Join us on Discord to submit your voice </color>"
+ ],
+ "_previews": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 385
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 437
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 393
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 420
+  }
+ ]
+}

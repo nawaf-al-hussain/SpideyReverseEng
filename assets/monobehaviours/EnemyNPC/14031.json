@@ -1,0 +1,148 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4513
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21189623808
+ },
+ "m_Name": "",
+ "health": 100,
+ "ReceiveFinisher": 1,
+ "OnTakeDamage": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "SnapRadiusOffset": {
+  "x": 0.6499999761581421,
+  "y": 0.0
+ },
+ "type": 0,
+ "onDead": {
+  "m_PersistentCalls": {
+   "m_Calls": [
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 14031
+     },
+     "m_TargetAssemblyTypeName": "EnemyNPC, Assembly-CSharp",
+     "m_MethodName": "DestroyAndParticle",
+     "m_Mode": 2,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 3559
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 2.0,
+      "m_StringArgument": "",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    }
+   ]
+  }
+ },
+ "onHitPlayer": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "TempColliderTrigger": 0,
+ "enemyType": 0,
+ "state": 0,
+ "isDead": 0,
+ "combatBehaviour": 1,
+ "receivingAttack": 0,
+ "attackPower": {
+  "x": 10,
+  "y": 20
+ },
+ "isHurting": 0,
+ "HurtLayer": 1,
+ "HitBoxIndex": 0,
+ "canAttack": 1,
+ "canWebZip": 1,
+ "attackRadius": 6.0,
+ "agent": {
+  "m_FileID": 0,
+  "m_PathID": 10589
+ },
+ "_idleRange": {
+  "x": 3.0,
+  "y": 6.0
+ },
+ "_skin": {
+  "m_FileID": 0,
+  "m_PathID": 10507
+ },
+ "VariationID": -1,
+ "isOutlineEnabled": 0,
+ "_granadePoint": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_hurtSFX": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1047
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1057
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1029
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1100
+  }
+ ],
+ "_effortSFX": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 983
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1117
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 965
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1028
+  }
+ ],
+ "_collider": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_manager": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_intendedPosition": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "_cooldown": 0.0,
+ "_granadeInHand": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_audioSource": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

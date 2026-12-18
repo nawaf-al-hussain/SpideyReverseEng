@@ -1,0 +1,272 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 671088640
+ },
+ "m_Name": "Character",
+ "_bundleName": "Y2hhcmFjdGVyLXRleHR1cmU=",
+ "_passCode": "NotSlickBlackNig",
+ "materials": [
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 37
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "AdvancedSuit"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 37
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "AdvancedSuit_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 45
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "HighBolt_D"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 45
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "HighBolt_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 46
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Homemade_D"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 46
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "Homemade_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 49
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Mr.Fuser_D"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 49
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "Mr.Fuser_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 51
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "ShockWave_D"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 51
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "ShockWave_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 53
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Spikey_D"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 53
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "Spikey_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 55
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Zapster_D"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 55
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "Zapster_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 38
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "AgentFuser_D"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 47
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "JackoFuser_D"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 47
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "JackoFuser_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 41
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "DummyFuser_F"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 42
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "FuserClaus_D"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 42
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "FuserClaus_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 54
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "Undies"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 48
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "JacksonFuser"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 48
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "JacksonFuser_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 50
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "PolyFuser"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 40
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "PrototypeSuit"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 40
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "PrototypeSuit_n"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 43
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "DamagedSuit"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 43
+   },
+   "_textureField": "_BumpMap",
+   "_textureName": "DamagedSuit_N"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 44
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "MutatedBody"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 52
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "SpectacularFuser"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 52
+   },
+   "_textureField": "_Ramp",
+   "_textureName": "ramptex"
+  },
+  {
+   "_material": {
+    "m_FileID": 0,
+    "m_PathID": 39
+   },
+   "_textureField": "_MainTex",
+   "_textureName": "BaggyFit_AtlasD"
+  }
+ ]
+}

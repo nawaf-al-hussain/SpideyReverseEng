@@ -1,0 +1,64 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 933
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32380026880
+ },
+ "m_Name": "",
+ "slot": {
+  "Index": 0,
+  "Name": "_MainTex"
+ },
+ "coord": 0,
+ "group": {
+  "index": 1
+ },
+ "undoRedo": 2,
+ "stateLimit": 10,
+ "saveLoad": 0,
+ "saveName": "",
+ "width": 256,
+ "height": 256,
+ "texture": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "color": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "format": 0,
+ "mipMaps": 0,
+ "filter": -1,
+ "aniso": -1,
+ "wrapU": -1,
+ "wrapV": -1,
+ "existing": 2,
+ "conversion": 0,
+ "localMaskTexture": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "localMaskChannel": 0,
+ "shaderKeyword": "",
+ "hash": {
+  "v": 0
+ },
+ "isDummy": 0,
+ "output": "",
+ "activated": 0,
+ "current": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "preview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

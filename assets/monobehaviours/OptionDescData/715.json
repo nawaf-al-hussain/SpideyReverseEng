@@ -1,0 +1,60 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9915334656
+ },
+ "m_Name": "DisplaySettingsDescription",
+ "_titles": [
+  "Brightness",
+  "Contrast",
+  "Saturation",
+  "Sharpness",
+  "Resolution",
+  "Upscaler",
+  "Frame Rate"
+ ],
+ "_descriptions": [
+  "Adjust overall screen brightness. \n<color=#ffc600>Too high = washed out visuals | Too low = hard to see</color> ",
+  "Controls the difference between dark and light areas.\n<color=#ffc600>Higher = More Depth | Lower = Flat image",
+  "Set how vivid the colors appear. \n<color=#ffc600>Higher = Vibrant colors</color> | <color=#ffc600>Lower = Dull colors</color>  \r",
+  "Fine-tune image clarity. \n<color=#ffc600>Higher = Crisp edges | Too high = Causes visual artifacts",
+  "Render the game at a chosen percentage of your display resolution.\n<color=#ffc600>Lower = Blurry but better performance | Higher = Sharper but heavier",
+  "Use Snapdragon\u2019s smart upscaling to boost performance or visual quality.\n<color=#ffc600>Ultra Quality = Crisp details | Performance = Faster FPS",
+  "Choose how often the screen updates.\n<color=#ffc600>High = Smooth gameplay but drains battery | Low = Choppier but saves battery"
+ ],
+ "_previews": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 395
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 379
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 364
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 369
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 421
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 396
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ ]
+}

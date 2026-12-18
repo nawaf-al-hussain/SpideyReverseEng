@@ -1,0 +1,97 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24813502464
+ },
+ "m_Name": "Spiral",
+ "_type": 1,
+ "_curves": [
+  {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.0,
+     "inSlope": 0.014391266740858555,
+     "outSlope": 0.014391266740858555,
+     "weightedMode": 3,
+     "inWeight": 1.0,
+     "outWeight": 0.3292961120605469
+    },
+    {
+     "time": 0.08120176196098328,
+     "value": 2.4017224311828613,
+     "inSlope": 2.729339122772217,
+     "outSlope": 2.729339122772217,
+     "weightedMode": 3,
+     "inWeight": 0.9101095199584961,
+     "outWeight": 0.1270257830619812
+    },
+    {
+     "time": 1.0,
+     "value": 0.0,
+     "inSlope": 0.0015423138393089175,
+     "outSlope": 0.0015423138393089175,
+     "weightedMode": 1,
+     "inWeight": 0.6389562487602234,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 1.0,
+     "inSlope": -0.7436507344245911,
+     "outSlope": -0.7436507344245911,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.06131386756896973
+    },
+    {
+     "time": 0.07833478599786758,
+     "value": 0.8962007164955139,
+     "inSlope": -1.8435202836990356,
+     "outSlope": -1.8435202836990356,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.3333333432674408
+    },
+    {
+     "time": 0.6774092316627502,
+     "value": -0.025501258671283722,
+     "inSlope": 1.457605004310608,
+     "outSlope": 1.457605004310608,
+     "weightedMode": 0,
+     "inWeight": 0.0633566677570343,
+     "outWeight": 0.13564731180667877
+    },
+    {
+     "time": 1.0,
+     "value": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.0,
+     "outWeight": 0.0
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  }
+ ],
+ "_floats": [
+  0.20000000298023224,
+  1.0
+ ],
+ "_speed": 2.0
+}

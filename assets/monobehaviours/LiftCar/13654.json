@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1952
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3976200192
+ },
+ "m_Name": "",
+ "bound": {
+  "radius": 2.0,
+  "center": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "transform": {
+   "m_FileID": 0,
+   "m_PathID": 7091
+  }
+ },
+ "cameraAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 10153
+ },
+ "carAnimation": {
+  "m_FileID": 0,
+  "m_PathID": 10197
+ },
+ "QTE": {
+  "m_FileID": 0,
+  "m_PathID": 14312
+ },
+ "NPC": {
+  "m_FileID": 0,
+  "m_PathID": 10040
+ },
+ "_liftingSFX": {
+  "m_FileID": 0,
+  "m_PathID": 9475
+ },
+ "_throwSFX": {
+  "m_FileID": 0,
+  "m_PathID": 9675
+ }
+}

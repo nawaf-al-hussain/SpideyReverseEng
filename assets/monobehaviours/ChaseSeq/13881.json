@@ -1,0 +1,135 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 4918
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3523215360
+ },
+ "m_Name": "",
+ "Root": {
+  "m_FileID": 0,
+  "m_PathID": 6156
+ },
+ "Timeline": {
+  "m_FileID": 0,
+  "m_PathID": 12671
+ },
+ "MinMaxSpeed": {
+  "x": 3.0,
+  "y": 0.4000000059604645
+ },
+ "MinMaxDistance": {
+  "x": 10.0,
+  "y": 100.0
+ },
+ "TimeOutTimer": 5.0,
+ "TimeOutDistance": 100.0,
+ "ChaseUI": {
+  "m_FileID": 0,
+  "m_PathID": 12242
+ },
+ "QTE": [
+  {
+   "StartTime": 9.5,
+   "QTE": {
+    "m_FileID": 0,
+    "m_PathID": 4147
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 25.0,
+    "z": 0.0
+   },
+   "Rotation": 90.0,
+   "OnQTEEnd": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13881
+       },
+       "m_TargetAssemblyTypeName": "ChaseSeq, Assembly-CSharp",
+       "m_MethodName": "PlaySubtitle",
+       "m_Mode": 2,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 6,
+         "m_PathID": 777
+        },
+        "m_ObjectArgumentAssemblyTypeName": "SubtitleData, Assembly-CSharp",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "StartTime": 31.0,
+   "QTE": {
+    "m_FileID": 0,
+    "m_PathID": 4147
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 20.0,
+    "z": 0.0
+   },
+   "Rotation": 90.0,
+   "OnQTEEnd": {
+    "m_PersistentCalls": {
+     "m_Calls": [
+      {
+       "m_Target": {
+        "m_FileID": 0,
+        "m_PathID": 13881
+       },
+       "m_TargetAssemblyTypeName": "ChaseSeq, Assembly-CSharp",
+       "m_MethodName": "PlaySubtitle",
+       "m_Mode": 2,
+       "m_Arguments": {
+        "m_ObjectArgument": {
+         "m_FileID": 6,
+         "m_PathID": 778
+        },
+        "m_ObjectArgumentAssemblyTypeName": "SubtitleData, Assembly-CSharp",
+        "m_IntArgument": 0,
+        "m_FloatArgument": 0.0,
+        "m_StringArgument": "",
+        "m_BoolArgument": 0
+       },
+       "m_CallState": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "StartTime": 62.0,
+   "QTE": {
+    "m_FileID": 0,
+    "m_PathID": 4147
+   },
+   "Offset": {
+    "x": 0.0,
+    "y": 20.0,
+    "z": 0.0
+   },
+   "Rotation": 90.0,
+   "OnQTEEnd": {
+    "m_PersistentCalls": {
+     "m_Calls": []
+    }
+   }
+  }
+ ],
+ "EndCutscene": "ReptileFight_Start"
+}

@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 935
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33017561088
+ },
+ "m_Name": "",
+ "data": {
+  "size": {
+   "x": 70.69999694824219,
+   "y": 15.0,
+   "z": 50.0
+  },
+  "volumeSize": 20.0,
+  "countYAxis": 1,
+  "center": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "transform": {
+   "m_FileID": 0,
+   "m_PathID": 14352
+  }
+ }
+}

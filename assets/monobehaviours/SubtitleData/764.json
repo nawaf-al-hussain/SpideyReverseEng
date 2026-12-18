@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "TimeForUpgrade",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 318
+ },
+ "subtitles": [
+  {
+   "_time": 0.0,
+   "_subtitle": "We\u2019re not getting there fast..."
+  },
+  {
+   "_time": 0.505343496799469,
+   "_subtitle": "Time for a skill upgrade!!"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

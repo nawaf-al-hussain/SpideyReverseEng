@@ -1,0 +1,1262 @@
+diff --git a/Il2CppDumper/Il2Cpp/Il2CppClass.cs b/Il2CppDumper/Il2Cpp/Il2CppClass.cs
+index 820af27..3b00715 100644
+--- a/Il2CppDumper/Il2Cpp/Il2CppClass.cs
++++ b/Il2CppDumper/Il2Cpp/Il2CppClass.cs
+@@ -12,9 +12,10 @@ namespace Il2CppDumper
+         public ulong delegateWrappersFromNativeToManagedCount;
+         [Version(Max = 21)]
+         public ulong delegateWrappersFromNativeToManaged; // note the double indirection to handle different calling conventions
+-        [Version(Min = 22)]
++        // v39 dropped the reverse P/Invoke wrapper table from this struct.
++        [Version(Min = 22, Max = 38)]
+         public ulong reversePInvokeWrapperCount;
+-        [Version(Min = 22)]
++        [Version(Min = 22, Max = 38)]
+         public ulong reversePInvokeWrappers;
+         [Version(Max = 22)]
+         public ulong delegateWrappersFromManagedToNativeCount;
+diff --git a/Il2CppDumper/Il2Cpp/Metadata.cs b/Il2CppDumper/Il2Cpp/Metadata.cs
+index 800491c..fb01786 100644
+--- a/Il2CppDumper/Il2Cpp/Metadata.cs
++++ b/Il2CppDumper/Il2Cpp/Metadata.cs
+@@ -7,7 +7,7 @@ using System.Text;
+ 
+ namespace Il2CppDumper
+ {
+-    public sealed class Metadata : BinaryStream
++    public sealed partial class Metadata : BinaryStream
+     {
+         public Il2CppGlobalMetadataHeader header;
+         public Il2CppImageDefinition[] imageDefs;
+@@ -16,12 +16,12 @@ namespace Il2CppDumper
+         public Il2CppMethodDefinition[] methodDefs;
+         public Il2CppParameterDefinition[] parameterDefs;
+         public Il2CppFieldDefinition[] fieldDefs;
+-        private readonly Dictionary<int, Il2CppFieldDefaultValue> fieldDefaultValuesDic;
+-        private readonly Dictionary<int, Il2CppParameterDefaultValue> parameterDefaultValuesDic;
++        private Dictionary<int, Il2CppFieldDefaultValue> fieldDefaultValuesDic;
++        private Dictionary<int, Il2CppParameterDefaultValue> parameterDefaultValuesDic;
+         public Il2CppPropertyDefinition[] propertyDefs;
+         public Il2CppCustomAttributeTypeRange[] attributeTypeRanges;
+         public Il2CppCustomAttributeDataRange[] attributeDataRanges;
+-        private readonly Dictionary<Il2CppImageDefinition, Dictionary<uint, int>> attributeTypeRangesDic;
++        private Dictionary<Il2CppImageDefinition, Dictionary<uint, int>> attributeTypeRangesDic;
+         public Il2CppStringLiteral[] stringLiterals;
+         private readonly Il2CppMetadataUsageList[] metadataUsageLists;
+         private readonly Il2CppMetadataUsagePair[] metadataUsagePairs;
+@@ -52,11 +52,21 @@ namespace Il2CppDumper
+             {
+                 throw new InvalidDataException("ERROR: Metadata file supplied is not valid metadata file.");
+             }
+-            if (version < 16 || version > 31)
++            // v32-v38 were never shipped publicly; v39 (Unity 6.x) is a distinct
++            // format and is handled explicitly rather than by an open-ended range.
++            if (version < 16 || (version > 31 && version != 39))
+             {
+                 throw new NotSupportedException($"ERROR: Metadata file supplied is not a supported version[{version}].");
+             }
+             Version = version;
++            if (Version >= 39)
++            {
++                // Unity 6 switched to interleaved (offset, byteSize, elementCount)
++                // table descriptors and variable-width indices. Those widths are
++                // derived from the table counts in the file itself.
++                ReadMetadataV39();
++                return;
++            }
+             header = ReadClass<Il2CppGlobalMetadataHeader>(0);
+             if (version == 24)
+             {
+@@ -102,12 +112,29 @@ namespace Il2CppDumper
+             fieldDefaultValuesDic = fieldDefaultValues.ToDictionary(x => x.fieldIndex);
+             parameterDefaultValuesDic = parameterDefaultValues.ToDictionary(x => x.parameterIndex);
+             propertyDefs = ReadMetadataClassArray<Il2CppPropertyDefinition>(header.propertiesOffset, header.propertiesSize);
+-            interfaceIndices = ReadClassArray<int>(header.interfacesOffset, header.interfacesSize / 4);
++            // v39 narrowed the standalone TypeIndex arrays to uint16 as well.
++            if (Version >= 39)
++            {
++                interfaceIndices = Array.ConvertAll(
++                    ReadClassArray<ushort>(header.interfacesOffset, header.interfacesSize / 2), WidenIndexV39);
++            }
++            else
++            {
++                interfaceIndices = ReadClassArray<int>(header.interfacesOffset, header.interfacesSize / 4);
++            }
+             nestedTypeIndices = ReadClassArray<int>(header.nestedTypesOffset, header.nestedTypesSize / 4);
+             eventDefs = ReadMetadataClassArray<Il2CppEventDefinition>(header.eventsOffset, header.eventsSize);
+             genericContainers = ReadMetadataClassArray<Il2CppGenericContainer>(header.genericContainersOffset, header.genericContainersSize);
+             genericParameters = ReadMetadataClassArray<Il2CppGenericParameter>(header.genericParametersOffset, header.genericParametersSize);
+-            constraintIndices = ReadClassArray<int>(header.genericParameterConstraintsOffset, header.genericParameterConstraintsSize / 4);
++            if (Version >= 39)
++            {
++                constraintIndices = Array.ConvertAll(
++                    ReadClassArray<ushort>(header.genericParameterConstraintsOffset, header.genericParameterConstraintsSize / 2), WidenIndexV39);
++            }
++            else
++            {
++                constraintIndices = ReadClassArray<int>(header.genericParameterConstraintsOffset, header.genericParameterConstraintsSize / 4);
++            }
+             vtableMethods = ReadClassArray<uint>(header.vtableMethodsOffset, header.vtableMethodsSize / 4);
+             stringLiterals = ReadMetadataClassArray<Il2CppStringLiteral>(header.stringLiteralOffset, header.stringLiteralSize);
+             if (Version > 16)
+@@ -155,6 +182,126 @@ namespace Il2CppDumper
+             {
+                 rgctxEntries = ReadMetadataClassArray<Il2CppRGCTXDefinition>(header.rgctxEntriesOffset, header.rgctxEntriesCount);
+             }
++            if (Version >= 39)
++            {
++                FixIndexesV39();
++            }
++        }
++
++        /// <summary>
++        /// Widens a v39 uint16 index into the int the rest of the dumper expects.
++        /// 0xFFFF is the "no value" sentinel and becomes -1, which caps usable
++        /// indexes at 65534 - well above anything Unity emits today.
++        /// </summary>
++        private static int WidenIndexV39(ushort value)
++        {
++            return value == ushort.MaxValue ? -1 : value;
++        }
++
++        /// <summary>
++        /// v39 narrowed a set of index fields from int32 to uint16 and dropped
++        /// Il2CppTypeDefinition.elementTypeIndex and Il2CppStringLiteral.length
++        /// outright. Everything is normalised back into the pre-v39 fields here so
++        /// no downstream consumer needs to know about the format change.
++        /// </summary>
++        private void FixIndexesV39()
++        {
++            foreach (var typeDef in typeDefs)
++            {
++                typeDef.byvalTypeIndex = WidenIndexV39(typeDef.byvalTypeIndexV39);
++                typeDef.declaringTypeIndex = WidenIndexV39(typeDef.declaringTypeIndexV39);
++                typeDef.parentIndex = WidenIndexV39(typeDef.parentIndexV39);
++                typeDef.genericContainerIndex = WidenIndexV39(typeDef.genericContainerIndexV39);
++            }
++            foreach (var methodDef in methodDefs)
++            {
++                methodDef.declaringType = WidenIndexV39(methodDef.declaringTypeV39);
++                methodDef.returnType = WidenIndexV39(methodDef.returnTypeV39);
++                methodDef.genericContainerIndex = WidenIndexV39(methodDef.genericContainerIndexV39);
++            }
++            foreach (var parameterDef in parameterDefs)
++            {
++                parameterDef.typeIndex = WidenIndexV39(parameterDef.typeIndexV39);
++            }
++            foreach (var fieldDef in fieldDefs)
++            {
++                fieldDef.typeIndex = WidenIndexV39(fieldDef.typeIndexV39);
++            }
++            foreach (var eventDef in eventDefs)
++            {
++                eventDef.typeIndex = WidenIndexV39(eventDef.typeIndexV39);
++            }
++            foreach (var genericParameter in genericParameters)
++            {
++                genericParameter.ownerIndex = WidenIndexV39(genericParameter.ownerIndexV39);
++            }
++            foreach (var imageDef in imageDefs)
++            {
++                imageDef.typeStart = imageDef.typeStartV39;
++                imageDef.typeCount = imageDef.typeCountV39;
++            }
++            foreach (var fieldDefaultValue in fieldDefaultValuesDic.Values)
++            {
++                fieldDefaultValue.typeIndex = WidenIndexV39(fieldDefaultValue.typeIndexV39);
++            }
++            foreach (var parameterDefaultValue in parameterDefaultValuesDic.Values)
++            {
++                parameterDefaultValue.typeIndex = WidenIndexV39(parameterDefaultValue.typeIndexV39);
++            }
++            if (fieldRefs != null)
++            {
++                foreach (var fieldRef in fieldRefs)
++                {
++                    fieldRef.typeIndex = WidenIndexV39(fieldRef.typeIndexV39);
++                }
++            }
++
++            // v39 merged parentIndex and elementTypeIndex into a single slot. An
++            // enum's parent is always System.Enum and therefore redundant, so for
++            // enums the slot carries the underlying type instead; every other type
++            // stores its parent there as before. Split them back apart, or the
++            // generated enums end up deriving from their underlying type and every
++            // enum-typed custom attribute argument becomes unserialisable.
++            var systemEnumTypeIndex = -1;
++            foreach (var typeDef in typeDefs)
++            {
++                if (GetStringFromIndex(typeDef.nameIndex) == "Enum"
++                    && GetStringFromIndex(typeDef.namespaceIndex) == "System")
++                {
++                    systemEnumTypeIndex = typeDef.byvalTypeIndex;
++                    break;
++                }
++            }
++            if (systemEnumTypeIndex < 0)
++            {
++                Console.WriteLine("WARNING: System.Enum not found; enum base types will be wrong.");
++            }
++            foreach (var typeDef in typeDefs)
++            {
++                if (typeDef.IsEnum)
++                {
++                    typeDef.elementTypeIndex = typeDef.parentIndex;
++                    if (systemEnumTypeIndex >= 0)
++                    {
++                        typeDef.parentIndex = systemEnumTypeIndex;
++                    }
++                }
++                else
++                {
++                    typeDef.elementTypeIndex = -1;
++                }
++            }
++
++            // The string literal table is now a sentinel-terminated list of offsets:
++            // the final entry exists only to bound the one before it.
++            if (stringLiterals.Length > 0)
++            {
++                for (var i = 0; i < stringLiterals.Length - 1; i++)
++                {
++                    stringLiterals[i].length = (uint)(stringLiterals[i + 1].dataIndex - stringLiterals[i].dataIndex);
++                }
++                Array.Resize(ref stringLiterals, stringLiterals.Length - 1);
++            }
+         }
+ 
+         private T[] ReadMetadataClassArray<T>(uint addr, int count) where T : new()
+@@ -179,10 +326,21 @@ namespace Il2CppDumper
+ 
+         public string GetStringFromIndex(uint index)
+         {
++            if (index >= header.stringSize)
++            {
++                return string.Empty;
++            }
+             if (!stringCache.TryGetValue(index, out var result))
+             {
+-                result = ReadStringToNull(header.stringOffset + index);
+-                stringCache.Add(index, result);
++                try
++                {
++                    result = ReadStringToNull(header.stringOffset + index);
++                    stringCache.Add(index, result);
++                }
++                catch (EndOfStreamException)
++                {
++                    result = string.Empty;
++                }
+             }
+             return result;
+         }
+diff --git a/Il2CppDumper/Il2Cpp/MetadataClass.cs b/Il2CppDumper/Il2Cpp/MetadataClass.cs
+index a05dc7e..611e7a7 100644
+--- a/Il2CppDumper/Il2Cpp/MetadataClass.cs
++++ b/Il2CppDumper/Il2Cpp/MetadataClass.cs
+@@ -4,56 +4,105 @@ namespace Il2CppDumper
+ {
+     public class Il2CppGlobalMetadataHeader
+     {
++        // Metadata v39 note:
++        // Every table descriptor gained a trailing element-count field, turning the
++        // classic (offset, byteSize) pairs into (offset, byteSize, count) triples.
++        // The set of tables and their order are otherwise unchanged from v31, so the
++        // counts are simply interleaved via [Version(Min = 39)].
+         public uint sanity;
+         public int version;
+         public uint stringLiteralOffset; // string data for managed code
+         public int stringLiteralSize;
++        [Version(Min = 39)]
++        public int stringLiteralCountV39;
+         public uint stringLiteralDataOffset;
+         public int stringLiteralDataSize;
++        [Version(Min = 39)]
++        public int stringLiteralDataCountV39;
+         public uint stringOffset; // string data for metadata
+         public int stringSize;
++        [Version(Min = 39)]
++        public int stringCountV39;
+         public uint eventsOffset; // Il2CppEventDefinition
+         public int eventsSize;
++        [Version(Min = 39)]
++        public int eventsCountV39;
+         public uint propertiesOffset; // Il2CppPropertyDefinition
+         public int propertiesSize;
++        [Version(Min = 39)]
++        public int propertiesCountV39;
+         public uint methodsOffset; // Il2CppMethodDefinition
+         public int methodsSize;
++        [Version(Min = 39)]
++        public int methodsCountV39;
+         public uint parameterDefaultValuesOffset; // Il2CppParameterDefaultValue
+         public int parameterDefaultValuesSize;
++        [Version(Min = 39)]
++        public int parameterDefaultValuesCountV39;
+         public uint fieldDefaultValuesOffset; // Il2CppFieldDefaultValue
+         public int fieldDefaultValuesSize;
++        [Version(Min = 39)]
++        public int fieldDefaultValuesCountV39;
+         public uint fieldAndParameterDefaultValueDataOffset; // uint8_t
+         public int fieldAndParameterDefaultValueDataSize;
++        [Version(Min = 39)]
++        public int fieldAndParameterDefaultValueDataCountV39;
+         public int fieldMarshaledSizesOffset; // Il2CppFieldMarshaledSize
+         public int fieldMarshaledSizesSize;
++        [Version(Min = 39)]
++        public int fieldMarshaledSizesCountV39;
+         public uint parametersOffset; // Il2CppParameterDefinition
+         public int parametersSize;
++        [Version(Min = 39)]
++        public int parametersCountV39;
+         public uint fieldsOffset; // Il2CppFieldDefinition
+         public int fieldsSize;
++        [Version(Min = 39)]
++        public int fieldsCountV39;
+         public uint genericParametersOffset; // Il2CppGenericParameter
+         public int genericParametersSize;
++        [Version(Min = 39)]
++        public int genericParametersCountV39;
+         public uint genericParameterConstraintsOffset; // TypeIndex
+         public int genericParameterConstraintsSize;
++        [Version(Min = 39)]
++        public int genericParameterConstraintsCountV39;
+         public uint genericContainersOffset; // Il2CppGenericContainer
+         public int genericContainersSize;
++        [Version(Min = 39)]
++        public int genericContainersCountV39;
+         public uint nestedTypesOffset; // TypeDefinitionIndex
+         public int nestedTypesSize;
++        [Version(Min = 39)]
++        public int nestedTypesCountV39;
+         public uint interfacesOffset; // TypeIndex
+         public int interfacesSize;
++        [Version(Min = 39)]
++        public int interfacesCountV39;
+         public uint vtableMethodsOffset; // EncodedMethodIndex
+         public int vtableMethodsSize;
++        [Version(Min = 39)]
++        public int vtableMethodsCountV39;
+         public int interfaceOffsetsOffset; // Il2CppInterfaceOffsetPair
+         public int interfaceOffsetsSize;
++        [Version(Min = 39)]
++        public int interfaceOffsetsCountV39;
+         public uint typeDefinitionsOffset; // Il2CppTypeDefinition
+         public int typeDefinitionsSize;
++        [Version(Min = 39)]
++        public int typeDefinitionsCountV39;
+         [Version(Max = 24.1)]
+         public uint rgctxEntriesOffset; // Il2CppRGCTXDefinition
+         [Version(Max = 24.1)]
+         public int rgctxEntriesCount;
+         public uint imagesOffset; // Il2CppImageDefinition
+         public int imagesSize;
++        [Version(Min = 39)]
++        public int imagesCountV39;
+         public uint assembliesOffset; // Il2CppAssemblyDefinition
+         public int assembliesSize;
++        [Version(Min = 39)]
++        public int assembliesCountV39;
+         [Version(Min = 19, Max = 24.5)]
+         public uint metadataUsageListsOffset; // Il2CppMetadataUsageList
+         [Version(Min = 19, Max = 24.5)]
+@@ -66,10 +115,14 @@ namespace Il2CppDumper
+         public uint fieldRefsOffset; // Il2CppFieldRef
+         [Version(Min = 19)]
+         public int fieldRefsSize;
++        [Version(Min = 39)]
++        public int fieldRefsCountV39;
+         [Version(Min = 20)]
+         public int referencedAssembliesOffset; // int32_t
+         [Version(Min = 20)]
+         public int referencedAssembliesSize;
++        [Version(Min = 39)]
++        public int referencedAssembliesCountV39;
+         [Version(Min = 21, Max = 27.2)]
+         public uint attributesInfoOffset; // Il2CppCustomAttributeTypeRange
+         [Version(Min = 21, Max = 27.2)]
+@@ -82,30 +135,44 @@ namespace Il2CppDumper
+         public uint attributeDataOffset;
+         [Version(Min = 29)]
+         public int attributeDataSize;
++        [Version(Min = 39)]
++        public int attributeDataCountV39;
+         [Version(Min = 29)]
+         public uint attributeDataRangeOffset;
+         [Version(Min = 29)]
+         public int attributeDataRangeSize;
++        [Version(Min = 39)]
++        public int attributeDataRangeCountV39;
+         [Version(Min = 22)]
+         public int unresolvedVirtualCallParameterTypesOffset; // TypeIndex
+         [Version(Min = 22)]
+         public int unresolvedVirtualCallParameterTypesSize;
++        [Version(Min = 39)]
++        public int unresolvedVirtualCallParameterTypesCountV39;
+         [Version(Min = 22)]
+         public int unresolvedVirtualCallParameterRangesOffset; // Il2CppRange
+         [Version(Min = 22)]
+         public int unresolvedVirtualCallParameterRangesSize;
++        [Version(Min = 39)]
++        public int unresolvedVirtualCallParameterRangesCountV39;
+         [Version(Min = 23)]
+         public int windowsRuntimeTypeNamesOffset; // Il2CppWindowsRuntimeTypeNamePair
+         [Version(Min = 23)]
+         public int windowsRuntimeTypeNamesSize;
++        [Version(Min = 39)]
++        public int windowsRuntimeTypeNamesCountV39;
+         [Version(Min = 27)]
+         public int windowsRuntimeStringsOffset; // const char*
+         [Version(Min = 27)]
+         public int windowsRuntimeStringsSize;
++        [Version(Min = 39)]
++        public int windowsRuntimeStringsCountV39;
+         [Version(Min = 24)]
+         public int exportedTypeDefinitionsOffset; // TypeDefinitionIndex
+         [Version(Min = 24)]
+         public int exportedTypeDefinitionsSize;
++        [Version(Min = 39)]
++        public int exportedTypeDefinitionsCountV39;
+     }
+ 
+     public class Il2CppAssemblyDefinition
+@@ -113,6 +180,12 @@ namespace Il2CppDumper
+         public int imageIndex;
+         [Version(Min = 24.1)]
+         public uint token;
++        // v39 added a 4-byte field here. It mirrors the RID of `token` in every
++        // assembly observed (1 for real assemblies, 0 for the synthetic
++        // "__Generated" module). Unused by the dumper; read only to keep the
++        // struct stride correct.
++        [Version(Min = 39)]
++        public int unknownV39;
+         [Version(Max = 24)]
+         public int customAttributeIndex;
+         [Version(Min = 20)]
+@@ -145,8 +218,14 @@ namespace Il2CppDumper
+         public uint nameIndex;
+         public int assemblyIndex;
+ 
++        [Version(Max = 38)]
+         public int typeStart;
++        [Version(Max = 38)]
+         public uint typeCount;
++        [Version(Min = 39)]
++        public ushort typeStartV39;
++        [Version(Min = 39)]
++        public ushort typeCountV39;
+ 
+         [Version(Min = 24)]
+         public int exportedTypeStart;
+@@ -169,12 +248,24 @@ namespace Il2CppDumper
+         public uint namespaceIndex;
+         [Version(Max = 24)]
+         public int customAttributeIndex;
++        [Version(Max = 38)]
+         public int byvalTypeIndex;
++        [Version(Min = 39)]
++        public ushort byvalTypeIndexV39;
+         [Version(Max = 24.5)]
+         public int byrefTypeIndex;
+ 
++        [Version(Max = 38)]
+         public int declaringTypeIndex;
++        [Version(Min = 39)]
++        public ushort declaringTypeIndexV39;
++        [Version(Max = 38)]
+         public int parentIndex;
++        [Version(Min = 39)]
++        public ushort parentIndexV39;
++        // v39 dropped elementTypeIndex entirely. Metadata.FixIndexesV39 rebuilds it
++        // for enums from the type of their value__ field, which is what it held.
++        [Version(Max = 38)]
+         public int elementTypeIndex; // we can probably remove this one. Only used for enums
+ 
+         [Version(Max = 24.1)]
+@@ -182,7 +273,10 @@ namespace Il2CppDumper
+         [Version(Max = 24.1)]
+         public int rgctxCount;
+ 
++        [Version(Max = 38)]
+         public int genericContainerIndex;
++        [Version(Min = 39)]
++        public ushort genericContainerIndexV39;
+ 
+         [Version(Max = 22)]
+         public int delegateWrapperFromManagedToNativeIndex;
+@@ -235,14 +329,23 @@ namespace Il2CppDumper
+     public class Il2CppMethodDefinition
+     {
+         public uint nameIndex;
++        [Version(Max = 38)]
+         public int declaringType;
++        [Version(Min = 39)]
++        public ushort declaringTypeV39;
++        [Version(Max = 38)]
+         public int returnType;
++        [Version(Min = 39)]
++        public ushort returnTypeV39;
+         [Version(Min = 31)]
+         public int returnParameterToken;
+         public int parameterStart;
+         [Version(Max = 24)]
+         public int customAttributeIndex;
++        [Version(Max = 38)]
+         public int genericContainerIndex;
++        [Version(Min = 39)]
++        public ushort genericContainerIndexV39;
+         [Version(Max = 24.1)]
+         public int methodIndex;
+         [Version(Max = 24.1)]
+@@ -266,13 +369,19 @@ namespace Il2CppDumper
+         public uint token;
+         [Version(Max = 24)]
+         public int customAttributeIndex;
++        [Version(Max = 38)]
+         public int typeIndex;
++        [Version(Min = 39)]
++        public ushort typeIndexV39;
+     }
+ 
+     public class Il2CppFieldDefinition
+     {
+         public uint nameIndex;
++        [Version(Max = 38)]
+         public int typeIndex;
++        [Version(Min = 39)]
++        public ushort typeIndexV39;
+         [Version(Max = 24)]
+         public int customAttributeIndex;
+         [Version(Min = 19)]
+@@ -282,7 +391,10 @@ namespace Il2CppDumper
+     public class Il2CppFieldDefaultValue
+     {
+         public int fieldIndex;
++        [Version(Max = 38)]
+         public int typeIndex;
++        [Version(Min = 39)]
++        public ushort typeIndexV39;
+         public int dataIndex;
+     }
+ 
+@@ -320,6 +432,10 @@ namespace Il2CppDumper
+ 
+     public class Il2CppStringLiteral
+     {
++        // v39 dropped the explicit length: the table is now a sentinel-terminated
++        // array of data offsets, so entry N's length is entry N+1's offset minus
++        // its own. Metadata.FixIndexesV39 fills `length` in from that.
++        [Version(Max = 38)]
+         public uint length;
+         public int dataIndex;
+     }
+@@ -327,14 +443,20 @@ namespace Il2CppDumper
+     public class Il2CppParameterDefaultValue
+     {
+         public int parameterIndex;
++        [Version(Max = 38)]
+         public int typeIndex;
++        [Version(Min = 39)]
++        public ushort typeIndexV39;
+         public int dataIndex;
+     }
+ 
+     public class Il2CppEventDefinition
+     {
+         public uint nameIndex;
++        [Version(Max = 38)]
+         public int typeIndex;
++        [Version(Min = 39)]
++        public ushort typeIndexV39;
+         public int add;
+         public int remove;
+         public int raise;
+@@ -357,13 +479,19 @@ namespace Il2CppDumper
+ 
+     public class Il2CppFieldRef
+     {
++        [Version(Max = 38)]
+         public int typeIndex;
++        [Version(Min = 39)]
++        public ushort typeIndexV39;
+         public int fieldIndex; // local offset into type fields
+     }
+ 
+     public class Il2CppGenericParameter
+     {
++        [Version(Max = 38)]
+         public int ownerIndex;  /* Type or method this parameter was defined in. */
++        [Version(Min = 39)]
++        public ushort ownerIndexV39;
+         public uint nameIndex;
+         public short constraintsStart;
+         public short constraintsCount;
+diff --git a/Il2CppDumper/Il2Cpp/MetadataV39.cs b/Il2CppDumper/Il2Cpp/MetadataV39.cs
+new file mode 100644
+index 0000000..53c1a23
+--- /dev/null
++++ b/Il2CppDumper/Il2Cpp/MetadataV39.cs
+@@ -0,0 +1,590 @@
++using System;
++using System.Linq;
++
++namespace Il2CppDumper
++{
++    // Unity 6 (metadata v39) writes table descriptors as (offset, byteSize,
++    // elementCount) triples and narrows several index fields. The widths are
++    // inferred from the counts in the file, so this path reads every table with
++    // explicit widths instead of the Version-attribute struct reflection path.
++    public sealed partial class Metadata
++    {
++        private struct Section39
++        {
++            public uint offset;
++            public int size;
++            public int count;
++        }
++
++        private int typeIndexSize39 = 4;
++        private int typeDefinitionIndexSize39 = 4;
++        private int genericContainerIndexSize39 = 4;
++        private int parameterIndexSize39 = 4;
++        private int methodIndexSize39 = 4;
++        private int fieldIndexSize39 = 4;
++
++        private static int GetIndexSize39(int count)
++        {
++            if (count <= byte.MaxValue)
++            {
++                return 1;
++            }
++            if (count <= ushort.MaxValue)
++            {
++                return 2;
++            }
++            return 4;
++        }
++
++        private int ReadIndex39(int size)
++        {
++            switch (size)
++            {
++                case 1:
++                {
++                    var value = ReadByte();
++                    return value == byte.MaxValue ? -1 : value;
++                }
++                case 2:
++                {
++                    var value = ReadUInt16();
++                    return value == ushort.MaxValue ? -1 : value;
++                }
++                default:
++                    return ReadInt32();
++            }
++        }
++
++        private void ReadMetadataV39()
++        {
++            // Position is just after sanity + version.
++            var stringLiterals39 = ReadSection39();
++            var stringLiteralData39 = ReadSection39();
++            var strings39 = ReadSection39();
++            var events39 = ReadSection39();
++            var properties39 = ReadSection39();
++            var methods39 = ReadSection39();
++            var parameterDefaultValues39 = ReadSection39();
++            var fieldDefaultValues39 = ReadSection39();
++            var defaultValueData39 = ReadSection39();
++            var fieldMarshaledSizes39 = ReadSection39();
++            var parameters39 = ReadSection39();
++            var fields39 = ReadSection39();
++            var genericParameters39 = ReadSection39();
++            var genericParameterConstraints39 = ReadSection39();
++            var genericContainers39 = ReadSection39();
++            var nestedTypes39 = ReadSection39();
++            var interfaces39 = ReadSection39();
++            var vtableMethods39 = ReadSection39();
++            var interfaceOffsets39 = ReadSection39();
++            var typeDefinitions39 = ReadSection39();
++            var images39 = ReadSection39();
++            var assemblies39 = ReadSection39();
++            var fieldRefs39 = ReadSection39();
++            var referencedAssemblies39 = ReadSection39();
++            var attributeData39 = ReadSection39();
++            var attributeDataRanges39 = ReadSection39();
++            var unresolvedCallTypes39 = ReadSection39();
++            var unresolvedCallRanges39 = ReadSection39();
++            var winRtTypeNames39 = ReadSection39();
++            var winRtStrings39 = ReadSection39();
++            var exportedTypes39 = ReadSection39();
++
++            // Keep the legacy header fields populated: the rest of the dumper
++            // (strings, default values, custom attributes) still uses them.
++            header = new Il2CppGlobalMetadataHeader
++            {
++                sanity = 0xFAB11BAF,
++                version = 39,
++                stringLiteralOffset = stringLiterals39.offset,
++                stringLiteralSize = stringLiterals39.size,
++                stringLiteralDataOffset = stringLiteralData39.offset,
++                stringLiteralDataSize = stringLiteralData39.size,
++                stringOffset = strings39.offset,
++                stringSize = strings39.size,
++                eventsOffset = events39.offset,
++                eventsSize = events39.size,
++                propertiesOffset = properties39.offset,
++                propertiesSize = properties39.size,
++                methodsOffset = methods39.offset,
++                methodsSize = methods39.size,
++                parameterDefaultValuesOffset = parameterDefaultValues39.offset,
++                parameterDefaultValuesSize = parameterDefaultValues39.size,
++                fieldDefaultValuesOffset = fieldDefaultValues39.offset,
++                fieldDefaultValuesSize = fieldDefaultValues39.size,
++                fieldAndParameterDefaultValueDataOffset = defaultValueData39.offset,
++                fieldAndParameterDefaultValueDataSize = defaultValueData39.size,
++                fieldMarshaledSizesOffset = (int)fieldMarshaledSizes39.offset,
++                fieldMarshaledSizesSize = fieldMarshaledSizes39.size,
++                parametersOffset = parameters39.offset,
++                parametersSize = parameters39.size,
++                fieldsOffset = fields39.offset,
++                fieldsSize = fields39.size,
++                genericParametersOffset = genericParameters39.offset,
++                genericParametersSize = genericParameters39.size,
++                genericParameterConstraintsOffset = genericParameterConstraints39.offset,
++                genericParameterConstraintsSize = genericParameterConstraints39.size,
++                genericContainersOffset = genericContainers39.offset,
++                genericContainersSize = genericContainers39.size,
++                nestedTypesOffset = nestedTypes39.offset,
++                nestedTypesSize = nestedTypes39.size,
++                interfacesOffset = interfaces39.offset,
++                interfacesSize = interfaces39.size,
++                vtableMethodsOffset = vtableMethods39.offset,
++                vtableMethodsSize = vtableMethods39.size,
++                interfaceOffsetsOffset = (int)interfaceOffsets39.offset,
++                interfaceOffsetsSize = interfaceOffsets39.size,
++                typeDefinitionsOffset = typeDefinitions39.offset,
++                typeDefinitionsSize = typeDefinitions39.size,
++                imagesOffset = images39.offset,
++                imagesSize = images39.size,
++                assembliesOffset = assemblies39.offset,
++                assembliesSize = assemblies39.size,
++                fieldRefsOffset = fieldRefs39.offset,
++                fieldRefsSize = fieldRefs39.size,
++                referencedAssembliesOffset = (int)referencedAssemblies39.offset,
++                referencedAssembliesSize = referencedAssemblies39.size,
++                attributeDataOffset = attributeData39.offset,
++                attributeDataSize = attributeData39.size,
++                attributeDataRangeOffset = attributeDataRanges39.offset,
++                attributeDataRangeSize = attributeDataRanges39.size,
++                unresolvedVirtualCallParameterTypesOffset = (int)unresolvedCallTypes39.offset,
++                unresolvedVirtualCallParameterTypesSize = unresolvedCallTypes39.size,
++                unresolvedVirtualCallParameterRangesOffset = (int)unresolvedCallRanges39.offset,
++                unresolvedVirtualCallParameterRangesSize = unresolvedCallRanges39.size,
++                windowsRuntimeTypeNamesOffset = (int)winRtTypeNames39.offset,
++                windowsRuntimeTypeNamesSize = winRtTypeNames39.size,
++                windowsRuntimeStringsOffset = (int)winRtStrings39.offset,
++                windowsRuntimeStringsSize = winRtStrings39.size,
++                exportedTypeDefinitionsOffset = (int)exportedTypes39.offset,
++                exportedTypeDefinitionsSize = exportedTypes39.size
++            };
++
++            typeDefinitionIndexSize39 = GetIndexSize39(typeDefinitions39.count);
++            genericContainerIndexSize39 = GetIndexSize39(genericContainers39.count);
++            var interfacePairSize = interfaceOffsets39.count > 0
++                ? interfaceOffsets39.size / interfaceOffsets39.count
++                : 8;
++            typeIndexSize39 = interfacePairSize switch
++            {
++                8 => 4,
++                6 => 2,
++                5 => 1,
++                _ => 4
++            };
++            parameterIndexSize39 = GetIndexSize39(parameters39.count);
++            methodIndexSize39 = GetIndexSize39(methods39.count);
++            fieldIndexSize39 = GetIndexSize39(fields39.count);
++
++            imageDefs = ReadImagesV39(images39);
++            assemblyDefs = ReadAssembliesV39(assemblies39);
++            typeDefs = ReadTypesV39(typeDefinitions39);
++            methodDefs = ReadMethodsV39(methods39);
++            parameterDefs = ReadParametersV39(parameters39);
++            fieldDefs = ReadFieldsV39(fields39);
++
++            var fieldDefaultValues = ReadFieldDefaultsV39(fieldDefaultValues39);
++            var parameterDefaultValues = ReadParameterDefaultsV39(parameterDefaultValues39);
++            fieldDefaultValuesDic = fieldDefaultValues.GroupBy(x => x.fieldIndex).ToDictionary(g => g.Key, g => g.First());
++            parameterDefaultValuesDic = parameterDefaultValues.GroupBy(x => x.parameterIndex).ToDictionary(g => g.Key, g => g.First());
++
++            propertyDefs = ReadPropertiesV39(properties39);
++            eventDefs = ReadEventsV39(events39);
++            genericContainers = ReadGenericContainersV39(genericContainers39);
++            genericParameters = ReadGenericParametersV39(genericParameters39);
++            fieldRefs = ReadFieldRefsV39(fieldRefs39);
++
++            interfaceIndices = ReadIndexArray39(interfaces39, typeIndexSize39);
++            nestedTypeIndices = ReadIndexArray39(nestedTypes39, 4);
++            constraintIndices = ReadIndexArray39(genericParameterConstraints39, typeIndexSize39);
++            vtableMethods = ReadUInt32Array39(vtableMethods39);
++
++            stringLiterals = ReadStringLiteralsV39(stringLiterals39);
++
++            attributeDataRanges = ReadClassArray<Il2CppCustomAttributeDataRange>(
++                attributeDataRanges39.offset, attributeDataRanges39.count);
++
++            attributeTypeRangesDic = new System.Collections.Generic.Dictionary<Il2CppImageDefinition, System.Collections.Generic.Dictionary<uint, int>>();
++            foreach (var imageDef in imageDefs)
++            {
++                var dic = new System.Collections.Generic.Dictionary<uint, int>();
++                attributeTypeRangesDic[imageDef] = dic;
++                var end = imageDef.customAttributeStart + (int)imageDef.customAttributeCount;
++                for (var i = imageDef.customAttributeStart; i < end; i++)
++                {
++                    if (i < 0 || i >= attributeDataRanges.Length)
++                    {
++                        continue;
++                    }
++                    var token = attributeDataRanges[i].token;
++                    if (!dic.ContainsKey(token))
++                    {
++                        dic.Add(token, i);
++                    }
++                }
++            }
++
++            // v39 has no elementTypeIndex column. The runtime derives an enum's
++            // underlying type from its value__ field, so do the same here.
++            // Additionally, v39 merged elementTypeIndex into the parentIndex
++            // slot: for enums that slot carries the UNDERLYING type, not
++            // System.Enum. If left as-is every dummy enum derives from its
++            // underlying primitive, Mono.Cecil no longer recognises it as an
++            // enum, and writing enum-typed custom attribute arguments fails
++            // ("Value does not fall within the expected range"). Point enum
++            // parents back at System.Enum (this mirrors the FixIndexesV39 pass
++            // the classic code path applies, which the v39 early-return skips).
++            var systemEnumTypeIndex = -1;
++            foreach (var typeDef in typeDefs)
++            {
++                if (GetStringFromIndex(typeDef.nameIndex) == "Enum"
++                    && GetStringFromIndex(typeDef.namespaceIndex) == "System")
++                {
++                    systemEnumTypeIndex = typeDef.byvalTypeIndex;
++                    break;
++                }
++            }
++            if (systemEnumTypeIndex < 0)
++            {
++                Console.WriteLine("WARNING: System.Enum not found; enum parents will be wrong.");
++            }
++            foreach (var typeDef in typeDefs)
++            {
++                if (!typeDef.IsEnum)
++                {
++                    continue;
++                }
++                if (systemEnumTypeIndex >= 0)
++                {
++                    typeDef.parentIndex = systemEnumTypeIndex;
++                }
++                typeDef.elementTypeIndex = -1;
++                var end = typeDef.fieldStart + typeDef.field_count;
++                for (var i = typeDef.fieldStart; i < end && i >= 0 && i < fieldDefs.Length; i++)
++                {
++                    if (GetStringFromIndex(fieldDefs[i].nameIndex) == "value__")
++                    {
++                        typeDef.elementTypeIndex = fieldDefs[i].typeIndex;
++                        break;
++                    }
++                }
++            }
++        }
++
++        private Section39 ReadSection39()
++        {
++            return new Section39
++            {
++                offset = ReadUInt32(),
++                size = ReadInt32(),
++                count = ReadInt32()
++            };
++        }
++
++        private int[] ReadIndexArray39(Section39 section, int indexSize)
++        {
++            Position = section.offset;
++            var result = new int[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = ReadIndex39(indexSize);
++            }
++            return result;
++        }
++
++        private uint[] ReadUInt32Array39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new uint[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = ReadUInt32();
++            }
++            return result;
++        }
++
++        private Il2CppImageDefinition[] ReadImagesV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppImageDefinition[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppImageDefinition
++                {
++                    nameIndex = ReadUInt32(),
++                    assemblyIndex = ReadInt32(),
++                    // v39: only typeStart/typeCount narrowed to u16 (stride 36:
++                    // 4+4+2+2+4+4+4+4+4+4); all trailing fields stay 4 bytes.
++                    typeStart = ReadIndex39(typeDefinitionIndexSize39),
++                    typeCount = ReadUInt16(),
++                    exportedTypeStart = ReadInt32(),
++                    exportedTypeCount = ReadUInt32(),
++                    entryPointIndex = ReadInt32(),
++                    token = ReadUInt32(),
++                    customAttributeStart = ReadInt32(),
++                    customAttributeCount = (uint)ReadInt32()
++                };
++            }
++            return result;
++        }
++
++        private Il2CppAssemblyDefinition[] ReadAssembliesV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppAssemblyDefinition[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                var assembly = new Il2CppAssemblyDefinition
++                {
++                    imageIndex = ReadInt32(),
++                    token = ReadUInt32(),
++                    unknownV39 = ReadInt32(),
++                    referencedAssemblyStart = ReadInt32(),
++                    referencedAssemblyCount = ReadInt32()
++                };
++                assembly.aname = ReadClass<Il2CppAssemblyNameDefinition>();
++                result[i] = assembly;
++            }
++            return result;
++        }
++
++        private Il2CppTypeDefinition[] ReadTypesV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppTypeDefinition[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                var type = new Il2CppTypeDefinition
++                {
++                    // v39 narrowed only the four type-index fields (u16); the
++                    // eight Start fields and all counts kept v31 widths, so the
++                    // struct stride is 76 = 4+4+2*4+4+4*8+2*8+4+4.
++                    nameIndex = ReadUInt32(),
++                    namespaceIndex = ReadUInt32(),
++                    byvalTypeIndex = ReadIndex39(typeIndexSize39),
++                    declaringTypeIndex = ReadIndex39(typeIndexSize39),
++                    parentIndex = ReadIndex39(typeIndexSize39),
++                    genericContainerIndex = ReadIndex39(genericContainerIndexSize39),
++                    flags = ReadUInt32(),
++                    fieldStart = ReadInt32(),
++                    methodStart = ReadInt32(),
++                    eventStart = ReadInt32(),
++                    propertyStart = ReadInt32(),
++                    nestedTypesStart = ReadInt32(),
++                    interfacesStart = ReadInt32(),
++                    vtableStart = ReadInt32(),
++                    interfaceOffsetsStart = ReadInt32(),
++                    method_count = ReadUInt16(),
++                    property_count = ReadUInt16(),
++                    field_count = ReadUInt16(),
++                    event_count = ReadUInt16(),
++                    nested_type_count = ReadUInt16(),
++                    vtable_count = ReadUInt16(),
++                    interfaces_count = ReadUInt16(),
++                    interface_offsets_count = ReadUInt16(),
++                    bitfield = ReadUInt32(),
++                    token = ReadUInt32()
++                };
++                result[i] = type;
++            }
++            return result;
++        }
++
++        private Il2CppMethodDefinition[] ReadMethodsV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppMethodDefinition[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppMethodDefinition
++                {
++                    nameIndex = ReadUInt32(),
++                    declaringType = ReadIndex39(typeDefinitionIndexSize39),
++                    returnType = ReadIndex39(typeIndexSize39),
++                    returnParameterToken = ReadInt32(),
++                    parameterStart = ReadInt32(),
++                    genericContainerIndex = ReadIndex39(genericContainerIndexSize39),
++                    token = ReadUInt32(),
++                    flags = ReadUInt16(),
++                    iflags = ReadUInt16(),
++                    slot = ReadUInt16(),
++                    parameterCount = ReadUInt16()
++                };
++            }
++            return result;
++        }
++
++        private Il2CppParameterDefinition[] ReadParametersV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppParameterDefinition[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppParameterDefinition
++                {
++                    nameIndex = ReadUInt32(),
++                    token = ReadUInt32(),
++                    typeIndex = ReadIndex39(typeIndexSize39)
++                };
++            }
++            return result;
++        }
++
++        private Il2CppFieldDefinition[] ReadFieldsV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppFieldDefinition[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppFieldDefinition
++                {
++                    nameIndex = ReadUInt32(),
++                    typeIndex = ReadIndex39(typeIndexSize39),
++                    token = ReadUInt32()
++                };
++            }
++            return result;
++        }
++
++        private Il2CppFieldDefaultValue[] ReadFieldDefaultsV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppFieldDefaultValue[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppFieldDefaultValue
++                {
++                    // stride 10: fieldIndex kept int32, only typeIndex is u16
++                    fieldIndex = ReadInt32(),
++                    typeIndex = ReadIndex39(typeIndexSize39),
++                    dataIndex = ReadInt32()
++                };
++            }
++            return result;
++        }
++
++        private Il2CppParameterDefaultValue[] ReadParameterDefaultsV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppParameterDefaultValue[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppParameterDefaultValue
++                {
++                    parameterIndex = ReadInt32(),
++                    typeIndex = ReadIndex39(typeIndexSize39),
++                    dataIndex = ReadInt32()
++                };
++            }
++            return result;
++        }
++
++        private Il2CppPropertyDefinition[] ReadPropertiesV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppPropertyDefinition[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppPropertyDefinition
++                {
++                    nameIndex = ReadUInt32(),
++                    get = ReadIndex39(methodIndexSize39),
++                    set = ReadIndex39(methodIndexSize39),
++                    attrs = ReadUInt32(),
++                    token = ReadUInt32()
++                };
++            }
++            return result;
++        }
++
++        private Il2CppEventDefinition[] ReadEventsV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppEventDefinition[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppEventDefinition
++                {
++                    nameIndex = ReadUInt32(),
++                    typeIndex = ReadIndex39(typeIndexSize39),
++                    add = ReadIndex39(methodIndexSize39),
++                    remove = ReadIndex39(methodIndexSize39),
++                    raise = ReadIndex39(methodIndexSize39),
++                    token = ReadUInt32()
++                };
++            }
++            return result;
++        }
++
++        private Il2CppGenericContainer[] ReadGenericContainersV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppGenericContainer[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppGenericContainer
++                {
++                    ownerIndex = ReadInt32(),
++                    type_argc = ReadInt32(),
++                    is_method = ReadInt32(),
++                    genericParameterStart = ReadIndex39(4)
++                };
++            }
++            return result;
++        }
++
++        private Il2CppGenericParameter[] ReadGenericParametersV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppGenericParameter[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppGenericParameter
++                {
++                    ownerIndex = ReadIndex39(genericContainerIndexSize39),
++                    nameIndex = ReadUInt32(),
++                    constraintsStart = ReadInt16(),
++                    constraintsCount = ReadInt16(),
++                    num = ReadUInt16(),
++                    flags = ReadUInt16()
++                };
++            }
++            return result;
++        }
++
++        private Il2CppFieldRef[] ReadFieldRefsV39(Section39 section)
++        {
++            Position = section.offset;
++            var result = new Il2CppFieldRef[section.count];
++            for (var i = 0; i < result.Length; i++)
++            {
++                result[i] = new Il2CppFieldRef
++                {
++                    // stride 6: typeIndex u16, fieldIndex kept int32
++                    typeIndex = ReadIndex39(typeIndexSize39),
++                    fieldIndex = ReadInt32()
++                };
++            }
++            return result;
++        }
++
++        private Il2CppStringLiteral[] ReadStringLiteralsV39(Section39 section)
++        {
++            Position = section.offset;
++            var literals = new Il2CppStringLiteral[section.count];
++            for (var i = 0; i < literals.Length; i++)
++            {
++                literals[i] = new Il2CppStringLiteral { dataIndex = ReadInt32() };
++            }
++            // The table is sentinel-terminated: the last entry only bounds the
++            // previous one and is not a real string literal.
++            for (var i = 0; i < literals.Length - 1; i++)
++            {
++                var length = literals[i + 1].dataIndex - literals[i].dataIndex;
++                literals[i].length = length < 0 ? 0 : (uint)length;
++            }
++            Array.Resize(ref literals, Math.Max(0, literals.Length - 1));
++            return literals;
++        }
++    }
++}
+diff --git a/Il2CppDumper/Outputs/DummyAssemblyExporter.cs b/Il2CppDumper/Outputs/DummyAssemblyExporter.cs
+index 883ff42..782b27c 100644
+--- a/Il2CppDumper/Outputs/DummyAssemblyExporter.cs
++++ b/Il2CppDumper/Outputs/DummyAssemblyExporter.cs
+@@ -14,9 +14,19 @@ namespace Il2CppDumper
+             var dummy = new DummyAssemblyGenerator(il2CppExecutor, addToken);
+             foreach (var assembly in dummy.Assemblies)
+             {
+-                using var stream = new MemoryStream();
+-                assembly.Write(stream);
+-                File.WriteAllBytes(assembly.MainModule.Name, stream.ToArray());
++                try
++                {
++                    using var stream = new MemoryStream();
++                    assembly.Write(stream);
++                    File.WriteAllBytes(assembly.MainModule.Name, stream.ToArray());
++                }
++                catch (System.Exception e)
++                {
++                    // One unserializable custom attribute used to abort the whole
++                    // export, losing every remaining assembly. Report and continue.
++                    System.Console.WriteLine($"WARNING: failed to write {assembly.MainModule.Name}: {e.Message}");
++                    System.Console.WriteLine(e);
++                }
+             }
+         }
+     }
+diff --git a/Il2CppDumper/Outputs/StructGenerator.cs b/Il2CppDumper/Outputs/StructGenerator.cs
+index dea8d7a..5e992fb 100644
+--- a/Il2CppDumper/Outputs/StructGenerator.cs
++++ b/Il2CppDumper/Outputs/StructGenerator.cs
+@@ -419,6 +419,9 @@ namespace Il2CppDumper
+                 case 29:
+                 case 29.1:
+                 case 31:
++                case 39:
++                    // v39's runtime C structs are unchanged from v29; only the
++                    // on-disk metadata format differs.
+                     sb.Append(HeaderConstants.HeaderV29);
+                     break;
+                 default:
+diff --git a/README.md b/README.md
+index 8299505..cdf1738 100644
+--- a/README.md
++++ b/README.md
+@@ -10,7 +10,7 @@ Unity il2cpp reverse engineer
+ 
+ * Complete DLL restore (except code), can be used to extract `MonoBehaviour` and `MonoScript`
+ * Supports ELF, ELF64, Mach-O, PE, NSO and WASM format
+-* Supports Unity 5.3 - 2022.2
++* Supports Unity 5.3 - 2022.2 and Unity 6.x (metadata v39)
+ * Supports generate IDA, Ghidra and Binary Ninja scripts to help them better analyze il2cpp files
+ * Supports generate structures header file
+ * Supports Android memory dumped `libil2cpp.so` file to bypass protection
+@@ -119,4 +119,4 @@ If you have a rooted Android phone, you can try my other project [Zygisk-Il2CppD
+ 
+ ## Credits
+ 
+-- Jumboperson - [Il2CppDumper](https://github.com/Jumboperson/Il2CppDumper)
++- Perfare - [Il2CppDumper](https://github.com/Perfare/Il2CppDumper)
+diff --git a/README.zh-CN.md b/README.zh-CN.md
+index f26d59e..67dd8cc 100644
+--- a/README.zh-CN.md
++++ b/README.zh-CN.md
+@@ -8,7 +8,7 @@ Unity il2cpp逆向工程
+ 
+ * 还原DLL文件（不包含代码），可用于提取`MonoBehaviour`和`MonoScript`
+ * 支持ELF, ELF64, Mach-O, PE, NSO和WASM格式
+-* 支持Unity 5.3 - 2022.2
++* 支持Unity 5.3 - 2022.2 和 Unity 6.x（metadata v39）
+ * 生成IDA和Ghidra的脚本，帮助IDA和Ghidra更好的分析il2cpp文件
+ * 生成结构体头文件
+ * 支持从内存dump的`libil2cpp.so`文件以绕过保护

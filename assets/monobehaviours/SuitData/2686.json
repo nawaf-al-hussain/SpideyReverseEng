@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "Delta20",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2466
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 40
+  }
+ ],
+ "UnlockMethod": 0,
+ "Amount": 20000,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 321
+ },
+ "SuitName": "Delta-20",
+ "SuitDescription": "A <color=#ffc600>fan-favorite prototype suit</color>, Delta-20 returns from the very first Spider Fuser gameplay reveal. Recreated with improved quality, it preserves the original design that introduced players to the world of Spider Fuser.\n",
+ "AbilityIndex": 0
+}

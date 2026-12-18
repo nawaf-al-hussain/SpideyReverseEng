@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "OnMyWay",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 291
+ },
+ "subtitles": [
+  {
+   "_time": 0.0013262599240988493,
+   "_subtitle": "Trouble ahead..."
+  },
+  {
+   "_time": 0.5517241358757019,
+   "_subtitle": "I\u2019m on my way."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

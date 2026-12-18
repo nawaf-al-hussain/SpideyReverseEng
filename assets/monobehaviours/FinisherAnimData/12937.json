@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15586033664
+ },
+ "m_Name": "Finisher1",
+ "Animation": "Finisher1",
+ "_initialYawPitch": {
+  "x": -175.0,
+  "y": 35.0
+ },
+ "_driveYawPitch": {
+  "x": 51.0,
+  "y": -10.0
+ }
+}

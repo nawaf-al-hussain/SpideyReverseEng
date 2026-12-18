@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 103
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30685528064
+ },
+ "m_Name": "",
+ "_camera": {
+  "m_FileID": 0,
+  "m_PathID": 275
+ },
+ "layers": {
+  "m_Bits": 4294967291
+ },
+ "requiredButtons": -1,
+ "requiredKey": 0,
+ "guiLayers": {
+  "m_Bits": 32
+ },
+ "emit": 0,
+ "rotateTo": 0,
+ "normalDirection": 2,
+ "normalRelativeTo": 1,
+ "customTransform": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "normalOffset": 0.0,
+ "mouseOffset": 0.0,
+ "touchOffset": 0.0,
+ "storeStates": 1,
+ "showPreview": 1,
+ "priority": 0,
+ "frequency": 0,
+ "interval": 10.0,
+ "connector": {
+  "hitSpacing": 0.0,
+  "hitLimit": 30,
+  "connectHits": 0,
+  "clipConnected": 0
+ }
+}

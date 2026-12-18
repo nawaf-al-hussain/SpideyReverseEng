@@ -1,0 +1,71 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 301
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19595788288
+ },
+ "m_Name": "",
+ "_counter": {
+  "m_FileID": 0,
+  "m_PathID": 36695
+ },
+ "_counterSfx": {
+  "m_FileID": 0,
+  "m_PathID": 33982
+ },
+ "_counterendSfx": {
+  "m_FileID": 0,
+  "m_PathID": 34011
+ },
+ "_challengeHud": {
+  "m_FileID": 0,
+  "m_PathID": 1166
+ },
+ "_checkpointCounter": {
+  "m_FileID": 0,
+  "m_PathID": 36837
+ },
+ "_challengeTitle": {
+  "m_FileID": 0,
+  "m_PathID": 36747
+ },
+ "_elsapedTime": {
+  "m_FileID": 0,
+  "m_PathID": 36844
+ },
+ "_fusedTime": {
+  "m_FileID": 0,
+  "m_PathID": 36935
+ },
+ "_goodTime": {
+  "m_FileID": 0,
+  "m_PathID": 36720
+ },
+ "_cookedTime": {
+  "m_FileID": 0,
+  "m_PathID": 36955
+ },
+ "_hideButton": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 191
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 147
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 815
+  }
+ ],
+ "_hideFill": {
+  "m_FileID": 0,
+  "m_PathID": 37857
+ },
+ "_hide": 0
+}

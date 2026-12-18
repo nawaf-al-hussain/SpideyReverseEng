@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "CityNeedsMe",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 264
+ },
+ "subtitles": [
+  {
+   "_time": 0.02071346342563629,
+   "_subtitle": "City needs me."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

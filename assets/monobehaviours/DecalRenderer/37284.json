@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 244
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29896998912
+ },
+ "m_Name": "",
+ "decal": {
+  "m_FileID": 2,
+  "m_PathID": 12886
+ },
+ "mediumQ_Res": {
+  "x": 256,
+  "y": 256
+ },
+ "lowQ_Res": {
+  "x": 128,
+  "y": 128
+ },
+ "lod1Distance": 90.0,
+ "safeZoneDistance": 35.0
+}

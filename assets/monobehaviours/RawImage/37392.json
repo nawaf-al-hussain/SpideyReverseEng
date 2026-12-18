@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 339
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 2399141888
+ },
+ "m_Name": "",
+ "m_Material": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Color": {
+  "r": 1.0,
+  "g": 0.7764706611633301,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "m_RaycastTarget": 0,
+ "m_RaycastPadding": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_Maskable": 1,
+ "m_OnCullStateChanged": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "m_Texture": {
+  "m_FileID": 2,
+  "m_PathID": 304
+ },
+ "m_UVRect": {
+  "x": 0.0,
+  "y": 0.0,
+  "width": 1.309999942779541,
+  "height": 1.0
+ }
+}

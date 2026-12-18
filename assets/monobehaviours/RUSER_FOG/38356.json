@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1249
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6559891456
+ },
+ "m_Name": "",
+ "FogColor": {
+  "r": 0.5647059082984924,
+  "g": 0.5841203927993774,
+  "b": 0.6313725709915161,
+  "a": 1.0
+ },
+ "FogDistance": {
+  "x": -100,
+  "y": 1300
+ },
+ "HeightFogIntensity": 0.800000011920929,
+ "HeightFogOpacity": 0.6000000238418579,
+ "HightFogDistance": {
+  "x": 60,
+  "y": 150
+ },
+ "DirectionalFogColor": {
+  "r": 1.0,
+  "g": 0.5004899501800537,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "DirectionalFogDir": {
+  "m_FileID": 0,
+  "m_PathID": 14252
+ },
+ "DirectionalFallOff": 20.0,
+ "dynamicDrawDistance": 0,
+ "maxFarPlane": 2500.0
+}

@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "RepChase2",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 287
+ },
+ "subtitles": [
+  {
+   "_time": 0.05007153004407883,
+   "_subtitle": "Am i still dreaming.."
+  },
+  {
+   "_time": 0.7539342045783997,
+   "_subtitle": "or what."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

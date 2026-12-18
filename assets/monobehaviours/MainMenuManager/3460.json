@@ -1,0 +1,277 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 77
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12901679104
+ },
+ "m_Name": "",
+ "_initialRun": 0,
+ "_initialManager": {
+  "m_FileID": 0,
+  "m_PathID": 3945
+ },
+ "_suitStudioMaterial": {
+  "m_FileID": 5,
+  "m_PathID": 21
+ },
+ "lucyDrawTabs": {
+  "m_FileID": 0,
+  "m_PathID": 3752
+ },
+ "_ad_1": {
+  "m_FileID": 0,
+  "m_PathID": 3599
+ },
+ "_ad_2": {
+  "m_FileID": 0,
+  "m_PathID": 3685
+ },
+ "_fader": {
+  "m_FileID": 0,
+  "m_PathID": 3103
+ },
+ "_directionalLight": {
+  "m_FileID": 0,
+  "m_PathID": 1335
+ },
+ "_ambience": {
+  "m_FileID": 0,
+  "m_PathID": 1330
+ },
+ "_overallCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 3099
+ },
+ "_loader": {
+  "m_FileID": 0,
+  "m_PathID": 244
+ },
+ "_messageBox": {
+  "m_FileID": 5,
+  "m_PathID": 2753
+ },
+ "_rewardBox": {
+  "m_FileID": 2,
+  "m_PathID": 807
+ },
+ "_initialScreen": {
+  "m_FileID": 0,
+  "m_PathID": 176
+ },
+ "_levelSelection": {
+  "m_FileID": 0,
+  "m_PathID": 3100
+ },
+ "_levelSelectionOutline": {
+  "m_FileID": 0,
+  "m_PathID": 2369
+ },
+ "_storyCompleted": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 186
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 509
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 404
+  }
+ ],
+ "_freeModeGUI": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 344
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 357
+  }
+ ],
+ "_MenuSideBar": {
+  "m_FileID": 0,
+  "m_PathID": 2223
+ },
+ "_showMenuSideBar": 0,
+ "_MenuScreen": {
+  "m_FileID": 0,
+  "m_PathID": 450
+ },
+ "_TouchSideBar": {
+  "m_FileID": 0,
+  "m_PathID": 2499
+ },
+ "_showTouchSideBar": 1,
+ "_CreditsScreen": {
+  "m_FileID": 0,
+  "m_PathID": 512
+ },
+ "_OptionScreen": {
+  "m_FileID": 0,
+  "m_PathID": 816
+ },
+ "_JoinScreen": {
+  "m_FileID": 0,
+  "m_PathID": 964
+ },
+ "_lucyDraw": {
+  "m_FileID": 0,
+  "m_PathID": 478
+ },
+ "_loadingMode": 0,
+ "_loadingScreen": {
+  "m_FileID": 0,
+  "m_PathID": 65
+ },
+ "_loadingPoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1194
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1190
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1225
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1113
+  }
+ ],
+ "_loadingProgress": {
+  "m_FileID": 0,
+  "m_PathID": 3801
+ },
+ "_hintTxt": {
+  "m_FileID": 0,
+  "m_PathID": 3194
+ },
+ "_hints": [
+  "Perfectly timed dodges earn more points\nthan fighting without dodging.",
+  "Unlock new regions in the map\nto access missions.",
+  "Ignoring crime missions\nlowers your reputation.",
+  "Expect more enemies \nto appear at night.",
+  "Power Jumps can be \nunlocked in the skill tree.",
+  "Increase your Power in the skill tree\nto knock out enemies faster.",
+  "Dash Attacks deal\nextra damage.",
+  "Try the Lucky Spin for a chance\nto unlock an exclusive suit.",
+  "Complete all traversal missions to unlock\na traversal exclusive suit."
+ ],
+ "_cameraPoint": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1158
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1119
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1080
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1143
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1103
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1142
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1108
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1079
+  }
+ ],
+ "currentPoint": 0,
+ "SocialMediaBar": {
+  "m_FileID": 0,
+  "m_PathID": 2196
+ },
+ "SocialMediaButton": {
+  "m_FileID": 0,
+  "m_PathID": 4029
+ },
+ "SocialMediaBackIcons": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 399
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 434
+  }
+ ],
+ "ShowSocialMedia": 0,
+ "_character": {
+  "m_FileID": 0,
+  "m_PathID": 1332
+ },
+ "_extraCamera": {
+  "m_FileID": 0,
+  "m_PathID": 1238
+ },
+ "_characterRenderer": {
+  "m_FileID": 2,
+  "m_PathID": 328
+ },
+ "_followMainCam": 0,
+ "_uiSFX": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 308
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 301
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 289
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 270
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 306
+  }
+ ],
+ "_sfx_master": {
+  "m_FileID": 3,
+  "m_PathID": 142
+ },
+ "_bgm_master": {
+  "m_FileID": 2,
+  "m_PathID": 456
+ },
+ "_promotionRegister": 0,
+ "_slides": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 3494
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 3569
+  }
+ ]
+}

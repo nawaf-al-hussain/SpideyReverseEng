@@ -1,0 +1,36 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12952010752
+ },
+ "m_Name": "Pigeon",
+ "bakedTexture": {
+  "m_FileID": 0,
+  "m_PathID": 400
+ },
+ "bakedMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 5
+ },
+ "bakedMesh": {
+  "m_FileID": 0,
+  "m_PathID": 490
+ },
+ "animationFrameData": [
+  {
+   "x": 0.0,
+   "y": 2.0,
+   "z": 12.0
+  },
+  {
+   "x": 3.0,
+   "y": 11.0,
+   "z": 2.1818182468414307
+  }
+ ]
+}

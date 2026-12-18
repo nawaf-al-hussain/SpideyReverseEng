@@ -1,0 +1,96 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 964
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3506438144
+ },
+ "m_Name": "",
+ "_prefab": {
+  "m_FileID": 0,
+  "m_PathID": 227
+ },
+ "_offset": {
+  "x": 0.0,
+  "y": 0.10000000149011612,
+  "z": 0.009999999776482582
+ },
+ "_property": {
+  "m_FileID": 2,
+  "m_PathID": 12972
+ },
+ "_webTightOverTime": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": -0.019585978239774704,
+    "outSlope": -0.019585978239774704,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.1953117996454239
+   },
+   {
+    "time": 0.5033840537071228,
+    "value": 0.20052415132522583,
+    "inSlope": -0.005606947001069784,
+    "outSlope": -0.005606947001069784,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.13572905957698822
+   },
+   {
+    "time": 1.0014541149139404,
+    "value": -0.016508210450410843,
+    "inSlope": -0.2856922745704651,
+    "outSlope": -0.2856922745704651,
+    "weightedMode": 0,
+    "inWeight": 0.11257661879062653,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_zapSound": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1016
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1034
+  }
+ ],
+ "_leftHand": {
+  "lineRenderer": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "property": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "animationProgress": 0.0,
+  "animate": 0,
+  "mirror": 0
+ },
+ "_rightHand": {
+  "lineRenderer": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "property": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "animationProgress": 0.0,
+  "animate": 0,
+  "mirror": 0
+ },
+ "_instances": []
+}

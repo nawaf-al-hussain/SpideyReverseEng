@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2540
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27783069696
+ },
+ "m_Name": "",
+ "Fill": {
+  "m_FileID": 0,
+  "m_PathID": 13836
+ },
+ "Ring": {
+  "m_FileID": 0,
+  "m_PathID": 12659
+ },
+ "Thumb": {
+  "m_FileID": 0,
+  "m_PathID": 12666
+ },
+ "RecoverWhenNotTapping": 1,
+ "Overall_QTE_Time": 0.0,
+ "TapGain": 0.07999999821186066,
+ "RecoveryRate": 0.25,
+ "onTap": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "progress": 0.0,
+ "onSuccess": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "onFail": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

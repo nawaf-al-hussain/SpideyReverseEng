@@ -1,0 +1,33 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "2-WaterSurf",
+ "_title": "Water Surf",
+ "_identifier": "WaterSurf",
+ "_description": "Ride momentum and <color=#ffc600>surf on water</color> like it\u2019s your playground.\nMiss this skill and you\u2019ll swim like a <color=#ffc600>normie.</color>",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1361
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1361
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1361
+  }
+ ],
+ "_cost": [
+  1200
+ ],
+ "_type": 0
+}

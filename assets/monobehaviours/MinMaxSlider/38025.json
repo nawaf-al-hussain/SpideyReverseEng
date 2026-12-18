@@ -1,0 +1,136 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 932
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31524388864
+ },
+ "m_Name": "",
+ "m_Navigation": {
+  "m_Mode": 3,
+  "m_WrapAround": 0,
+  "m_SelectOnUp": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectOnDown": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectOnLeft": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectOnRight": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "m_Transition": 1,
+ "m_Colors": {
+  "m_NormalColor": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "m_HighlightedColor": {
+   "r": 0.9607843160629272,
+   "g": 0.9607843160629272,
+   "b": 0.9607843160629272,
+   "a": 1.0
+  },
+  "m_PressedColor": {
+   "r": 0.7843137383460999,
+   "g": 0.7843137383460999,
+   "b": 0.7843137383460999,
+   "a": 1.0
+  },
+  "m_SelectedColor": {
+   "r": 0.9607843160629272,
+   "g": 0.9607843160629272,
+   "b": 0.9607843160629272,
+   "a": 1.0
+  },
+  "m_DisabledColor": {
+   "r": 0.7843137383460999,
+   "g": 0.7843137383460999,
+   "b": 0.7843137383460999,
+   "a": 0.501960813999176
+  },
+  "m_ColorMultiplier": 1.0,
+  "m_FadeDuration": 0.10000000149011612
+ },
+ "m_SpriteState": {
+  "m_HighlightedSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_PressedSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectedSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_DisabledSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "m_AnimationTriggers": {
+  "m_NormalTrigger": "Normal",
+  "m_HighlightedTrigger": "Highlighted",
+  "m_PressedTrigger": "Pressed",
+  "m_SelectedTrigger": "Selected",
+  "m_DisabledTrigger": "Disabled"
+ },
+ "m_Interactable": 1,
+ "m_TargetGraphic": {
+  "m_FileID": 0,
+  "m_PathID": 38026
+ },
+ "customCamera": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "sliderBounds": {
+  "m_FileID": 0,
+  "m_PathID": 36279
+ },
+ "minHandle": {
+  "m_FileID": 0,
+  "m_PathID": 35896
+ },
+ "maxHandle": {
+  "m_FileID": 0,
+  "m_PathID": 35926
+ },
+ "middleGraphic": {
+  "m_FileID": 0,
+  "m_PathID": 35597
+ },
+ "minText": {
+  "m_FileID": 0,
+  "m_PathID": 36714
+ },
+ "maxText": {
+  "m_FileID": 0,
+  "m_PathID": 36737
+ },
+ "textFormat": "0",
+ "minLimit": 0.0,
+ "maxLimit": 100.0,
+ "wholeNumbers": 1,
+ "minValue": 22.0,
+ "maxValue": 75.0,
+ "onValueChanged": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ }
+}

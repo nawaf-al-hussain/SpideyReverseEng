@@ -1,0 +1,91 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 103
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24008196096
+ },
+ "m_Name": "",
+ "layers": {
+  "m_Bits": 8
+ },
+ "targetModel": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "group": {
+  "index": 1
+ },
+ "targetTexture": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "blendMode": {
+  "Index": 0,
+  "Color": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "Texture": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "Kernel": 1.0,
+  "Channels": {
+   "x": 1.0,
+   "y": 1.0,
+   "z": 1.0,
+   "w": 1.0
+  }
+ },
+ "texture": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "shape": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "shapeChannel": 3,
+ "color": {
+  "r": 1.0,
+  "g": 0.7764706015586853,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "opacity": 1.0,
+ "angle": 0.0,
+ "scale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ },
+ "radius": 0.10000000149011612,
+ "hardness": 3.0,
+ "wrapping": 1.0,
+ "normalFront": 1.0,
+ "normalBack": 0.0,
+ "normalFade": 0.009999999776482582,
+ "tileTexture": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "tileTransform": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "tileOpacity": 1.0,
+ "tileTransition": 4.0,
+ "modifiers": {
+  "modifiers": []
+ },
+ "references": {
+  "version": 2,
+  "RefIds": []
+ }
+}

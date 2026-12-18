@@ -1,0 +1,232 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 307
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1476395008
+ },
+ "m_Name": "",
+ "currentProgress": 19,
+ "autoLoad": 1,
+ "startups": 1,
+ "active": 1,
+ "freeMode": 0,
+ "_objectives": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12904
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12904
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12913
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12913
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12914
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12915
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12916
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12917
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12918
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12919
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12920
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12905
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12906
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12907
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12908
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12909
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12910
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12911
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 12912
+  }
+ ],
+ "_currentChallenge": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_pizzaDeliveryChallenge": {
+  "m_FileID": 0,
+  "m_PathID": 38087
+ },
+ "_mapTowerUnlock": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 2004
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 3434
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 2060
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 2098
+  }
+ ],
+ "_traversalChallenges": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 2136
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 2605
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 2572
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4776
+  }
+ ],
+ "_pizzaDelivery": {
+  "m_FileID": 0,
+  "m_PathID": 983
+ },
+ "_afterMapTower": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 133
+  }
+ ],
+ "_towerDialogues": [
+  {
+   "m_FileID": 5,
+   "m_PathID": 743
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 742
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 741
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 744
+  }
+ ],
+ "_unlockedTowers": 0,
+ "_IStinkDialogue": {
+  "m_FileID": 5,
+  "m_PathID": 783
+ },
+ "_thisSuitIsAwesome": {
+  "m_FileID": 5,
+  "m_PathID": 784
+ },
+ "_improveSwingingSkills": {
+  "m_FileID": 5,
+  "m_PathID": 770
+ },
+ "_letSwingLive": {
+  "m_FileID": 5,
+  "m_PathID": 771
+ },
+ "CityChaosSmoke": {
+  "m_FileID": 0,
+  "m_PathID": 117
+ },
+ "ReptileDreamLighting": {
+  "m_FileID": 2,
+  "m_PathID": 12948
+ },
+ "Flood": {
+  "m_FileID": 0,
+  "m_PathID": 310
+ },
+ "ShipyardProps": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 9357
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 10995
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 12687
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 10085
+  }
+ ],
+ "ReptileDialogues": [
+  {
+   "m_FileID": 5,
+   "m_PathID": 782
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 781
+  },
+  {
+   "m_FileID": 5,
+   "m_PathID": 779
+  }
+ ]
+}

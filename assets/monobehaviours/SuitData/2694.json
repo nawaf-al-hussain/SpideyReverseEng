@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "JacksonFuser",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2479
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 48
+  }
+ ],
+ "UnlockMethod": 1,
+ "Amount": 0,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 1,
+ "AbilityName": "Moonwalk",
+ "AbilityDescription": "A stylish movement ability that makes every step smooth as silk. Once unlocked, the player begins moonwalking while moving, gliding backwards with pure swag.",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 323
+ },
+ "AbilityAmount": 15000,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 313
+ },
+ "SuitName": "Jackson Fuser",
+ "SuitDescription": "Ever since Fin was young, he always admired the <color=#ffc600>King of Pop</color>, Michael Jackson. Now, this suit brings that inspiration to life with style, energy, and legendary moves. And when he moonwalks... the whole city watches. <color=#ffc600>Available only in Lucky Draw.</color>",
+ "AbilityIndex": 0
+}

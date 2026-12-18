@@ -1,0 +1,247 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 2829
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12297699328
+ },
+ "m_Name": "",
+ "Fill": {
+  "m_FileID": 0,
+  "m_PathID": 13526
+ },
+ "Ring": {
+  "m_FileID": 0,
+  "m_PathID": 12629
+ },
+ "RingExpand": {
+  "m_FileID": 0,
+  "m_PathID": 12613
+ },
+ "Overall_QTE_Time": 3.0,
+ "onSuccess": {
+  "m_PersistentCalls": {
+   "m_Calls": [
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 13151
+     },
+     "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+     "m_MethodName": "CrossfadeFuserAnimation",
+     "m_Mode": 5,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "WebShoot_L",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    },
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 13151
+     },
+     "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+     "m_MethodName": "SetTetherAddition_L",
+     "m_Mode": 2,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 5935
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Transform, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "WebShoot_L",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    },
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 13151
+     },
+     "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+     "m_MethodName": "ChangePlayerPivot",
+     "m_Mode": 2,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 6733
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Transform, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "WebShoot_L",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    },
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 13151
+     },
+     "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+     "m_MethodName": "ChangeCameraPivot",
+     "m_Mode": 2,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 7146
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Transform, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "WebShoot_L",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    },
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 10107
+     },
+     "m_TargetAssemblyTypeName": "UnityEngine.Animator, UnityEngine",
+     "m_MethodName": "set_enabled",
+     "m_Mode": 6,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "WebShoot_L",
+      "m_BoolArgument": 1
+     },
+     "m_CallState": 2
+    },
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 13151
+     },
+     "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+     "m_MethodName": "PlayCombatBGM",
+     "m_Mode": 6,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "WebShoot_L",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    }
+   ]
+  }
+ },
+ "onFail": {
+  "m_PersistentCalls": {
+   "m_Calls": [
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 1400
+     },
+     "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+     "m_MethodName": "SetActive",
+     "m_Mode": 6,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "",
+      "m_BoolArgument": 1
+     },
+     "m_CallState": 2
+    },
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 13151
+     },
+     "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+     "m_MethodName": "ChangeCameraPivot",
+     "m_Mode": 2,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 6486
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Transform, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "CamCrash",
+      "m_BoolArgument": 1
+     },
+     "m_CallState": 2
+    },
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 4070
+     },
+     "m_TargetAssemblyTypeName": "UnityEngine.GameObject, UnityEngine",
+     "m_MethodName": "SetActive",
+     "m_Mode": 6,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "CamCrash",
+      "m_BoolArgument": 1
+     },
+     "m_CallState": 2
+    },
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 13151
+     },
+     "m_TargetAssemblyTypeName": "CutsceneSequence, Assembly-CSharp",
+     "m_MethodName": "StopBGM",
+     "m_Mode": 1,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "CamCrash",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    }
+   ]
+  }
+ }
+}

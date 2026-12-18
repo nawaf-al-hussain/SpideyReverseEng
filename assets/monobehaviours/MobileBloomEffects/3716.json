@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 263
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10687086592
+ },
+ "m_Name": "",
+ "spread": 1.5,
+ "intensity": 1.0,
+ "threshold": 0.8500000238418579,
+ "shrinkShader": {
+  "m_FileID": 2,
+  "m_PathID": 231
+ },
+ "blurShader": {
+  "m_FileID": 2,
+  "m_PathID": 206
+ },
+ "blendShader": {
+  "m_FileID": 2,
+  "m_PathID": 217
+ }
+}

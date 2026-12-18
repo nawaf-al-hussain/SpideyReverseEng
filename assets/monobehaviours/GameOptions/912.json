@@ -1,0 +1,43 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 472
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30551310336
+ },
+ "m_Name": "",
+ "Brightness": 1.0,
+ "Contrast": 1.0,
+ "Saturation": 1.0,
+ "Sharpen": 1.0,
+ "Resolution": 40,
+ "Upscaler": 0,
+ "FrameRate": 2,
+ "MasterVolume": 1.0,
+ "MusicVolume": 1.0,
+ "SFXVolume": 1.0,
+ "ControlOpacity": 1.0,
+ "TextureQuality": 0,
+ "InteriorMapping": 1,
+ "Shadow": 0,
+ "ShadowResolution": 0,
+ "ShadowDistance": 0,
+ "LOD": 0,
+ "DrawDistance": 0,
+ "AntiAliasing": 0,
+ "Bloom": 1,
+ "AmbientOcculsion": 1,
+ "Subtitle": 1,
+ "Difficulty": 1,
+ "SwingAssist": 2,
+ "Sensitivity": 1.0,
+ "FOV": 0,
+ "Population": 0,
+ "NPCVariation": 0,
+ "SpecialNPC": 1,
+ "WaterQuality": 0,
+ "MotionBlur": 0.0
+}

@@ -1,0 +1,116 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 83
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8153726976
+ },
+ "m_Name": "",
+ "redeemInput": {
+  "m_FileID": 0,
+  "m_PathID": 4472
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 4345
+ },
+ "_creditsIcon": {
+  "m_FileID": 2,
+  "m_PathID": 433
+ },
+ "_customRedeems": [
+  {
+   "id": -1,
+   "unlockKey": "_Suit_ShockWave",
+   "rewardTitle": "Shock Wave",
+   "rewardIcon": {
+    "m_FileID": 5,
+    "m_PathID": 303
+   }
+  },
+  {
+   "id": -2,
+   "unlockKey": "_Suit_Jack O'Fuser",
+   "rewardTitle": "Jack O'Fuser",
+   "rewardIcon": {
+    "m_FileID": 5,
+    "m_PathID": 319
+   }
+  },
+  {
+   "id": -3,
+   "unlockKey": "_Suit_Fuser Claus",
+   "rewardTitle": "Fuser Claus",
+   "rewardIcon": {
+    "m_FileID": 5,
+    "m_PathID": 306
+   }
+  },
+  {
+   "id": -4,
+   "unlockKey": "_Suit_High Bolt",
+   "rewardTitle": "High Bolt",
+   "rewardIcon": {
+    "m_FileID": 5,
+    "m_PathID": 308
+   }
+  },
+  {
+   "id": -5,
+   "unlockKey": "_Suit_Underwear",
+   "rewardTitle": "Underwear Fuser",
+   "rewardIcon": {
+    "m_FileID": 5,
+    "m_PathID": 298
+   }
+  },
+  {
+   "id": -1958,
+   "unlockKey": "_Suit_Jackson Fuser",
+   "rewardTitle": "Jackson Fuser",
+   "rewardIcon": {
+    "m_FileID": 5,
+    "m_PathID": 313
+   }
+  },
+  {
+   "id": -6,
+   "unlockKey": "_Suit_Gene Fuser",
+   "rewardTitle": "Gene Fuser",
+   "rewardIcon": {
+    "m_FileID": 5,
+    "m_PathID": 304
+   }
+  },
+  {
+   "id": -7,
+   "unlockKey": "_Suit_Delta-20",
+   "rewardTitle": "Delta-20",
+   "rewardIcon": {
+    "m_FileID": 5,
+    "m_PathID": 321
+   }
+  },
+  {
+   "id": -8,
+   "unlockKey": "_Suit_Spectacular Fuser",
+   "rewardTitle": "Spectacular Fuser",
+   "rewardIcon": {
+    "m_FileID": 5,
+    "m_PathID": 316
+   }
+  },
+  {
+   "id": -9,
+   "unlockKey": "_Suit_Hood Fuser",
+   "rewardTitle": "Hood Fuser",
+   "rewardIcon": {
+    "m_FileID": 5,
+    "m_PathID": 310
+   }
+  }
+ ]
+}

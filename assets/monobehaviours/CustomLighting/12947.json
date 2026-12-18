@@ -1,0 +1,115 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3271557120
+ },
+ "m_Name": "Rain",
+ "Skybox": {
+  "m_FileID": 0,
+  "m_PathID": 136
+ },
+ "AmbientColor": {
+  "r": 0.699999988079071,
+  "g": 0.699999988079071,
+  "b": 0.699999988079071,
+  "a": 1.0
+ },
+ "SunColor": {
+  "r": 0.8999999761581421,
+  "g": 0.8999999761581421,
+  "b": 0.8999999761581421,
+  "a": 1.0
+ },
+ "SunRotation": {
+  "x": 53.11500930786133,
+  "y": 312.77301025390625,
+  "z": 9.990002632141113
+ },
+ "SunIntensity": 0.800000011920929,
+ "Flare": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "FlareOffset": {
+  "x": -0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "FlareColor": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 0.0
+ },
+ "FlareBrightness": 0.3499999940395355,
+ "FlareFadeSpeed": 10.0,
+ "FogColor": {
+  "r": 0.4901961088180542,
+  "g": 0.4862745404243469,
+  "b": 0.5058823823928833,
+  "a": 1.0
+ },
+ "FogDistance": {
+  "x": -200,
+  "y": 550
+ },
+ "HeightFogIntensity": 0.800000011920929,
+ "HeightFogOpacity": 0.6000000238418579,
+ "HightFogDistance": {
+  "x": 60,
+  "y": 150
+ },
+ "DirectionalFogColor": {
+  "r": 1.0,
+  "g": 0.5004899501800537,
+  "b": 0.0,
+  "a": 0.0
+ },
+ "DirectionalFogDir": {
+  "x": -0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "DirectionalFallOff": 20.0,
+ "NightWindowEmission": 0.0,
+ "Puddles": 1,
+ "_PuddleStrength": 0.44999998807907104,
+ "_PuddleSize": 0.014999999664723873,
+ "Snow": 0,
+ "Rain": 1,
+ "Lights": 0,
+ "TreeColor": {
+  "r": 0.5333333611488342,
+  "g": 0.5764706134796143,
+  "b": 0.20392157137393951,
+  "a": 1.0
+ },
+ "TreeColorVariation": {
+  "r": 0.6431372761726379,
+  "g": 0.6039215922355652,
+  "b": 0.1921568661928177,
+  "a": 0.20000000298023224
+ },
+ "Sprite_Sky": {
+  "m_FileID": 0,
+  "m_PathID": 1323
+ },
+ "Sprite_Buildings": {
+  "m_FileID": 0,
+  "m_PathID": 1182
+ },
+ "ExtraEffects_Index": 0,
+ "Temperature": {
+  "x": 10,
+  "y": 18
+ },
+ "Sprite_Icon": {
+  "m_FileID": 0,
+  "m_PathID": 1332
+ }
+}

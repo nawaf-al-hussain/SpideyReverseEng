@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "Yikes",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 273
+ },
+ "subtitles": [
+  {
+   "_time": 0.023294508457183838,
+   "_subtitle": "Yikes!"
+  },
+  {
+   "_time": 0.32778701186180115,
+   "_subtitle": "Crime alert, time to pack 'em up"
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

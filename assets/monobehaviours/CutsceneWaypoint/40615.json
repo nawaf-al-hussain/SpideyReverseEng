@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 6052
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15804137472
+ },
+ "m_Name": "",
+ "_cutscene": "SeqZombie",
+ "onStart": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "_destroyDelay": 0.0,
+ "_waypoint": {
+  "m_FileID": 0,
+  "m_PathID": 25350
+ },
+ "_radius": 30.0,
+ "_marker": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "onEnter": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "_waypointID": 7,
+ "_waypointColor": {
+  "r": 0.5331430435180664,
+  "g": 0.30980396270751953,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "_marked": 0
+}

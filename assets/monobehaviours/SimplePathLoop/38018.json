@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 923
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9110028288
+ },
+ "m_Name": "",
+ "A": {
+  "x": 0.0,
+  "y": -15.0,
+  "z": 0.0
+ },
+ "B": {
+  "x": 0.0,
+  "y": 15.0,
+  "z": 0.0
+ },
+ "speed": 5.0,
+ "RandomStart": 1,
+ "StartPoint": 0.0,
+ "RandomCarColor": 0
+}

@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 948
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16206790656
+ },
+ "m_Name": "",
+ "isActive": 1,
+ "threatRating": 500,
+ "OnCheatingDetectionEvent": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "CheckGenuineOnlyOnGameStart": 1,
+ "RecheckIntervalForPossibleCheating": 60.0
+}

@@ -1,0 +1,81 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 502
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18035507200
+ },
+ "m_Name": "",
+ "applyInstant": 1,
+ "currentLanguage": "English",
+ "onLanguageChange": {
+  "m_PersistentCalls": {
+   "m_Calls": [
+    {
+     "m_Target": {
+      "m_FileID": 0,
+      "m_PathID": 3945
+     },
+     "m_TargetAssemblyTypeName": "InitialMainMenu, Assembly-CSharp",
+     "m_MethodName": "UpdateSubtitleContent",
+     "m_Mode": 1,
+     "m_Arguments": {
+      "m_ObjectArgument": {
+       "m_FileID": 0,
+       "m_PathID": 0
+      },
+      "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+      "m_IntArgument": 0,
+      "m_FloatArgument": 0.0,
+      "m_StringArgument": "",
+      "m_BoolArgument": 0
+     },
+     "m_CallState": 2
+    }
+   ]
+  }
+ },
+ "_currentLangText": {
+  "m_FileID": 0,
+  "m_PathID": 3343
+ },
+ "_languageSelectionScreen": {
+  "m_FileID": 0,
+  "m_PathID": 665
+ },
+ "_container": {
+  "m_FileID": 0,
+  "m_PathID": 2709
+ },
+ "_instance": {
+  "m_FileID": 0,
+  "m_PathID": 617
+ },
+ "_refresh": {
+  "m_FileID": 0,
+  "m_PathID": 809
+ },
+ "holder": {
+  "m_FileID": 2,
+  "m_PathID": 719
+ },
+ "_txtFG": {
+  "m_FileID": 0,
+  "m_PathID": 3506
+ },
+ "_txtBG": {
+  "m_FileID": 0,
+  "m_PathID": 3917
+ },
+ "additional_currentLangText": {
+  "m_FileID": 0,
+  "m_PathID": 3161
+ },
+ "_savedLanguagesData": {
+  "fontURL": "",
+  "languages": []
+ }
+}

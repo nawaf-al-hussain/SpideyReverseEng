@@ -1,0 +1,91 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1053
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26357006336
+ },
+ "m_Name": "",
+ "_skillButtons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 37521
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37249
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38057
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38388
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37363
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37585
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37725
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37911
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38286
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37838
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37700
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38063
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 37580
+  }
+ ],
+ "_buttonTxt": {
+  "m_FileID": 0,
+  "m_PathID": 36960
+ },
+ "_title": {
+  "m_FileID": 0,
+  "m_PathID": 36736
+ },
+ "_description": {
+  "m_FileID": 0,
+  "m_PathID": 36765
+ },
+ "_previewPlayer": {
+  "m_FileID": 0,
+  "m_PathID": 36706
+ },
+ "_previewInterativeTxt": {
+  "m_FileID": 0,
+  "m_PathID": 36774
+ },
+ "_previewDashAttackFill": {
+  "m_FileID": 0,
+  "m_PathID": 37610
+ },
+ "_currentIndex": 0
+}

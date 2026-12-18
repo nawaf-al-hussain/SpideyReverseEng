@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 939
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18673041408
+ },
+ "m_Name": "",
+ "sharedProfile": {
+  "m_FileID": 5,
+  "m_PathID": 761
+ },
+ "isGlobal": 1,
+ "blendDistance": 0.0,
+ "weight": 1.0,
+ "priority": 0.0
+}

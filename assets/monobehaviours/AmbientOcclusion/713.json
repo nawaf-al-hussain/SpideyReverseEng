@@ -1,0 +1,70 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25987907584
+ },
+ "m_Name": "AmbientOcclusion",
+ "active": 1,
+ "enabled": {
+  "overrideState": 1,
+  "value": 1
+ },
+ "mode": {
+  "overrideState": 1,
+  "value": 1
+ },
+ "intensity": {
+  "overrideState": 1,
+  "value": 0.5
+ },
+ "color": {
+  "overrideState": 0,
+  "value": {
+   "r": 0.0,
+   "g": 0.0,
+   "b": 0.0,
+   "a": 1.0
+  }
+ },
+ "ambientOnly": {
+  "overrideState": 0,
+  "value": 0
+ },
+ "noiseFilterTolerance": {
+  "overrideState": 0,
+  "value": 0.0
+ },
+ "blurTolerance": {
+  "overrideState": 0,
+  "value": -4.599999904632568
+ },
+ "upsampleTolerance": {
+  "overrideState": 0,
+  "value": -12.0
+ },
+ "thicknessModifier": {
+  "overrideState": 1,
+  "value": 3.0
+ },
+ "zBias": {
+  "overrideState": 0,
+  "value": 0.00011700000322889537
+ },
+ "directLightingStrength": {
+  "overrideState": 0,
+  "value": 0.0
+ },
+ "radius": {
+  "overrideState": 0,
+  "value": 0.25
+ },
+ "quality": {
+  "overrideState": 1,
+  "value": 0
+ }
+}

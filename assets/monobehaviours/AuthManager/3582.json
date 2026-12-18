@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 169
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30299652096
+ },
+ "m_Name": "",
+ "SaveCloudButton": {
+  "m_FileID": 0,
+  "m_PathID": 3763
+ },
+ "AuthPanel": {
+  "m_FileID": 0,
+  "m_PathID": 433
+ },
+ "LoginoutButton": {
+  "m_FileID": 0,
+  "m_PathID": 3382
+ },
+ "ManualSaveButton": {
+  "m_FileID": 0,
+  "m_PathID": 3535
+ },
+ "IDText": {
+  "m_FileID": 0,
+  "m_PathID": 3208
+ },
+ "LoggedIn": 0,
+ "CloudSaveLoaded": 0,
+ "cloudSave": {
+  "m_FileID": 0,
+  "m_PathID": 3583
+ },
+ "Suspicious": {
+  "m_FileID": 0,
+  "m_PathID": 3865
+ },
+ "playerProfile": {
+  "Name": ""
+ }
+}

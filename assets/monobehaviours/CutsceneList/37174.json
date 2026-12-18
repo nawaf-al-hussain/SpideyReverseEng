@@ -1,0 +1,198 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 139
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20015218688
+ },
+ "m_Name": "",
+ "_cutscenes": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 13984
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14040
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14142
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13972
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13525
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13912
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14150
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13851
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13826
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13524
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14076
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13874
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13165
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14261
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13766
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13421
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14226
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14038
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14059
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14091
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13151
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13842
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13439
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13973
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14039
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13689
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13560
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13424
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13642
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14276
+  }
+ ],
+ "_waypoints": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 13400
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13401
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14175
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13846
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14318
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13752
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13751
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14066
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 14282
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13786
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13530
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 13313
+  }
+ ],
+ "_cutsceneMiscs": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 4918
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1963
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 4499
+  }
+ ]
+}

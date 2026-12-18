@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 1218
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10099884032
+ },
+ "m_Name": "",
+ "_pigeon": {
+  "m_FileID": 2,
+  "m_PathID": 12983
+ },
+ "flocks": [],
+ "flocksCount": 5,
+ "countPerFlocks": 5,
+ "flockRadius": 2.5,
+ "birdRadius": 0.30000001192092896,
+ "scareDistance": 3.0,
+ "flyScareDistance": 15.0,
+ "resetDistance": 30.0,
+ "scareDistanceAbs": 0.0,
+ "_featherParticle": {
+  "m_FileID": 0,
+  "m_PathID": 38332
+ },
+ "individualParentPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 462
+ },
+ "localCoords_Template": [],
+ "localSpeed_Template": [],
+ "_flyDir": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "_camera": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

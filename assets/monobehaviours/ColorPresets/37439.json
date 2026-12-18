@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 404
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1191182336
+ },
+ "m_Name": "",
+ "picker": {
+  "m_FileID": 0,
+  "m_PathID": 37484
+ },
+ "presets": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 402
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 374
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 356
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 371
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 380
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 372
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 392
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 378
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 345
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1307
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 363
+  }
+ ],
+ "createPresetImage": {
+  "m_FileID": 0,
+  "m_PathID": 37420
+ }
+}

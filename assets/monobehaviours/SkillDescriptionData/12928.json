@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33168556032
+ },
+ "m_Name": "4-WallSlideUp",
+ "_title": "Wall Zip",
+ "_identifier": "WallSlideUp",
+ "_description": "Blast forward with a <color=#ffc600>wall boost</color> and keep moving.\nNo zip? Enjoy crawling like a <color=#ffc600>street rat.</color>",
+ "_preview": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1365
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1369
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1369
+  }
+ ],
+ "_cost": [
+  350,
+  1150
+ ],
+ "_type": 0
+}

@@ -1,0 +1,42 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1845493760
+ },
+ "m_Name": "HomeMade",
+ "SuitMesh": {
+  "m_FileID": 0,
+  "m_PathID": 2471
+ },
+ "SuitAttachments": [],
+ "Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 46
+  }
+ ],
+ "UnlockMethod": 3,
+ "Amount": 0,
+ "MouthIndex": 0,
+ "BlinkIndex": 1,
+ "Ability": 0,
+ "AbilityName": "",
+ "AbilityDescription": "",
+ "AbilityPreview": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "AbilityAmount": 0,
+ "Thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 302
+ },
+ "SuitName": "HomeMade",
+ "SuitDescription": "Made with whatever that was in the <color=#ffc600>closet and a spray can</color>, Built without polish but full of determination, it embodies the early days of <color=#ffc600>Spider-Fuser</color>. \r\nImperfect but resilient, it\u2019s proof that greatness can start anywhere.",
+ "AbilityIndex": 0
+}

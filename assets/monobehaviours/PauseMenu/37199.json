@@ -1,0 +1,407 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 172
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 117440512
+ },
+ "m_Name": "",
+ "pauseMenu": {
+  "m_FileID": 0,
+  "m_PathID": 973
+ },
+ "_extraExitButton": {
+  "m_FileID": 0,
+  "m_PathID": 40814
+ },
+ "_canvas": {
+  "m_FileID": 0,
+  "m_PathID": 35389
+ },
+ "_moneyText": {
+  "m_FileID": 0,
+  "m_PathID": 36808
+ },
+ "_cutsceneRelated": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 36673
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36702
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36675
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36698
+  }
+ ],
+ "tutorialMode": -1,
+ "_upperLB": {
+  "m_FileID": 0,
+  "m_PathID": 35900
+ },
+ "_lowerLB": {
+  "m_FileID": 0,
+  "m_PathID": 36283
+ },
+ "_showLetterBox": 0,
+ "_timer": {
+  "m_FileID": 0,
+  "m_PathID": 36784
+ },
+ "_showPhone": 0,
+ "_phoneCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 36115
+ },
+ "_phoneCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.022081732749938965,
+    "outSlope": 0.022081732749938965,
+    "weightedMode": 2,
+    "inWeight": 0.0,
+    "outWeight": 0.6189780235290527
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": -0.5854650735855103,
+    "outSlope": -0.5854650735855103,
+    "weightedMode": 0,
+    "inWeight": 0.13284677267074585,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "_phoneBack_Button": {
+  "m_FileID": 0,
+  "m_PathID": 1177
+ },
+ "_phoneTransition": {
+  "m_FileID": 0,
+  "m_PathID": 36694
+ },
+ "_homeScreen": {
+  "m_FileID": 0,
+  "m_PathID": 171
+ },
+ "_appIcons": [
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 37315
+   },
+   "_action": 2
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 37931
+   },
+   "_action": 3
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 37506
+   },
+   "_action": 4
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 37176
+   },
+   "_action": 1
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 37280
+   },
+   "_action": 5
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 37147
+   },
+   "_action": -1
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 38076
+   },
+   "_action": -2
+  },
+  {
+   "_button": {
+    "m_FileID": 0,
+    "m_PathID": 37302
+   },
+   "_action": -3
+  }
+ ],
+ "_temperature": {
+  "m_FileID": 0,
+  "m_PathID": 36771
+ },
+ "_timeofdayIcon": {
+  "m_FileID": 0,
+  "m_PathID": 37351
+ },
+ "_matchFreqScreen": {
+  "m_FileID": 0,
+  "m_PathID": 1052
+ },
+ "_frequency": {
+  "m_FileID": 0,
+  "m_PathID": 37392
+ },
+ "_frequencyOriginal": {
+  "m_FileID": 0,
+  "m_PathID": 37622
+ },
+ "_frequencySpeed": -0.20000000298023224,
+ "_pizzaLevelScreen": {
+  "m_FileID": 0,
+  "m_PathID": 10532
+ },
+ "_pizzaLevelButtons": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 41696
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41394
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40475
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39678
+  }
+ ],
+ "_pizzaSliceOne": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 39676
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 38664
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 40688
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41472
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41292
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41460
+  }
+ ],
+ "_pizzaCompletedScreen": {
+  "m_FileID": 0,
+  "m_PathID": 4752
+ },
+ "_pizzaDifficulty": {
+  "m_FileID": 0,
+  "m_PathID": 36998
+ },
+ "_pizzaTimeTaken": {
+  "m_FileID": 0,
+  "m_PathID": 37013
+ },
+ "_pizzaReward": {
+  "m_FileID": 0,
+  "m_PathID": 36988
+ },
+ "_pizzaSliceTwo": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 40333
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39117
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41391
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41285
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 39256
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41023
+  }
+ ],
+ "_pizza2X": {
+  "m_FileID": 0,
+  "m_PathID": 39983
+ },
+ "_pizzaFailedScreen": {
+  "m_FileID": 0,
+  "m_PathID": 52
+ },
+ "_crimeScreen": {
+  "m_FileID": 0,
+  "m_PathID": 335
+ },
+ "_crimeScore": {
+  "m_FileID": 0,
+  "m_PathID": 36889
+ },
+ "_crimeTime": {
+  "m_FileID": 0,
+  "m_PathID": 36754
+ },
+ "_crimeReward": {
+  "m_FileID": 0,
+  "m_PathID": 36801
+ },
+ "_crime3X": {
+  "m_FileID": 0,
+  "m_PathID": 37668
+ },
+ "_challengeScreen": {
+  "m_FileID": 0,
+  "m_PathID": 500
+ },
+ "_challengeScore": {
+  "m_FileID": 0,
+  "m_PathID": 37561
+ },
+ "_challengeScores": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1304
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1305
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1306
+  }
+ ],
+ "_challengeTime": {
+  "m_FileID": 0,
+  "m_PathID": 36781
+ },
+ "_challengeReward": {
+  "m_FileID": 0,
+  "m_PathID": 36756
+ },
+ "_challengeQuote": {
+  "m_FileID": 0,
+  "m_PathID": 36805
+ },
+ "_challenge2X": {
+  "m_FileID": 0,
+  "m_PathID": 37557
+ },
+ "_challengeLevelScreen": {
+  "m_FileID": 0,
+  "m_PathID": 1110
+ },
+ "_challengeLevels": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 36885
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36750
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36916
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36962
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 36873
+  }
+ ],
+ "_challengeBestScore": {
+  "m_FileID": 0,
+  "m_PathID": 38134
+ },
+ "_challengeBestTime": {
+  "m_FileID": 0,
+  "m_PathID": 36875
+ },
+ "_challengeStartButton": {
+  "m_FileID": 0,
+  "m_PathID": 36775
+ },
+ "_currentTraversalLevel": 0,
+ "_photoMode": {
+  "m_FileID": 0,
+  "m_PathID": 45514
+ },
+ "_tabs": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 655
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 455
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 562
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1018
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1178
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 7090
+  }
+ ],
+ "currentTab": 0
+}

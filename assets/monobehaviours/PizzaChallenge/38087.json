@@ -1,0 +1,46 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 983
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15300820992
+ },
+ "m_Name": "",
+ "_mainColor": {
+  "r": 0.9586982727050781,
+  "g": 1.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "_radarID": 6,
+ "_challengeActive": 0,
+ "_deliveryStarted": 0,
+ "_difficulty": 0,
+ "_marker": {
+  "m_FileID": 0,
+  "m_PathID": 39942
+ },
+ "_spawnPoints": [],
+ "_npc_instances": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 10014
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 10021
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 10088
+  }
+ ],
+ "_currentTarget": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "_spawnPointDistanceThreshold": 100.0
+}

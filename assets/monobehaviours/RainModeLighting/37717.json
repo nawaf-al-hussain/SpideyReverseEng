@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 626
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32715571200
+ },
+ "m_Name": "",
+ "rain": 0,
+ "rainParticles": {
+  "m_FileID": 0,
+  "m_PathID": 37716
+ },
+ "ambience": {
+  "m_FileID": 0,
+  "m_PathID": 38298
+ },
+ "DirectionalLight": {
+  "m_FileID": 0,
+  "m_PathID": 34051
+ },
+ "LightiningExposure": 0.5,
+ "LightiningCooldown": {
+  "x": 15.0,
+  "y": 20.0
+ }
+}

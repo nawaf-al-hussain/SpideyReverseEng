@@ -1,0 +1,466 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 12411
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 318767104
+ },
+ "m_Name": "",
+ "CurrentQuality": 3,
+ "bounds": {
+  "m_Center": {
+   "x": 121.79150390625,
+   "y": -3.7565078735351562,
+   "z": -74.395751953125
+  },
+  "m_Extent": {
+   "x": 121.79150390625,
+   "y": 21.860000610351562,
+   "z": 74.39573669433594
+  }
+ },
+ "LOW_ID": -1,
+ "BASE_ID": -1,
+ "LOD0": {
+  "m_FileID": 0,
+  "m_PathID": 10604
+ },
+ "LOD1": {
+  "m_FileID": 0,
+  "m_PathID": 2821
+ },
+ "LOD2": {
+  "m_FileID": 0,
+  "m_PathID": 8441
+ },
+ "DATA": {
+  "m_FileID": 0,
+  "m_PathID": 9315
+ },
+ "LIGHTS": {
+  "m_FileID": 0,
+  "m_PathID": 3629
+ },
+ "TreePoints": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 23400
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24917
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23310
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25606
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18644
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 15859
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 24606
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 15560
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18083
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18575
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26992
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25378
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26881
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19988
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19774
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19465
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22209
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21171
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16422
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 15615
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18268
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19351
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20188
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17965
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26790
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18185
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18279
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20489
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21706
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 16925
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17551
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25062
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 15640
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21902
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18861
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 19773
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20767
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23384
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20614
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14515
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23250
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 14818
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17250
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17069
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23193
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 25558
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 22687
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 21515
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23556
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20987
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 20940
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26188
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 17158
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 23331
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 26870
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 18180
+  }
+ ],
+ "ParkedPoints": [],
+ "GraffitiPoints": [],
+ "BillboardPoints": [],
+ "NPC": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 42225
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44688
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45216
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42928
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42381
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45099
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43585
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42275
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43800
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42538
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44758
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41980
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45484
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42801
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44653
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44126
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43315
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43957
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44576
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42316
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43430
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42330
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44466
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44326
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43184
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42887
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 41962
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45268
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45142
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44013
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 44946
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45020
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45282
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42287
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45045
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43288
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43903
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43314
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45303
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 42517
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43459
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 43795
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 45433
+  }
+ ],
+ "BirdsPoint": [],
+ "BirdFlock": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TrafficPath": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "TrafficId": -1,
+ "CullTraffic": 0,
+ "EnemySpawnPoints": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "PizzaSpawnPoints": []
+}

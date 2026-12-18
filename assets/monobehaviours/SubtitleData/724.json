@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10452205568
+ },
+ "m_Name": "SheeshCalories",
+ "audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 288
+ },
+ "subtitles": [
+  {
+   "_time": 0.013368983753025532,
+   "_subtitle": "Sheesh\u2026"
+  },
+  {
+   "_time": 0.259358286857605,
+   "_subtitle": "I think I burned, like a thousand calories."
+  }
+ ],
+ "translatedSubs": [],
+ "useAudioTrack": 0,
+ "secondAudioTrack": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}
