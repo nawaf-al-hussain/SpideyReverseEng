@@ -4497,3 +4497,6 @@
 {"type": "AnimatorOverrideController", "name": "NPC-Pizza_F2", "path_id": 1346, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Pizza_F2.json"}
 {"type": "AnimatorOverrideController", "name": "NPC-Zombie", "path_id": 1347, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Zombie.json"}
 {"type": "AnimatorOverrideController", "name": "NPC-Zombie_2", "path_id": 1348, "file": "/home/z/my-project/SpideyReverseEng/assets/animations/controllers/NPC-Zombie_2.json"}
+{"type": "Texture2D", "name": "Font Texture", "path_id": 81, "file": null, "w": 0, "h": 0, "note": "empty placeholder (0x0, no pixel data)"}
+{"type": "Texture2D", "name": "Font Texture", "path_id": 51, "file": null, "w": 0, "h": 0, "note": "empty placeholder (0x0, no pixel data)"}
+{"type": "Texture2D", "name": "Font Texture", "path_id": 10103, "file": null, "w": 0, "h": 0, "note": "empty placeholder (0x0, no pixel data)"}

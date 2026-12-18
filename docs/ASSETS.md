@@ -14,7 +14,7 @@ was extracted with `scripts/extract_assets.py` (UnityPy) from:
 
 | Category | Count | Location | Notes |
 | --- | ---: | --- | --- |
-| Texture2D | 625 (+3 failed) | `assets/textures/` | PNG; includes 32 suit textures + 36 city textures from the decrypted bundles |
+| Texture2D | 625 (+3 empty placeholders) | `assets/textures/` | PNG; includes 32 suit textures + 36 city textures from the decrypted bundles |
 | Sprites | 372 | `assets/textures/sprites/` | UI sprite crops |
 | Cubemaps | 12 | `assets/textures/cubemaps/` | Sky/environment |
 | AudioClips | 254 | `assets/audio/` | WAV (fsb5-decoded), 321 MB — SFX, UI, voice lines, BGM stems |
@@ -106,10 +106,20 @@ shows the matching tutorial video when a mechanic is first attempted.
 
 ## Anomalies / notes
 
-- 3 `Texture2D` objects failed to rasterize — their pixel data is streamed into a
-  `.resource` file that UnityPy cannot resolve when loading the directory
-  (known UnityPy quirk with Android directory layouts); they are minor
-  built-ins.
+- The 3 originally "failed" `Texture2D` extractions (Task 3 follow-up) turned
+  out to be degenerate **0×0 "Font Texture" placeholders** with zero-length
+  stream data — they contain no pixel data at all. UnityPy tripped over their
+  empty `m_StreamData` (tried to open the Data directory as the resource
+  file: `IsADirectoryError`). They are now recorded in `inventory.jsonl` as
+  empty placeholders; nothing was rasterizable. The genuinely streamed
+  textures (`DoubleGradient 4`, `SkillsIco`, `JackOFuser_Preview` — pixels in
+  `sharedassets1.resource` / `resources.resource`) had extracted fine.
+  `extract_assets.py` now also carries a fallback that resolves
+  `*.assets.resS` stream paths to the APK's `<name>.resource` files and
+  fetches pixels by offset+size if UnityPy's own resolution ever fails.
+  `scripts/verify_textures.py` re-validates every extracted PNG
+  (dimensions + histogram): **1009/1009 valid**, 14 of them legitimately
+  all-white UI tint sprites (White, UIMask, pixel, Circle10/50, …).
 - MonoBehaviour field layouts are now fully resolved (12,833/12,836) — see the
   section above; the previous note about the dummy-DLL route is obsolete.
 - Material JSONs reference the encrypted-bundle textures by path_id — those PPtr

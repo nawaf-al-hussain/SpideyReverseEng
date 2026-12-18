@@ -56,6 +56,24 @@ def listing(directory: str) -> set:
     return {f.lower() for f in os.listdir(directory)}
 
 
+def resolve_resource(data_dir: str, stream_path: str):
+    """Map a Texture2D m_StreamData.path to the APK's data file.
+
+    In an APK the '.resS' stream files of a serialized file are renamed to
+    '<name>.resource' (e.g. 'sharedassets1.assets.resS' ->
+    'sharedassets1.resource'); try that name first, then the raw stream name.
+    """
+    base = stream_path.replace("\\", "/").split("/")[-1]
+    stem = base[:-4] if base.endswith(".resS") else base
+    if stem.endswith(".assets"):
+        stem = stem[: -len(".assets")]
+    for cand in (stem + ".resource", base, stem):
+        p = os.path.join(data_dir, cand)
+        if os.path.isfile(p):
+            return p
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", required=True)
@@ -103,13 +121,36 @@ def main():
                 d = os.path.join(args.out, "textures")
                 os.makedirs(d, exist_ok=True)
                 data = obj.read()
-                img = data.image
                 name = getattr(data, "m_Name", f"tex_{obj.path_id}")
-                p = uniq_path(d, name, ".png", listing(d))
-                img.save(p)
-                record = {"type": tname, "name": name, "path_id": obj.path_id,
-                          "file": p, "size": os.path.getsize(p),
-                          "w": data.m_Width, "h": data.m_Height}
+                try:
+                    img = data.image
+                except Exception:
+                    # UnityPy could not resolve the pixel data. Two known cases:
+                    # a) the pixels are streamed into an APK-renamed
+                    #    '<name>.resource' file - fetch them by offset+size;
+                    # b) a 0x0 placeholder with an empty stream - no pixel
+                    #    data exists, record it and skip rasterization.
+                    sd = getattr(data, "m_StreamData", None)
+                    if sd is not None and sd.path and sd.size > 0:
+                        rp = resolve_resource(args.data_dir, sd.path)
+                        if rp is None:
+                            raise
+                        with open(rp, "rb") as f:
+                            f.seek(sd.offset)
+                            data.image_data = f.read(sd.size)
+                        img = data.image
+                    else:
+                        record = {"type": tname, "name": name,
+                                  "path_id": obj.path_id, "file": None,
+                                  "w": data.m_Width, "h": data.m_Height,
+                                  "note": "empty placeholder (0x0, no pixel data)"}
+                        img = None
+                if img is not None:
+                    p = uniq_path(d, name, ".png", listing(d))
+                    img.save(p)
+                    record = {"type": tname, "name": name, "path_id": obj.path_id,
+                              "file": p, "size": os.path.getsize(p),
+                              "w": data.m_Width, "h": data.m_Height}
             elif tname == "Sprite":
                 d = os.path.join(args.out, "textures", "sprites")
                 os.makedirs(d, exist_ok=True)
