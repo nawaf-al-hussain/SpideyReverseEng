@@ -1,0 +1,59 @@
+{
+ "_provenance": "Serialized DifficultyData ([S]); GameManager scene refs truncated. Difficulty semantics in GAMEPLAY_LOGIC.md \u00a72/\u00a74.",
+ "difficulties": [
+  {
+   "_path_id": null,
+   "data": {
+    "RewardRatio": 0.5,
+    "MeleeCooldown": {
+     "x": 4.0,
+     "y": 6.0
+    },
+    "ShooterCooldown": {
+     "x": 6.0,
+     "y": 11.0
+    },
+    "OffmeshWaitingTime": 5.0,
+    "OffmeshCooldown": 15.0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "RewardRatio": 1.0,
+    "MeleeCooldown": {
+     "x": 2.0,
+     "y": 3.0
+    },
+    "ShooterCooldown": {
+     "x": 5.0,
+     "y": 9.0
+    },
+    "OffmeshWaitingTime": 3.0,
+    "OffmeshCooldown": 7.0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "RewardRatio": 0.75,
+    "MeleeCooldown": {
+     "x": 3.0,
+     "y": 4.0
+    },
+    "ShooterCooldown": {
+     "x": 4.0,
+     "y": 10.0
+    },
+    "OffmeshWaitingTime": 4.0,
+    "OffmeshCooldown": 10.0
+   }
+  }
+ ],
+ "game_manager_scalars": {
+  "TimeScale": 1.0,
+  "_muffle": 0.0,
+  "CurrentPopulationDensity": 0,
+  "CurrentPopulationVariation": 0
+ }
+}

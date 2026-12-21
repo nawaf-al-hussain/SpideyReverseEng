@@ -1,0 +1,764 @@
+{
+ "_provenance": "Serialized SuitData/SuitEquip ScriptableObjects (assets/monobehaviours/, [S]). Suit prices are coins; UnlockMethod semantics in docs/GAMEPLAY_LOGIC.md \u00a74. Mesh/Thumbnail/Materials PPtrs resolve into committed assets/ (models/, textures/).",
+ "suit_count": 19,
+ "equip_configs": [
+  {
+   "_path_id": null,
+   "data": {
+    "animator": {
+     "ptr": 34045
+    },
+    "Default_SkinnedMeshRender": {
+     "ptr": 34154
+    },
+    "Created_SkinnedMeshRender": {
+     "ptr": 0
+    },
+    "EffectMaterial": {
+     "ptr": 0
+    },
+    "_main": 1,
+    "_autoLoad": 1,
+    "_equipedAbility": "",
+    "_abilities": [
+     {
+      "AbilityName": "Frame Effect",
+      "OnAbilityEnable": {
+       "m_PersistentCalls": {
+        "m_Calls": {
+         "count": 1
+        }
+       }
+      },
+      "OnAbilityDisable": {
+       "m_PersistentCalls": {
+        "m_Calls": {
+         "count": 1
+        }
+       }
+      }
+     },
+     {
+      "AbilityName": "Noir Effect",
+      "OnAbilityEnable": {
+       "m_PersistentCalls": {
+        "m_Calls": {
+         "count": 1
+        }
+       }
+      },
+      "OnAbilityDisable": {
+       "m_PersistentCalls": {
+        "m_Calls": {
+         "count": 1
+        }
+       }
+      }
+     },
+     {
+      "AbilityName": "Moonwalk",
+      "OnAbilityEnable": {
+       "m_PersistentCalls": {
+        "m_Calls": {
+         "count": 1
+        }
+       }
+      },
+      "OnAbilityDisable": {
+       "m_PersistentCalls": {
+        "m_Calls": {
+         "count": 1
+        }
+       }
+      }
+     }
+    ],
+    "_props": [
+     {
+      "ptr": 40569
+     }
+    ]
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "animator": {
+     "ptr": 1332
+    },
+    "Default_SkinnedMeshRender": {
+     "ptr": 1351
+    },
+    "Created_SkinnedMeshRender": {
+     "ptr": 0
+    },
+    "EffectMaterial": {
+     "ptr": 0
+    },
+    "_main": 1,
+    "_autoLoad": 1,
+    "_equipedAbility": "",
+    "_abilities": [],
+    "_props": []
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "animator": {
+     "ptr": 34042
+    },
+    "Default_SkinnedMeshRender": {
+     "ptr": 34156
+    },
+    "Created_SkinnedMeshRender": {
+     "ptr": 0
+    },
+    "EffectMaterial": {
+     "ptr": 134
+    },
+    "_main": 0,
+    "_autoLoad": 0,
+    "_equipedAbility": "",
+    "_abilities": [],
+    "_props": []
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "animator": {
+     "ptr": 34044
+    },
+    "Default_SkinnedMeshRender": {
+     "ptr": 34153
+    },
+    "Created_SkinnedMeshRender": {
+     "ptr": 0
+    },
+    "EffectMaterial": {
+     "ptr": 0
+    },
+    "_main": 0,
+    "_autoLoad": 0,
+    "_equipedAbility": "",
+    "_abilities": [],
+    "_props": []
+   }
+  }
+ ],
+ "suits": [
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2475
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 38
+     }
+    ],
+    "UnlockMethod": 0,
+    "Amount": 20000,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 1,
+    "AbilityName": "Frame Effect",
+    "AbilityDescription": "A stylized frame-drop effect that gives characters a snappy, comic-like motion.\nIt recreates low-frame animation for a dynamic and visually striking cinematic style.",
+    "AbilityPreview": {
+     "ptr": 322
+    },
+    "AbilityAmount": 10000,
+    "Thumbnail": {
+     "ptr": 301
+    },
+    "SuitName": "Arc-01",
+    "SuitDescription": "Built to survive extreme heat, this <color=#ffc600>fireproof suit</color> won\u2019t back down. Its <color=#ffc600>comic-style</color> finish makes every detail impossible to ignore. \nIt is a blaze of styl... (212 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2469
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 37
+     }
+    ],
+    "UnlockMethod": 4,
+    "Amount": 0,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 291
+    },
+    "SuitName": "Classic",
+    "SuitDescription": "A clean black and yellow design that defines <color=#ffc600>Spider-Fuser\u2019s identity</color>. Made for smooth swings through <color=#ffc600>Starfall City</color>. Bold enough to be noticed, flexible en... (282 chars)",
+    "AbilityIndex": 6
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2466
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 40
+     }
+    ],
+    "UnlockMethod": 0,
+    "Amount": 20000,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 321
+    },
+    "SuitName": "Delta-20",
+    "SuitDescription": "A <color=#ffc600>fan-favorite prototype suit</color>, Delta-20 returns from the very first Spider Fuser gameplay reveal. Recreated with improved quality, it preserves the original design that introduc... (241 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2489
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 41
+     }
+    ],
+    "UnlockMethod": 0,
+    "Amount": 25000,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 294
+    },
+    "SuitName": "Dummy Fuser",
+    "SuitDescription": "Identical to the classic suit, except it\u2019s mounted on a robotic body. This robotic version is referred to as the <color=#ffc600>Dummy Fuser</color>.",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2474
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 42
+     }
+    ],
+    "UnlockMethod": 1,
+    "Amount": 0,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 306
+    },
+    "SuitName": "Fuser Claus",
+    "SuitDescription": "The same Fuser you know, just wearing a <color=#ffc600>Santa outfit</color>. For the Christmas season, he dressed up to spread some cheer for children and people around him, showing up as a hero with ... (216 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2465
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 43
+     },
+     {
+      "ptr": 44
+     }
+    ],
+    "UnlockMethod": 1,
+    "Amount": 0,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 304
+    },
+    "SuitName": "Gene Fuser",
+    "SuitDescription": "A <color=#ffc600>half-human, half-spider form</color>, forged through an irreversible mutation. Gene Fuser is <color=#ffc600>evolution in motion</color>, climbing higher and striking faster with every... (265 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2470
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 45
+     }
+    ],
+    "UnlockMethod": 5,
+    "Amount": 0,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 308
+    },
+    "SuitName": "High Bolt",
+    "SuitDescription": "Forged through <color=#ffc600>skill and style</color>, this suit is a reward for those who master the city\u2019s skies. High Bolt stands as a <color=#ffc600>traversal exclusive suit</color> a symbol of mo... (241 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2471
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 46
+     }
+    ],
+    "UnlockMethod": 3,
+    "Amount": 0,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 302
+    },
+    "SuitName": "HomeMade",
+    "SuitDescription": "Made with whatever that was in the <color=#ffc600>closet and a spray can</color>, Built without polish but full of determination, it embodies the early days of <color=#ffc600>Spider-Fuser</color>. \r\nI... (269 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2467
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 37
+     },
+     {
+      "ptr": 39
+     }
+    ],
+    "UnlockMethod": 1,
+    "Amount": 0,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 310
+    },
+    "SuitName": "Hood Fuser",
+    "SuitDescription": "A <color=#ffc600>relaxed streetwear fit</color>, with an oversized black top and loose pant for a more laid back look.\nSimple, clean, and easygoing, with a <color=#ffc600>bold lightning mark</color> t... (240 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2468
+    },
+    "SuitAttachments": [
+     {
+      "_attachment": {
+       "ptr": 1347
+      },
+      "_attachedBone": 10,
+      "_position": {
+       "x": 0.0,
+       "y": -0.05999999865889549,
+       "z": 0.0
+      },
+      "_rotation": {
+       "x": -90.0,
+       "y": 0.0,
+       "z": 145.89999389648438
+      }
+     }
+    ],
+    "Materials": [
+     {
+      "ptr": 47
+     }
+    ],
+    "UnlockMethod": 1,
+    "Amount": 0,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 319
+    },
+    "SuitName": "Jack O'Fuser",
+    "SuitDescription": "Born from the spirit of Halloween, this <color=#ffc600>haunting suit</color> glows with fiery energy. The <color=#ffc600>pumpkin head</color> burns bright through the darkness, turning every fight int... (276 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2479
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 48
+     }
+    ],
+    "UnlockMethod": 1,
+    "Amount": 0,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 1,
+    "AbilityName": "Moonwalk",
+    "AbilityDescription": "A stylish movement ability that makes every step smooth as silk. Once unlocked, the player begins moonwalking while moving, gliding backwards with pure swag.",
+    "AbilityPreview": {
+     "ptr": 323
+    },
+    "AbilityAmount": 15000,
+    "Thumbnail": {
+     "ptr": 313
+    },
+    "SuitName": "Jackson Fuser",
+    "SuitDescription": "Ever since Fin was young, he always admired the <color=#ffc600>King of Pop</color>, Michael Jackson. Now, this suit brings that inspiration to life with style, energy, and legendary moves. And when he... (290 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2481
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 49
+     }
+    ],
+    "UnlockMethod": 0,
+    "Amount": 17000,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 1,
+    "AbilityName": "Noir Effect",
+    "AbilityDescription": "A cinematic Noir effect that converts visuals to stark black and white, emphasizing shadows and high-contrast lighting for a dramatic, moody atmosphere.",
+    "AbilityPreview": {
+     "ptr": 324
+    },
+    "AbilityAmount": 8000,
+    "Thumbnail": {
+     "ptr": 297
+    },
+    "SuitName": "Mr.Fuser",
+    "SuitDescription": "A nice suit paired with a sleek fedora hat, giving <color=#ffc600>Spider-Fuser</color> a refined presence. \r\nWith clean cuts and a silhouette built for the shadows of <color=#ffc600>Starfall</color>, ... (254 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2480
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 50
+     }
+    ],
+    "UnlockMethod": 0,
+    "Amount": 30000,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 314
+    },
+    "SuitName": "Poly Fuser",
+    "SuitDescription": "A blast from the past, <color=#ffc600>Poly Fuser</color> brings back the classic PSX era with its low poly style and retro vibes. Inspired by the old generation of games, this suit captures the nostal... (227 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2464
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 51
+     }
+    ],
+    "UnlockMethod": 0,
+    "Amount": 15000,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 303
+    },
+    "SuitName": "ShockWave",
+    "SuitDescription": "A sleek <color=#ffc600>tactile suit</color> with energy lines that <color=#ffc600>absorb raw power</color>. The vents release <color=#ffc600>magnetic bursts</color> to balance the charge. Built for ba... (282 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2478
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 52
+     }
+    ],
+    "UnlockMethod": 0,
+    "Amount": 25000,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 316
+    },
+    "SuitName": "Spectacular Fuser",
+    "SuitDescription": "A <color=#ffc600>classic look with a cartoon twist</color>, bringing Spider Fuser\u2019s original suit into a whole new style.\r\nSame suit, different body. Spectacular Fuser keeps the <color=#ffc600>iconic ... (271 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2472
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 53
+     }
+    ],
+    "UnlockMethod": 0,
+    "Amount": 18000,
+    "MouthIndex": -1,
+    "BlinkIndex": -1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 299
+    },
+    "SuitName": "Spikey",
+    "SuitDescription": "A fierce biker\u2019s wear with a <color=#ffc600>spiked mohawk helmet</color>, heavy riding gear, and the bold <color=#ffc600>anarchy emblem</color> stamped on the back. Every  jagged line screams <color=#... (307 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2485
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 21
+     }
+    ],
+    "UnlockMethod": 3,
+    "Amount": 0,
+    "MouthIndex": -1,
+    "BlinkIndex": -1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 295
+    },
+    "SuitName": "*Imported Suit",
+    "SuitDescription": "<color=#ffc600>Disclaimer:</color> Textures used in this suit are provided by players. We do not own, host, or claim rights to these textures. By using this feature, you confirm that you have the nece... (259 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2484
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 54
+     }
+    ],
+    "UnlockMethod": 1,
+    "Amount": 0,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 298
+    },
+    "SuitName": "Underwear",
+    "SuitDescription": "A ridiculous <color=#ffc600>underwear suit</color> that lets Spider Fuser move with complete <color=#ffc600>freedom</color>. No shirt, no gadgets, nothing fancy.. sometimes simple works best. If luck\u2019... (276 chars)",
+    "AbilityIndex": 0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "SuitMesh": {
+     "ptr": 2476
+    },
+    "SuitAttachments": [],
+    "Materials": [
+     {
+      "ptr": 55
+     }
+    ],
+    "UnlockMethod": 0,
+    "Amount": 12000,
+    "MouthIndex": 0,
+    "BlinkIndex": 1,
+    "Ability": 0,
+    "AbilityName": "",
+    "AbilityDescription": "",
+    "AbilityPreview": {
+     "ptr": 0
+    },
+    "AbilityAmount": 0,
+    "Thumbnail": {
+     "ptr": 309
+    },
+    "SuitName": "Zapster",
+    "SuitDescription": "A <color=#ffc600>street-born design</color>, blending the heroic vibe with streetwear scene. \r\nA comfy suit and more than just a suit. Zapster is <color=#ffc600>style in motion</color>, made to stand ... (238 chars)",
+    "AbilityIndex": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,660 @@
+{
+ "_provenance": "Serialized rendering/world tunables ([S]); swing physics constants are [D] in GAMEPLAY_LOGIC.md \u00a71.",
+ "web_line_properties": [
+  {
+   "_path_id": null,
+   "data": {
+    "_type": 1,
+    "_curves": [
+     {
+      "m_Curve": {
+       "count": 3
+      },
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+     },
+     {
+      "m_Curve": {
+       "count": 4
+      },
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+     }
+    ],
+    "_floats": [
+     0.20000000298023224,
+     1.0
+    ],
+    "_speed": 2.0
+   }
+  }
+ ],
+ "web_animation_physics_spiral": [
+  {
+   "_path_id": null,
+   "data": {
+    "lineRenderer": {
+     "ptr": 34079
+    },
+    "animationProgress": 0.0,
+    "animate": 0,
+    "mirror": 0,
+    "quality": 55,
+    "extraQuality": 5,
+    "damper": 10.0,
+    "strength": 800.0,
+    "moveStrength": 5.0,
+    "velocity": 15.0,
+    "waveCount": 3.0,
+    "waveHeight": 3.0,
+    "extraHeight": 0.25,
+    "affectCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 6.828662872314453,
+       "outSlope": 6.828662872314453,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.04755043238401413
+      },
+      {
+       "time": 1.0,
+       "value": 0.0,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.3333333432674408,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 4
+    },
+    "moveCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 0.0,
+       "outSlope": 0.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      },
+      {
+       "time": 1.0,
+       "value": 1.0,
+       "inSlope": 2.0,
+       "outSlope": 2.0,
+       "weightedMode": 0,
+       "inWeight": 0.0,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 4
+    },
+    "extraCurve": {
+     "m_Curve": [
+      {
+       "time": 0.0,
+       "value": 0.0,
+       "inSlope": 41.43012237548828,
+       "outSlope": 41.43012237548828,
+       "weightedMode": 3,
+       "inWeight": 0.0,
+       "outWeight": 0.03745926171541214
+      },
+      {
+       "time": 0.5007900595664978,
+       "value": 1.0032827854156494,
+       "inSlope": -0.005606947001069784,
+       "outSlope": -0.005606947001069784,
+       "weightedMode": 3,
+       "inWeight": 0.3333333432674408,
+       "outWeight": 0.3333333432674408
+      },
+      {
+       "time": 1.0014541149139404,
+       "value": -0.016508210450410843,
+       "inSlope": -36.89103698730469,
+       "outSlope": -36.89103698730469,
+       "weightedMode": 3,
+       "inWeight": 0.043233077973127365,
+       "outWeight": 0.0
+      }
+     ],
+     "m_PreInfinity": 2,
+     "m_PostInfinity": 2,
+     "m_RotationOrder": 4
+    },
+    "webEnd": {
+     "ptr": 193
+    },
+    "SPIRAL_WIDTH": 1.5,
+    "webEndMultiplier": 1.0,
+    "webEndLengthMultiplier": 1.0,
+    "isReached": 0,
+    "isReachedFully": 0,
+    "physicsBased": 1
+   }
+  }
+ ],
+ "web_line": {
+  "count": 1
+ },
+ "water_manager": [
+  {
+   "_path_id": null,
+   "data": {
+    "_baseCollision": {
+     "ptr": 613
+    },
+    "waterParticlePrefab": {
+     "ptr": 14296
+    },
+    "playerWaterParticle": {
+     "ptr": 0
+    },
+    "particleOffset": 0.15000000596046448,
+    "_size": {
+     "x": 5000.0,
+     "y": 50.25,
+     "z": 5000.0
+    },
+    "_y": 32.42000198364258,
+    "_pools": [
+     {
+      "m_Center": {
+       "x": -58.0,
+       "y": 21.600000381469727,
+       "z": 311.8999938964844
+      },
+      "m_Extent": {
+       "x": 105.4000015258789,
+       "y": 15.0,
+       "z": 55.0
+      }
+     }
+    ],
+    "_poolOffsets": [
+     1.0
+    ],
+    "_excludeRegion": [
+     {
+      "m_Center": {
+       "x": -306.8999938964844,
+       "y": 21.600000381469727,
+       "z": 728.5
+      },
+      "m_Extent": {
+       "x": 17.399999618530273,
+       "y": 15.0,
+       "z": 44.70000076293945
+      }
+     },
+     {
+      "m_Center": {
+       "x": -419.79998779296875,
+       "y": 21.600000381469727,
+       "z": -971.5
+      },
+      "m_Extent": {
+       "x": 17.399999618530273,
+       "y": 15.0,
+       "z": 44.70000076293945
+      }
+     },
+     {
+      "m_Center": {
+       "x": -269.0,
+       "y": -69.5999984741211,
+       "z": -381.1000061035156
+      },
+      "m_Extent": {
+       "x": 18.600000381469727,
+       "y": 7.400000095367432,
+       "z": 17.0
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "city_lighting": {
+  "count": 2,
+  "instances": [
+   {
+    "_path_id": null,
+    "data": {
+     "DefaultLighting": {
+      "ptr": 12951
+     },
+     "CurrentLightingPreset": {
+      "ptr": 12951
+     },
+     "_useTimeBased": 1,
+     "TimeBased": 1,
+     "DirectionalLight": {
+      "ptr": 34051
+     },
+     "LensFlare": {
+      "ptr": 34135
+     },
+     "Fog": {
+      "ptr": 38356
+     },
+     "NightEmissionMaterials": [
+      {
+       "ptr": 14
+      },
+      {
+       "ptr": 15
+      },
+      {
+       "ptr": 16
+      },
+      {
+       "ptr": 17
+      },
+      {
+       "ptr": 18
+      },
+      {
+       "ptr": 27
+      },
+      {
+       "ptr": 36
+      },
+      {
+       "ptr": 12
+      }
+     ],
+     "CurrentNightEmission": 0.0,
+     "CurrentSnowIntensity": 0.0,
+     "CurrentLightsOn": 0,
+     "Halo": [
+      {
+       "ptr": 10143
+      },
+      {
+       "ptr": 5146
+      },
+      {
+       "ptr": 551
+      }
+     ],
+     "Trees": [
+      {
+       "ptr": 57
+      },
+      {
+       "ptr": 58
+      },
+      {
+       "ptr": 59
+      },
+      {
+       "ptr": 18
+      }
+     ],
+     "Miscs": [
+      {
+       "ptr": 47
+      }
+     ],
+     "MiscsMap": {
+      "ptr": 41
+     },
+     "SnowParticles": {
+      "ptr": 37192
+     },
+     "RainLighting": {
+      "ptr": 37717
+     },
+     "MiscsMaterials": [
+      {
+       "ptr": 4
+      },
+      {
+       "ptr": 6
+      },
+      {
+       "ptr": 7
+      },
+      {
+       "ptr": 26
+      },
+      {
+       "ptr": 5
+      },
+      {
+       "ptr": 14
+      },
+      {
+       "ptr": 13
+      }
+     ],
+     "DepthFog": {
+      "ptr": 37528
+     },
+     "BlockRenderer": {
+      "ptr": 37039
+     },
+     "PuddleRef": {
+      "ptr": 191
+     },
+     "PuddleProperties": {
+      "x": 0.0,
+      "y": 0.15000000596046448,
+      "z": 0.014999999664723873
+     },
+     "WaterMesh": [
+      {
+       "_renderer": {
+        "ptr": 27257
+       },
+       "_materialIndex": 0
+      },
+      {
+       "_renderer": {
+        "ptr": 27887
+       },
+       "_materialIndex": 1
+      },
+      {
+       "_renderer": {
+        "ptr": 27597
+       },
+       "_materialIndex": 1
+      }
+     ],
+     "Water_High": {
+      "ptr": 32
+     },
+     "Water_Low": {
+      "ptr": 34
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DefaultLighting": {
+      "ptr": 718
+     },
+     "CurrentLightingPreset": {
+      "ptr": 0
+     },
+     "_useTimeBased": 0,
+     "TimeBased": 0,
+     "DirectionalLight": {
+      "ptr": 1335
+     },
+     "LensFlare": {
+      "ptr": 1349
+     },
+     "Fog": {
+      "ptr": 0
+     },
+     "NightEmissionMaterials": [
+      {
+       "ptr": 14
+      },
+      {
+       "ptr": 15
+      },
+      {
+       "ptr": 16
+      },
+      {
+       "ptr": 17
+      },
+      {
+       "ptr": 18
+      },
+      {
+       "ptr": 27
+      },
+      {
+       "ptr": 36
+      },
+      {
+       "ptr": 12
+      }
+     ],
+     "CurrentNightEmission": 0.0,
+     "CurrentSnowIntensity": 0.0,
+     "CurrentLightsOn": 0,
+     "Halo": [],
+     "Trees": [
+      {
+       "ptr": 57
+      },
+      {
+       "ptr": 58
+      },
+      {
+       "ptr": 59
+      },
+      {
+       "ptr": 18
+      }
+     ],
+     "Miscs": [],
+     "MiscsMap": {
+      "ptr": 41
+     },
+     "SnowParticles": {
+      "ptr": 0
+     },
+     "RainLighting": {
+      "ptr": 0
+     },
+     "MiscsMaterials": [
+      {
+       "ptr": 4
+      },
+      {
+       "ptr": 6
+      },
+      {
+       "ptr": 7
+      },
+      {
+       "ptr": 26
+      },
+      {
+       "ptr": 5
+      },
+      {
+       "ptr": 14
+      },
+      {
+       "ptr": 13
+      }
+     ],
+     "DepthFog": {
+      "ptr": 3604
+     },
+     "BlockRenderer": {
+      "ptr": 0
+     },
+     "PuddleRef": {
+      "ptr": 191
+     },
+     "PuddleProperties": {
+      "x": 0.44999998807907104,
+      "y": 0.15000000596046448,
+      "z": 0.009999999776482582
+     },
+     "WaterMesh": [],
+     "Water_High": {
+      "ptr": 0
+     },
+     "Water_Low": {
+      "ptr": 0
+     }
+    }
+   }
+  ]
+ },
+ "time_of_day_menu": [
+  {
+   "_path_id": null,
+   "data": {
+    "cityLighting": {
+     "ptr": 37277
+    },
+    "_lightings": [
+     {
+      "ptr": 12951
+     },
+     {
+      "ptr": 12950
+     },
+     {
+      "ptr": 12945
+     },
+     {
+      "ptr": 12946
+     },
+     {
+      "ptr": 12947
+     },
+     {
+      "ptr": 12953
+     }
+    ],
+    "currentLighting": 0,
+    "_buttons": [
+     {
+      "ptr": 40960
+     },
+     {
+      "ptr": 41724
+     },
+     {
+      "ptr": 41698
+     },
+     {
+      "ptr": 38864
+     },
+     {
+      "ptr": 37792
+     },
+     {
+      "ptr": 38805
+     }
+    ],
+    "_extraEffects": [
+     {
+      "ptr": 36681
+     },
+     {
+      "ptr": 36688
+     }
+    ],
+    "_loadingBar": {
+     "ptr": 37576
+    },
+    "OnLightingChanged": {
+     "m_PersistentCalls": {
+      "m_Calls": {
+       "count": 1
+      }
+     }
+    },
+    "_shine": {
+     "ptr": 36392
+    },
+    "_pickText": {
+     "ptr": 36629
+    },
+    "_Sky1": {
+     "ptr": 39904
+    },
+    "_Sky2": {
+     "ptr": 38649
+    },
+    "_FG1": {
+     "ptr": 39366
+    },
+    "_FG2": {
+     "ptr": 40210
+    },
+    "_Effects": {
+     "ptr": 0
+    },
+    "_options": {
+     "ptr": 37731
+    },
+    "_customLightingManager": {
+     "ptr": 37119
+    },
+    "_customLightingMenu": {
+     "ptr": 415
+    },
+    "_customLightingFadeGroup": [
+     {
+      "ptr": 36684
+     },
+     {
+      "ptr": 36691
+     }
+    ],
+    "_unknownSky": {
+     "ptr": 1166
+    },
+    "_unknownFG": {
+     "ptr": 1183
+    },
+    "openedByApp": 0
+   }
+  }
+ ],
+ "world_boundary": [
+  {
+   "_path_id": null,
+   "data": {
+    "_size": {
+     "x": 1700.0,
+     "y": 750.0,
+     "z": 2750.0
+    }
+   }
+  }
+ ],
+ "depth_fog": [
+  {
+   "_path_id": null,
+   "data": {
+    "_base": 0.0,
+    "_height": {
+     "x": 80.0,
+     "y": 200.0
+    },
+    "_cameraHeight": 150.0,
+    "_invert": 0.0
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "_base": 0.0,
+    "_height": {
+     "x": 80.0,
+     "y": 200.0
+    },
+    "_cameraHeight": 150.0,
+    "_invert": 0.0
+   }
+  }
+ ]
+}

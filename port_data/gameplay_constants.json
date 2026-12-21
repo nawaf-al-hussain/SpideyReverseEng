@@ -1,0 +1,1145 @@
+{
+ "_provenance": "Merged highlights of the serialized port data ([S]); decompile-confirmed constants ([D]: swing math, combat director, economy/save anti-cheat) live in docs/GAMEPLAY_LOGIC.md with code references. Full typetree dumps: assets/monobehaviours/ (273 class dirs).",
+ "suit_shop": {
+  "suits": 19,
+  "price_range": [
+   0,
+   30000
+  ],
+  "abilities": 3
+ },
+ "enemies": {
+  "npc_count": 46,
+  "health_values": [
+   35,
+   100,
+   1250
+  ]
+ },
+ "props": {
+  "damage_props": 53,
+  "min_magnitude": [
+   10.0,
+   15.0
+  ]
+ },
+ "difficulty_reward_ratios": [
+  0.5,
+  1.0,
+  0.75
+ ],
+ "class_inventory": {
+  "ActivationPlayableAsset": {
+   "instances": 69,
+   "numeric_fields_sampled": 40
+  },
+  "ActivationTrack": {
+   "instances": 65,
+   "numeric_fields_sampled": 40
+  },
+  "AdsManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 6
+  },
+  "AirLine": {
+   "instances": 1,
+   "numeric_fields_sampled": 11
+  },
+  "Ambience": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "AmbientOcclusion": {
+   "instances": 1,
+   "numeric_fields_sampled": 35
+  },
+  "AndroidDeviceCheatingDetector": {
+   "instances": 2,
+   "numeric_fields_sampled": 14
+  },
+  "AndroidInstalledApplicationMonitor": {
+   "instances": 2,
+   "numeric_fields_sampled": 12
+  },
+  "AndroidPackageFingerprintMonitor": {
+   "instances": 2,
+   "numeric_fields_sampled": 12
+  },
+  "AndroidPackageHashMonitor": {
+   "instances": 2,
+   "numeric_fields_sampled": 12
+  },
+  "AndroidPackageLibraryMonitor": {
+   "instances": 2,
+   "numeric_fields_sampled": 12
+  },
+  "AndroidPackageSourceMonitor": {
+   "instances": 2,
+   "numeric_fields_sampled": 12
+  },
+  "AndroidPackageTamperingDetector": {
+   "instances": 2,
+   "numeric_fields_sampled": 14
+  },
+  "AnimPlayer": {
+   "instances": 1,
+   "numeric_fields_sampled": 5
+  },
+  "AnimationFrameEffect": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "AnimationPlayableAsset": {
+   "instances": 138,
+   "numeric_fields_sampled": 40
+  },
+  "AnimationTrack": {
+   "instances": 47,
+   "numeric_fields_sampled": 40
+  },
+  "AntiCheatMonitor": {
+   "instances": 1,
+   "numeric_fields_sampled": 6
+  },
+  "AspectRatioFitter": {
+   "instances": 10,
+   "numeric_fields_sampled": 40
+  },
+  "AuthManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 21
+  },
+  "AutoDestroy": {
+   "instances": 30,
+   "numeric_fields_sampled": 40
+  },
+  "AutoMobileColorGrading": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "AutoRotMove": {
+   "instances": 103,
+   "numeric_fields_sampled": 40
+  },
+  "BG_Train": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "BackgroundMusic": {
+   "instances": 1,
+   "numeric_fields_sampled": 31
+  },
+  "BirdsRenderer": {
+   "instances": 1,
+   "numeric_fields_sampled": 24
+  },
+  "BlockManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "BoxSlider": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "BulletTrail": {
+   "instances": 1,
+   "numeric_fields_sampled": 6
+  },
+  "Button": {
+   "instances": 526,
+   "numeric_fields_sampled": 40
+  },
+  "ButtonScaleAnimation": {
+   "instances": 321,
+   "numeric_fields_sampled": 40
+  },
+  "CYS_Camera": {
+   "instances": 1,
+   "numeric_fields_sampled": 18
+  },
+  "CYS_Manager": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "CamAnimation": {
+   "instances": 1,
+   "numeric_fields_sampled": 8
+  },
+  "CamControl": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "CameraPostProcess": {
+   "instances": 1,
+   "numeric_fields_sampled": 9
+  },
+  "CanvasScaler": {
+   "instances": 23,
+   "numeric_fields_sampled": 40
+  },
+  "CarCollider": {
+   "instances": 6,
+   "numeric_fields_sampled": 40
+  },
+  "CatapullArea": {
+   "instances": 4,
+   "numeric_fields_sampled": 40
+  },
+  "CelebrationBox": {
+   "instances": 1,
+   "numeric_fields_sampled": 9
+  },
+  "ChallengeCheckpoint": {
+   "instances": 203,
+   "numeric_fields_sampled": 40
+  },
+  "ChallengeMenu": {
+   "instances": 1,
+   "numeric_fields_sampled": 34
+  },
+  "ChapterLevelSelect": {
+   "instances": 1,
+   "numeric_fields_sampled": 9
+  },
+  "ChaseSeq": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "CityCustomLighting": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "CityLighting": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "CloudSaveManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 5
+  },
+  "CollectibleManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "ColorImage": {
+   "instances": 3,
+   "numeric_fields_sampled": 24
+  },
+  "ColorLabel": {
+   "instances": 14,
+   "numeric_fields_sampled": 40
+  },
+  "ColorPicker": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "ColorPresets": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "ColorSlider": {
+   "instances": 16,
+   "numeric_fields_sampled": 40
+  },
+  "ColorSliderImage": {
+   "instances": 16,
+   "numeric_fields_sampled": 40
+  },
+  "ContentSizeFitter": {
+   "instances": 33,
+   "numeric_fields_sampled": 40
+  },
+  "CreditScroller": {
+   "instances": 4,
+   "numeric_fields_sampled": 40
+  },
+  "CrimeGen": {
+   "instances": 1,
+   "numeric_fields_sampled": 27
+  },
+  "Crypter_MaterialData": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "Crypter_Properties": {
+   "instances": 1,
+   "numeric_fields_sampled": 9
+  },
+  "CustomBound": {
+   "instances": 2,
+   "numeric_fields_sampled": 16
+  },
+  "CustomLighting": {
+   "instances": 12,
+   "numeric_fields_sampled": 40
+  },
+  "CustomVolumeBound": {
+   "instances": 7,
+   "numeric_fields_sampled": 40
+  },
+  "CutsceneAnimation": {
+   "instances": 31,
+   "numeric_fields_sampled": 40
+  },
+  "CutsceneList": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "CutsceneManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 22
+  },
+  "CutsceneProp": {
+   "instances": 6,
+   "numeric_fields_sampled": 40
+  },
+  "CutsceneSequence": {
+   "instances": 36,
+   "numeric_fields_sampled": 40
+  },
+  "CutsceneWaypoint": {
+   "instances": 13,
+   "numeric_fields_sampled": 40
+  },
+  "CwFollow": {
+   "instances": 1,
+   "numeric_fields_sampled": 18
+  },
+  "DamageProp": {
+   "instances": 53,
+   "numeric_fields_sampled": 40
+  },
+  "DecalRenderer": {
+   "instances": 2,
+   "numeric_fields_sampled": 26
+  },
+  "DeeplinkManager": {
+   "instances": 2,
+   "numeric_fields_sampled": 10
+  },
+  "DepthFog": {
+   "instances": 2,
+   "numeric_fields_sampled": 20
+  },
+  "DeviceTimeCheatingDetector": {
+   "instances": 2,
+   "numeric_fields_sampled": 16
+  },
+  "DeviceTimeMonitor": {
+   "instances": 2,
+   "numeric_fields_sampled": 14
+  },
+  "DifficultyData": {
+   "instances": 3,
+   "numeric_fields_sampled": 36
+  },
+  "DiveAnimData": {
+   "instances": 3,
+   "numeric_fields_sampled": 21
+  },
+  "Dpad": {
+   "instances": 1,
+   "numeric_fields_sampled": 17
+  },
+  "DpadAxis": {
+   "instances": 6,
+   "numeric_fields_sampled": 36
+  },
+  "DubbingManager": {
+   "instances": 2,
+   "numeric_fields_sampled": 36
+  },
+  "EnableCameraDepthInForward": {
+   "instances": 2,
+   "numeric_fields_sampled": 10
+  },
+  "EnemyNPC": {
+   "instances": 46,
+   "numeric_fields_sampled": 40
+  },
+  "EventManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "EventSystem": {
+   "instances": 4,
+   "numeric_fields_sampled": 36
+  },
+  "EventTrigger": {
+   "instances": 16,
+   "numeric_fields_sampled": 40
+  },
+  "ExitGamePunisher": {
+   "instances": 1,
+   "numeric_fields_sampled": 7
+  },
+  "FaderIntro": {
+   "instances": 3,
+   "numeric_fields_sampled": 15
+  },
+  "FinRoomManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "FinisherAnimData": {
+   "instances": 3,
+   "numeric_fields_sampled": 27
+  },
+  "FireworkParticles": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "FlipCameraPunisher": {
+   "instances": 1,
+   "numeric_fields_sampled": 8
+  },
+  "FuserBlink": {
+   "instances": 1,
+   "numeric_fields_sampled": 11
+  },
+  "FuserController": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "FuserPoseLerp": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "FuserSFX": {
+   "instances": 1,
+   "numeric_fields_sampled": 29
+  },
+  "FuserTalk": {
+   "instances": 1,
+   "numeric_fields_sampled": 17
+  },
+  "FuserWindBlow": {
+   "instances": 132,
+   "numeric_fields_sampled": 40
+  },
+  "FuserWings": {
+   "instances": 1,
+   "numeric_fields_sampled": 7
+  },
+  "FuserZipMove": {
+   "instances": 55,
+   "numeric_fields_sampled": 40
+  },
+  "FuserZipPoints": {
+   "instances": 2853,
+   "numeric_fields_sampled": 40
+  },
+  "GA_SpecialEvents": {
+   "instances": 1,
+   "numeric_fields_sampled": 5
+  },
+  "GPUAnimationData": {
+   "instances": 5,
+   "numeric_fields_sampled": 40
+  },
+  "GPUInstance": {
+   "instances": 32,
+   "numeric_fields_sampled": 40
+  },
+  "GPUInstanceSub": {
+   "instances": 2,
+   "numeric_fields_sampled": 30
+  },
+  "GPUParticleEmitter": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "GalleryOpenButton": {
+   "instances": 1,
+   "numeric_fields_sampled": 5
+  },
+  "GalleryThumbnail": {
+   "instances": 10,
+   "numeric_fields_sampled": 40
+  },
+  "GalleryViewer": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "GameAnalytics": {
+   "instances": 1,
+   "numeric_fields_sampled": 5
+  },
+  "GameAnalyticsManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 5
+  },
+  "GameManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "GameOptionTexts": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "GameOptions": {
+   "instances": 5,
+   "numeric_fields_sampled": 40
+  },
+  "GameTimeCheatingDetector": {
+   "instances": 2,
+   "numeric_fields_sampled": 16
+  },
+  "GameTimeMonitor": {
+   "instances": 2,
+   "numeric_fields_sampled": 14
+  },
+  "GenericBaker": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "GlobalSettings": {
+   "instances": 1,
+   "numeric_fields_sampled": 30
+  },
+  "Granade": {
+   "instances": 3,
+   "numeric_fields_sampled": 36
+  },
+  "GraphicRaycaster": {
+   "instances": 18,
+   "numeric_fields_sampled": 40
+  },
+  "GridLayoutGroup": {
+   "instances": 12,
+   "numeric_fields_sampled": 40
+  },
+  "HaloPingPong": {
+   "instances": 10,
+   "numeric_fields_sampled": 40
+  },
+  "HexColorField": {
+   "instances": 2,
+   "numeric_fields_sampled": 16
+  },
+  "HitBox": {
+   "instances": 10,
+   "numeric_fields_sampled": 40
+  },
+  "HorizontalLayoutGroup": {
+   "instances": 36,
+   "numeric_fields_sampled": 40
+  },
+  "Image": {
+   "instances": 1719,
+   "numeric_fields_sampled": 40
+  },
+  "ImageBlink": {
+   "instances": 15,
+   "numeric_fields_sampled": 40
+  },
+  "InitialMainMenu": {
+   "instances": 1,
+   "numeric_fields_sampled": 37
+  },
+  "InteriorMapping": {
+   "instances": 2,
+   "numeric_fields_sampled": 18
+  },
+  "InternetChecker": {
+   "instances": 1,
+   "numeric_fields_sampled": 19
+  },
+  "LayoutElement": {
+   "instances": 111,
+   "numeric_fields_sampled": 40
+  },
+  "LevelPlayMediationSettings": {
+   "instances": 1,
+   "numeric_fields_sampled": 9
+  },
+  "LiftCar": {
+   "instances": 1,
+   "numeric_fields_sampled": 23
+  },
+  "LizardCrimeAdd": {
+   "instances": 1,
+   "numeric_fields_sampled": 12
+  },
+  "LoopFill": {
+   "instances": 4,
+   "numeric_fields_sampled": 32
+  },
+  "LucyDraw": {
+   "instances": 6,
+   "numeric_fields_sampled": 40
+  },
+  "LucyDrawTabs": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "MainMenuManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "ManageEnemies": {
+   "instances": 1,
+   "numeric_fields_sampled": 28
+  },
+  "MapUnlocker": {
+   "instances": 4,
+   "numeric_fields_sampled": 40
+  },
+  "Mask": {
+   "instances": 108,
+   "numeric_fields_sampled": 40
+  },
+  "MeleeThug": {
+   "instances": 35,
+   "numeric_fields_sampled": 40
+  },
+  "MenuMusic": {
+   "instances": 1,
+   "numeric_fields_sampled": 11
+  },
+  "MessageBox": {
+   "instances": 2,
+   "numeric_fields_sampled": 38
+  },
+  "MetroLoop": {
+   "instances": 1,
+   "numeric_fields_sampled": 20
+  },
+  "MinMaxSlider": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "Minimap": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "MinimapRenderer": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "MissionMarker": {
+   "instances": 10,
+   "numeric_fields_sampled": 40
+  },
+  "MobileBloomEffects": {
+   "instances": 2,
+   "numeric_fields_sampled": 28
+  },
+  "MobileGenuineDetector": {
+   "instances": 2,
+   "numeric_fields_sampled": 18
+  },
+  "MobileNotificationManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 6
+  },
+  "MotionBlur": {
+   "instances": 2,
+   "numeric_fields_sampled": 24
+  },
+  "MultiBlockChild": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "NPC": {
+   "instances": 3566,
+   "numeric_fields_sampled": 40
+  },
+  "NPCRenderer": {
+   "instances": 1,
+   "numeric_fields_sampled": 29
+  },
+  "NavMeshSurface": {
+   "instances": 1,
+   "numeric_fields_sampled": 28
+  },
+  "NorthSouthMeter": {
+   "instances": 1,
+   "numeric_fields_sampled": 5
+  },
+  "ObjectiveData": {
+   "instances": 17,
+   "numeric_fields_sampled": 40
+  },
+  "OptionDescData": {
+   "instances": 4,
+   "numeric_fields_sampled": 40
+  },
+  "OptionDescription": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "OptionMenu": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "OptionVisualSlider": {
+   "instances": 23,
+   "numeric_fields_sampled": 40
+  },
+  "Outline": {
+   "instances": 28,
+   "numeric_fields_sampled": 40
+  },
+  "OvalPathMover": {
+   "instances": 2,
+   "numeric_fields_sampled": 28
+  },
+  "P3dButtonRedoAll": {
+   "instances": 1,
+   "numeric_fields_sampled": 5
+  },
+  "P3dButtonUndoAll": {
+   "instances": 1,
+   "numeric_fields_sampled": 5
+  },
+  "P3dCloneMirror": {
+   "instances": 1,
+   "numeric_fields_sampled": 6
+  },
+  "P3dHitScreen": {
+   "instances": 1,
+   "numeric_fields_sampled": 29
+  },
+  "P3dPaintDecal": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "P3dPaintable": {
+   "instances": 8,
+   "numeric_fields_sampled": 40
+  },
+  "P3dPaintableTexture": {
+   "instances": 8,
+   "numeric_fields_sampled": 40
+  },
+  "ParticlePool": {
+   "instances": 1,
+   "numeric_fields_sampled": 8
+  },
+  "ParticleSystemMeshGenerator": {
+   "instances": 51,
+   "numeric_fields_sampled": 40
+  },
+  "PauseCanvasFade": {
+   "instances": 5,
+   "numeric_fields_sampled": 25
+  },
+  "PauseMenu": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "PhotoModeCamera": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "PizzaChallenge": {
+   "instances": 1,
+   "numeric_fields_sampled": 24
+  },
+  "PostProcessLayer": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "PostProcessProfile": {
+   "instances": 1,
+   "numeric_fields_sampled": 7
+  },
+  "PostProcessResources": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "PostProcessVolume": {
+   "instances": 2,
+   "numeric_fields_sampled": 22
+  },
+  "PrimitiveCheatingDetector": {
+   "instances": 2,
+   "numeric_fields_sampled": 14
+  },
+  "PromotionSlide": {
+   "instances": 2,
+   "numeric_fields_sampled": 24
+  },
+  "QTE_Click": {
+   "instances": 7,
+   "numeric_fields_sampled": 40
+  },
+  "QTE_Hold": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "QTE_TapTapTap": {
+   "instances": 1,
+   "numeric_fields_sampled": 16
+  },
+  "RTLTextMeshPro": {
+   "instances": 4,
+   "numeric_fields_sampled": 40
+  },
+  "RUSER_FOG": {
+   "instances": 1,
+   "numeric_fields_sampled": 24
+  },
+  "RUSER_Notice": {
+   "instances": 1,
+   "numeric_fields_sampled": 32
+  },
+  "RainModeLighting": {
+   "instances": 1,
+   "numeric_fields_sampled": 15
+  },
+  "RandomAnimatorController": {
+   "instances": 10,
+   "numeric_fields_sampled": 40
+  },
+  "RandomAudioClip": {
+   "instances": 42,
+   "numeric_fields_sampled": 40
+  },
+  "RandomLivechats": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "RandomMaterialColor": {
+   "instances": 27,
+   "numeric_fields_sampled": 40
+  },
+  "RawImage": {
+   "instances": 62,
+   "numeric_fields_sampled": 40
+  },
+  "RectMask2D": {
+   "instances": 13,
+   "numeric_fields_sampled": 40
+  },
+  "Redeemer": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "ReduceFpsPunisher": {
+   "instances": 1,
+   "numeric_fields_sampled": 8
+  },
+  "ReptileBoss": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "ReptileFlood": {
+   "instances": 1,
+   "numeric_fields_sampled": 21
+  },
+  "RewardBox": {
+   "instances": 8,
+   "numeric_fields_sampled": 40
+  },
+  "RuntimeCollectible": {
+   "instances": 15,
+   "numeric_fields_sampled": 40
+  },
+  "SGSR_BIRP": {
+   "instances": 2,
+   "numeric_fields_sampled": 24
+  },
+  "SVBoxSlider": {
+   "instances": 2,
+   "numeric_fields_sampled": 14
+  },
+  "SafeAreaUIPos": {
+   "instances": 1,
+   "numeric_fields_sampled": 8
+  },
+  "ScrollRect": {
+   "instances": 30,
+   "numeric_fields_sampled": 40
+  },
+  "Scrollbar": {
+   "instances": 9,
+   "numeric_fields_sampled": 40
+  },
+  "Settings": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "Shadow": {
+   "instances": 102,
+   "numeric_fields_sampled": 40
+  },
+  "Sharpen": {
+   "instances": 2,
+   "numeric_fields_sampled": 16
+  },
+  "ShooterLine": {
+   "instances": 10,
+   "numeric_fields_sampled": 40
+  },
+  "ShooterThug": {
+   "instances": 10,
+   "numeric_fields_sampled": 40
+  },
+  "SignalAsset": {
+   "instances": 3,
+   "numeric_fields_sampled": 15
+  },
+  "SignalEmitter": {
+   "instances": 3,
+   "numeric_fields_sampled": 30
+  },
+  "SignalReceiver": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "SignalTrack": {
+   "instances": 2,
+   "numeric_fields_sampled": 34
+  },
+  "SimpleButton": {
+   "instances": 14,
+   "numeric_fields_sampled": 40
+  },
+  "SimpleJoystick": {
+   "instances": 1,
+   "numeric_fields_sampled": 19
+  },
+  "SimplePathLoop": {
+   "instances": 27,
+   "numeric_fields_sampled": 40
+  },
+  "SingleBlock": {
+   "instances": 120,
+   "numeric_fields_sampled": 40
+  },
+  "SingleBlockChild": {
+   "instances": 11,
+   "numeric_fields_sampled": 40
+  },
+  "SingleCrime": {
+   "instances": 8,
+   "numeric_fields_sampled": 40
+  },
+  "SingleNPC": {
+   "instances": 4,
+   "numeric_fields_sampled": 36
+  },
+  "SingleTraffic": {
+   "instances": 3,
+   "numeric_fields_sampled": 21
+  },
+  "SingleTree": {
+   "instances": 1,
+   "numeric_fields_sampled": 11
+  },
+  "SingleWebLine": {
+   "instances": 6,
+   "numeric_fields_sampled": 40
+  },
+  "SkillDescriptionData": {
+   "instances": 13,
+   "numeric_fields_sampled": 40
+  },
+  "SkillMenuUI": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "Slider": {
+   "instances": 64,
+   "numeric_fields_sampled": 40
+  },
+  "SpeedLines": {
+   "instances": 1,
+   "numeric_fields_sampled": 10
+  },
+  "SplashScreenManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 29
+  },
+  "StandaloneInputModule": {
+   "instances": 4,
+   "numeric_fields_sampled": 36
+  },
+  "StoryProgress": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "SubtitleData": {
+   "instances": 63,
+   "numeric_fields_sampled": 40
+  },
+  "SubtitleDataHolder": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "SubtitlePlayer": {
+   "instances": 1,
+   "numeric_fields_sampled": 16
+  },
+  "SuitCustomRenderer": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "SuitData": {
+   "instances": 19,
+   "numeric_fields_sampled": 40
+  },
+  "SuitEquip": {
+   "instances": 4,
+   "numeric_fields_sampled": 40
+  },
+  "SuitHolder": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "SuitMenu": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "SuitPropOffsetter": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "SwingAnimationData": {
+   "instances": 15,
+   "numeric_fields_sampled": 40
+  },
+  "TMP_FontAsset": {
+   "instances": 10,
+   "numeric_fields_sampled": 40
+  },
+  "TMP_InputField": {
+   "instances": 10,
+   "numeric_fields_sampled": 40
+  },
+  "TMP_LoopHighlight_Mobile": {
+   "instances": 3,
+   "numeric_fields_sampled": 40
+  },
+  "TMP_Settings": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "TMP_SpriteAsset": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "TMP_StyleSheet": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "TailSpringChain": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "Text": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "TextMeshPro": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "TextMeshProUGUI": {
+   "instances": 765,
+   "numeric_fields_sampled": 40
+  },
+  "TimeOfDayMenu": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "TimelineAsset": {
+   "instances": 12,
+   "numeric_fields_sampled": 40
+  },
+  "TrafficPath": {
+   "instances": 3,
+   "numeric_fields_sampled": 40
+  },
+  "TrafficRenderer": {
+   "instances": 1,
+   "numeric_fields_sampled": 32
+  },
+  "TranslationManager": {
+   "instances": 2,
+   "numeric_fields_sampled": 40
+  },
+  "TraversalChallenge": {
+   "instances": 20,
+   "numeric_fields_sampled": 40
+  },
+  "TraversalChallengeLevels": {
+   "instances": 4,
+   "numeric_fields_sampled": 40
+  },
+  "TreeRenderer": {
+   "instances": 1,
+   "numeric_fields_sampled": 19
+  },
+  "TutorialResponsible": {
+   "instances": 1,
+   "numeric_fields_sampled": 24
+  },
+  "UIScaleByAspect": {
+   "instances": 14,
+   "numeric_fields_sampled": 40
+  },
+  "UISound": {
+   "instances": 219,
+   "numeric_fields_sampled": 40
+  },
+  "UVNoise": {
+   "instances": 2,
+   "numeric_fields_sampled": 12
+  },
+  "UVScroll": {
+   "instances": 2,
+   "numeric_fields_sampled": 24
+  },
+  "UnityPlayerAccountSettings": {
+   "instances": 1,
+   "numeric_fields_sampled": 7
+  },
+  "Unloaded": {
+   "instances": 1,
+   "numeric_fields_sampled": 14
+  },
+  "UserInterstitialAd": {
+   "instances": 1,
+   "numeric_fields_sampled": 6
+  },
+  "UserRewardedAd": {
+   "instances": 3,
+   "numeric_fields_sampled": 18
+  },
+  "VerticalLayoutGroup": {
+   "instances": 22,
+   "numeric_fields_sampled": 40
+  },
+  "WaterManager": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "WaterParticle": {
+   "instances": 1,
+   "numeric_fields_sampled": 11
+  },
+  "WaypointInstance": {
+   "instances": 1,
+   "numeric_fields_sampled": 38
+  },
+  "WebAnimation_PhysicsSpiral": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "WebLine": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "WebLineProperties": {
+   "instances": 1,
+   "numeric_fields_sampled": 40
+  },
+  "WorldBoundary": {
+   "instances": 1,
+   "numeric_fields_sampled": 8
+  }
+ }
+}

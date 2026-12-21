@@ -1,0 +1,444 @@
+{
+ "reconciliation": {
+  "audio": {
+   "sources": 254,
+   "indexed": 254,
+   "web_files": 254,
+   "documented_skips": [],
+   "match": true
+  },
+  "models": {
+   "sources": 325,
+   "indexed": 325,
+   "web_files": 325,
+   "documented_skips": [],
+   "match": true
+  },
+  "textures": {
+   "sources": 625,
+   "indexed": 625,
+   "web_files": 625,
+   "documented_skips": [],
+   "match": true
+  },
+  "videos": {
+   "sources": 26,
+   "indexed": 26,
+   "web_files": 26,
+   "documented_skips": [],
+   "match": true
+  }
+ },
+ "spot_checks": {
+  "models": [
+   {
+    "dst": "models/ConstructionPitProps_Col.glb",
+    "meshes": 1,
+    "materials": 0
+   },
+   {
+    "dst": "models/Cube_1.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "models/Crate.003.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "models/Park2Props_Lod0.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "models/Female_Var01_Mesh.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "models/Male_v1.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "models/HologramLight.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "models/Zombie.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "models/H_Mg3_Props_Col.glb",
+    "meshes": 1,
+    "materials": 0
+   },
+   {
+    "dst": "models/Combined_Mesh_(root_scene).glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "models/VendingMachine_Lod1.glb",
+    "meshes": 1,
+    "materials": 1
+   },
+   {
+    "dst": "models/Eyewear.glb",
+    "meshes": 1,
+    "materials": 1
+   }
+  ],
+  "audio": [
+   {
+    "dst": "audio/LizardHurt_01.wav.ogg",
+    "seconds": 0.52
+   },
+   {
+    "dst": "audio/ShouldveStreched.wav.ogg",
+    "seconds": 2.77
+   },
+   {
+    "dst": "audio/ItWorked.wav.ogg",
+    "seconds": 6.26
+   },
+   {
+    "dst": "audio/TrainStart.wav.ogg",
+    "seconds": 27.31
+   },
+   {
+    "dst": "audio/Thug_Attack4.wav.ogg",
+    "seconds": 0.44
+   },
+   {
+    "dst": "audio/WholeDayBetter.wav.ogg",
+    "seconds": 3.0
+   },
+   {
+    "dst": "audio/PhonePop.wav.ogg",
+    "seconds": 0.43
+   },
+   {
+    "dst": "audio/lizard_footstep_2.wav.ogg",
+    "seconds": 0.64
+   }
+  ],
+  "textures": [
+   {
+    "dst": "textures/Radar.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "textures/locked.webp",
+    "size": [
+     50,
+     50
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/Thug1_Var2.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "textures/Yacht.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "textures/LDR_LLL1_59.webp",
+    "size": [
+     64,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/AmbientOcculsion.webp",
+    "size": [
+     256,
+     144
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "textures/8_Hand.webp",
+    "size": [
+     256,
+     219
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/Profile.webp",
+    "size": [
+     512,
+     111
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/Tree_Leaf.webp",
+    "size": [
+     64,
+     64
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/MiscsMap.webp",
+    "size": [
+     256,
+     256
+    ],
+    "mode": "RGB"
+   },
+   {
+    "dst": "textures/Rewind.webp",
+    "size": [
+     128,
+     128
+    ],
+    "mode": "RGBA"
+   },
+   {
+    "dst": "textures/Spikey_D.webp",
+    "size": [
+     1024,
+     1024
+    ],
+    "mode": "RGBA"
+   }
+  ],
+  "videos": [
+   {
+    "dst": "videos/Catapull.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Combat.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/CornerDive_1.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/CornerDive_2.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/CornerDive_3.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Dash_Attack_5.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Dodge_Var_2.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Dodge_Var_3.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/FrameEffect.m4v",
+    "codec": "h264",
+    "size": [
+     480,
+     270
+    ]
+   },
+   {
+    "dst": "videos/FrameRate.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Moonwalk.m4v",
+    "codec": "h264",
+    "size": [
+     720,
+     404
+    ]
+   },
+   {
+    "dst": "videos/NoirEffect.m4v",
+    "codec": "h264",
+    "size": [
+     360,
+     202
+    ]
+   },
+   {
+    "dst": "videos/Point_Launch_1.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Point_Launch_2.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Power_Jump_1.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Power_Jump_2.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Power_Jump_3.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Swing.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Take_Down_2.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Wall_Slide.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Wall_Zip_1.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Wall_Zip_2.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Water_Surf.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/Zip.m4v",
+    "codec": "h264",
+    "size": [
+     240,
+     134
+    ]
+   },
+   {
+    "dst": "videos/rysendawn.m4v",
+    "codec": "h264",
+    "size": [
+     320,
+     180
+    ]
+   },
+   {
+    "dst": "videos/sharkrage.m4v",
+    "codec": "h264",
+    "size": [
+     320,
+     180
+    ]
+   }
+  ]
+ },
+ "_summary": {
+  "bytes_src": 561841919,
+  "bytes_web": 76027830,
+  "entries": 1230,
+  "generated_utc": "2026-12-21T11:09:52Z"
+ }
+}

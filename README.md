@@ -44,11 +44,22 @@ original APK.**
    clips, 24 animator controllers (incl. the 218-state player machine),
    26 videos, materials/avatars — see [docs/ASSETS.md](docs/ASSETS.md) and
    [docs/ANIMATIONS.md](docs/ANIMATIONS.md).
+5. **Web-port kit** ([docs/PORT_DATA.md](docs/PORT_DATA.md),
+   [docs/BROWSER_PORT.md](docs/BROWSER_PORT.md)): machine-readable
+   `port_data/` distilled from the typetree dumps — the full suit shop
+   (19 suits, prices 0–30,000 coins, paid abilities), the 46-NPC combat roster
+   (health 35–1250), 53 destructible props, 3 difficulty tiers (RewardRatio
+   0.5/0.75/1.0), challenge/story structures, world/web-render tunables —
+   plus a full web conversion **1,230 assets, 535 MiB → 72 MiB** (325 GLB,
+   254 OGG, 625 WebP, 26 H.264 clips) with `assets_index.json`,
+   `verify_report.json` (1:1 reconciliation + format spot checks) and a
+   dependency-free static browser (`assets/web/index.html`).
 
 ## Repository layout
 
 ```
-docs/                 APK_RECON, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS
+docs/                 APK_RECON, ASSETS, ANIMATIONS, GAMEPLAY_LOGIC, FILE_FORMATS,
+                      PORT_DATA, BROWSER_PORT, ACQUISITION_v2.06
 docs/animations/      per-controller state machine maps + clip/controller summaries
 assets/
   textures/           625 Texture2D → PNG (+372 sprites, 12 cubemaps)
@@ -56,7 +67,10 @@ assets/
   models/             326 Mesh → OBJ
   animations/         482 AnimationClip JSON, 24 controllers, 12 avatars
   other/              26 videos, materials, textassets
+  web/                web conversion kit (GLB/OGG/WebP/H.264 + index + verify
+                      report + static browser)
   inventory.jsonl     object-level extraction inventory
+port_data/            distilled machine-readable port data (see docs/PORT_DATA.md)
 code/
   il2cpp_dump/        dump.cs, metadata_tables.json, string_literals.txt,
                       symbols_all.txt, script.json (Ghidra), modules.json, stats.json
@@ -85,6 +99,10 @@ scripts/extract_videos.py       # VideoClips from .resource files
 scripts/analyze_animations.py   # AnimatorControllers → state machine maps
 scripts/disas_arm*.py            # annotated ARM disassembler (capstone) for the .so
 scripts/ghidra/il2cpp_symbols.py# Ghidra post-script: import 60K symbols
+scripts/op_portdata_distill.py  # port_data/*.json from the MB typetree dumps
+scripts/convert_to_web.py        # assets/web/: OBJ→GLB, WAV→OGG, PNG→WebP (+ index)
+scripts/verify_web_kit.py        # reconciliation + format spot checks
+scripts/make_web_viewer.py       # assets/web/index.html static browser
 ```
 
 Pipeline order: acquire → extract_assets (main data) → parse_metadata_v39 →
@@ -92,6 +110,13 @@ il2cpp_symbols → decrypt_user_bundles → extract_assets (decrypted bundles) �
 extract_videos → analyze_animations → (Il2CppDumper, patched with
 `code/il2cpp_dump/il2cppdumper_v39_support.diff`, generates
 `il2cppdumper/DummyDll`) → extract_monobehaviours.
+
+Port kit (runs from the committed repo alone, no APK):
+
+```bash
+python3 scripts/op_portdata_distill.py && python3 scripts/convert_to_web.py
+python3 scripts/verify_web_kit.py && python3 scripts/make_web_viewer.py
+```
 
 ## Key crypto reference (spoiler for FILE_FORMATS.md)
 

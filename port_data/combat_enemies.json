@@ -1,0 +1,5841 @@
+{
+ "_provenance": "Serialized EnemyNPC/DamageProp/ManageEnemies ([S]). Combat flow (combat director, finishers) is decompile-confirmed [D] in docs/GAMEPLAY_LOGIC.md \u00a72.",
+ "enemy_npc": {
+  "count": 46,
+  "health_values": [
+   35,
+   100,
+   1250
+  ],
+  "can_attack": 45,
+  "can_web_zip": 45,
+  "combat_behaviours": [
+   1
+  ],
+  "types": [
+   0,
+   1
+  ],
+  "instances": [
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10614
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10508
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 6025
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 35,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 1,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 3,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10612
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 20.0
+     },
+     "_skin": {
+      "ptr": 10546
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 7417
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10605
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10547
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1047
+      },
+      {
+       "ptr": 1057
+      },
+      {
+       "ptr": 1029
+      },
+      {
+       "ptr": 1100
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 983
+      },
+      {
+       "ptr": 1117
+      },
+      {
+       "ptr": 965
+      },
+      {
+       "ptr": 1028
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 17,
+      "y": 30
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10615
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10569
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 7587
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 17,
+      "y": 30
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10616
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10570
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 7588
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 17,
+      "y": 30
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10617
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10571
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 7589
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10607
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10522
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5144
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10608
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10523
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5145
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10609
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10524
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5146
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10610
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10525
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5147
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10611
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10526
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5148
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 35,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10592
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10527
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5211
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10613
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10560
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1047
+      },
+      {
+       "ptr": 1057
+      },
+      {
+       "ptr": 1029
+      },
+      {
+       "ptr": 1100
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 983
+      },
+      {
+       "ptr": 1117
+      },
+      {
+       "ptr": 965
+      },
+      {
+       "ptr": 1028
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 17,
+      "y": 30
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10606
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10555
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 6758
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 1,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 20,
+      "y": 35
+     },
+     "isHurting": 0,
+     "HurtLayer": 3,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10579
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 20.0
+     },
+     "_skin": {
+      "ptr": 10528
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 6285
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 1,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 20,
+      "y": 35
+     },
+     "isHurting": 0,
+     "HurtLayer": 3,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10580
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 20.0
+     },
+     "_skin": {
+      "ptr": 10529
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 6286
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 1,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 20,
+      "y": 35
+     },
+     "isHurting": 0,
+     "HurtLayer": 3,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10581
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 20.0
+     },
+     "_skin": {
+      "ptr": 10530
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 6287
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 1,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 20,
+      "y": 35
+     },
+     "isHurting": 0,
+     "HurtLayer": 3,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10582
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 20.0
+     },
+     "_skin": {
+      "ptr": 10531
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 6288
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 1250,
+     "ReceiveFinisher": 0,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 3.0,
+      "y": 0.10000000149011612
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 1,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 2,
+     "HitBoxIndex": 1,
+     "canAttack": 0,
+     "canWebZip": 0,
+     "attackRadius": 0.0,
+     "agent": {
+      "ptr": 10594
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 7.0
+     },
+     "_skin": {
+      "ptr": 10552
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [],
+     "_effortSFX": [
+      {
+       "ptr": 1042
+      },
+      {
+       "ptr": 1121
+      },
+      {
+       "ptr": 1012
+      },
+      {
+       "ptr": 1038
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 0,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 1,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10585
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10550
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5676
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 948
+      },
+      {
+       "ptr": 1109
+      },
+      {
+       "ptr": 1017
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1119
+      },
+      {
+       "ptr": 1114
+      },
+      {
+       "ptr": 1006
+      },
+      {
+       "ptr": 1048
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10573
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10510
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1047
+      },
+      {
+       "ptr": 1057
+      },
+      {
+       "ptr": 1029
+      },
+      {
+       "ptr": 1100
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 983
+      },
+      {
+       "ptr": 1117
+      },
+      {
+       "ptr": 965
+      },
+      {
+       "ptr": 1028
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 1,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 20,
+      "y": 35
+     },
+     "isHurting": 0,
+     "HurtLayer": 3,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10576
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 20.0
+     },
+     "_skin": {
+      "ptr": 10521
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 6404
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10578
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10516
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1047
+      },
+      {
+       "ptr": 1057
+      },
+      {
+       "ptr": 1029
+      },
+      {
+       "ptr": 1100
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 983
+      },
+      {
+       "ptr": 1117
+      },
+      {
+       "ptr": 965
+      },
+      {
+       "ptr": 1028
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 35,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10572
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10562
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 6245
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10588
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10504
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1047
+      },
+      {
+       "ptr": 1057
+      },
+      {
+       "ptr": 1029
+      },
+      {
+       "ptr": 1100
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 983
+      },
+      {
+       "ptr": 1117
+      },
+      {
+       "ptr": 965
+      },
+      {
+       "ptr": 1028
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 0,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 1,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10575
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10556
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5237
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 948
+      },
+      {
+       "ptr": 1109
+      },
+      {
+       "ptr": 1017
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1119
+      },
+      {
+       "ptr": 1114
+      },
+      {
+       "ptr": 1006
+      },
+      {
+       "ptr": 1048
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 0,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 1,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10574
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10559
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5249
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 948
+      },
+      {
+       "ptr": 1109
+      },
+      {
+       "ptr": 1017
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1119
+      },
+      {
+       "ptr": 1114
+      },
+      {
+       "ptr": 1006
+      },
+      {
+       "ptr": 1048
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10587
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10501
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1047
+      },
+      {
+       "ptr": 1057
+      },
+      {
+       "ptr": 1029
+      },
+      {
+       "ptr": 1100
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 983
+      },
+      {
+       "ptr": 1117
+      },
+      {
+       "ptr": 965
+      },
+      {
+       "ptr": 1028
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10590
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10509
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1047
+      },
+      {
+       "ptr": 1057
+      },
+      {
+       "ptr": 1029
+      },
+      {
+       "ptr": 1100
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 983
+      },
+      {
+       "ptr": 1117
+      },
+      {
+       "ptr": 965
+      },
+      {
+       "ptr": 1028
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 17,
+      "y": 30
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10599
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10537
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5882
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 17,
+      "y": 30
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10600
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10539
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5831
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 17,
+      "y": 30
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10601
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10540
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5832
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 17,
+      "y": 30
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10602
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10541
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5833
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 17,
+      "y": 30
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10603
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10542
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5834
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 0,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 1,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10583
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10554
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5079
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 948
+      },
+      {
+       "ptr": 1109
+      },
+      {
+       "ptr": 1017
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1119
+      },
+      {
+       "ptr": 1114
+      },
+      {
+       "ptr": 1006
+      },
+      {
+       "ptr": 1048
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10589
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10507
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1047
+      },
+      {
+       "ptr": 1057
+      },
+      {
+       "ptr": 1029
+      },
+      {
+       "ptr": 1100
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 983
+      },
+      {
+       "ptr": 1117
+      },
+      {
+       "ptr": 965
+      },
+      {
+       "ptr": 1028
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10591
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10535
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1047
+      },
+      {
+       "ptr": 1057
+      },
+      {
+       "ptr": 1029
+      },
+      {
+       "ptr": 1100
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 983
+      },
+      {
+       "ptr": 1117
+      },
+      {
+       "ptr": 965
+      },
+      {
+       "ptr": 1028
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 17,
+      "y": 30
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10577
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10502
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5573
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 1
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10593
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10544
+     },
+     "VariationID": -1,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 0
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1047
+      },
+      {
+       "ptr": 1057
+      },
+      {
+       "ptr": 1029
+      },
+      {
+       "ptr": 1100
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 983
+      },
+      {
+       "ptr": 1117
+      },
+      {
+       "ptr": 965
+      },
+      {
+       "ptr": 1028
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10586
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10565
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 6820
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 35,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10604
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10505
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 6252
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 0,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 10,
+      "y": 20
+     },
+     "isHurting": 0,
+     "HurtLayer": 1,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10584
+     },
+     "_idleRange": {
+      "x": 3.0,
+      "y": 6.0
+     },
+     "_skin": {
+      "ptr": 10568
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 7050
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [
+      {
+       "ptr": 1002
+      },
+      {
+       "ptr": 1031
+      },
+      {
+       "ptr": 1071
+      },
+      {
+       "ptr": 990
+      }
+     ],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 1,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 20,
+      "y": 35
+     },
+     "isHurting": 0,
+     "HurtLayer": 3,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10595
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 20.0
+     },
+     "_skin": {
+      "ptr": 10512
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5220
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 1,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 20,
+      "y": 35
+     },
+     "isHurting": 0,
+     "HurtLayer": 3,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10596
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 20.0
+     },
+     "_skin": {
+      "ptr": 10513
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5221
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 1,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 20,
+      "y": 35
+     },
+     "isHurting": 0,
+     "HurtLayer": 3,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10597
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 20.0
+     },
+     "_skin": {
+      "ptr": 10514
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5222
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "health": 100,
+     "ReceiveFinisher": 1,
+     "OnTakeDamage": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "SnapRadiusOffset": {
+      "x": 0.6499999761581421,
+      "y": 0.0
+     },
+     "type": 1,
+     "onDead": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "onHitPlayer": {
+      "m_PersistentCalls": {
+       "m_Calls": {
+        "count": 0
+       }
+      }
+     },
+     "TempColliderTrigger": 0,
+     "enemyType": 0,
+     "state": 0,
+     "isDead": 0,
+     "combatBehaviour": 1,
+     "receivingAttack": 0,
+     "attackPower": {
+      "x": 20,
+      "y": 35
+     },
+     "isHurting": 0,
+     "HurtLayer": 3,
+     "HitBoxIndex": 0,
+     "canAttack": 1,
+     "canWebZip": 1,
+     "attackRadius": 6.0,
+     "agent": {
+      "ptr": 10598
+     },
+     "_idleRange": {
+      "x": 4.0,
+      "y": 20.0
+     },
+     "_skin": {
+      "ptr": 10515
+     },
+     "VariationID": 0,
+     "isOutlineEnabled": 0,
+     "_granadePoint": {
+      "ptr": 5223
+     },
+     "_hurtSFX": [
+      {
+       "ptr": 1020
+      },
+      {
+       "ptr": 1082
+      },
+      {
+       "ptr": 1097
+      },
+      {
+       "ptr": 992
+      }
+     ],
+     "_effortSFX": [],
+     "_collider": {
+      "ptr": 0
+     },
+     "_manager": {
+      "ptr": 0
+     },
+     "_intendedPosition": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "_cooldown": 0.0,
+     "_granadeInHand": {
+      "ptr": 0
+     },
+     "_audioSource": {
+      "ptr": 0
+     }
+    }
+   }
+  ]
+ },
+ "damage_prop": {
+  "count": 53,
+  "min_magnitude": [
+   10.0,
+   15.0
+  ],
+  "destroy_after_hit": 26,
+  "instances": [
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [
+      {
+       "ptr": 619
+      },
+      {
+       "ptr": 430
+      },
+      {
+       "ptr": 625
+      }
+     ],
+     "DamageParticle": {
+      "ptr": 0
+     },
+     "DestroyAfterHit": 0,
+     "MinMagnitude": 10.0
+    }
+   },
+   {
+    "_path_id": null,
+    "data": {
+     "DamagedMesh": [],
+     "DamageParticle": {
+      "ptr": 2319
+     },
+     "DestroyAfterHit": 1,
+     "MinMagnitude": 15.0
+    }
+   }
+  ]
+ },
+ "manage_enemies": [
+  {
+   "_path_id": null,
+   "data": {
+    "currentTarget": {
+     "ptr": 0
+    },
+    "_npcs": [],
+    "_outlinedNPC": [],
+    "enemyFindRadius": 10.0,
+    "m_LayerMask": {
+     "m_Bits": 128
+    },
+    "m_ShooterMask": {
+     "m_Bits": 127
+    },
+    "m_GranadeMask": {
+     "m_Bits": 87
+    },
+    "_hitBoxs": [
+     {
+      "ptr": 38328
+     },
+     {
+      "ptr": 37968
+     }
+    ],
+    "_fuser": {
+     "ptr": 0
+    },
+    "Dodged": 0,
+    "_thugVariations": [
+     {
+      "ptr": 180
+     },
+     {
+      "ptr": 261
+     },
+     {
+      "ptr": 373
+     },
+     {
+      "ptr": 252
+     },
+     {
+      "ptr": 297
+     }
+    ]
+   }
+  }
+ ]
+}

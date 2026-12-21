@@ -1,0 +1,7396 @@
+{
+ "_summary": {
+  "bytes_src": 561841919,
+  "bytes_web": 76027830,
+  "entries": 1230,
+  "generated_utc": "2026-12-21T11:09:52Z"
+ },
+ "audio": {
+  "1Moretogo.wav.wav": {
+   "bytes_src": 129208,
+   "bytes_web": 16341,
+   "resumed": true,
+   "web": "audio/1Moretogo.wav.ogg"
+  },
+  "2Moretogo.wav.wav": {
+   "bytes_src": 186668,
+   "bytes_web": 20868,
+   "resumed": true,
+   "web": "audio/2Moretogo.wav.ogg"
+  },
+  "3Moretogo.wav.wav": {
+   "bytes_src": 232748,
+   "bytes_web": 23966,
+   "resumed": true,
+   "web": "audio/3Moretogo.wav.ogg"
+  },
+  "ASUB_SLOWMO2.wav.wav": {
+   "bytes_src": 45212,
+   "bytes_web": 9148,
+   "resumed": true,
+   "web": "audio/ASUB_SLOWMO2.wav.ogg"
+  },
+  "AlertBloop.wav.wav": {
+   "bytes_src": 373292,
+   "bytes_web": 22281,
+   "resumed": true,
+   "web": "audio/AlertBloop.wav.ogg"
+  },
+  "AppClick.wav.wav": {
+   "bytes_src": 182616,
+   "bytes_web": 15171,
+   "resumed": true,
+   "web": "audio/AppClick.wav.ogg"
+  },
+  "AppTransition.wav.wav": {
+   "bytes_src": 276524,
+   "bytes_web": 15050,
+   "resumed": true,
+   "web": "audio/AppTransition.wav.ogg"
+  },
+  "BackInBusiness.wav.wav": {
+   "bytes_src": 96812,
+   "bytes_web": 13441,
+   "resumed": true,
+   "web": "audio/BackInBusiness.wav.ogg"
+  },
+  "BackToWork.wav.wav": {
+   "bytes_src": 170540,
+   "bytes_web": 19493,
+   "resumed": true,
+   "web": "audio/BackToWork.wav.ogg"
+  },
+  "Back_R.wav.wav": {
+   "bytes_src": 182616,
+   "bytes_web": 14194,
+   "resumed": true,
+   "web": "audio/Back_R.wav.ogg"
+  },
+  "BodyFall.wav.wav": {
+   "bytes_src": 313388,
+   "bytes_web": 8935,
+   "resumed": true,
+   "web": "audio/BodyFall.wav.ogg"
+  },
+  "BulletHit.wav.wav": {
+   "bytes_src": 16474,
+   "bytes_web": 6143,
+   "resumed": true,
+   "web": "audio/BulletHit.wav.ogg"
+  },
+  "BulletPassby.wav.wav": {
+   "bytes_src": 23694,
+   "bytes_web": 7152,
+   "resumed": true,
+   "web": "audio/BulletPassby.wav.ogg"
+  },
+  "BushRustle.wav.wav": {
+   "bytes_src": 78380,
+   "bytes_web": 10995,
+   "resumed": true,
+   "web": "audio/BushRustle.wav.ogg"
+  },
+  "C_Whoosh2.wav.wav": {
+   "bytes_src": 74508,
+   "bytes_web": 8192,
+   "resumed": true,
+   "web": "audio/C_Whoosh2.wav.ogg"
+  },
+  "C_Whoosh3.wav.wav": {
+   "bytes_src": 71340,
+   "bytes_web": 7988,
+   "resumed": true,
+   "web": "audio/C_Whoosh3.wav.ogg"
+  },
+  "C_Whoosh4.wav.wav": {
+   "bytes_src": 79280,
+   "bytes_web": 8049,
+   "resumed": true,
+   "web": "audio/C_Whoosh4.wav.ogg"
+  },
+  "C_Whoosh5.wav.wav": {
+   "bytes_src": 21822,
+   "bytes_web": 6014,
+   "resumed": true,
+   "web": "audio/C_Whoosh5.wav.ogg"
+  },
+  "C_Whoosh6.wav.wav": {
+   "bytes_src": 19884,
+   "bytes_web": 5782,
+   "resumed": true,
+   "web": "audio/C_Whoosh6.wav.ogg"
+  },
+  "C_Whoosh7.wav.wav": {
+   "bytes_src": 75640,
+   "bytes_web": 8574,
+   "resumed": true,
+   "web": "audio/C_Whoosh7.wav.ogg"
+  },
+  "Ca_Explosion.wav.wav": {
+   "bytes_src": 1425368,
+   "bytes_web": 93397,
+   "resumed": true,
+   "web": "audio/Ca_Explosion.wav.ogg"
+  },
+  "CameraShutter.wav.wav": {
+   "bytes_src": 87596,
+   "bytes_web": 7855,
+   "resumed": true,
+   "web": "audio/CameraShutter.wav.ogg"
+  },
+  "CarLift_A.wav.wav": {
+   "bytes_src": 452144,
+   "bytes_web": 23704,
+   "resumed": true,
+   "web": "audio/CarLift_A.wav.ogg"
+  },
+  "CarLift_B.wav.wav": {
+   "bytes_src": 1548944,
+   "bytes_web": 80192,
+   "resumed": true,
+   "web": "audio/CarLift_B.wav.ogg"
+  },
+  "CarQTE.wav.wav": {
+   "bytes_src": 1591328,
+   "bytes_web": 63759,
+   "resumed": true,
+   "web": "audio/CarQTE.wav.ogg"
+  },
+  "CarThud.wav.wav": {
+   "bytes_src": 191444,
+   "bytes_web": 16398,
+   "resumed": true,
+   "web": "audio/CarThud.wav.ogg"
+  },
+  "CelebrationBox.wav.wav": {
+   "bytes_src": 352844,
+   "bytes_web": 26842,
+   "resumed": true,
+   "web": "audio/CelebrationBox.wav.ogg"
+  },
+  "Chapter2EndSQ.wav.wav": {
+   "bytes_src": 4608044,
+   "bytes_web": 246547,
+   "resumed": true,
+   "web": "audio/Chapter2EndSQ.wav.ogg"
+  },
+  "CityAmbience.wav.wav": {
+   "bytes_src": 47710904,
+   "bytes_web": 2252324,
+   "resumed": true,
+   "web": "audio/CityAmbience.wav.ogg"
+  },
+  "CityNeedsMe.wav.wav": {
+   "bytes_src": 96812,
+   "bytes_web": 12304,
+   "resumed": true,
+   "web": "audio/CityNeedsMe.wav.ogg"
+  },
+  "ClawSwipe.wav.wav": {
+   "bytes_src": 95410,
+   "bytes_web": 13202,
+   "resumed": true,
+   "web": "audio/ClawSwipe.wav.ogg"
+  },
+  "Click_R.wav.wav": {
+   "bytes_src": 61756,
+   "bytes_web": 8496,
+   "resumed": true,
+   "web": "audio/Click_R.wav.ogg"
+  },
+  "Confetti.wav.wav": {
+   "bytes_src": 341820,
+   "bytes_web": 27769,
+   "resumed": true,
+   "web": "audio/Confetti.wav.ogg"
+  },
+  "Container_Hit1.wav.wav": {
+   "bytes_src": 95298,
+   "bytes_web": 13292,
+   "resumed": true,
+   "web": "audio/Container_Hit1.wav.ogg"
+  },
+  "Container_Hit2.wav.wav": {
+   "bytes_src": 129876,
+   "bytes_web": 16928,
+   "resumed": true,
+   "web": "audio/Container_Hit2.wav.ogg"
+  },
+  "Container_Hit3.wav.wav": {
+   "bytes_src": 111774,
+   "bytes_web": 15124,
+   "resumed": true,
+   "web": "audio/Container_Hit3.wav.ogg"
+  },
+  "Container_Hit4.wav.wav": {
+   "bytes_src": 122286,
+   "bytes_web": 14778,
+   "resumed": true,
+   "web": "audio/Container_Hit4.wav.ogg"
+  },
+  "CookTheseFools.wav.wav": {
+   "bytes_src": 191276,
+   "bytes_web": 21053,
+   "resumed": true,
+   "web": "audio/CookTheseFools.wav.ogg"
+  },
+  "Countdown_End.wav.wav": {
+   "bytes_src": 79300,
+   "bytes_web": 8888,
+   "resumed": true,
+   "web": "audio/Countdown_End.wav.ogg"
+  },
+  "Countdown_Loop.wav.wav": {
+   "bytes_src": 99484,
+   "bytes_web": 9783,
+   "resumed": true,
+   "web": "audio/Countdown_Loop.wav.ogg"
+  },
+  "Cutscene5Start.wav.wav": {
+   "bytes_src": 6104044,
+   "bytes_web": 226880,
+   "resumed": true,
+   "web": "audio/Cutscene5Start.wav.ogg"
+  },
+  "Cutscene5_TrainCrash.wav.wav": {
+   "bytes_src": 1087844,
+   "bytes_web": 82723,
+   "resumed": true,
+   "web": "audio/Cutscene5_TrainCrash.wav.ogg"
+  },
+  "Cutscene_1.wav.wav": {
+   "bytes_src": 14106688,
+   "bytes_web": 751626,
+   "resumed": true,
+   "web": "audio/Cutscene_1.wav.ogg"
+  },
+  "Cutscene_4.wav.wav": {
+   "bytes_src": 5051104,
+   "bytes_web": 290015,
+   "resumed": true,
+   "web": "audio/Cutscene_4.wav.ogg"
+  },
+  "Cutscene_6.wav.wav": {
+   "bytes_src": 2304044,
+   "bytes_web": 95271,
+   "resumed": true,
+   "web": "audio/Cutscene_6.wav.ogg"
+  },
+  "DayOff.wav.wav": {
+   "bytes_src": 265004,
+   "bytes_web": 26549,
+   "resumed": true,
+   "web": "audio/DayOff.wav.ogg"
+  },
+  "DeathReverb.wav.wav": {
+   "bytes_src": 428588,
+   "bytes_web": 42259,
+   "resumed": true,
+   "web": "audio/DeathReverb.wav.ogg"
+  },
+  "DeliveringMyPizza(Boy).wav.wav": {
+   "bytes_src": 453932,
+   "bytes_web": 43521,
+   "resumed": true,
+   "web": "audio/DeliveringMyPizza(Boy).wav.ogg"
+  },
+  "DidMeDirty.wav.wav": {
+   "bytes_src": 170540,
+   "bytes_web": 17915,
+   "resumed": true,
+   "web": "audio/DidMeDirty.wav.ogg"
+  },
+  "DidntSeeThatComing.wav.wav": {
+   "bytes_src": 168236,
+   "bytes_web": 18322,
+   "resumed": true,
+   "web": "audio/DidntSeeThatComing.wav.ogg"
+  },
+  "Diving_In_Sound.wav.wav": {
+   "bytes_src": 1378168,
+   "bytes_web": 53668,
+   "resumed": true,
+   "web": "audio/Diving_In_Sound.wav.ogg"
+  },
+  "Diving_Out_Sound.wav.wav": {
+   "bytes_src": 1158452,
+   "bytes_web": 75044,
+   "resumed": true,
+   "web": "audio/Diving_Out_Sound.wav.ogg"
+  },
+  "DrawFinal.wav.wav": {
+   "bytes_src": 214268,
+   "bytes_web": 19489,
+   "resumed": true,
+   "web": "audio/DrawFinal.wav.ogg"
+  },
+  "DrawTick.wav.wav": {
+   "bytes_src": 11280,
+   "bytes_web": 5367,
+   "resumed": true,
+   "web": "audio/DrawTick.wav.ogg"
+  },
+  "Drown.wav.wav": {
+   "bytes_src": 145358,
+   "bytes_web": 24124,
+   "resumed": true,
+   "web": "audio/Drown.wav.ogg"
+  },
+  "ElectricImpact.wav.wav": {
+   "bytes_src": 301868,
+   "bytes_web": 22561,
+   "resumed": true,
+   "web": "audio/ElectricImpact.wav.ogg"
+  },
+  "Electricity_Loop.wav.wav": {
+   "bytes_src": 213210,
+   "bytes_web": 25478,
+   "resumed": true,
+   "web": "audio/Electricity_Loop.wav.ogg"
+  },
+  "Error.wav.wav": {
+   "bytes_src": 69164,
+   "bytes_web": 7406,
+   "resumed": true,
+   "web": "audio/Error.wav.ogg"
+  },
+  "Explosion.wav.wav": {
+   "bytes_src": 393260,
+   "bytes_web": 33469,
+   "resumed": true,
+   "web": "audio/Explosion.wav.ogg"
+  },
+  "FastestDelivery.wav.wav": {
+   "bytes_src": 350252,
+   "bytes_web": 39191,
+   "resumed": true,
+   "web": "audio/FastestDelivery.wav.ogg"
+  },
+  "Finised.wav.wav": {
+   "bytes_src": 163628,
+   "bytes_web": 17785,
+   "resumed": true,
+   "web": "audio/Finised.wav.ogg"
+  },
+  "Fireworks_Crackle_1.wav.wav": {
+   "bytes_src": 40118,
+   "bytes_web": 7567,
+   "resumed": true,
+   "web": "audio/Fireworks_Crackle_1.wav.ogg"
+  },
+  "Fireworks_Crackle_2.wav.wav": {
+   "bytes_src": 67052,
+   "bytes_web": 10129,
+   "resumed": true,
+   "web": "audio/Fireworks_Crackle_2.wav.ogg"
+  },
+  "Fireworks_Pow_1.wav.wav": {
+   "bytes_src": 72308,
+   "bytes_web": 9946,
+   "resumed": true,
+   "web": "audio/Fireworks_Pow_1.wav.ogg"
+  },
+  "Fireworks_Pow_2.wav.wav": {
+   "bytes_src": 126178,
+   "bytes_web": 14162,
+   "resumed": true,
+   "web": "audio/Fireworks_Pow_2.wav.ogg"
+  },
+  "FleshExplode.wav.wav": {
+   "bytes_src": 815044,
+   "bytes_web": 42212,
+   "resumed": true,
+   "web": "audio/FleshExplode.wav.ogg"
+  },
+  "FoldedMe.wav.wav": {
+   "bytes_src": 200492,
+   "bytes_web": 21681,
+   "resumed": true,
+   "web": "audio/FoldedMe.wav.ogg"
+  },
+  "Foley1.wav.wav": {
+   "bytes_src": 67940,
+   "bytes_web": 8371,
+   "resumed": true,
+   "web": "audio/Foley1.wav.ogg"
+  },
+  "FoleyRoll.wav.wav": {
+   "bytes_src": 72604,
+   "bytes_web": 10915,
+   "resumed": true,
+   "web": "audio/FoleyRoll.wav.ogg"
+  },
+  "FootSlide.wav.wav": {
+   "bytes_src": 214636,
+   "bytes_web": 29368,
+   "resumed": true,
+   "web": "audio/FootSlide.wav.ogg"
+  },
+  "ForThePastTwoWeek.wav.wav": {
+   "bytes_src": 302636,
+   "bytes_web": 45401,
+   "resumed": true,
+   "web": "audio/ForThePastTwoWeek.wav.ogg"
+  },
+  "Gameplaying.wav.wav": {
+   "bytes_src": 2972384,
+   "bytes_web": 192993,
+   "resumed": true,
+   "web": "audio/Gameplaying.wav.ogg"
+  },
+  "Generic_Ambience.wav.wav": {
+   "bytes_src": 906284,
+   "bytes_web": 52144,
+   "resumed": true,
+   "web": "audio/Generic_Ambience.wav.ogg"
+  },
+  "GlideStart.wav.wav": {
+   "bytes_src": 67108,
+   "bytes_web": 10226,
+   "resumed": true,
+   "web": "audio/GlideStart.wav.ogg"
+  },
+  "GonnaPutSomeDirt.wav.wav": {
+   "bytes_src": 470060,
+   "bytes_web": 45795,
+   "resumed": true,
+   "web": "audio/GonnaPutSomeDirt.wav.ogg"
+  },
+  "GottaGetThereQuick.wav.wav": {
+   "bytes_src": 232748,
+   "bytes_web": 24050,
+   "resumed": true,
+   "web": "audio/GottaGetThereQuick.wav.ogg"
+  },
+  "GroundImpact.wav.wav": {
+   "bytes_src": 294956,
+   "bytes_web": 27323,
+   "resumed": true,
+   "web": "audio/GroundImpact.wav.ogg"
+  },
+  "HadFun.wav.wav": {
+   "bytes_src": 221228,
+   "bytes_web": 21460,
+   "resumed": true,
+   "web": "audio/HadFun.wav.ogg"
+  },
+  "HeartBeat.wav.wav": {
+   "bytes_src": 533208,
+   "bytes_web": 30987,
+   "resumed": true,
+   "web": "audio/HeartBeat.wav.ogg"
+  },
+  "HighSpeedClothing.wav.wav": {
+   "bytes_src": 630828,
+   "bytes_web": 63563,
+   "resumed": true,
+   "web": "audio/HighSpeedClothing.wav.ogg"
+  },
+  "Hit_Impact1.wav.wav": {
+   "bytes_src": 58028,
+   "bytes_web": 9545,
+   "resumed": true,
+   "web": "audio/Hit_Impact1.wav.ogg"
+  },
+  "Hit_Impact2.wav.wav": {
+   "bytes_src": 58540,
+   "bytes_web": 9171,
+   "resumed": true,
+   "web": "audio/Hit_Impact2.wav.ogg"
+  },
+  "Hit_Impact3.wav.wav": {
+   "bytes_src": 53164,
+   "bytes_web": 9209,
+   "resumed": true,
+   "web": "audio/Hit_Impact3.wav.ogg"
+  },
+  "Hit_Impact4.wav.wav": {
+   "bytes_src": 24236,
+   "bytes_web": 5827,
+   "resumed": true,
+   "web": "audio/Hit_Impact4.wav.ogg"
+  },
+  "HitsHarder.wav.wav": {
+   "bytes_src": 241964,
+   "bytes_web": 24196,
+   "resumed": true,
+   "web": "audio/HitsHarder.wav.ogg"
+  },
+  "Hologram.wav.wav": {
+   "bytes_src": 260260,
+   "bytes_web": 28663,
+   "resumed": true,
+   "web": "audio/Hologram.wav.ogg"
+  },
+  "HolyCrap.wav.wav": {
+   "bytes_src": 131372,
+   "bytes_web": 15928,
+   "resumed": true,
+   "web": "audio/HolyCrap.wav.ogg"
+  },
+  "HopeNobodySawThat.wav.wav": {
+   "bytes_src": 170540,
+   "bytes_web": 17873,
+   "resumed": true,
+   "web": "audio/HopeNobodySawThat.wav.ogg"
+  },
+  "Horn_1.wav.wav": {
+   "bytes_src": 48188,
+   "bytes_web": 7307,
+   "resumed": true,
+   "web": "audio/Horn_1.wav.ogg"
+  },
+  "Horn_2.wav.wav": {
+   "bytes_src": 146492,
+   "bytes_web": 15679,
+   "resumed": true,
+   "web": "audio/Horn_2.wav.ogg"
+  },
+  "Horn_3.wav.wav": {
+   "bytes_src": 48188,
+   "bytes_web": 8250,
+   "resumed": true,
+   "web": "audio/Horn_3.wav.ogg"
+  },
+  "Horn_4.wav.wav": {
+   "bytes_src": 321596,
+   "bytes_web": 36612,
+   "resumed": true,
+   "web": "audio/Horn_4.wav.ogg"
+  },
+  "Horn_5.wav.wav": {
+   "bytes_src": 100412,
+   "bytes_web": 14151,
+   "resumed": true,
+   "web": "audio/Horn_5.wav.ogg"
+  },
+  "Horn_6.wav.wav": {
+   "bytes_src": 382012,
+   "bytes_web": 38534,
+   "resumed": true,
+   "web": "audio/Horn_6.wav.ogg"
+  },
+  "HurtBit.wav.wav": {
+   "bytes_src": 168236,
+   "bytes_web": 17001,
+   "resumed": true,
+   "web": "audio/HurtBit.wav.ogg"
+  },
+  "HurtsMoreThanIRemember.wav.wav": {
+   "bytes_src": 232748,
+   "bytes_web": 23155,
+   "resumed": true,
+   "web": "audio/HurtsMoreThanIRemember.wav.ogg"
+  },
+  "ICantThinkStraight.wav.wav": {
+   "bytes_src": 235052,
+   "bytes_web": 36326,
+   "resumed": true,
+   "web": "audio/ICantThinkStraight.wav.ogg"
+  },
+  "IStink.wav.wav": {
+   "bytes_src": 338732,
+   "bytes_web": 30991,
+   "resumed": true,
+   "web": "audio/IStink.wav.ogg"
+  },
+  "I_owe_you.wav.wav": {
+   "bytes_src": 258092,
+   "bytes_web": 26977,
+   "resumed": true,
+   "web": "audio/I_owe_you.wav.ogg"
+  },
+  "ImproveMySwing.wav.wav": {
+   "bytes_src": 179244,
+   "bytes_web": 29601,
+   "resumed": true,
+   "web": "audio/ImproveMySwing.wav.ogg"
+  },
+  "ItWorked.wav.wav": {
+   "bytes_src": 276296,
+   "bytes_web": 42345,
+   "resumed": true,
+   "web": "audio/ItWorked.wav.ogg"
+  },
+  "KindOfMess.wav.wav": {
+   "bytes_src": 285740,
+   "bytes_web": 28535,
+   "resumed": true,
+   "web": "audio/KindOfMess.wav.ogg"
+  },
+  "KindaImpresive.wav.wav": {
+   "bytes_src": 638252,
+   "bytes_web": 60552,
+   "resumed": true,
+   "web": "audio/KindaImpresive.wav.ogg"
+  },
+  "Land.wav.wav": {
+   "bytes_src": 27086,
+   "bytes_web": 6487,
+   "resumed": true,
+   "web": "audio/Land.wav.ogg"
+  },
+  "LetsTrySwing.wav.wav": {
+   "bytes_src": 331820,
+   "bytes_web": 34420,
+   "resumed": true,
+   "web": "audio/LetsTrySwing.wav.ogg"
+  },
+  "Like.wav.wav": {
+   "bytes_src": 14416,
+   "bytes_web": 4951,
+   "resumed": true,
+   "web": "audio/Like.wav.ogg"
+  },
+  "LizardAttack_01.wav.wav": {
+   "bytes_src": 80454,
+   "bytes_web": 10794,
+   "resumed": true,
+   "web": "audio/LizardAttack_01.wav.ogg"
+  },
+  "LizardAttack_02.wav.wav": {
+   "bytes_src": 100144,
+   "bytes_web": 13486,
+   "resumed": true,
+   "web": "audio/LizardAttack_02.wav.ogg"
+  },
+  "LizardAttack_03.wav.wav": {
+   "bytes_src": 66062,
+   "bytes_web": 9530,
+   "resumed": true,
+   "web": "audio/LizardAttack_03.wav.ogg"
+  },
+  "LizardAttack_04.wav.wav": {
+   "bytes_src": 53720,
+   "bytes_web": 8492,
+   "resumed": true,
+   "web": "audio/LizardAttack_04.wav.ogg"
+  },
+  "LizardHurt_01.wav.wav": {
+   "bytes_src": 45580,
+   "bytes_web": 7975,
+   "resumed": true,
+   "web": "audio/LizardHurt_01.wav.ogg"
+  },
+  "LizardHurt_02.wav.wav": {
+   "bytes_src": 46554,
+   "bytes_web": 8057,
+   "resumed": true,
+   "web": "audio/LizardHurt_02.wav.ogg"
+  },
+  "LizardHurt_03.wav.wav": {
+   "bytes_src": 55028,
+   "bytes_web": 8579,
+   "resumed": true,
+   "web": "audio/LizardHurt_03.wav.ogg"
+  },
+  "Map_Reveal.wav.wav": {
+   "bytes_src": 2267180,
+   "bytes_web": 173229,
+   "resumed": true,
+   "web": "audio/Map_Reveal.wav.ogg"
+  },
+  "Matched.wav.wav": {
+   "bytes_src": 262700,
+   "bytes_web": 20881,
+   "resumed": true,
+   "web": "audio/Matched.wav.ogg"
+  },
+  "MissionComplete.wav.wav": {
+   "bytes_src": 822900,
+   "bytes_web": 48890,
+   "resumed": true,
+   "web": "audio/MissionComplete.wav.ogg"
+  },
+  "Myback.wav.wav": {
+   "bytes_src": 122156,
+   "bytes_web": 14982,
+   "resumed": true,
+   "web": "audio/Myback.wav.ogg"
+  },
+  "NeedsItsProtector.wav.wav": {
+   "bytes_src": 294956,
+   "bytes_web": 30264,
+   "resumed": true,
+   "web": "audio/NeedsItsProtector.wav.ogg"
+  },
+  "NewspaperSQ.wav.wav": {
+   "bytes_src": 5382364,
+   "bytes_web": 98594,
+   "resumed": true,
+   "web": "audio/NewspaperSQ.wav.ogg"
+  },
+  "NotBadGotTeeths.wav.wav": {
+   "bytes_src": 241964,
+   "bytes_web": 23924,
+   "resumed": true,
+   "web": "audio/NotBadGotTeeths.wav.ogg"
+  },
+  "NotifyPop.wav.wav": {
+   "bytes_src": 105596,
+   "bytes_web": 11071,
+   "resumed": true,
+   "web": "audio/NotifyPop.wav.ogg"
+  },
+  "OnMyWay.wav.wav": {
+   "bytes_src": 168236,
+   "bytes_web": 16695,
+   "resumed": true,
+   "web": "audio/OnMyWay.wav.ogg"
+  },
+  "Paper.wav.wav": {
+   "bytes_src": 2489828,
+   "bytes_web": 131390,
+   "resumed": true,
+   "web": "audio/Paper.wav.ogg"
+  },
+  "Park1.wav.wav": {
+   "bytes_src": 3568940,
+   "bytes_web": 336422,
+   "resumed": true,
+   "web": "audio/Park1.wav.ogg"
+  },
+  "Park2_1.wav.wav": {
+   "bytes_src": 1380140,
+   "bytes_web": 131889,
+   "resumed": true,
+   "web": "audio/Park2_1.wav.ogg"
+  },
+  "Park2_2.wav.wav": {
+   "bytes_src": 1334060,
+   "bytes_web": 123079,
+   "resumed": true,
+   "web": "audio/Park2_2.wav.ogg"
+  },
+  "ParkAmbience.wav.wav": {
+   "bytes_src": 8017412,
+   "bytes_web": 444828,
+   "resumed": true,
+   "web": "audio/ParkAmbience.wav.ogg"
+  },
+  "ParkAmbience_Loop.wav.wav": {
+   "bytes_src": 8017412,
+   "bytes_web": 444828,
+   "resumed": true,
+   "web": "audio/ParkAmbience_Loop.wav.ogg"
+  },
+  "Peir.wav.wav": {
+   "bytes_src": 3693356,
+   "bytes_web": 350324,
+   "resumed": true,
+   "web": "audio/Peir.wav.ogg"
+  },
+  "PeopleNeedme.wav.wav": {
+   "bytes_src": 297260,
+   "bytes_web": 30263,
+   "resumed": true,
+   "web": "audio/PeopleNeedme.wav.ogg"
+  },
+  "PhonePop.wav.wav": {
+   "bytes_src": 82332,
+   "bytes_web": 9357,
+   "resumed": true,
+   "web": "audio/PhonePop.wav.ogg"
+  },
+  "PigeonFly1.wav.wav": {
+   "bytes_src": 322178,
+   "bytes_web": 25382,
+   "resumed": true,
+   "web": "audio/PigeonFly1.wav.ogg"
+  },
+  "PigeonFly2.wav.wav": {
+   "bytes_src": 235478,
+   "bytes_web": 26410,
+   "resumed": true,
+   "web": "audio/PigeonFly2.wav.ogg"
+  },
+  "PigeonFly3.wav.wav": {
+   "bytes_src": 253138,
+   "bytes_web": 28347,
+   "resumed": true,
+   "web": "audio/PigeonFly3.wav.ogg"
+  },
+  "PistolShot.wav.wav": {
+   "bytes_src": 349440,
+   "bytes_web": 24560,
+   "resumed": true,
+   "web": "audio/PistolShot.wav.ogg"
+  },
+  "PizzaGive.wav.wav": {
+   "bytes_src": 46124,
+   "bytes_web": 7537,
+   "resumed": true,
+   "web": "audio/PizzaGive.wav.ogg"
+  },
+  "PlayerGrunt1.wav.wav": {
+   "bytes_src": 40674,
+   "bytes_web": 8149,
+   "resumed": true,
+   "web": "audio/PlayerGrunt1.wav.ogg"
+  },
+  "PlayerGrunt2.wav.wav": {
+   "bytes_src": 70294,
+   "bytes_web": 9712,
+   "resumed": true,
+   "web": "audio/PlayerGrunt2.wav.ogg"
+  },
+  "PlayerGrunt3.wav.wav": {
+   "bytes_src": 34968,
+   "bytes_web": 7179,
+   "resumed": true,
+   "web": "audio/PlayerGrunt3.wav.ogg"
+  },
+  "PlayerGrunt4.wav.wav": {
+   "bytes_src": 38508,
+   "bytes_web": 7354,
+   "resumed": true,
+   "web": "audio/PlayerGrunt4.wav.ogg"
+  },
+  "PoliceSiren.wav.wav": {
+   "bytes_src": 1313370,
+   "bytes_web": 97693,
+   "resumed": true,
+   "web": "audio/PoliceSiren.wav.ogg"
+  },
+  "QTE.wav.wav": {
+   "bytes_src": 154330,
+   "bytes_web": 10920,
+   "resumed": true,
+   "web": "audio/QTE.wav.ogg"
+  },
+  "QTE_Win.wav.wav": {
+   "bytes_src": 144472,
+   "bytes_web": 11468,
+   "resumed": true,
+   "web": "audio/QTE_Win.wav.ogg"
+  },
+  "RainAmbience.wav.wav": {
+   "bytes_src": 17114456,
+   "bytes_web": 1099982,
+   "resumed": true,
+   "web": "audio/RainAmbience.wav.ogg"
+  },
+  "Released_Im_Cooked.wav.wav": {
+   "bytes_src": 479276,
+   "bytes_web": 47183,
+   "resumed": true,
+   "web": "audio/Released_Im_Cooked.wav.ogg"
+  },
+  "RepChase1.wav.wav": {
+   "bytes_src": 125484,
+   "bytes_web": 20576,
+   "resumed": true,
+   "web": "audio/RepChase1.wav.ogg"
+  },
+  "RepChase2.wav.wav": {
+   "bytes_src": 85296,
+   "bytes_web": 16413,
+   "resumed": true,
+   "web": "audio/RepChase2.wav.ogg"
+  },
+  "RepChase3.wav.wav": {
+   "bytes_src": 224300,
+   "bytes_web": 34853,
+   "resumed": true,
+   "web": "audio/RepChase3.wav.ogg"
+  },
+  "ReptileFightEnd.wav.wav": {
+   "bytes_src": 7314080,
+   "bytes_web": 245031,
+   "resumed": true,
+   "web": "audio/ReptileFightEnd.wav.ogg"
+  },
+  "ReptileFight_Start.wav.wav": {
+   "bytes_src": 1581468,
+   "bytes_web": 77854,
+   "resumed": true,
+   "web": "audio/ReptileFight_Start.wav.ogg"
+  },
+  "Reptile_Running.wav.wav": {
+   "bytes_src": 615218,
+   "bytes_web": 63649,
+   "resumed": true,
+   "web": "audio/Reptile_Running.wav.ogg"
+  },
+  "Reveal.wav.wav": {
+   "bytes_src": 971968,
+   "bytes_web": 61104,
+   "resumed": true,
+   "web": "audio/Reveal.wav.ogg"
+  },
+  "RooftopAmbience.wav.wav": {
+   "bytes_src": 30225944,
+   "bytes_web": 1440478,
+   "resumed": true,
+   "web": "audio/RooftopAmbience.wav.ogg"
+  },
+  "Scratch_Medium_v2-01.wav.wav": {
+   "bytes_src": 216108,
+   "bytes_web": 13673,
+   "resumed": true,
+   "web": "audio/Scratch_Medium_v2-01.wav.ogg"
+  },
+  "Scratch_Medium_v2-02.wav.wav": {
+   "bytes_src": 234236,
+   "bytes_web": 12268,
+   "resumed": true,
+   "web": "audio/Scratch_Medium_v2-02.wav.ogg"
+  },
+  "Scratch_Medium_v2-03.wav.wav": {
+   "bytes_src": 244144,
+   "bytes_web": 12263,
+   "resumed": true,
+   "web": "audio/Scratch_Medium_v2-03.wav.ogg"
+  },
+  "Scratch_Medium_v2-04.wav.wav": {
+   "bytes_src": 210220,
+   "bytes_web": 12413,
+   "resumed": true,
+   "web": "audio/Scratch_Medium_v2-04.wav.ogg"
+  },
+  "Seq4.wav.wav": {
+   "bytes_src": 1387052,
+   "bytes_web": 124108,
+   "resumed": true,
+   "web": "audio/Seq4.wav.ogg"
+  },
+  "SeqZombie.wav.wav": {
+   "bytes_src": 7901228,
+   "bytes_web": 477261,
+   "resumed": true,
+   "web": "audio/SeqZombie.wav.ogg"
+  },
+  "SewageAmbience.wav.wav": {
+   "bytes_src": 4253584,
+   "bytes_web": 297282,
+   "resumed": true,
+   "web": "audio/SewageAmbience.wav.ogg"
+  },
+  "SheeshCalories.wav.wav": {
+   "bytes_src": 285740,
+   "bytes_web": 29053,
+   "resumed": true,
+   "web": "audio/SheeshCalories.wav.ogg"
+  },
+  "Shipyard.wav.wav": {
+   "bytes_src": 2751020,
+   "bytes_web": 253592,
+   "resumed": true,
+   "web": "audio/Shipyard.wav.ogg"
+  },
+  "ShouldBeEnough.wav.wav": {
+   "bytes_src": 159276,
+   "bytes_web": 25888,
+   "resumed": true,
+   "web": "audio/ShouldBeEnough.wav.ogg"
+  },
+  "ShouldveStreched.wav.wav": {
+   "bytes_src": 244268,
+   "bytes_web": 27028,
+   "resumed": true,
+   "web": "audio/ShouldveStreched.wav.ogg"
+  },
+  "ShutItDown.wav.wav": {
+   "bytes_src": 191276,
+   "bytes_web": 20391,
+   "resumed": true,
+   "web": "audio/ShutItDown.wav.ogg"
+  },
+  "SkillUpgrade.wav.wav": {
+   "bytes_src": 416616,
+   "bytes_web": 26537,
+   "resumed": true,
+   "web": "audio/SkillUpgrade.wav.ogg"
+  },
+  "SlideSfx.wav.wav": {
+   "bytes_src": 213584,
+   "bytes_web": 21238,
+   "resumed": true,
+   "web": "audio/SlideSfx.wav.ogg"
+  },
+  "SpiderFuser_Intense_Action.wav.wav": {
+   "bytes_src": 1057836,
+   "bytes_web": 76738,
+   "resumed": true,
+   "web": "audio/SpiderFuser_Intense_Action.wav.ogg"
+  },
+  "SpiderFuser_Main_Menu.wav.wav": {
+   "bytes_src": 19007532,
+   "bytes_web": 1356931,
+   "resumed": true,
+   "web": "audio/SpiderFuser_Main_Menu.wav.ogg"
+  },
+  "StartHungry(Boy).wav.wav": {
+   "bytes_src": 292652,
+   "bytes_web": 33054,
+   "resumed": true,
+   "web": "audio/StartHungry(Boy).wav.ogg"
+  },
+  "StopItBeforeItGetsWorse.wav.wav": {
+   "bytes_src": 322604,
+   "bytes_web": 31507,
+   "resumed": true,
+   "web": "audio/StopItBeforeItGetsWorse.wav.ogg"
+  },
+  "Subway_Start.wav.wav": {
+   "bytes_src": 3479520,
+   "bytes_web": 192632,
+   "resumed": true,
+   "web": "audio/Subway_Start.wav.ogg"
+  },
+  "SuitEquip.wav.wav": {
+   "bytes_src": 78380,
+   "bytes_web": 10347,
+   "resumed": true,
+   "web": "audio/SuitEquip.wav.ogg"
+  },
+  "SuitSelect.wav.wav": {
+   "bytes_src": 182616,
+   "bytes_web": 15038,
+   "resumed": true,
+   "web": "audio/SuitSelect.wav.ogg"
+  },
+  "SuperJump.wav.wav": {
+   "bytes_src": 324908,
+   "bytes_web": 28726,
+   "resumed": true,
+   "web": "audio/SuperJump.wav.ogg"
+  },
+  "SyringeIn_Seq.wav.wav": {
+   "bytes_src": 4467752,
+   "bytes_web": 55137,
+   "resumed": true,
+   "web": "audio/SyringeIn_Seq.wav.ogg"
+  },
+  "SyringeOut_Seq.wav.wav": {
+   "bytes_src": 2157752,
+   "bytes_web": 20960,
+   "resumed": true,
+   "web": "audio/SyringeOut_Seq.wav.ogg"
+  },
+  "Thank_you.wav.wav": {
+   "bytes_src": 186668,
+   "bytes_web": 21397,
+   "resumed": true,
+   "web": "audio/Thank_you.wav.ogg"
+  },
+  "ThanksAton.wav.wav": {
+   "bytes_src": 306476,
+   "bytes_web": 33787,
+   "resumed": true,
+   "web": "audio/ThanksAton.wav.ogg"
+  },
+  "ThatwasWorkout.wav.wav": {
+   "bytes_src": 186668,
+   "bytes_web": 18247,
+   "resumed": true,
+   "web": "audio/ThatwasWorkout.wav.ogg"
+  },
+  "ThisCitysMyResponsibility.wav.wav": {
+   "bytes_src": 290348,
+   "bytes_web": 32738,
+   "resumed": true,
+   "web": "audio/ThisCitysMyResponsibility.wav.ogg"
+  },
+  "ThisisNotNormal.wav.wav": {
+   "bytes_src": 204332,
+   "bytes_web": 25956,
+   "resumed": true,
+   "web": "audio/ThisisNotNormal.wav.ogg"
+  },
+  "Thug_Attack1.wav.wav": {
+   "bytes_src": 65696,
+   "bytes_web": 8867,
+   "resumed": true,
+   "web": "audio/Thug_Attack1.wav.ogg"
+  },
+  "Thug_Attack2.wav.wav": {
+   "bytes_src": 67702,
+   "bytes_web": 8585,
+   "resumed": true,
+   "web": "audio/Thug_Attack2.wav.ogg"
+  },
+  "Thug_Attack3.wav.wav": {
+   "bytes_src": 58626,
+   "bytes_web": 9328,
+   "resumed": true,
+   "web": "audio/Thug_Attack3.wav.ogg"
+  },
+  "Thug_Attack4.wav.wav": {
+   "bytes_src": 42112,
+   "bytes_web": 6694,
+   "resumed": true,
+   "web": "audio/Thug_Attack4.wav.ogg"
+  },
+  "Thug_Hurt1.wav.wav": {
+   "bytes_src": 69334,
+   "bytes_web": 10004,
+   "resumed": true,
+   "web": "audio/Thug_Hurt1.wav.ogg"
+  },
+  "Thug_Hurt2.wav.wav": {
+   "bytes_src": 73498,
+   "bytes_web": 9460,
+   "resumed": true,
+   "web": "audio/Thug_Hurt2.wav.ogg"
+  },
+  "Thug_Hurt3.wav.wav": {
+   "bytes_src": 76062,
+   "bytes_web": 10594,
+   "resumed": true,
+   "web": "audio/Thug_Hurt3.wav.ogg"
+  },
+  "Thug_Hurt4.wav.wav": {
+   "bytes_src": 38796,
+   "bytes_web": 7109,
+   "resumed": true,
+   "web": "audio/Thug_Hurt4.wav.ogg"
+  },
+  "ThugsMessingAround.wav.wav": {
+   "bytes_src": 265004,
+   "bytes_web": 28823,
+   "resumed": true,
+   "web": "audio/ThugsMessingAround.wav.ogg"
+  },
+  "ThugsWildin.wav.wav": {
+   "bytes_src": 301868,
+   "bytes_web": 31021,
+   "resumed": true,
+   "web": "audio/ThugsWildin.wav.ogg"
+  },
+  "Thunder_01.wav.wav": {
+   "bytes_src": 345644,
+   "bytes_web": 29385,
+   "resumed": true,
+   "web": "audio/Thunder_01.wav.ogg"
+  },
+  "Thunder_02.wav.wav": {
+   "bytes_src": 276524,
+   "bytes_web": 22455,
+   "resumed": true,
+   "web": "audio/Thunder_02.wav.ogg"
+  },
+  "Thunder_03.wav.wav": {
+   "bytes_src": 308780,
+   "bytes_web": 23399,
+   "resumed": true,
+   "web": "audio/Thunder_03.wav.ogg"
+  },
+  "TimeForUpgrade.wav.wav": {
+   "bytes_src": 253484,
+   "bytes_web": 26144,
+   "resumed": true,
+   "web": "audio/TimeForUpgrade.wav.ogg"
+  },
+  "TimeToCook.wav.wav": {
+   "bytes_src": 191276,
+   "bytes_web": 20886,
+   "resumed": true,
+   "web": "audio/TimeToCook.wav.ogg"
+  },
+  "TimeToTakeDown.wav.wav": {
+   "bytes_src": 205100,
+   "bytes_web": 23443,
+   "resumed": true,
+   "web": "audio/TimeToTakeDown.wav.ogg"
+  },
+  "Tongue_Catch.wav.wav": {
+   "bytes_src": 97836,
+   "bytes_web": 14625,
+   "resumed": true,
+   "web": "audio/Tongue_Catch.wav.ogg"
+  },
+  "Tongue_End.wav.wav": {
+   "bytes_src": 88620,
+   "bytes_web": 12873,
+   "resumed": true,
+   "web": "audio/Tongue_End.wav.ogg"
+  },
+  "Tongue_Loop.wav.wav": {
+   "bytes_src": 520240,
+   "bytes_web": 62501,
+   "resumed": true,
+   "web": "audio/Tongue_Loop.wav.ogg"
+  },
+  "TrafficAmbience.wav.wav": {
+   "bytes_src": 16123240,
+   "bytes_web": 908010,
+   "resumed": true,
+   "web": "audio/TrafficAmbience.wav.ogg"
+  },
+  "TrainEnd_Amb.wav.wav": {
+   "bytes_src": 7268332,
+   "bytes_web": 336382,
+   "resumed": true,
+   "web": "audio/TrainEnd_Amb.wav.ogg"
+  },
+  "TrainEnd_Voice.wav.wav": {
+   "bytes_src": 7264788,
+   "bytes_web": 221156,
+   "resumed": true,
+   "web": "audio/TrainEnd_Voice.wav.ogg"
+  },
+  "TrainLoop.wav.wav": {
+   "bytes_src": 8552492,
+   "bytes_web": 418692,
+   "resumed": true,
+   "web": "audio/TrainLoop.wav.ogg"
+  },
+  "TrainStart.wav.wav": {
+   "bytes_src": 4816940,
+   "bytes_web": 134799,
+   "resumed": true,
+   "web": "audio/TrainStart.wav.ogg"
+  },
+  "TyreSkid_OneShot.wav.wav": {
+   "bytes_src": 179204,
+   "bytes_web": 19484,
+   "resumed": true,
+   "web": "audio/TyreSkid_OneShot.wav.ogg"
+  },
+  "VineBoom.wav.wav": {
+   "bytes_src": 543788,
+   "bytes_web": 27386,
+   "resumed": true,
+   "web": "audio/VineBoom.wav.ogg"
+  },
+  "Walk.wav.wav": {
+   "bytes_src": 1113132,
+   "bytes_web": 47021,
+   "resumed": true,
+   "web": "audio/Walk.wav.ogg"
+  },
+  "WallRun.wav.wav": {
+   "bytes_src": 948420,
+   "bytes_web": 53604,
+   "resumed": true,
+   "web": "audio/WallRun.wav.ogg"
+  },
+  "Wallhit.wav.wav": {
+   "bytes_src": 96812,
+   "bytes_web": 10205,
+   "resumed": true,
+   "web": "audio/Wallhit.wav.ogg"
+  },
+  "WallsDurability.wav.wav": {
+   "bytes_src": 343340,
+   "bytes_web": 34587,
+   "resumed": true,
+   "web": "audio/WallsDurability.wav.ogg"
+  },
+  "WaterAmbience.wav.wav": {
+   "bytes_src": 219548,
+   "bytes_web": 32928,
+   "resumed": true,
+   "web": "audio/WaterAmbience.wav.ogg"
+  },
+  "WaterBreak.wav.wav": {
+   "bytes_src": 207404,
+   "bytes_web": 21463,
+   "resumed": true,
+   "web": "audio/WaterBreak.wav.ogg"
+  },
+  "WaterDive.wav.wav": {
+   "bytes_src": 426442,
+   "bytes_web": 45114,
+   "resumed": true,
+   "web": "audio/WaterDive.wav.ogg"
+  },
+  "WaterSpray.wav.wav": {
+   "bytes_src": 167240,
+   "bytes_web": 21751,
+   "resumed": true,
+   "web": "audio/WaterSpray.wav.ogg"
+  },
+  "Waterlapping.wav.wav": {
+   "bytes_src": 315908,
+   "bytes_web": 47206,
+   "resumed": true,
+   "web": "audio/Waterlapping.wav.ogg"
+  },
+  "WaypointPlaced.wav.wav": {
+   "bytes_src": 182616,
+   "bytes_web": 14117,
+   "resumed": true,
+   "web": "audio/WaypointPlaced.wav.ogg"
+  },
+  "WaypointRemoved.wav.wav": {
+   "bytes_src": 182616,
+   "bytes_web": 13834,
+   "resumed": true,
+   "web": "audio/WaypointRemoved.wav.ogg"
+  },
+  "What_is_going_on.wav.wav": {
+   "bytes_src": 7373036,
+   "bytes_web": 363927,
+   "resumed": true,
+   "web": "audio/What_is_going_on.wav.ogg"
+  },
+  "WholeDayBetter.wav.wav": {
+   "bytes_src": 265004,
+   "bytes_web": 27857,
+   "resumed": true,
+   "web": "audio/WholeDayBetter.wav.ogg"
+  },
+  "WindAmbience.wav.wav": {
+   "bytes_src": 5504932,
+   "bytes_web": 326181,
+   "resumed": true,
+   "web": "audio/WindAmbience.wav.ogg"
+  },
+  "WingFlap_Loop.wav.wav": {
+   "bytes_src": 320044,
+   "bytes_web": 43227,
+   "resumed": true,
+   "web": "audio/WingFlap_Loop.wav.ogg"
+  },
+  "WooHooo.wav.wav": {
+   "bytes_src": 564616,
+   "bytes_web": 54645,
+   "resumed": true,
+   "web": "audio/WooHooo.wav.ogg"
+  },
+  "WoodCrateBrakes.wav.wav": {
+   "bytes_src": 124874,
+   "bytes_web": 16004,
+   "resumed": true,
+   "web": "audio/WoodCrateBrakes.wav.ogg"
+  },
+  "Yikes.wav.wav": {
+   "bytes_src": 223532,
+   "bytes_web": 21489,
+   "resumed": true,
+   "web": "audio/Yikes.wav.ogg"
+  },
+  "You_saved_my_life.wav.wav": {
+   "bytes_src": 313388,
+   "bytes_web": 33870,
+   "resumed": true,
+   "web": "audio/You_saved_my_life.wav.ogg"
+  },
+  "Zap1.wav.wav": {
+   "bytes_src": 103636,
+   "bytes_web": 11365,
+   "resumed": true,
+   "web": "audio/Zap1.wav.ogg"
+  },
+  "Zap2.wav.wav": {
+   "bytes_src": 111548,
+   "bytes_web": 11486,
+   "resumed": true,
+   "web": "audio/Zap2.wav.ogg"
+  },
+  "Zombie_Attack_01.wav.wav": {
+   "bytes_src": 81670,
+   "bytes_web": 9249,
+   "resumed": true,
+   "web": "audio/Zombie_Attack_01.wav.ogg"
+  },
+  "Zombie_Attack_02.wav.wav": {
+   "bytes_src": 44708,
+   "bytes_web": 8045,
+   "resumed": true,
+   "web": "audio/Zombie_Attack_02.wav.ogg"
+  },
+  "Zombie_Attack_03.wav.wav": {
+   "bytes_src": 73898,
+   "bytes_web": 9650,
+   "resumed": true,
+   "web": "audio/Zombie_Attack_03.wav.ogg"
+  },
+  "Zombie_Attack_04.wav.wav": {
+   "bytes_src": 71788,
+   "bytes_web": 10623,
+   "resumed": true,
+   "web": "audio/Zombie_Attack_04.wav.ogg"
+  },
+  "Zombie_Death.wav.wav": {
+   "bytes_src": 122930,
+   "bytes_web": 14330,
+   "resumed": true,
+   "web": "audio/Zombie_Death.wav.ogg"
+  },
+  "Zombie_Hurt_01.wav.wav": {
+   "bytes_src": 56790,
+   "bytes_web": 9122,
+   "resumed": true,
+   "web": "audio/Zombie_Hurt_01.wav.ogg"
+  },
+  "Zombie_Hurt_02.wav.wav": {
+   "bytes_src": 59156,
+   "bytes_web": 9452,
+   "resumed": true,
+   "web": "audio/Zombie_Hurt_02.wav.ogg"
+  },
+  "Zombie_Hurt_03.wav.wav": {
+   "bytes_src": 83350,
+   "bytes_web": 10367,
+   "resumed": true,
+   "web": "audio/Zombie_Hurt_03.wav.ogg"
+  },
+  "Zombie_Hurt_04.wav.wav": {
+   "bytes_src": 100012,
+   "bytes_web": 12788,
+   "resumed": true,
+   "web": "audio/Zombie_Hurt_04.wav.ogg"
+  },
+  "lizard_attack_1.wav.wav": {
+   "bytes_src": 188044,
+   "bytes_web": 14930,
+   "resumed": true,
+   "web": "audio/lizard_attack_1.wav.ogg"
+  },
+  "lizard_attack_2.wav.wav": {
+   "bytes_src": 174924,
+   "bytes_web": 14036,
+   "resumed": true,
+   "web": "audio/lizard_attack_2.wav.ogg"
+  },
+  "lizard_attack_3.wav.wav": {
+   "bytes_src": 209828,
+   "bytes_web": 16257,
+   "resumed": true,
+   "web": "audio/lizard_attack_3.wav.ogg"
+  },
+  "lizard_attack_4.wav.wav": {
+   "bytes_src": 147100,
+   "bytes_web": 12548,
+   "resumed": true,
+   "web": "audio/lizard_attack_4.wav.ogg"
+  },
+  "lizard_footstep_1.wav.wav": {
+   "bytes_src": 70604,
+   "bytes_web": 10288,
+   "resumed": true,
+   "web": "audio/lizard_footstep_1.wav.ogg"
+  },
+  "lizard_footstep_2.wav.wav": {
+   "bytes_src": 56492,
+   "bytes_web": 8931,
+   "resumed": true,
+   "web": "audio/lizard_footstep_2.wav.ogg"
+  },
+  "lizard_footstep_3.wav.wav": {
+   "bytes_src": 84716,
+   "bytes_web": 11653,
+   "resumed": true,
+   "web": "audio/lizard_footstep_3.wav.ogg"
+  },
+  "lizard_footstep_4.wav.wav": {
+   "bytes_src": 77660,
+   "bytes_web": 10544,
+   "resumed": true,
+   "web": "audio/lizard_footstep_4.wav.ogg"
+  },
+  "lizard_footstep_5.wav.wav": {
+   "bytes_src": 88244,
+   "bytes_web": 11707,
+   "resumed": true,
+   "web": "audio/lizard_footstep_5.wav.ogg"
+  },
+  "lizard_grunt_01.wav.wav": {
+   "bytes_src": 119516,
+   "bytes_web": 11281,
+   "resumed": true,
+   "web": "audio/lizard_grunt_01.wav.ogg"
+  },
+  "lizard_grunt_02.wav.wav": {
+   "bytes_src": 120864,
+   "bytes_web": 11499,
+   "resumed": true,
+   "web": "audio/lizard_grunt_02.wav.ogg"
+  },
+  "lizard_grunt_03.wav.wav": {
+   "bytes_src": 125916,
+   "bytes_web": 11566,
+   "resumed": true,
+   "web": "audio/lizard_grunt_03.wav.ogg"
+  },
+  "lizard_grunt_04.wav.wav": {
+   "bytes_src": 117336,
+   "bytes_web": 10874,
+   "resumed": true,
+   "web": "audio/lizard_grunt_04.wav.ogg"
+  },
+  "lizard_grunt_05.wav.wav": {
+   "bytes_src": 123272,
+   "bytes_web": 11546,
+   "resumed": true,
+   "web": "audio/lizard_grunt_05.wav.ogg"
+  },
+  "swing_LOOP.wav.wav": {
+   "bytes_src": 2670636,
+   "bytes_web": 222122,
+   "resumed": true,
+   "web": "audio/swing_LOOP.wav.ogg"
+  },
+  "swing_START.wav.wav": {
+   "bytes_src": 1756792,
+   "bytes_web": 109393,
+   "resumed": true,
+   "web": "audio/swing_START.wav.ogg"
+  }
+ },
+ "models": {
+  "Airplane.obj": {
+   "bytes_src": 184351,
+   "bytes_web": 38744,
+   "resumed": true,
+   "web": "models/Airplane.glb"
+  },
+  "BackDropNew.obj": {
+   "bytes_src": 570750,
+   "bytes_web": 139292,
+   "resumed": true,
+   "web": "models/BackDropNew.glb"
+  },
+  "Base_Outline.obj": {
+   "bytes_src": 71423,
+   "bytes_web": 18372,
+   "resumed": true,
+   "web": "models/Base_Outline.glb"
+  },
+  "Base_OutlineCol.obj": {
+   "bytes_src": 12602,
+   "bytes_web": 3528,
+   "resumed": true,
+   "web": "models/Base_OutlineCol.glb"
+  },
+  "BaseballBatLow.obj": {
+   "bytes_src": 9335,
+   "bytes_web": 3712,
+   "resumed": true,
+   "web": "models/BaseballBatLow.glb"
+  },
+  "BillBoard.obj": {
+   "bytes_src": 47886,
+   "bytes_web": 11772,
+   "resumed": true,
+   "web": "models/BillBoard.glb"
+  },
+  "BlackBG.obj": {
+   "bytes_src": 1288,
+   "bytes_web": 1076,
+   "resumed": true,
+   "web": "models/BlackBG.glb"
+  },
+  "Blimp.obj": {
+   "bytes_src": 79171,
+   "bytes_web": 19780,
+   "resumed": true,
+   "web": "models/Blimp.glb"
+  },
+  "Bridge_Mid_LOD0.obj": {
+   "bytes_src": 467321,
+   "bytes_web": 111296,
+   "resumed": true,
+   "web": "models/Bridge_Mid_LOD0.glb"
+  },
+  "Bridge_Mid_LOD1.obj": {
+   "bytes_src": 249048,
+   "bytes_web": 57984,
+   "resumed": true,
+   "web": "models/Bridge_Mid_LOD1.glb"
+  },
+  "Bridge_Mid_LOD2.obj": {
+   "bytes_src": 31376,
+   "bytes_web": 9064,
+   "resumed": true,
+   "web": "models/Bridge_Mid_LOD2.glb"
+  },
+  "Bridge_Start_LOD0.obj": {
+   "bytes_src": 305177,
+   "bytes_web": 67620,
+   "resumed": true,
+   "web": "models/Bridge_Start_LOD0.glb"
+  },
+  "Bridge_Start_LOD1.obj": {
+   "bytes_src": 183025,
+   "bytes_web": 41356,
+   "resumed": true,
+   "web": "models/Bridge_Start_LOD1.glb"
+  },
+  "Bridge_Start_LOD2.obj": {
+   "bytes_src": 41638,
+   "bytes_web": 11284,
+   "resumed": true,
+   "web": "models/Bridge_Start_LOD2.glb"
+  },
+  "Capsule.obj": {
+   "bytes_src": 88873,
+   "bytes_web": 20084,
+   "resumed": true,
+   "web": "models/Capsule.glb"
+  },
+  "Ceiling_Fan.obj": {
+   "bytes_src": 48456,
+   "bytes_web": 12180,
+   "resumed": true,
+   "web": "models/Ceiling_Fan.glb"
+  },
+  "Circle.obj": {
+   "bytes_src": 25668,
+   "bytes_web": 7148,
+   "resumed": true,
+   "web": "models/Circle.glb"
+  },
+  "Col.obj": {
+   "bytes_src": 2449,
+   "bytes_web": 1372,
+   "resumed": true,
+   "web": "models/Col.glb"
+  },
+  "Combined_Mesh_(root_scene).obj": {
+   "bytes_src": 6204442,
+   "bytes_web": 1358000,
+   "resumed": true,
+   "web": "models/Combined_Mesh_(root_scene).glb"
+  },
+  "Combined_Mesh_(root_scene)_2.obj": {
+   "bytes_src": 6417289,
+   "bytes_web": 1396376,
+   "resumed": true,
+   "web": "models/Combined_Mesh_(root_scene)_2.glb"
+  },
+  "Combined_Mesh_(root_scene)_3.obj": {
+   "bytes_src": 5213811,
+   "bytes_web": 1150476,
+   "resumed": true,
+   "web": "models/Combined_Mesh_(root_scene)_3.glb"
+  },
+  "Combined_Mesh_(root_scene)_4.obj": {
+   "bytes_src": 3418797,
+   "bytes_web": 805228,
+   "resumed": true,
+   "web": "models/Combined_Mesh_(root_scene)_4.glb"
+  },
+  "ConstructionPitBase.obj": {
+   "bytes_src": 79623,
+   "bytes_web": 19728,
+   "resumed": true,
+   "web": "models/ConstructionPitBase.glb"
+  },
+  "ConstructionPitBase_Col.obj": {
+   "bytes_src": 57675,
+   "bytes_web": 12592,
+   "resumed": true,
+   "web": "models/ConstructionPitBase_Col.glb"
+  },
+  "ConstructionPitBuilding_Lod0.obj": {
+   "bytes_src": 75534,
+   "bytes_web": 19844,
+   "resumed": true,
+   "web": "models/ConstructionPitBuilding_Lod0.glb"
+  },
+  "ConstructionPitBuilding_Lod1.obj": {
+   "bytes_src": 54181,
+   "bytes_web": 15460,
+   "resumed": true,
+   "web": "models/ConstructionPitBuilding_Lod1.glb"
+  },
+  "ConstructionPitBuilding_Lod2.obj": {
+   "bytes_src": 164722,
+   "bytes_web": 39464,
+   "resumed": true,
+   "web": "models/ConstructionPitBuilding_Lod2.glb"
+  },
+  "ConstructionPitPipe_Col.obj": {
+   "bytes_src": 12100,
+   "bytes_web": 3932,
+   "resumed": true,
+   "web": "models/ConstructionPitPipe_Col.glb"
+  },
+  "ConstructionPitProps_Col.obj": {
+   "bytes_src": 144770,
+   "bytes_web": 30308,
+   "resumed": true,
+   "web": "models/ConstructionPitProps_Col.glb"
+  },
+  "ConstructionPitProps_Lod0.obj": {
+   "bytes_src": 3038974,
+   "bytes_web": 609984,
+   "resumed": true,
+   "web": "models/ConstructionPitProps_Lod0.glb"
+  },
+  "ConstructionPitProps_Lod1.obj": {
+   "bytes_src": 972062,
+   "bytes_web": 200856,
+   "resumed": true,
+   "web": "models/ConstructionPitProps_Lod1.glb"
+  },
+  "ConstructionPitTerrain_Col.obj": {
+   "bytes_src": 39818,
+   "bytes_web": 10160,
+   "resumed": true,
+   "web": "models/ConstructionPitTerrain_Col.glb"
+  },
+  "ConstructionSiteBuilding_Lod0.obj": {
+   "bytes_src": 372193,
+   "bytes_web": 85020,
+   "resumed": true,
+   "web": "models/ConstructionSiteBuilding_Lod0.glb"
+  },
+  "ConstructionSiteBuilding_Lod1.obj": {
+   "bytes_src": 20335,
+   "bytes_web": 6736,
+   "resumed": true,
+   "web": "models/ConstructionSiteBuilding_Lod1.glb"
+  },
+  "ConstructionSiteBuilding_Lod2.obj": {
+   "bytes_src": 40801,
+   "bytes_web": 10892,
+   "resumed": true,
+   "web": "models/ConstructionSiteBuilding_Lod2.glb"
+  },
+  "ConstructionSitePipe_Col.obj": {
+   "bytes_src": 9179,
+   "bytes_web": 3500,
+   "resumed": true,
+   "web": "models/ConstructionSitePipe_Col.glb"
+  },
+  "ConstructionSiteProps_Col.obj": {
+   "bytes_src": 103262,
+   "bytes_web": 23580,
+   "resumed": true,
+   "web": "models/ConstructionSiteProps_Col.glb"
+  },
+  "ConstructionSiteProps_Lod0.obj": {
+   "bytes_src": 1604401,
+   "bytes_web": 336576,
+   "resumed": true,
+   "web": "models/ConstructionSiteProps_Lod0.glb"
+  },
+  "ConstructionSiteProps_Lod1.obj": {
+   "bytes_src": 503437,
+   "bytes_web": 107360,
+   "resumed": true,
+   "web": "models/ConstructionSiteProps_Lod1.glb"
+  },
+  "Crane.obj": {
+   "bytes_src": 446675,
+   "bytes_web": 90156,
+   "resumed": true,
+   "web": "models/Crane.glb"
+  },
+  "Crate.001.obj": {
+   "bytes_src": 2462,
+   "bytes_web": 2096,
+   "resumed": true,
+   "web": "models/Crate.001.glb"
+  },
+  "Crate.001_1.obj": {
+   "bytes_src": 9991,
+   "bytes_web": 3740,
+   "resumed": true,
+   "web": "models/Crate.001_1.glb"
+  },
+  "Crate.002.obj": {
+   "bytes_src": 9957,
+   "bytes_web": 3732,
+   "resumed": true,
+   "web": "models/Crate.002.glb"
+  },
+  "Crate.003.obj": {
+   "bytes_src": 9971,
+   "bytes_web": 3728,
+   "resumed": true,
+   "web": "models/Crate.003.glb"
+  },
+  "Creatures_eggs_09.obj": {
+   "bytes_src": 249011,
+   "bytes_web": 68208,
+   "resumed": true,
+   "web": "models/Creatures_eggs_09.glb"
+  },
+  "Cube.obj": {
+   "bytes_src": 42787,
+   "bytes_web": 9984,
+   "resumed": true,
+   "web": "models/Cube.glb"
+  },
+  "Cube_1.obj": {
+   "bytes_src": 5047,
+   "bytes_web": 2756,
+   "resumed": true,
+   "web": "models/Cube_1.glb"
+  },
+  "Cube_2.obj": {
+   "bytes_src": 1106,
+   "bytes_web": 1916,
+   "resumed": true,
+   "web": "models/Cube_2.glb"
+  },
+  "Cylinder.008.obj": {
+   "bytes_src": 34630,
+   "bytes_web": 9412,
+   "resumed": true,
+   "web": "models/Cylinder.008.glb"
+  },
+  "Cylinder.obj": {
+   "bytes_src": 8622,
+   "bytes_web": 4096,
+   "resumed": true,
+   "web": "models/Cylinder.glb"
+  },
+  "D_Mg1_Props_Col.obj": {
+   "bytes_src": 167769,
+   "bytes_web": 41664,
+   "resumed": true,
+   "web": "models/D_Mg1_Props_Col.glb"
+  },
+  "D_Mg1_Props_Lod0.obj": {
+   "bytes_src": 1905222,
+   "bytes_web": 428084,
+   "resumed": true,
+   "web": "models/D_Mg1_Props_Lod0.glb"
+  },
+  "D_Mg1_Props_Lod1.obj": {
+   "bytes_src": 289835,
+   "bytes_web": 67616,
+   "resumed": true,
+   "web": "models/D_Mg1_Props_Lod1.glb"
+  },
+  "D_Mg2_Props_Col.obj": {
+   "bytes_src": 193098,
+   "bytes_web": 47876,
+   "resumed": true,
+   "web": "models/D_Mg2_Props_Col.glb"
+  },
+  "D_Mg2_Props_Lod0.obj": {
+   "bytes_src": 1821130,
+   "bytes_web": 411444,
+   "resumed": true,
+   "web": "models/D_Mg2_Props_Lod0.glb"
+  },
+  "D_Mg2_Props_Lod1.obj": {
+   "bytes_src": 293135,
+   "bytes_web": 69156,
+   "resumed": true,
+   "web": "models/D_Mg2_Props_Lod1.glb"
+  },
+  "D_Sg1_Props_Col.obj": {
+   "bytes_src": 122086,
+   "bytes_web": 30704,
+   "resumed": true,
+   "web": "models/D_Sg1_Props_Col.glb"
+  },
+  "D_Sg1_Props_Lod0.obj": {
+   "bytes_src": 1490148,
+   "bytes_web": 337944,
+   "resumed": true,
+   "web": "models/D_Sg1_Props_Lod0.glb"
+  },
+  "D_Sg1_Props_Lod1.obj": {
+   "bytes_src": 217781,
+   "bytes_web": 51328,
+   "resumed": true,
+   "web": "models/D_Sg1_Props_Lod1.glb"
+  },
+  "D_Sg2_Props_Col.obj": {
+   "bytes_src": 152576,
+   "bytes_web": 38012,
+   "resumed": true,
+   "web": "models/D_Sg2_Props_Col.glb"
+  },
+  "D_Sg2_Props_Lod0.obj": {
+   "bytes_src": 1925802,
+   "bytes_web": 430636,
+   "resumed": true,
+   "web": "models/D_Sg2_Props_Lod0.glb"
+  },
+  "D_Sg2_Props_Lod1.obj": {
+   "bytes_src": 289766,
+   "bytes_web": 66880,
+   "resumed": true,
+   "web": "models/D_Sg2_Props_Lod1.glb"
+  },
+  "DockYardBuildings_Lod0.obj": {
+   "bytes_src": 121817,
+   "bytes_web": 31652,
+   "resumed": true,
+   "web": "models/DockYardBuildings_Lod0.glb"
+  },
+  "DockYardBuildings_Lod1.obj": {
+   "bytes_src": 25740,
+   "bytes_web": 8272,
+   "resumed": true,
+   "web": "models/DockYardBuildings_Lod1.glb"
+  },
+  "DockYardBuildings_Lod2.obj": {
+   "bytes_src": 377387,
+   "bytes_web": 87716,
+   "resumed": true,
+   "web": "models/DockYardBuildings_Lod2.glb"
+  },
+  "DockYardProps_Lod0.obj": {
+   "bytes_src": 1413549,
+   "bytes_web": 305616,
+   "resumed": true,
+   "web": "models/DockYardProps_Lod0.glb"
+  },
+  "DockYardProps_Lod1.obj": {
+   "bytes_src": 426079,
+   "bytes_web": 100824,
+   "resumed": true,
+   "web": "models/DockYardProps_Lod1.glb"
+  },
+  "DockYard_Base.obj": {
+   "bytes_src": 6124,
+   "bytes_web": 2836,
+   "resumed": true,
+   "web": "models/DockYard_Base.glb"
+  },
+  "Downtown_Mg1_Lod0.obj": {
+   "bytes_src": 3313925,
+   "bytes_web": 835256,
+   "resumed": true,
+   "web": "models/Downtown_Mg1_Lod0.glb"
+  },
+  "Downtown_Mg1_Lod1.obj": {
+   "bytes_src": 40386,
+   "bytes_web": 12720,
+   "resumed": true,
+   "web": "models/Downtown_Mg1_Lod1.glb"
+  },
+  "Downtown_Mg1_Lod2.obj": {
+   "bytes_src": 41101,
+   "bytes_web": 12400,
+   "resumed": true,
+   "web": "models/Downtown_Mg1_Lod2.glb"
+  },
+  "Downtown_Mg2_Lod0.obj": {
+   "bytes_src": 3286535,
+   "bytes_web": 827336,
+   "resumed": true,
+   "web": "models/Downtown_Mg2_Lod0.glb"
+  },
+  "Downtown_Mg2_Lod1.obj": {
+   "bytes_src": 41075,
+   "bytes_web": 12824,
+   "resumed": true,
+   "web": "models/Downtown_Mg2_Lod1.glb"
+  },
+  "Downtown_Mg2_Lod2.obj": {
+   "bytes_src": 37483,
+   "bytes_web": 11368,
+   "resumed": true,
+   "web": "models/Downtown_Mg2_Lod2.glb"
+  },
+  "Downtown_Sg1_Lod0.obj": {
+   "bytes_src": 3215103,
+   "bytes_web": 809836,
+   "resumed": true,
+   "web": "models/Downtown_Sg1_Lod0.glb"
+  },
+  "Downtown_Sg1_Lod1.obj": {
+   "bytes_src": 46237,
+   "bytes_web": 14064,
+   "resumed": true,
+   "web": "models/Downtown_Sg1_Lod1.glb"
+  },
+  "Downtown_Sg1_Lod2.obj": {
+   "bytes_src": 42003,
+   "bytes_web": 12540,
+   "resumed": true,
+   "web": "models/Downtown_Sg1_Lod2.glb"
+  },
+  "Downtown_Sg2_Lod0.obj": {
+   "bytes_src": 3559396,
+   "bytes_web": 895712,
+   "resumed": true,
+   "web": "models/Downtown_Sg2_Lod0.glb"
+  },
+  "Downtown_Sg2_Lod1.obj": {
+   "bytes_src": 44578,
+   "bytes_web": 13908,
+   "resumed": true,
+   "web": "models/Downtown_Sg2_Lod1.glb"
+  },
+  "Downtown_Sg2_Lod2.obj": {
+   "bytes_src": 39929,
+   "bytes_web": 11992,
+   "resumed": true,
+   "web": "models/Downtown_Sg2_Lod2.glb"
+  },
+  "DummyFuser.obj": {
+   "bytes_src": 1662528,
+   "bytes_web": 329096,
+   "resumed": true,
+   "web": "models/DummyFuser.glb"
+  },
+  "Eyewear.obj": {
+   "bytes_src": 248063,
+   "bytes_web": 57176,
+   "resumed": true,
+   "web": "models/Eyewear.glb"
+  },
+  "Fake_Road-B_End.obj": {
+   "bytes_src": 1824,
+   "bytes_web": 1892,
+   "resumed": true,
+   "web": "models/Fake_Road-B_End.glb"
+  },
+  "Fake_Road-B_Loop.obj": {
+   "bytes_src": 715,
+   "bytes_web": 1684,
+   "resumed": true,
+   "web": "models/Fake_Road-B_Loop.glb"
+  },
+  "Fan.obj": {
+   "bytes_src": 99581,
+   "bytes_web": 22032,
+   "resumed": true,
+   "web": "models/Fan.glb"
+  },
+  "FemaleV2.obj": {
+   "bytes_src": 161269,
+   "bytes_web": 35096,
+   "resumed": true,
+   "web": "models/FemaleV2.glb"
+  },
+  "Female_Var01_Mesh.obj": {
+   "bytes_src": 153861,
+   "bytes_web": 36124,
+   "resumed": true,
+   "web": "models/Female_Var01_Mesh.glb"
+  },
+  "Female_Var02_Mesh.obj": {
+   "bytes_src": 152528,
+   "bytes_web": 35160,
+   "resumed": true,
+   "web": "models/Female_Var02_Mesh.glb"
+  },
+  "FinRoom.obj": {
+   "bytes_src": 2745265,
+   "bytes_web": 470696,
+   "resumed": true,
+   "web": "models/FinRoom.glb"
+  },
+  "FinRoom_COL.obj": {
+   "bytes_src": 19179,
+   "bytes_web": 5412,
+   "resumed": true,
+   "web": "models/FinRoom_COL.glb"
+  },
+  "Fuser_Claus.obj": {
+   "bytes_src": 766037,
+   "bytes_web": 162372,
+   "resumed": true,
+   "web": "models/Fuser_Claus.glb"
+  },
+  "Gamepad.obj": {
+   "bytes_src": 179446,
+   "bytes_web": 38812,
+   "resumed": true,
+   "web": "models/Gamepad.glb"
+  },
+  "GraveyardBase.obj": {
+   "bytes_src": 27119,
+   "bytes_web": 7576,
+   "resumed": true,
+   "web": "models/GraveyardBase.glb"
+  },
+  "GraveyardBase_Col.obj": {
+   "bytes_src": 7371,
+   "bytes_web": 2396,
+   "resumed": true,
+   "web": "models/GraveyardBase_Col.glb"
+  },
+  "GraveyardBuildings_Lod0.obj": {
+   "bytes_src": 63068,
+   "bytes_web": 16288,
+   "resumed": true,
+   "web": "models/GraveyardBuildings_Lod0.glb"
+  },
+  "GraveyardBuildings_Lod1.obj": {
+   "bytes_src": 17712,
+   "bytes_web": 5728,
+   "resumed": true,
+   "web": "models/GraveyardBuildings_Lod1.glb"
+  },
+  "GraveyardBuildings_Lod2.obj": {
+   "bytes_src": 114818,
+   "bytes_web": 26212,
+   "resumed": true,
+   "web": "models/GraveyardBuildings_Lod2.glb"
+  },
+  "GraveyardProps_Col.obj": {
+   "bytes_src": 130039,
+   "bytes_web": 27068,
+   "resumed": true,
+   "web": "models/GraveyardProps_Col.glb"
+  },
+  "GraveyardProps_Lod0.obj": {
+   "bytes_src": 2760887,
+   "bytes_web": 550128,
+   "resumed": true,
+   "web": "models/GraveyardProps_Lod0.glb"
+  },
+  "GraveyardProps_Lod1.obj": {
+   "bytes_src": 1869245,
+   "bytes_web": 374752,
+   "resumed": true,
+   "web": "models/GraveyardProps_Lod1.glb"
+  },
+  "GraveyardTerrain_Col.obj": {
+   "bytes_src": 12662,
+   "bytes_web": 3968,
+   "resumed": true,
+   "web": "models/GraveyardTerrain_Col.glb"
+  },
+  "Grenade.obj": {
+   "bytes_src": 14791,
+   "bytes_web": 5076,
+   "resumed": true,
+   "web": "models/Grenade.glb"
+  },
+  "H_Mg1_Props_Col.obj": {
+   "bytes_src": 142542,
+   "bytes_web": 36760,
+   "resumed": true,
+   "web": "models/H_Mg1_Props_Col.glb"
+  },
+  "H_Mg1_Props_Lod0.obj": {
+   "bytes_src": 1394833,
+   "bytes_web": 317704,
+   "resumed": true,
+   "web": "models/H_Mg1_Props_Lod0.glb"
+  },
+  "H_Mg1_Props_Lod1.obj": {
+   "bytes_src": 238005,
+   "bytes_web": 58140,
+   "resumed": true,
+   "web": "models/H_Mg1_Props_Lod1.glb"
+  },
+  "H_Mg2_Props_Col.obj": {
+   "bytes_src": 128415,
+   "bytes_web": 33356,
+   "resumed": true,
+   "web": "models/H_Mg2_Props_Col.glb"
+  },
+  "H_Mg2_Props_Lod0.obj": {
+   "bytes_src": 1108803,
+   "bytes_web": 256224,
+   "resumed": true,
+   "web": "models/H_Mg2_Props_Lod0.glb"
+  },
+  "H_Mg2_Props_Lod1.obj": {
+   "bytes_src": 194877,
+   "bytes_web": 47940,
+   "resumed": true,
+   "web": "models/H_Mg2_Props_Lod1.glb"
+  },
+  "H_Mg3_Props_Col.obj": {
+   "bytes_src": 108386,
+   "bytes_web": 28460,
+   "resumed": true,
+   "web": "models/H_Mg3_Props_Col.glb"
+  },
+  "H_Mg3_Props_Lod0.obj": {
+   "bytes_src": 905000,
+   "bytes_web": 214928,
+   "resumed": true,
+   "web": "models/H_Mg3_Props_Lod0.glb"
+  },
+  "H_Mg3_Props_Lod1.obj": {
+   "bytes_src": 175312,
+   "bytes_web": 44260,
+   "resumed": true,
+   "web": "models/H_Mg3_Props_Lod1.glb"
+  },
+  "H_Sg1_Props_Col.obj": {
+   "bytes_src": 118507,
+   "bytes_web": 30140,
+   "resumed": true,
+   "web": "models/H_Sg1_Props_Col.glb"
+  },
+  "H_Sg1_Props_Lod0.obj": {
+   "bytes_src": 976513,
+   "bytes_web": 226512,
+   "resumed": true,
+   "web": "models/H_Sg1_Props_Lod0.glb"
+  },
+  "H_Sg1_Props_Lod1.obj": {
+   "bytes_src": 161213,
+   "bytes_web": 40180,
+   "resumed": true,
+   "web": "models/H_Sg1_Props_Lod1.glb"
+  },
+  "HalloweenProps_Col.obj": {
+   "bytes_src": 78274,
+   "bytes_web": 15676,
+   "resumed": true,
+   "web": "models/HalloweenProps_Col.glb"
+  },
+  "High_Bolt.obj": {
+   "bytes_src": 562642,
+   "bytes_web": 124732,
+   "resumed": true,
+   "web": "models/High_Bolt.glb"
+  },
+  "Highrise_Mg1_Lod0.obj": {
+   "bytes_src": 4563875,
+   "bytes_web": 1136260,
+   "resumed": true,
+   "web": "models/Highrise_Mg1_Lod0.glb"
+  },
+  "Highrise_Mg1_Lod1.obj": {
+   "bytes_src": 46345,
+   "bytes_web": 13956,
+   "resumed": true,
+   "web": "models/Highrise_Mg1_Lod1.glb"
+  },
+  "Highrise_Mg1_Lod2.obj": {
+   "bytes_src": 36242,
+   "bytes_web": 11248,
+   "resumed": true,
+   "web": "models/Highrise_Mg1_Lod2.glb"
+  },
+  "Highrise_Mg2_Lod0.obj": {
+   "bytes_src": 3273605,
+   "bytes_web": 805192,
+   "resumed": true,
+   "web": "models/Highrise_Mg2_Lod0.glb"
+  },
+  "Highrise_Mg2_Lod1.obj": {
+   "bytes_src": 49298,
+   "bytes_web": 14684,
+   "resumed": true,
+   "web": "models/Highrise_Mg2_Lod1.glb"
+  },
+  "Highrise_Mg2_Lod2.obj": {
+   "bytes_src": 38229,
+   "bytes_web": 11748,
+   "resumed": true,
+   "web": "models/Highrise_Mg2_Lod2.glb"
+  },
+  "Highrise_Mg3_Lod0.obj": {
+   "bytes_src": 2947352,
+   "bytes_web": 744560,
+   "resumed": true,
+   "web": "models/Highrise_Mg3_Lod0.glb"
+  },
+  "Highrise_Mg3_Lod1.obj": {
+   "bytes_src": 37919,
+   "bytes_web": 11984,
+   "resumed": true,
+   "web": "models/Highrise_Mg3_Lod1.glb"
+  },
+  "Highrise_Mg3_Lod2.obj": {
+   "bytes_src": 26357,
+   "bytes_web": 8792,
+   "resumed": true,
+   "web": "models/Highrise_Mg3_Lod2.glb"
+  },
+  "Highrise_Sg_Lod0.obj": {
+   "bytes_src": 2627196,
+   "bytes_web": 659136,
+   "resumed": true,
+   "web": "models/Highrise_Sg_Lod0.glb"
+  },
+  "Highrise_Sg_Lod1.obj": {
+   "bytes_src": 50962,
+   "bytes_web": 15220,
+   "resumed": true,
+   "web": "models/Highrise_Sg_Lod1.glb"
+  },
+  "Highrise_Sg_Lod2.obj": {
+   "bytes_src": 37953,
+   "bytes_web": 11784,
+   "resumed": true,
+   "web": "models/Highrise_Sg_Lod2.glb"
+  },
+  "HologramLight.obj": {
+   "bytes_src": 1401,
+   "bytes_web": 1900,
+   "resumed": true,
+   "web": "models/HologramLight.glb"
+  },
+  "HomeMade.obj": {
+   "bytes_src": 1311862,
+   "bytes_web": 277376,
+   "resumed": true,
+   "web": "models/HomeMade.glb"
+  },
+  "Icosphere.obj": {
+   "bytes_src": 4030,
+   "bytes_web": 2308,
+   "resumed": true,
+   "web": "models/Icosphere.glb"
+  },
+  "IguanaMesh.obj": {
+   "bytes_src": 2071383,
+   "bytes_web": 435404,
+   "resumed": true,
+   "web": "models/IguanaMesh.glb"
+  },
+  "IguanaMesh_1.obj": {
+   "bytes_src": 2071383,
+   "bytes_web": 435412,
+   "resumed": true,
+   "web": "models/IguanaMesh_1.glb"
+  },
+  "Iguana_eye_skin1_Iguana_eye_skin1_0.obj": {
+   "bytes_src": 355032,
+   "bytes_web": 98860,
+   "resumed": true,
+   "web": "models/Iguana_eye_skin1_Iguana_eye_skin1_0.glb"
+  },
+  "JacksonFuser.obj": {
+   "bytes_src": 1067358,
+   "bytes_web": 221816,
+   "resumed": true,
+   "web": "models/JacksonFuser.glb"
+  },
+  "LightCone.001.obj": {
+   "bytes_src": 36049,
+   "bytes_web": 9364,
+   "resumed": true,
+   "web": "models/LightCone.001.glb"
+  },
+  "LightCone.obj": {
+   "bytes_src": 94669,
+   "bytes_web": 23152,
+   "resumed": true,
+   "web": "models/LightCone.glb"
+  },
+  "LightCone_1.obj": {
+   "bytes_src": 194986,
+   "bytes_web": 44892,
+   "resumed": true,
+   "web": "models/LightCone_1.glb"
+  },
+  "LightCone_2.obj": {
+   "bytes_src": 118466,
+   "bytes_web": 28592,
+   "resumed": true,
+   "web": "models/LightCone_2.glb"
+  },
+  "LightCone_3.obj": {
+   "bytes_src": 206478,
+   "bytes_web": 47612,
+   "resumed": true,
+   "web": "models/LightCone_3.glb"
+  },
+  "LightCone_4.obj": {
+   "bytes_src": 194159,
+   "bytes_web": 44892,
+   "resumed": true,
+   "web": "models/LightCone_4.glb"
+  },
+  "LightCone_5.obj": {
+   "bytes_src": 94451,
+   "bytes_web": 23156,
+   "resumed": true,
+   "web": "models/LightCone_5.glb"
+  },
+  "LightCone_6.obj": {
+   "bytes_src": 149804,
+   "bytes_web": 32348,
+   "resumed": true,
+   "web": "models/LightCone_6.glb"
+  },
+  "LightCone_7.obj": {
+   "bytes_src": 129028,
+   "bytes_web": 31304,
+   "resumed": true,
+   "web": "models/LightCone_7.glb"
+  },
+  "LightPole.obj": {
+   "bytes_src": 118266,
+   "bytes_web": 26152,
+   "resumed": true,
+   "web": "models/LightPole.glb"
+  },
+  "LightPole_1.obj": {
+   "bytes_src": 241488,
+   "bytes_web": 50904,
+   "resumed": true,
+   "web": "models/LightPole_1.glb"
+  },
+  "LightPole_2.obj": {
+   "bytes_src": 148324,
+   "bytes_web": 32348,
+   "resumed": true,
+   "web": "models/LightPole_2.glb"
+  },
+  "LightPole_3.obj": {
+   "bytes_src": 256304,
+   "bytes_web": 53996,
+   "resumed": true,
+   "web": "models/LightPole_3.glb"
+  },
+  "LightPole_4.obj": {
+   "bytes_src": 240789,
+   "bytes_web": 50904,
+   "resumed": true,
+   "web": "models/LightPole_4.glb"
+  },
+  "LightPole_5.obj": {
+   "bytes_src": 118396,
+   "bytes_web": 26160,
+   "resumed": true,
+   "web": "models/LightPole_5.glb"
+  },
+  "LightPole_6.obj": {
+   "bytes_src": 119267,
+   "bytes_web": 28596,
+   "resumed": true,
+   "web": "models/LightPole_6.glb"
+  },
+  "LightPole_7.obj": {
+   "bytes_src": 161942,
+   "bytes_web": 35436,
+   "resumed": true,
+   "web": "models/LightPole_7.glb"
+  },
+  "LizardMon_body.obj": {
+   "bytes_src": 602414,
+   "bytes_web": 132364,
+   "resumed": true,
+   "web": "models/LizardMon_body.glb"
+  },
+  "MG_lod0.obj": {
+   "bytes_src": 29753,
+   "bytes_web": 8096,
+   "resumed": true,
+   "web": "models/MG_lod0.glb"
+  },
+  "MG_lod2.obj": {
+   "bytes_src": 5443,
+   "bytes_web": 3020,
+   "resumed": true,
+   "web": "models/MG_lod2.glb"
+  },
+  "Male_Var01_Mesh.obj": {
+   "bytes_src": 157454,
+   "bytes_web": 38212,
+   "resumed": true,
+   "web": "models/Male_Var01_Mesh.glb"
+  },
+  "Male_Var02_Mesh.obj": {
+   "bytes_src": 164202,
+   "bytes_web": 39096,
+   "resumed": true,
+   "web": "models/Male_Var02_Mesh.glb"
+  },
+  "Male_v1.obj": {
+   "bytes_src": 166477,
+   "bytes_web": 38176,
+   "resumed": true,
+   "web": "models/Male_v1.glb"
+  },
+  "MapTowerBuilding_Col.obj": {
+   "bytes_src": 9726,
+   "bytes_web": 3172,
+   "resumed": true,
+   "web": "models/MapTowerBuilding_Col.glb"
+  },
+  "MapTowerBuilding_Lod0.obj": {
+   "bytes_src": 276018,
+   "bytes_web": 64376,
+   "resumed": true,
+   "web": "models/MapTowerBuilding_Lod0.glb"
+  },
+  "MapTowerBuilding_Lod1.obj": {
+   "bytes_src": 14135,
+   "bytes_web": 5020,
+   "resumed": true,
+   "web": "models/MapTowerBuilding_Lod1.glb"
+  },
+  "MapTowerBuilding_Lod2.obj": {
+   "bytes_src": 11972,
+   "bytes_web": 4572,
+   "resumed": true,
+   "web": "models/MapTowerBuilding_Lod2.glb"
+  },
+  "MapTowerProps_Col.obj": {
+   "bytes_src": 68279,
+   "bytes_web": 23456,
+   "resumed": true,
+   "web": "models/MapTowerProps_Col.glb"
+  },
+  "MapTowerProps_Lod0.obj": {
+   "bytes_src": 1056163,
+   "bytes_web": 234960,
+   "resumed": true,
+   "web": "models/MapTowerProps_Lod0.glb"
+  },
+  "MapTowerProps_Lod1.obj": {
+   "bytes_src": 318755,
+   "bytes_web": 68188,
+   "resumed": true,
+   "web": "models/MapTowerProps_Lod1.glb"
+  },
+  "Mask.obj": {
+   "bytes_src": 241292,
+   "bytes_web": 49664,
+   "resumed": true,
+   "web": "models/Mask.glb"
+  },
+  "MissionMarker.obj": {
+   "bytes_src": 8316,
+   "bytes_web": 4628,
+   "resumed": true,
+   "web": "models/MissionMarker.glb"
+  },
+  "Mr.Fuser.obj": {
+   "bytes_src": 1874194,
+   "bytes_web": 364580,
+   "resumed": true,
+   "web": "models/Mr.Fuser.glb"
+  },
+  "Newspaper.obj": {
+   "bytes_src": 13579,
+   "bytes_web": 5556,
+   "resumed": true,
+   "web": "models/Newspaper.glb"
+  },
+  "PaperBag.obj": {
+   "bytes_src": 91368,
+   "bytes_web": 21460,
+   "resumed": true,
+   "web": "models/PaperBag.glb"
+  },
+  "PaperBag_(Fixed_Seams).obj": {
+   "bytes_src": 135839,
+   "bytes_web": 31876,
+   "resumed": true,
+   "web": "models/PaperBag_(Fixed_Seams).glb"
+  },
+  "Park1Base_Col.obj": {
+   "bytes_src": 18044,
+   "bytes_web": 4924,
+   "resumed": true,
+   "web": "models/Park1Base_Col.glb"
+  },
+  "Park1Buildings_Lod0.obj": {
+   "bytes_src": 102736,
+   "bytes_web": 28232,
+   "resumed": true,
+   "web": "models/Park1Buildings_Lod0.glb"
+  },
+  "Park1Buildings_Lod1.obj": {
+   "bytes_src": 31407,
+   "bytes_web": 10024,
+   "resumed": true,
+   "web": "models/Park1Buildings_Lod1.glb"
+  },
+  "Park1Buildings_Lod2.obj": {
+   "bytes_src": 103938,
+   "bytes_web": 26280,
+   "resumed": true,
+   "web": "models/Park1Buildings_Lod2.glb"
+  },
+  "Park1Props_Col.obj": {
+   "bytes_src": 118381,
+   "bytes_web": 26356,
+   "resumed": true,
+   "web": "models/Park1Props_Col.glb"
+  },
+  "Park1Props_Lod0.obj": {
+   "bytes_src": 833639,
+   "bytes_web": 177940,
+   "resumed": true,
+   "web": "models/Park1Props_Lod0.glb"
+  },
+  "Park1Props_Lod1.obj": {
+   "bytes_src": 119723,
+   "bytes_web": 26764,
+   "resumed": true,
+   "web": "models/Park1Props_Lod1.glb"
+  },
+  "Park1Terrain_Col.obj": {
+   "bytes_src": 68324,
+   "bytes_web": 17084,
+   "resumed": true,
+   "web": "models/Park1Terrain_Col.glb"
+  },
+  "Park1_Base.obj": {
+   "bytes_src": 109655,
+   "bytes_web": 27864,
+   "resumed": true,
+   "web": "models/Park1_Base.glb"
+  },
+  "Park2Base_Col.obj": {
+   "bytes_src": 8001,
+   "bytes_web": 2524,
+   "resumed": true,
+   "web": "models/Park2Base_Col.glb"
+  },
+  "Park2Base_Lod0.obj": {
+   "bytes_src": 50474,
+   "bytes_web": 12080,
+   "resumed": true,
+   "web": "models/Park2Base_Lod0.glb"
+  },
+  "Park2Base_Lod2.obj": {
+   "bytes_src": 51216,
+   "bytes_web": 11912,
+   "resumed": true,
+   "web": "models/Park2Base_Lod2.glb"
+  },
+  "Park2Props_Col.obj": {
+   "bytes_src": 170617,
+   "bytes_web": 38740,
+   "resumed": true,
+   "web": "models/Park2Props_Col.glb"
+  },
+  "Park2Props_Lod0.obj": {
+   "bytes_src": 1308014,
+   "bytes_web": 267512,
+   "resumed": true,
+   "web": "models/Park2Props_Lod0.glb"
+  },
+  "Park2Props_Lod1.obj": {
+   "bytes_src": 244911,
+   "bytes_web": 52048,
+   "resumed": true,
+   "web": "models/Park2Props_Lod1.glb"
+  },
+  "Park2Terrain_Col.obj": {
+   "bytes_src": 25869,
+   "bytes_web": 7072,
+   "resumed": true,
+   "web": "models/Park2Terrain_Col.glb"
+  },
+  "ParticlePlank.obj": {
+   "bytes_src": 3593,
+   "bytes_web": 2256,
+   "resumed": true,
+   "web": "models/ParticlePlank.glb"
+  },
+  "PeirBase_Lod0.obj": {
+   "bytes_src": 40048,
+   "bytes_web": 9816,
+   "resumed": true,
+   "web": "models/PeirBase_Lod0.glb"
+  },
+  "PeirBase_Lod2.obj": {
+   "bytes_src": 44851,
+   "bytes_web": 11116,
+   "resumed": true,
+   "web": "models/PeirBase_Lod2.glb"
+  },
+  "PeirProps_Col.obj": {
+   "bytes_src": 127630,
+   "bytes_web": 25868,
+   "resumed": true,
+   "web": "models/PeirProps_Col.glb"
+  },
+  "PeirProps_Lod0.obj": {
+   "bytes_src": 308790,
+   "bytes_web": 71380,
+   "resumed": true,
+   "web": "models/PeirProps_Lod0.glb"
+  },
+  "PeirProps_Lod1.obj": {
+   "bytes_src": 120909,
+   "bytes_web": 28016,
+   "resumed": true,
+   "web": "models/PeirProps_Lod1.glb"
+  },
+  "Phone.001.obj": {
+   "bytes_src": 466,
+   "bytes_web": 1564,
+   "resumed": true,
+   "web": "models/Phone.001.glb"
+  },
+  "Phone.obj": {
+   "bytes_src": 44062,
+   "bytes_web": 12216,
+   "resumed": true,
+   "web": "models/Phone.glb"
+  },
+  "PigeonMesh.obj": {
+   "bytes_src": 45676,
+   "bytes_web": 12336,
+   "resumed": true,
+   "web": "models/PigeonMesh.glb"
+  },
+  "Pigeon_Mesh.obj": {
+   "bytes_src": 31901,
+   "bytes_web": 8948,
+   "resumed": true,
+   "web": "models/Pigeon_Mesh.glb"
+  },
+  "PixelGlass.obj": {
+   "bytes_src": 37724,
+   "bytes_web": 10140,
+   "resumed": true,
+   "web": "models/PixelGlass.glb"
+  },
+  "PixelGlass_(Fixed_Seams).obj": {
+   "bytes_src": 62534,
+   "bytes_web": 16544,
+   "resumed": true,
+   "web": "models/PixelGlass_(Fixed_Seams).glb"
+  },
+  "PizzaBag.obj": {
+   "bytes_src": 495617,
+   "bytes_web": 105416,
+   "resumed": true,
+   "web": "models/PizzaBag.glb"
+  },
+  "PizzaBox.obj": {
+   "bytes_src": 23601,
+   "bytes_web": 6868,
+   "resumed": true,
+   "web": "models/PizzaBox.glb"
+  },
+  "Pizzapit.obj": {
+   "bytes_src": 636957,
+   "bytes_web": 130416,
+   "resumed": true,
+   "web": "models/Pizzapit.glb"
+  },
+  "Pizzapit_Col.obj": {
+   "bytes_src": 18834,
+   "bytes_web": 4564,
+   "resumed": true,
+   "web": "models/Pizzapit_Col.glb"
+  },
+  "Plane.obj": {
+   "bytes_src": 2046,
+   "bytes_web": 2056,
+   "resumed": true,
+   "web": "models/Plane.glb"
+  },
+  "PlaneCurved.obj": {
+   "bytes_src": 935,
+   "bytes_web": 1696,
+   "resumed": true,
+   "web": "models/PlaneCurved.glb"
+  },
+  "Plane_1.obj": {
+   "bytes_src": 899,
+   "bytes_web": 1764,
+   "resumed": true,
+   "web": "models/Plane_1.glb"
+  },
+  "Plane_2.obj": {
+   "bytes_src": 3596,
+   "bytes_web": 2268,
+   "resumed": true,
+   "web": "models/Plane_2.glb"
+  },
+  "Plane_3.obj": {
+   "bytes_src": 4838,
+   "bytes_web": 3200,
+   "resumed": true,
+   "web": "models/Plane_3.glb"
+  },
+  "Plane_4.obj": {
+   "bytes_src": 13435,
+   "bytes_web": 6164,
+   "resumed": true,
+   "web": "models/Plane_4.glb"
+  },
+  "PlayCourtBase.obj": {
+   "bytes_src": 18192,
+   "bytes_web": 5708,
+   "resumed": true,
+   "web": "models/PlayCourtBase.glb"
+  },
+  "PlayCourtBase_Lod2.obj": {
+   "bytes_src": 15520,
+   "bytes_web": 5428,
+   "resumed": true,
+   "web": "models/PlayCourtBase_Lod2.glb"
+  },
+  "PlayCourtProps_Col.obj": {
+   "bytes_src": 108108,
+   "bytes_web": 35516,
+   "resumed": true,
+   "web": "models/PlayCourtProps_Col.glb"
+  },
+  "PlayCourtProps_Lod0.obj": {
+   "bytes_src": 856869,
+   "bytes_web": 207780,
+   "resumed": true,
+   "web": "models/PlayCourtProps_Lod0.glb"
+  },
+  "PlayCourtProps_Lod1.obj": {
+   "bytes_src": 150864,
+   "bytes_web": 37652,
+   "resumed": true,
+   "web": "models/PlayCourtProps_Lod1.glb"
+  },
+  "Pole.obj": {
+   "bytes_src": 41588,
+   "bytes_web": 10724,
+   "resumed": true,
+   "web": "models/Pole.glb"
+  },
+  "PoliceCar.obj": {
+   "bytes_src": 196191,
+   "bytes_web": 41692,
+   "resumed": true,
+   "web": "models/PoliceCar.glb"
+  },
+  "Quad.obj": {
+   "bytes_src": 230,
+   "bytes_web": 1420,
+   "resumed": true,
+   "web": "models/Quad.glb"
+  },
+  "RichBuildingBase.obj": {
+   "bytes_src": 124230,
+   "bytes_web": 30124,
+   "resumed": true,
+   "web": "models/RichBuildingBase.glb"
+  },
+  "RichBuildingBase_Col.obj": {
+   "bytes_src": 93616,
+   "bytes_web": 22772,
+   "resumed": true,
+   "web": "models/RichBuildingBase_Col.glb"
+  },
+  "RichBuildingProps_Col.obj": {
+   "bytes_src": 102332,
+   "bytes_web": 24872,
+   "resumed": true,
+   "web": "models/RichBuildingProps_Col.glb"
+  },
+  "RichBuildingProps_Lod0.obj": {
+   "bytes_src": 2738863,
+   "bytes_web": 550328,
+   "resumed": true,
+   "web": "models/RichBuildingProps_Lod0.glb"
+  },
+  "RichBuildingProps_Lod1.obj": {
+   "bytes_src": 750846,
+   "bytes_web": 142364,
+   "resumed": true,
+   "web": "models/RichBuildingProps_Lod1.glb"
+  },
+  "RichBuildingTerrain_Col.obj": {
+   "bytes_src": 72448,
+   "bytes_web": 17704,
+   "resumed": true,
+   "web": "models/RichBuildingTerrain_Col.glb"
+  },
+  "RichBuilding_Lod0.obj": {
+   "bytes_src": 298523,
+   "bytes_web": 70744,
+   "resumed": true,
+   "web": "models/RichBuilding_Lod0.glb"
+  },
+  "RichBuilding_Lod1.obj": {
+   "bytes_src": 23598,
+   "bytes_web": 7088,
+   "resumed": true,
+   "web": "models/RichBuilding_Lod1.glb"
+  },
+  "RichBuilding_Lod2.obj": {
+   "bytes_src": 74777,
+   "bytes_web": 19096,
+   "resumed": true,
+   "web": "models/RichBuilding_Lod2.glb"
+  },
+  "Rock.obj": {
+   "bytes_src": 2981,
+   "bytes_web": 2044,
+   "resumed": true,
+   "web": "models/Rock.glb"
+  },
+  "SG_lod0.obj": {
+   "bytes_src": 59655,
+   "bytes_web": 14704,
+   "resumed": true,
+   "web": "models/SG_lod0.glb"
+  },
+  "SG_lod2.obj": {
+   "bytes_src": 11590,
+   "bytes_web": 4796,
+   "resumed": true,
+   "web": "models/SG_lod2.glb"
+  },
+  "Sculpter2_Lod0.obj": {
+   "bytes_src": 368889,
+   "bytes_web": 75848,
+   "resumed": true,
+   "web": "models/Sculpter2_Lod0.glb"
+  },
+  "Sculpter2_Lod1.obj": {
+   "bytes_src": 171191,
+   "bytes_web": 36664,
+   "resumed": true,
+   "web": "models/Sculpter2_Lod1.glb"
+  },
+  "Sculpter2_Lod2.obj": {
+   "bytes_src": 17629,
+   "bytes_web": 5076,
+   "resumed": true,
+   "web": "models/Sculpter2_Lod2.glb"
+  },
+  "Sculpter3_Lod0.obj": {
+   "bytes_src": 114441,
+   "bytes_web": 26980,
+   "resumed": true,
+   "web": "models/Sculpter3_Lod0.glb"
+  },
+  "Sculpter3_Lod1.obj": {
+   "bytes_src": 66455,
+   "bytes_web": 15804,
+   "resumed": true,
+   "web": "models/Sculpter3_Lod1.glb"
+  },
+  "Sculpter3_Lod2.obj": {
+   "bytes_src": 35889,
+   "bytes_web": 8692,
+   "resumed": true,
+   "web": "models/Sculpter3_Lod2.glb"
+  },
+  "Sculpter4_Lod0.obj": {
+   "bytes_src": 102856,
+   "bytes_web": 23984,
+   "resumed": true,
+   "web": "models/Sculpter4_Lod0.glb"
+  },
+  "Sculpter4_Lod1.obj": {
+   "bytes_src": 56888,
+   "bytes_web": 11892,
+   "resumed": true,
+   "web": "models/Sculpter4_Lod1.glb"
+  },
+  "Sculpter4_Lod2.obj": {
+   "bytes_src": 31026,
+   "bytes_web": 6532,
+   "resumed": true,
+   "web": "models/Sculpter4_Lod2.glb"
+  },
+  "Sedan.obj": {
+   "bytes_src": 67076,
+   "bytes_web": 16616,
+   "resumed": true,
+   "web": "models/Sedan.glb"
+  },
+  "Sedan_LOD2.obj": {
+   "bytes_src": 13216,
+   "bytes_web": 4676,
+   "resumed": true,
+   "web": "models/Sedan_LOD2.glb"
+  },
+  "Sedan_Light.obj": {
+   "bytes_src": 306,
+   "bytes_web": 1512,
+   "resumed": true,
+   "web": "models/Sedan_Light.glb"
+  },
+  "Sedan_Shadow.obj": {
+   "bytes_src": 310,
+   "bytes_web": 1520,
+   "resumed": true,
+   "web": "models/Sedan_Shadow.glb"
+  },
+  "Sewage.obj": {
+   "bytes_src": 165628,
+   "bytes_web": 41620,
+   "resumed": true,
+   "web": "models/Sewage.glb"
+  },
+  "ShipYardBase.obj": {
+   "bytes_src": 5954,
+   "bytes_web": 2828,
+   "resumed": true,
+   "web": "models/ShipYardBase.glb"
+  },
+  "ShipYardBuildings_Lod0.obj": {
+   "bytes_src": 132313,
+   "bytes_web": 34276,
+   "resumed": true,
+   "web": "models/ShipYardBuildings_Lod0.glb"
+  },
+  "ShipYardBuildings_Lod1.obj": {
+   "bytes_src": 30318,
+   "bytes_web": 9232,
+   "resumed": true,
+   "web": "models/ShipYardBuildings_Lod1.glb"
+  },
+  "ShipYardBuildings_Lod2.obj": {
+   "bytes_src": 176312,
+   "bytes_web": 40560,
+   "resumed": true,
+   "web": "models/ShipYardBuildings_Lod2.glb"
+  },
+  "ShipYardProps_Col.obj": {
+   "bytes_src": 145968,
+   "bytes_web": 31792,
+   "resumed": true,
+   "web": "models/ShipYardProps_Col.glb"
+  },
+  "ShipYardProps_Lod0.obj": {
+   "bytes_src": 823984,
+   "bytes_web": 175872,
+   "resumed": true,
+   "web": "models/ShipYardProps_Lod0.glb"
+  },
+  "ShipYardProps_Lod1.obj": {
+   "bytes_src": 242882,
+   "bytes_web": 53984,
+   "resumed": true,
+   "web": "models/ShipYardProps_Lod1.glb"
+  },
+  "Sphere.obj": {
+   "bytes_src": 82040,
+   "bytes_web": 18728,
+   "resumed": true,
+   "web": "models/Sphere.glb"
+  },
+  "SpiderFuser.obj": {
+   "bytes_src": 932958,
+   "bytes_web": 199240,
+   "resumed": true,
+   "web": "models/SpiderFuser.glb"
+  },
+  "SpiderFuserLowpoly.obj": {
+   "bytes_src": 170232,
+   "bytes_web": 31780,
+   "resumed": true,
+   "web": "models/SpiderFuserLowpoly.glb"
+  },
+  "Spider_Fuser.001.obj": {
+   "bytes_src": 648667,
+   "bytes_web": 140284,
+   "resumed": true,
+   "web": "models/Spider_Fuser.001.glb"
+  },
+  "Spider_Fuser.obj": {
+   "bytes_src": 539171,
+   "bytes_web": 120460,
+   "resumed": true,
+   "web": "models/Spider_Fuser.glb"
+  },
+  "Spider_Fuser_1.obj": {
+   "bytes_src": 656150,
+   "bytes_web": 144412,
+   "resumed": true,
+   "web": "models/Spider_Fuser_1.glb"
+  },
+  "Spider_Fuser_2.obj": {
+   "bytes_src": 1050464,
+   "bytes_web": 228676,
+   "resumed": true,
+   "web": "models/Spider_Fuser_2.glb"
+  },
+  "Spider_Fuser_3.obj": {
+   "bytes_src": 879269,
+   "bytes_web": 190532,
+   "resumed": true,
+   "web": "models/Spider_Fuser_3.glb"
+  },
+  "Spider_Fuser_4.obj": {
+   "bytes_src": 2704402,
+   "bytes_web": 572408,
+   "resumed": true,
+   "web": "models/Spider_Fuser_4.glb"
+  },
+  "Spider_Fuser_5.obj": {
+   "bytes_src": 1303873,
+   "bytes_web": 273144,
+   "resumed": true,
+   "web": "models/Spider_Fuser_5.glb"
+  },
+  "Spikey.obj": {
+   "bytes_src": 1615450,
+   "bytes_web": 344332,
+   "resumed": true,
+   "web": "models/Spikey.glb"
+  },
+  "Subway.obj": {
+   "bytes_src": 28521,
+   "bytes_web": 9376,
+   "resumed": true,
+   "web": "models/Subway.glb"
+  },
+  "SubwayTunnel_End.obj": {
+   "bytes_src": 118884,
+   "bytes_web": 27440,
+   "resumed": true,
+   "web": "models/SubwayTunnel_End.glb"
+  },
+  "SubwayTunnel_Loop.obj": {
+   "bytes_src": 16229,
+   "bytes_web": 5232,
+   "resumed": true,
+   "web": "models/SubwayTunnel_Loop.glb"
+  },
+  "Subway_Under.obj": {
+   "bytes_src": 13545,
+   "bytes_web": 5172,
+   "resumed": true,
+   "web": "models/Subway_Under.glb"
+  },
+  "SuitStudio_Beanie.obj": {
+   "bytes_src": 294686,
+   "bytes_web": 67624,
+   "resumed": true,
+   "web": "models/SuitStudio_Beanie.glb"
+  },
+  "SuitStudio_Beanie_(Fixed_Seams).obj": {
+   "bytes_src": 350663,
+   "bytes_web": 79836,
+   "resumed": true,
+   "web": "models/SuitStudio_Beanie_(Fixed_Seams).glb"
+  },
+  "SuitStudio_Cap.obj": {
+   "bytes_src": 90476,
+   "bytes_web": 22328,
+   "resumed": true,
+   "web": "models/SuitStudio_Cap.glb"
+  },
+  "SuitStudio_Cap_(Fixed_Seams).obj": {
+   "bytes_src": 139636,
+   "bytes_web": 34100,
+   "resumed": true,
+   "web": "models/SuitStudio_Cap_(Fixed_Seams).glb"
+  },
+  "SuitStudio_Fuser.obj": {
+   "bytes_src": 601887,
+   "bytes_web": 119624,
+   "resumed": true,
+   "web": "models/SuitStudio_Fuser.glb"
+  },
+  "SuitStudio_Fuser_(Fixed_Seams).obj": {
+   "bytes_src": 797691,
+   "bytes_web": 161748,
+   "resumed": true,
+   "web": "models/SuitStudio_Fuser_(Fixed_Seams).glb"
+  },
+  "SuitStudio_Hoodie.obj": {
+   "bytes_src": 347493,
+   "bytes_web": 77420,
+   "resumed": true,
+   "web": "models/SuitStudio_Hoodie.glb"
+  },
+  "SuitStudio_Hoodie_(Fixed_Seams).obj": {
+   "bytes_src": 484673,
+   "bytes_web": 107360,
+   "resumed": true,
+   "web": "models/SuitStudio_Hoodie_(Fixed_Seams).glb"
+  },
+  "SuitStudio_Shoe.obj": {
+   "bytes_src": 230290,
+   "bytes_web": 52820,
+   "resumed": true,
+   "web": "models/SuitStudio_Shoe.glb"
+  },
+  "SuitStudio_Shoe_(Fixed_Seams).obj": {
+   "bytes_src": 312157,
+   "bytes_web": 70680,
+   "resumed": true,
+   "web": "models/SuitStudio_Shoe_(Fixed_Seams).glb"
+  },
+  "SuitStudio_Slippers.obj": {
+   "bytes_src": 86034,
+   "bytes_web": 20712,
+   "resumed": true,
+   "web": "models/SuitStudio_Slippers.glb"
+  },
+  "SuitStudio_Slippers_(Fixed_Seams).obj": {
+   "bytes_src": 144944,
+   "bytes_web": 34516,
+   "resumed": true,
+   "web": "models/SuitStudio_Slippers_(Fixed_Seams).glb"
+  },
+  "Syringe.obj": {
+   "bytes_src": 72932,
+   "bytes_web": 18368,
+   "resumed": true,
+   "web": "models/Syringe.glb"
+  },
+  "TBridge_Mid_LOD0.obj": {
+   "bytes_src": 89439,
+   "bytes_web": 22684,
+   "resumed": true,
+   "web": "models/TBridge_Mid_LOD0.glb"
+  },
+  "TBridge_Mid_LOD1.obj": {
+   "bytes_src": 55185,
+   "bytes_web": 14652,
+   "resumed": true,
+   "web": "models/TBridge_Mid_LOD1.glb"
+  },
+  "TBridge_Mid_LOD2.obj": {
+   "bytes_src": 24489,
+   "bytes_web": 7440,
+   "resumed": true,
+   "web": "models/TBridge_Mid_LOD2.glb"
+  },
+  "TBridge_Start_LOD0.obj": {
+   "bytes_src": 102186,
+   "bytes_web": 23616,
+   "resumed": true,
+   "web": "models/TBridge_Start_LOD0.glb"
+  },
+  "TBridge_Start_LOD1.obj": {
+   "bytes_src": 68890,
+   "bytes_web": 17128,
+   "resumed": true,
+   "web": "models/TBridge_Start_LOD1.glb"
+  },
+  "TBridge_Start_LOD2.obj": {
+   "bytes_src": 34943,
+   "bytes_web": 9740,
+   "resumed": true,
+   "web": "models/TBridge_Start_LOD2.glb"
+  },
+  "Thug1.obj": {
+   "bytes_src": 255654,
+   "bytes_web": 57268,
+   "resumed": true,
+   "web": "models/Thug1.glb"
+  },
+  "TrainEngine_Lod0.obj": {
+   "bytes_src": 583639,
+   "bytes_web": 136512,
+   "resumed": true,
+   "web": "models/TrainEngine_Lod0.glb"
+  },
+  "TrainEngine_Lod1.obj": {
+   "bytes_src": 3426,
+   "bytes_web": 2320,
+   "resumed": true,
+   "web": "models/TrainEngine_Lod1.glb"
+  },
+  "TrainSegment_Lod0.obj": {
+   "bytes_src": 496352,
+   "bytes_web": 112040,
+   "resumed": true,
+   "web": "models/TrainSegment_Lod0.glb"
+  },
+  "TrainSegment_Lod1.obj": {
+   "bytes_src": 1754,
+   "bytes_web": 2008,
+   "resumed": true,
+   "web": "models/TrainSegment_Lod1.glb"
+  },
+  "Tree.obj": {
+   "bytes_src": 110967,
+   "bytes_web": 20028,
+   "resumed": true,
+   "web": "models/Tree.glb"
+  },
+  "Tree_1.obj": {
+   "bytes_src": 1570965,
+   "bytes_web": 323784,
+   "resumed": true,
+   "web": "models/Tree_1.glb"
+  },
+  "Tree_LOD.obj": {
+   "bytes_src": 5802,
+   "bytes_web": 2772,
+   "resumed": true,
+   "web": "models/Tree_LOD.glb"
+  },
+  "Tree_LOD2.obj": {
+   "bytes_src": 1741,
+   "bytes_web": 1964,
+   "resumed": true,
+   "web": "models/Tree_LOD2.glb"
+  },
+  "Tree_LOD_1.obj": {
+   "bytes_src": 2914,
+   "bytes_web": 2368,
+   "resumed": true,
+   "web": "models/Tree_LOD_1.glb"
+  },
+  "Tyre.obj": {
+   "bytes_src": 30392,
+   "bytes_web": 7720,
+   "resumed": true,
+   "web": "models/Tyre.glb"
+  },
+  "Undies_Fuser.obj": {
+   "bytes_src": 1059441,
+   "bytes_web": 229952,
+   "resumed": true,
+   "web": "models/Undies_Fuser.glb"
+  },
+  "VendingMachine_Lod0.obj": {
+   "bytes_src": 369531,
+   "bytes_web": 82352,
+   "resumed": true,
+   "web": "models/VendingMachine_Lod0.glb"
+  },
+  "VendingMachine_Lod1.obj": {
+   "bytes_src": 8552,
+   "bytes_web": 3620,
+   "resumed": true,
+   "web": "models/VendingMachine_Lod1.glb"
+  },
+  "VendingMachine_Lod2.obj": {
+   "bytes_src": 2130,
+   "bytes_web": 2032,
+   "resumed": true,
+   "web": "models/VendingMachine_Lod2.glb"
+  },
+  "WarehouseCol.obj": {
+   "bytes_src": 133889,
+   "bytes_web": 30656,
+   "resumed": true,
+   "web": "models/WarehouseCol.glb"
+  },
+  "WarehouseCrane_Col.obj": {
+   "bytes_src": 220400,
+   "bytes_web": 46576,
+   "resumed": true,
+   "web": "models/WarehouseCrane_Col.glb"
+  },
+  "Water.obj": {
+   "bytes_src": 39020,
+   "bytes_web": 10540,
+   "resumed": true,
+   "web": "models/Water.glb"
+  },
+  "WaterTankCollider.obj": {
+   "bytes_src": 7588,
+   "bytes_web": 3356,
+   "resumed": true,
+   "web": "models/WaterTankCollider.glb"
+  },
+  "WaypointMesh.obj": {
+   "bytes_src": 5000,
+   "bytes_web": 3384,
+   "resumed": true,
+   "web": "models/WaypointMesh.glb"
+  },
+  "WebWings.obj": {
+   "bytes_src": 35937,
+   "bytes_web": 10020,
+   "resumed": true,
+   "web": "models/WebWings.glb"
+  },
+  "Yacht_2.obj": {
+   "bytes_src": 59793,
+   "bytes_web": 14180,
+   "resumed": true,
+   "web": "models/Yacht_2.glb"
+  },
+  "Yacht_4.obj": {
+   "bytes_src": 56993,
+   "bytes_web": 13820,
+   "resumed": true,
+   "web": "models/Yacht_4.glb"
+  },
+  "YatchBatch.obj": {
+   "bytes_src": 607463,
+   "bytes_web": 131580,
+   "resumed": true,
+   "web": "models/YatchBatch.glb"
+  },
+  "Zap.obj": {
+   "bytes_src": 3339,
+   "bytes_web": 1624,
+   "resumed": true,
+   "web": "models/Zap.glb"
+  },
+  "Zapster.obj": {
+   "bytes_src": 1371980,
+   "bytes_web": 295460,
+   "resumed": true,
+   "web": "models/Zapster.glb"
+  },
+  "Zombie.obj": {
+   "bytes_src": 283660,
+   "bytes_web": 60608,
+   "resumed": true,
+   "web": "models/Zombie.glb"
+  },
+  "_gltfNode_0.obj": {
+   "bytes_src": 13149,
+   "bytes_web": 4788,
+   "resumed": true,
+   "web": "models/_gltfNode_0.glb"
+  },
+  "_gltfNode_1.obj": {
+   "bytes_src": 20925,
+   "bytes_web": 6668,
+   "resumed": true,
+   "web": "models/_gltfNode_1.glb"
+  },
+  "barrel.obj": {
+   "bytes_src": 34112,
+   "bytes_web": 10472,
+   "resumed": true,
+   "web": "models/barrel.glb"
+  },
+  "barrelpiece_7.obj": {
+   "bytes_src": 2552,
+   "bytes_web": 2100,
+   "resumed": true,
+   "web": "models/barrelpiece_7.glb"
+  },
+  "crate.obj": {
+   "bytes_src": 1732,
+   "bytes_web": 2004,
+   "resumed": true,
+   "web": "models/crate.glb"
+  },
+  "eye_rim_3_1_defaultMat_0.obj": {
+   "bytes_src": 142268,
+   "bytes_web": 32564,
+   "resumed": true,
+   "web": "models/eye_rim_3_1_defaultMat_0.glb"
+  },
+  "icosahedron.obj": {
+   "bytes_src": 1000,
+   "bytes_web": 1232,
+   "resumed": true,
+   "web": "models/icosahedron.glb"
+  },
+  "iguana_eye1_iguana_eye1_0.obj": {
+   "bytes_src": 239482,
+   "bytes_web": 68396,
+   "resumed": true,
+   "web": "models/iguana_eye1_iguana_eye1_0.glb"
+  },
+  "pCylinder1.obj": {
+   "bytes_src": 9770,
+   "bytes_web": 4068,
+   "resumed": true,
+   "web": "models/pCylinder1.glb"
+  },
+  "pPlane1.obj": {
+   "bytes_src": 14297,
+   "bytes_web": 6164,
+   "resumed": true,
+   "web": "models/pPlane1.glb"
+  },
+  "pSphere1.obj": {
+   "bytes_src": 68531,
+   "bytes_web": 18516,
+   "resumed": true,
+   "web": "models/pSphere1.glb"
+  },
+  "polySurface2.obj": {
+   "bytes_src": 64859,
+   "bytes_web": 17412,
+   "resumed": true,
+   "web": "models/polySurface2.glb"
+  },
+  "pumpkin.obj": {
+   "bytes_src": 1458395,
+   "bytes_web": 307280,
+   "resumed": true,
+   "web": "models/pumpkin.glb"
+  },
+  "pyramid.obj": {
+   "bytes_src": 237,
+   "bytes_web": 872,
+   "resumed": true,
+   "web": "models/pyramid.glb"
+  }
+ },
+ "textures": {
+  "1.png": {
+   "bytes_src": 44232,
+   "bytes_web": 15628,
+   "resumed": true,
+   "web": "textures/1.webp"
+  },
+  "10.5.png": {
+   "bytes_src": 155303,
+   "bytes_web": 48462,
+   "resumed": true,
+   "web": "textures/10.5.webp"
+  },
+  "11.png": {
+   "bytes_src": 137534,
+   "bytes_web": 42988,
+   "resumed": true,
+   "web": "textures/11.webp"
+  },
+  "112.png": {
+   "bytes_src": 23398,
+   "bytes_web": 9048,
+   "resumed": true,
+   "web": "textures/112.webp"
+  },
+  "12.png": {
+   "bytes_src": 23780,
+   "bytes_web": 7056,
+   "resumed": true,
+   "web": "textures/12.webp"
+  },
+  "1723876.png": {
+   "bytes_src": 1267,
+   "bytes_web": 608,
+   "resumed": true,
+   "web": "textures/1723876.webp"
+  },
+  "1723877_2.png": {
+   "bytes_src": 4610,
+   "bytes_web": 1840,
+   "resumed": true,
+   "web": "textures/1723877_2.webp"
+  },
+  "17569860813652.png": {
+   "bytes_src": 167400,
+   "bytes_web": 14574,
+   "resumed": true,
+   "web": "textures/17569860813652.webp"
+  },
+  "1_1.png": {
+   "bytes_src": 15614,
+   "bytes_web": 7416,
+   "resumed": true,
+   "web": "textures/1_1.webp"
+  },
+  "2.png": {
+   "bytes_src": 77950,
+   "bytes_web": 22226,
+   "resumed": true,
+   "web": "textures/2.webp"
+  },
+  "2_A.png": {
+   "bytes_src": 38748,
+   "bytes_web": 15208,
+   "resumed": true,
+   "web": "textures/2_A.webp"
+  },
+  "2_B.png": {
+   "bytes_src": 53165,
+   "bytes_web": 15484,
+   "resumed": true,
+   "web": "textures/2_B.webp"
+  },
+  "3.5_BG.png": {
+   "bytes_src": 54743,
+   "bytes_web": 19442,
+   "resumed": true,
+   "web": "textures/3.5_BG.webp"
+  },
+  "3.png": {
+   "bytes_src": 49737,
+   "bytes_web": 16298,
+   "resumed": true,
+   "web": "textures/3.webp"
+  },
+  "33d7c34873c391466802da5e45e63f4b4b5e9215.png": {
+   "bytes_src": 129,
+   "bytes_web": 88,
+   "resumed": true,
+   "web": "textures/33d7c34873c391466802da5e45e63f4b4b5e9215.webp"
+  },
+  "3_BG.png": {
+   "bytes_src": 53803,
+   "bytes_web": 24708,
+   "resumed": true,
+   "web": "textures/3_BG.webp"
+  },
+  "4_A.png": {
+   "bytes_src": 31042,
+   "bytes_web": 10824,
+   "resumed": true,
+   "web": "textures/4_A.webp"
+  },
+  "4_B.png": {
+   "bytes_src": 13438,
+   "bytes_web": 5750,
+   "resumed": true,
+   "web": "textures/4_B.webp"
+  },
+  "5.png": {
+   "bytes_src": 24932,
+   "bytes_web": 7800,
+   "resumed": true,
+   "web": "textures/5.webp"
+  },
+  "5_BG.png": {
+   "bytes_src": 32913,
+   "bytes_web": 21034,
+   "resumed": true,
+   "web": "textures/5_BG.webp"
+  },
+  "6.png": {
+   "bytes_src": 11005,
+   "bytes_web": 2828,
+   "resumed": true,
+   "web": "textures/6.webp"
+  },
+  "6_B.png": {
+   "bytes_src": 13497,
+   "bytes_web": 4970,
+   "resumed": true,
+   "web": "textures/6_B.webp"
+  },
+  "7_BG.png": {
+   "bytes_src": 68483,
+   "bytes_web": 14706,
+   "resumed": true,
+   "web": "textures/7_BG.webp"
+  },
+  "7_P.png": {
+   "bytes_src": 3496,
+   "bytes_web": 1840,
+   "resumed": true,
+   "web": "textures/7_P.webp"
+  },
+  "8.5_A.png": {
+   "bytes_src": 18136,
+   "bytes_web": 6338,
+   "resumed": true,
+   "web": "textures/8.5_A.webp"
+  },
+  "8.5_B.png": {
+   "bytes_src": 29178,
+   "bytes_web": 9842,
+   "resumed": true,
+   "web": "textures/8.5_B.webp"
+  },
+  "8.5_P.png": {
+   "bytes_src": 6721,
+   "bytes_web": 3254,
+   "resumed": true,
+   "web": "textures/8.5_P.webp"
+  },
+  "8.png": {
+   "bytes_src": 41781,
+   "bytes_web": 14140,
+   "resumed": true,
+   "web": "textures/8.webp"
+  },
+  "8_Hand.png": {
+   "bytes_src": 21906,
+   "bytes_web": 6538,
+   "resumed": true,
+   "web": "textures/8_Hand.webp"
+  },
+  "9.png": {
+   "bytes_src": 56804,
+   "bytes_web": 19712,
+   "resumed": true,
+   "web": "textures/9.webp"
+  },
+  "AdvancedSuit.png": {
+   "bytes_src": 286514,
+   "bytes_web": 43438,
+   "resumed": true,
+   "web": "textures/AdvancedSuit.webp"
+  },
+  "AdvancedSuit_N.png": {
+   "bytes_src": 322130,
+   "bytes_web": 138578,
+   "resumed": true,
+   "web": "textures/AdvancedSuit_N.webp"
+  },
+  "AdvancedSuit_N_1.png": {
+   "bytes_src": 322130,
+   "bytes_web": 138578,
+   "resumed": true,
+   "web": "textures/AdvancedSuit_N_1.webp"
+  },
+  "AgentFuser_D.png": {
+   "bytes_src": 65209,
+   "bytes_web": 20100,
+   "resumed": true,
+   "web": "textures/AgentFuser_D.webp"
+  },
+  "Airplane_D.png": {
+   "bytes_src": 19441,
+   "bytes_web": 3254,
+   "resumed": true,
+   "web": "textures/Airplane_D.webp"
+  },
+  "AlienSpider.png": {
+   "bytes_src": 4618,
+   "bytes_web": 1664,
+   "resumed": true,
+   "web": "textures/AlienSpider.webp"
+  },
+  "AmbientOcculsion.png": {
+   "bytes_src": 43144,
+   "bytes_web": 6930,
+   "resumed": true,
+   "web": "textures/AmbientOcculsion.webp"
+  },
+  "Anti-Aliasing.png": {
+   "bytes_src": 42977,
+   "bytes_web": 7740,
+   "resumed": true,
+   "web": "textures/Anti-Aliasing.webp"
+  },
+  "AppIcons.png": {
+   "bytes_src": 141756,
+   "bytes_web": 41696,
+   "resumed": true,
+   "web": "textures/AppIcons.webp"
+  },
+  "Arc01_Preview.png": {
+   "bytes_src": 28167,
+   "bytes_web": 7824,
+   "resumed": true,
+   "web": "textures/Arc01_Preview.webp"
+  },
+  "AreaTex.png": {
+   "bytes_src": 31486,
+   "bytes_web": 6864,
+   "resumed": true,
+   "web": "textures/AreaTex.webp"
+  },
+  "AreaTex_1.png": {
+   "bytes_src": 31486,
+   "bytes_web": 6864,
+   "resumed": true,
+   "web": "textures/AreaTex_1.webp"
+  },
+  "Attack.png": {
+   "bytes_src": 11471,
+   "bytes_web": 4326,
+   "resumed": true,
+   "web": "textures/Attack.webp"
+  },
+  "Attack_1.png": {
+   "bytes_src": 17986,
+   "bytes_web": 5340,
+   "resumed": true,
+   "web": "textures/Attack_1.webp"
+  },
+  "BackDropF.png": {
+   "bytes_src": 64503,
+   "bytes_web": 14830,
+   "resumed": true,
+   "web": "textures/BackDropF.webp"
+  },
+  "BackdropFacade.png": {
+   "bytes_src": 22644,
+   "bytes_web": 7082,
+   "resumed": true,
+   "web": "textures/BackdropFacade.webp"
+  },
+  "Background.png": {
+   "bytes_src": 669,
+   "bytes_web": 386,
+   "resumed": true,
+   "web": "textures/Background.webp"
+  },
+  "BaggyFit_AtlasD.png": {
+   "bytes_src": 786862,
+   "bytes_web": 112344,
+   "resumed": true,
+   "web": "textures/BaggyFit_AtlasD.webp"
+  },
+  "Bar.png": {
+   "bytes_src": 554,
+   "bytes_web": 334,
+   "resumed": true,
+   "web": "textures/Bar.webp"
+  },
+  "Base.png": {
+   "bytes_src": 1145,
+   "bytes_web": 426,
+   "resumed": true,
+   "web": "textures/Base.webp"
+  },
+  "BaseLOD.png": {
+   "bytes_src": 1812,
+   "bytes_web": 182,
+   "resumed": true,
+   "web": "textures/BaseLOD.webp"
+  },
+  "Base_Outline.png": {
+   "bytes_src": 1445,
+   "bytes_web": 530,
+   "resumed": true,
+   "web": "textures/Base_Outline.webp"
+  },
+  "Base_Outline2.png": {
+   "bytes_src": 1662,
+   "bytes_web": 558,
+   "resumed": true,
+   "web": "textures/Base_Outline2.webp"
+  },
+  "Bat.png": {
+   "bytes_src": 6887,
+   "bytes_web": 1102,
+   "resumed": true,
+   "web": "textures/Bat.webp"
+  },
+  "Beanie_Preview.png": {
+   "bytes_src": 30110,
+   "bytes_web": 5670,
+   "resumed": true,
+   "web": "textures/Beanie_Preview.webp"
+  },
+  "BillboardAtlas.png": {
+   "bytes_src": 1062771,
+   "bytes_web": 266168,
+   "resumed": true,
+   "web": "textures/BillboardAtlas.webp"
+  },
+  "Billboard_img.png": {
+   "bytes_src": 40718,
+   "bytes_web": 1818,
+   "resumed": true,
+   "web": "textures/Billboard_img.webp"
+  },
+  "Blimp_D.png": {
+   "bytes_src": 32530,
+   "bytes_web": 5118,
+   "resumed": true,
+   "web": "textures/Blimp_D.webp"
+  },
+  "Blinds.png": {
+   "bytes_src": 7507,
+   "bytes_web": 920,
+   "resumed": true,
+   "web": "textures/Blinds.webp"
+  },
+  "BlinkEye.png": {
+   "bytes_src": 5552,
+   "bytes_web": 3176,
+   "resumed": true,
+   "web": "textures/BlinkEye.webp"
+  },
+  "Blob.png": {
+   "bytes_src": 12913,
+   "bytes_web": 6220,
+   "resumed": true,
+   "web": "textures/Blob.webp"
+  },
+  "Bloom.png": {
+   "bytes_src": 47479,
+   "bytes_web": 9642,
+   "resumed": true,
+   "web": "textures/Bloom.webp"
+  },
+  "Bridge.png": {
+   "bytes_src": 625644,
+   "bytes_web": 79880,
+   "resumed": true,
+   "web": "textures/Bridge.webp"
+  },
+  "Bridge2.png": {
+   "bytes_src": 628484,
+   "bytes_web": 86732,
+   "resumed": true,
+   "web": "textures/Bridge2.webp"
+  },
+  "BridgeLOD.png": {
+   "bytes_src": 286958,
+   "bytes_web": 51742,
+   "resumed": true,
+   "web": "textures/BridgeLOD.webp"
+  },
+  "Brightness.png": {
+   "bytes_src": 38247,
+   "bytes_web": 6372,
+   "resumed": true,
+   "web": "textures/Brightness.webp"
+  },
+  "Brush.png": {
+   "bytes_src": 15734,
+   "bytes_web": 7416,
+   "resumed": true,
+   "web": "textures/Brush.webp"
+  },
+  "BrushHeight.png": {
+   "bytes_src": 57926,
+   "bytes_web": 8104,
+   "resumed": true,
+   "web": "textures/BrushHeight.webp"
+  },
+  "Brush_1.png": {
+   "bytes_src": 13669,
+   "bytes_web": 3670,
+   "resumed": true,
+   "web": "textures/Brush_1.webp"
+  },
+  "Bubble.png": {
+   "bytes_src": 8106,
+   "bytes_web": 2256,
+   "resumed": true,
+   "web": "textures/Bubble.webp"
+  },
+  "BulletTrail.png": {
+   "bytes_src": 1584,
+   "bytes_web": 838,
+   "resumed": true,
+   "web": "textures/BulletTrail.webp"
+  },
+  "Button4_Fill.png": {
+   "bytes_src": 1297,
+   "bytes_web": 610,
+   "resumed": true,
+   "web": "textures/Button4_Fill.webp"
+  },
+  "Buttons_Atlas.png": {
+   "bytes_src": 51571,
+   "bytes_web": 18120,
+   "resumed": true,
+   "web": "textures/Buttons_Atlas.webp"
+  },
+  "Cap.png": {
+   "bytes_src": 2069,
+   "bytes_web": 952,
+   "resumed": true,
+   "web": "textures/Cap.webp"
+  },
+  "Cap_Preview.png": {
+   "bytes_src": 18335,
+   "bytes_web": 4078,
+   "resumed": true,
+   "web": "textures/Cap_Preview.webp"
+  },
+  "Car_Light.png": {
+   "bytes_src": 2003,
+   "bytes_web": 1116,
+   "resumed": true,
+   "web": "textures/Car_Light.webp"
+  },
+  "Car_Shadow.png": {
+   "bytes_src": 1516,
+   "bytes_web": 262,
+   "resumed": true,
+   "web": "textures/Car_Shadow.webp"
+  },
+  "Cars_Menu.png": {
+   "bytes_src": 36039,
+   "bytes_web": 8630,
+   "resumed": true,
+   "web": "textures/Cars_Menu.webp"
+  },
+  "Caution.png": {
+   "bytes_src": 4625,
+   "bytes_web": 2068,
+   "resumed": true,
+   "web": "textures/Caution.webp"
+  },
+  "ChallengeSelection.png": {
+   "bytes_src": 66668,
+   "bytes_web": 29734,
+   "resumed": true,
+   "web": "textures/ChallengeSelection.webp"
+  },
+  "ChallengeUI.png": {
+   "bytes_src": 27637,
+   "bytes_web": 10028,
+   "resumed": true,
+   "web": "textures/ChallengeUI.webp"
+  },
+  "CheckpointSpark_Particle.png": {
+   "bytes_src": 14096,
+   "bytes_web": 2168,
+   "resumed": true,
+   "web": "textures/CheckpointSpark_Particle.webp"
+  },
+  "Circle.png": {
+   "bytes_src": 4854,
+   "bytes_web": 1966,
+   "resumed": true,
+   "web": "textures/Circle.webp"
+  },
+  "Circle10.png": {
+   "bytes_src": 12224,
+   "bytes_web": 6344,
+   "resumed": true,
+   "web": "textures/Circle10.webp"
+  },
+  "Circle5.png": {
+   "bytes_src": 25186,
+   "bytes_web": 13194,
+   "resumed": true,
+   "web": "textures/Circle5.webp"
+  },
+  "Circle50.png": {
+   "bytes_src": 12026,
+   "bytes_web": 6134,
+   "resumed": true,
+   "web": "textures/Circle50.webp"
+  },
+  "CircleLoader.png": {
+   "bytes_src": 1746,
+   "bytes_web": 972,
+   "resumed": true,
+   "web": "textures/CircleLoader.webp"
+  },
+  "Circle_Ring.png": {
+   "bytes_src": 8716,
+   "bytes_web": 4186,
+   "resumed": true,
+   "web": "textures/Circle_Ring.webp"
+  },
+  "Classic_Preview.png": {
+   "bytes_src": 41499,
+   "bytes_web": 9302,
+   "resumed": true,
+   "web": "textures/Classic_Preview.webp"
+  },
+  "Clear.png": {
+   "bytes_src": 1457,
+   "bytes_web": 746,
+   "resumed": true,
+   "web": "textures/Clear.webp"
+  },
+  "Clock.png": {
+   "bytes_src": 5714,
+   "bytes_web": 1946,
+   "resumed": true,
+   "web": "textures/Clock.webp"
+  },
+  "CloudSave.png": {
+   "bytes_src": 1784,
+   "bytes_web": 868,
+   "resumed": true,
+   "web": "textures/CloudSave.webp"
+  },
+  "Community.png": {
+   "bytes_src": 2955,
+   "bytes_web": 1188,
+   "resumed": true,
+   "web": "textures/Community.webp"
+  },
+  "Compass_-_Copy.png": {
+   "bytes_src": 1625,
+   "bytes_web": 856,
+   "resumed": true,
+   "web": "textures/Compass_-_Copy.webp"
+  },
+  "CompletedScreen.png": {
+   "bytes_src": 109892,
+   "bytes_web": 39206,
+   "resumed": true,
+   "web": "textures/CompletedScreen.webp"
+  },
+  "Container.png": {
+   "bytes_src": 19089,
+   "bytes_web": 9472,
+   "resumed": true,
+   "web": "textures/Container.webp"
+  },
+  "Contrast.png": {
+   "bytes_src": 40241,
+   "bytes_web": 6496,
+   "resumed": true,
+   "web": "textures/Contrast.webp"
+  },
+  "Coolvetica_Rg_SDF_Atlas.png": {
+   "bytes_src": 40380,
+   "bytes_web": 25344,
+   "resumed": true,
+   "web": "textures/Coolvetica_Rg_SDF_Atlas.webp"
+  },
+  "Counter.png": {
+   "bytes_src": 13336,
+   "bytes_web": 7132,
+   "resumed": true,
+   "web": "textures/Counter.webp"
+  },
+  "Crack_D.png": {
+   "bytes_src": 86505,
+   "bytes_web": 19232,
+   "resumed": true,
+   "web": "textures/Crack_D.webp"
+  },
+  "Crack_Splash.png": {
+   "bytes_src": 108192,
+   "bytes_web": 34760,
+   "resumed": true,
+   "web": "textures/Crack_Splash.webp"
+  },
+  "Creatures_eggs_09_Spec.png": {
+   "bytes_src": 127411,
+   "bytes_web": 44192,
+   "resumed": true,
+   "web": "textures/Creatures_eggs_09_Spec.webp"
+  },
+  "Credits.png": {
+   "bytes_src": 5397,
+   "bytes_web": 1754,
+   "resumed": true,
+   "web": "textures/Credits.webp"
+  },
+  "Credits_M.png": {
+   "bytes_src": 20043,
+   "bytes_web": 7354,
+   "resumed": true,
+   "web": "textures/Credits_M.webp"
+  },
+  "CustomLighting.png": {
+   "bytes_src": 48419,
+   "bytes_web": 14326,
+   "resumed": true,
+   "web": "textures/CustomLighting.webp"
+  },
+  "DamagedSuit.png": {
+   "bytes_src": 476293,
+   "bytes_web": 62974,
+   "resumed": true,
+   "web": "textures/DamagedSuit.webp"
+  },
+  "DamagedSuit_N.png": {
+   "bytes_src": 322130,
+   "bytes_web": 138578,
+   "resumed": true,
+   "web": "textures/DamagedSuit_N.webp"
+  },
+  "DashArrow.png": {
+   "bytes_src": 3432,
+   "bytes_web": 1872,
+   "resumed": true,
+   "web": "textures/DashArrow.webp"
+  },
+  "Default-Particle.png": {
+   "bytes_src": 4214,
+   "bytes_web": 1208,
+   "resumed": true,
+   "web": "textures/Default-Particle.webp"
+  },
+  "DefaultHeightMapMin.png": {
+   "bytes_src": 854,
+   "bytes_web": 178,
+   "resumed": true,
+   "web": "textures/DefaultHeightMapMin.webp"
+  },
+  "DefaultNormal.png": {
+   "bytes_src": 207,
+   "bytes_web": 44,
+   "resumed": true,
+   "web": "textures/DefaultNormal.webp"
+  },
+  "Delta20.png": {
+   "bytes_src": 55387,
+   "bytes_web": 11714,
+   "resumed": true,
+   "web": "textures/Delta20.webp"
+  },
+  "Difficulty.png": {
+   "bytes_src": 35044,
+   "bytes_web": 5788,
+   "resumed": true,
+   "web": "textures/Difficulty.webp"
+  },
+  "Dirt.png": {
+   "bytes_src": 347424,
+   "bytes_web": 20272,
+   "resumed": true,
+   "web": "textures/Dirt.webp"
+  },
+  "DirtPile.png": {
+   "bytes_src": 112203,
+   "bytes_web": 21856,
+   "resumed": true,
+   "web": "textures/DirtPile.webp"
+  },
+  "DivideMask.png": {
+   "bytes_src": 216,
+   "bytes_web": 128,
+   "resumed": true,
+   "web": "textures/DivideMask.webp"
+  },
+  "DodgeF.png": {
+   "bytes_src": 6638,
+   "bytes_web": 2382,
+   "resumed": true,
+   "web": "textures/DodgeF.webp"
+  },
+  "DodgeTutorial.png": {
+   "bytes_src": 38512,
+   "bytes_web": 9782,
+   "resumed": true,
+   "web": "textures/DodgeTutorial.webp"
+  },
+  "DoubleGradient_2.png": {
+   "bytes_src": 1134,
+   "bytes_web": 616,
+   "resumed": true,
+   "web": "textures/DoubleGradient_2.webp"
+  },
+  "DoubleGradient_3.png": {
+   "bytes_src": 1323,
+   "bytes_web": 628,
+   "resumed": true,
+   "web": "textures/DoubleGradient_3.webp"
+  },
+  "DoubleGradient_4.png": {
+   "bytes_src": 1100,
+   "bytes_web": 606,
+   "resumed": true,
+   "web": "textures/DoubleGradient_4.webp"
+  },
+  "DownTown.png": {
+   "bytes_src": 1438968,
+   "bytes_web": 221672,
+   "resumed": true,
+   "web": "textures/DownTown.webp"
+  },
+  "Downtown_Highrise_LOD.png": {
+   "bytes_src": 156626,
+   "bytes_web": 44894,
+   "resumed": true,
+   "web": "textures/Downtown_Highrise_LOD.webp"
+  },
+  "Downtown_LOD.png": {
+   "bytes_src": 1412041,
+   "bytes_web": 289052,
+   "resumed": true,
+   "web": "textures/Downtown_LOD.webp"
+  },
+  "DrawDistance.png": {
+   "bytes_src": 35086,
+   "bytes_web": 5878,
+   "resumed": true,
+   "web": "textures/DrawDistance.webp"
+  },
+  "DummyFuser_F.png": {
+   "bytes_src": 1629632,
+   "bytes_web": 771628,
+   "resumed": true,
+   "web": "textures/DummyFuser_F.webp"
+  },
+  "DummyFuser_Preview.png": {
+   "bytes_src": 53674,
+   "bytes_web": 9798,
+   "resumed": true,
+   "web": "textures/DummyFuser_Preview.webp"
+  },
+  "Edges_SDF_Atlas.png": {
+   "bytes_src": 33574,
+   "bytes_web": 18758,
+   "resumed": true,
+   "web": "textures/Edges_SDF_Atlas.webp"
+  },
+  "Electric.png": {
+   "bytes_src": 3983,
+   "bytes_web": 2364,
+   "resumed": true,
+   "web": "textures/Electric.webp"
+  },
+  "ElectricParticle.png": {
+   "bytes_src": 144415,
+   "bytes_web": 57792,
+   "resumed": true,
+   "web": "textures/ElectricParticle.webp"
+  },
+  "ElectricParticle2.png": {
+   "bytes_src": 112079,
+   "bytes_web": 35316,
+   "resumed": true,
+   "web": "textures/ElectricParticle2.webp"
+  },
+  "ElectricParticle_Spark.png": {
+   "bytes_src": 4266,
+   "bytes_web": 2104,
+   "resumed": true,
+   "web": "textures/ElectricParticle_Spark.webp"
+  },
+  "EmojiOne.png": {
+   "bytes_src": 152347,
+   "bytes_web": 42130,
+   "resumed": true,
+   "web": "textures/EmojiOne.webp"
+  },
+  "EscToExit_Text.png": {
+   "bytes_src": 2981,
+   "bytes_web": 3174,
+   "resumed": true,
+   "web": "textures/EscToExit_Text.webp"
+  },
+  "EscToExit_back.png": {
+   "bytes_src": 5002,
+   "bytes_web": 2290,
+   "resumed": true,
+   "web": "textures/EscToExit_back.webp"
+  },
+  "Evening_F.png": {
+   "bytes_src": 780305,
+   "bytes_web": 62668,
+   "resumed": true,
+   "web": "textures/Evening_F.webp"
+  },
+  "Explosion.png": {
+   "bytes_src": 258808,
+   "bytes_web": 86340,
+   "resumed": true,
+   "web": "textures/Explosion.webp"
+  },
+  "ExplosionGlow.png": {
+   "bytes_src": 1077,
+   "bytes_web": 176,
+   "resumed": true,
+   "web": "textures/ExplosionGlow.webp"
+  },
+  "ExplosionSmoke.png": {
+   "bytes_src": 23268,
+   "bytes_web": 7640,
+   "resumed": true,
+   "web": "textures/ExplosionSmoke.webp"
+  },
+  "ExplosionSpike.png": {
+   "bytes_src": 4735,
+   "bytes_web": 1658,
+   "resumed": true,
+   "web": "textures/ExplosionSpike.webp"
+  },
+  "FOV.png": {
+   "bytes_src": 35869,
+   "bytes_web": 5898,
+   "resumed": true,
+   "web": "textures/FOV.webp"
+  },
+  "Facade_Decal.png": {
+   "bytes_src": 414551,
+   "bytes_web": 182888,
+   "resumed": true,
+   "web": "textures/Facade_Decal.webp"
+  },
+  "FakeReflection.png": {
+   "bytes_src": 27180,
+   "bytes_web": 1588,
+   "resumed": true,
+   "web": "textures/FakeReflection.webp"
+  },
+  "Fan.png": {
+   "bytes_src": 6218,
+   "bytes_web": 2510,
+   "resumed": true,
+   "web": "textures/Fan.webp"
+  },
+  "FanArts.png": {
+   "bytes_src": 292410,
+   "bytes_web": 59544,
+   "resumed": true,
+   "web": "textures/FanArts.webp"
+  },
+  "Fan_Grill.png": {
+   "bytes_src": 35532,
+   "bytes_web": 13670,
+   "resumed": true,
+   "web": "textures/Fan_Grill.webp"
+  },
+  "FastShadow.png": {
+   "bytes_src": 7256,
+   "bytes_web": 2248,
+   "resumed": true,
+   "web": "textures/FastShadow.webp"
+  },
+  "FeatherSequence.png": {
+   "bytes_src": 27910,
+   "bytes_web": 11240,
+   "resumed": true,
+   "web": "textures/FeatherSequence.webp"
+  },
+  "Female_Var01.png": {
+   "bytes_src": 292041,
+   "bytes_web": 31962,
+   "resumed": true,
+   "web": "textures/Female_Var01.webp"
+  },
+  "Female_Var01_LOD.png": {
+   "bytes_src": 28329,
+   "bytes_web": 9396,
+   "resumed": true,
+   "web": "textures/Female_Var01_LOD.webp"
+  },
+  "Female_Var01_Texture.png": {
+   "bytes_src": 309045,
+   "bytes_web": 25914,
+   "resumed": true,
+   "web": "textures/Female_Var01_Texture.webp"
+  },
+  "Female_Var02.png": {
+   "bytes_src": 270141,
+   "bytes_web": 28242,
+   "resumed": true,
+   "web": "textures/Female_Var02.webp"
+  },
+  "Female_Var02_LOD.png": {
+   "bytes_src": 30482,
+   "bytes_web": 10664,
+   "resumed": true,
+   "web": "textures/Female_Var02_LOD.webp"
+  },
+  "Female_Var02_Texture.png": {
+   "bytes_src": 267900,
+   "bytes_web": 20484,
+   "resumed": true,
+   "web": "textures/Female_Var02_Texture.webp"
+  },
+  "Fight.png": {
+   "bytes_src": 9024,
+   "bytes_web": 2942,
+   "resumed": true,
+   "web": "textures/Fight.webp"
+  },
+  "FinRoom_Atlas.png": {
+   "bytes_src": 3672043,
+   "bytes_web": 248116,
+   "resumed": true,
+   "web": "textures/FinRoom_Atlas.webp"
+  },
+  "FinRoom_Lightmap.png": {
+   "bytes_src": 3244357,
+   "bytes_web": 157664,
+   "resumed": true,
+   "web": "textures/FinRoom_Lightmap.webp"
+  },
+  "Fire_Sheet.png": {
+   "bytes_src": 221946,
+   "bytes_web": 62214,
+   "resumed": true,
+   "web": "textures/Fire_Sheet.webp"
+  },
+  "Fireworks_-_Glow_-_TEX.png": {
+   "bytes_src": 776,
+   "bytes_web": 422,
+   "resumed": true,
+   "web": "textures/Fireworks_-_Glow_-_TEX.webp"
+  },
+  "Fireworks_-_Glow_-_TEX_4x4.png": {
+   "bytes_src": 8305,
+   "bytes_web": 3516,
+   "resumed": true,
+   "web": "textures/Fireworks_-_Glow_-_TEX_4x4.webp"
+  },
+  "Fireworks_-_Trail_-_TEX.png": {
+   "bytes_src": 14155,
+   "bytes_web": 6684,
+   "resumed": true,
+   "web": "textures/Fireworks_-_Trail_-_TEX.webp"
+  },
+  "FlimNoise.png": {
+   "bytes_src": 79551,
+   "bytes_web": 48482,
+   "resumed": true,
+   "web": "textures/FlimNoise.webp"
+  },
+  "Floor.png": {
+   "bytes_src": 323211,
+   "bytes_web": 142076,
+   "resumed": true,
+   "web": "textures/Floor.webp"
+  },
+  "FrameRate.png": {
+   "bytes_src": 6248,
+   "bytes_web": 2008,
+   "resumed": true,
+   "web": "textures/FrameRate.webp"
+  },
+  "FreeStoryMode.png": {
+   "bytes_src": 596210,
+   "bytes_web": 61370,
+   "resumed": true,
+   "web": "textures/FreeStoryMode.webp"
+  },
+  "FuserClaus_D.png": {
+   "bytes_src": 923605,
+   "bytes_web": 70368,
+   "resumed": true,
+   "web": "textures/FuserClaus_D.webp"
+  },
+  "FuserClaus_N.png": {
+   "bytes_src": 1300379,
+   "bytes_web": 460942,
+   "resumed": true,
+   "web": "textures/FuserClaus_N.webp"
+  },
+  "FuserClaus_Preview.png": {
+   "bytes_src": 49403,
+   "bytes_web": 8884,
+   "resumed": true,
+   "web": "textures/FuserClaus_Preview.webp"
+  },
+  "FuserFace.png": {
+   "bytes_src": 3501,
+   "bytes_web": 1338,
+   "resumed": true,
+   "web": "textures/FuserFace.webp"
+  },
+  "Gamepad_D.png": {
+   "bytes_src": 104731,
+   "bytes_web": 41592,
+   "resumed": true,
+   "web": "textures/Gamepad_D.webp"
+  },
+  "GeneFuser_Preview.png": {
+   "bytes_src": 53509,
+   "bytes_web": 10036,
+   "resumed": true,
+   "web": "textures/GeneFuser_Preview.webp"
+  },
+  "Github.png": {
+   "bytes_src": 3274,
+   "bytes_web": 1556,
+   "resumed": true,
+   "web": "textures/Github.webp"
+  },
+  "Glide.png": {
+   "bytes_src": 8848,
+   "bytes_web": 2906,
+   "resumed": true,
+   "web": "textures/Glide.webp"
+  },
+  "Glide2.png": {
+   "bytes_src": 320897,
+   "bytes_web": 43838,
+   "resumed": true,
+   "web": "textures/Glide2.webp"
+  },
+  "Goggles.png": {
+   "bytes_src": 347416,
+   "bytes_web": 121380,
+   "resumed": true,
+   "web": "textures/Goggles.webp"
+  },
+  "Grafitti.png": {
+   "bytes_src": 2042457,
+   "bytes_web": 748280,
+   "resumed": true,
+   "web": "textures/Grafitti.webp"
+  },
+  "Granada_albedo.png": {
+   "bytes_src": 16191,
+   "bytes_web": 1064,
+   "resumed": true,
+   "web": "textures/Granada_albedo.webp"
+  },
+  "GraphicsSetPreview.png": {
+   "bytes_src": 777331,
+   "bytes_web": 59522,
+   "resumed": true,
+   "web": "textures/GraphicsSetPreview.webp"
+  },
+  "Grid.png": {
+   "bytes_src": 5199,
+   "bytes_web": 372,
+   "resumed": true,
+   "web": "textures/Grid.webp"
+  },
+  "Grid_1.png": {
+   "bytes_src": 859,
+   "bytes_web": 230,
+   "resumed": true,
+   "web": "textures/Grid_1.webp"
+  },
+  "HackFrequency.png": {
+   "bytes_src": 100389,
+   "bytes_web": 39740,
+   "resumed": true,
+   "web": "textures/HackFrequency.webp"
+  },
+  "Halo.png": {
+   "bytes_src": 2337,
+   "bytes_web": 1268,
+   "resumed": true,
+   "web": "textures/Halo.webp"
+  },
+  "Hand.png": {
+   "bytes_src": 7264,
+   "bytes_web": 2348,
+   "resumed": true,
+   "web": "textures/Hand.webp"
+  },
+  "HandPrint.png": {
+   "bytes_src": 1344,
+   "bytes_web": 654,
+   "resumed": true,
+   "web": "textures/HandPrint.webp"
+  },
+  "Heart.png": {
+   "bytes_src": 1185,
+   "bytes_web": 584,
+   "resumed": true,
+   "web": "textures/Heart.webp"
+  },
+  "Heart_Outline.png": {
+   "bytes_src": 3905,
+   "bytes_web": 2058,
+   "resumed": true,
+   "web": "textures/Heart_Outline.webp"
+  },
+  "HiPaint_1753935800797_2.png": {
+   "bytes_src": 62579,
+   "bytes_web": 5716,
+   "resumed": true,
+   "web": "textures/HiPaint_1753935800797_2.webp"
+  },
+  "HighBolt_D.png": {
+   "bytes_src": 170515,
+   "bytes_web": 28392,
+   "resumed": true,
+   "web": "textures/HighBolt_D.webp"
+  },
+  "HighBolt_N.png": {
+   "bytes_src": 438627,
+   "bytes_web": 183574,
+   "resumed": true,
+   "web": "textures/HighBolt_N.webp"
+  },
+  "HighBolt_Preview.png": {
+   "bytes_src": 50725,
+   "bytes_web": 11198,
+   "resumed": true,
+   "web": "textures/HighBolt_Preview.webp"
+  },
+  "HighRise.png": {
+   "bytes_src": 1037069,
+   "bytes_web": 116178,
+   "resumed": true,
+   "web": "textures/HighRise.webp"
+  },
+  "Highrise_LOD.png": {
+   "bytes_src": 1219003,
+   "bytes_web": 293726,
+   "resumed": true,
+   "web": "textures/Highrise_LOD.webp"
+  },
+  "Holo.png": {
+   "bytes_src": 4326,
+   "bytes_web": 1312,
+   "resumed": true,
+   "web": "textures/Holo.webp"
+  },
+  "HomeMade_Previw.png": {
+   "bytes_src": 56493,
+   "bytes_web": 9664,
+   "resumed": true,
+   "web": "textures/HomeMade_Previw.webp"
+  },
+  "Homemade_D.png": {
+   "bytes_src": 598539,
+   "bytes_web": 59746,
+   "resumed": true,
+   "web": "textures/Homemade_D.webp"
+  },
+  "Homemade_N.png": {
+   "bytes_src": 705994,
+   "bytes_web": 265330,
+   "resumed": true,
+   "web": "textures/Homemade_N.webp"
+  },
+  "HoodFuser_Preview.png": {
+   "bytes_src": 43342,
+   "bytes_web": 7858,
+   "resumed": true,
+   "web": "textures/HoodFuser_Preview.webp"
+  },
+  "Hoodie_Preview.png": {
+   "bytes_src": 31033,
+   "bytes_web": 6208,
+   "resumed": true,
+   "web": "textures/Hoodie_Preview.webp"
+  },
+  "Iguana.png": {
+   "bytes_src": 70180,
+   "bytes_web": 23354,
+   "resumed": true,
+   "web": "textures/Iguana.webp"
+  },
+  "IguanaDrippin.png": {
+   "bytes_src": 116216,
+   "bytes_web": 38862,
+   "resumed": true,
+   "web": "textures/IguanaDrippin.webp"
+  },
+  "IguanaWalking.png": {
+   "bytes_src": 23395,
+   "bytes_web": 7828,
+   "resumed": true,
+   "web": "textures/IguanaWalking.webp"
+  },
+  "Iguana_D.png": {
+   "bytes_src": 2108421,
+   "bytes_web": 797220,
+   "resumed": true,
+   "web": "textures/Iguana_D.webp"
+  },
+  "Iguana_N.png": {
+   "bytes_src": 1728586,
+   "bytes_web": 650654,
+   "resumed": true,
+   "web": "textures/Iguana_N.webp"
+  },
+  "InputFieldBackground.png": {
+   "bytes_src": 806,
+   "bytes_web": 432,
+   "resumed": true,
+   "web": "textures/InputFieldBackground.webp"
+  },
+  "InteriorMapping.png": {
+   "bytes_src": 342897,
+   "bytes_web": 73752,
+   "resumed": true,
+   "web": "textures/InteriorMapping.webp"
+  },
+  "InteriorMapping_1.png": {
+   "bytes_src": 37127,
+   "bytes_web": 5508,
+   "resumed": true,
+   "web": "textures/InteriorMapping_1.webp"
+  },
+  "JackOFuser_Preview.png": {
+   "bytes_src": 65094,
+   "bytes_web": 10746,
+   "resumed": true,
+   "web": "textures/JackOFuser_Preview.webp"
+  },
+  "JackoFuser_D.png": {
+   "bytes_src": 531605,
+   "bytes_web": 34068,
+   "resumed": true,
+   "web": "textures/JackoFuser_D.webp"
+  },
+  "JackoFuser_N.png": {
+   "bytes_src": 806846,
+   "bytes_web": 293228,
+   "resumed": true,
+   "web": "textures/JackoFuser_N.webp"
+  },
+  "JacksonFuser.png": {
+   "bytes_src": 759678,
+   "bytes_web": 75190,
+   "resumed": true,
+   "web": "textures/JacksonFuser.webp"
+  },
+  "JacksonFuser_N.png": {
+   "bytes_src": 1203092,
+   "bytes_web": 466166,
+   "resumed": true,
+   "web": "textures/JacksonFuser_N.webp"
+  },
+  "JacksonFuser_Preview.png": {
+   "bytes_src": 63179,
+   "bytes_web": 12128,
+   "resumed": true,
+   "web": "textures/JacksonFuser_Preview.webp"
+  },
+  "Jump_1.png": {
+   "bytes_src": 7783,
+   "bytes_web": 2666,
+   "resumed": true,
+   "web": "textures/Jump_1.webp"
+  },
+  "Knob.png": {
+   "bytes_src": 2095,
+   "bytes_web": 704,
+   "resumed": true,
+   "web": "textures/Knob.webp"
+  },
+  "LDR_LLL1_0.png": {
+   "bytes_src": 6461,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_0.webp"
+  },
+  "LDR_LLL1_0_1.png": {
+   "bytes_src": 100272,
+   "bytes_web": 65742,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_0_1.webp"
+  },
+  "LDR_LLL1_1.png": {
+   "bytes_src": 100222,
+   "bytes_web": 65742,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_1.webp"
+  },
+  "LDR_LLL1_10.png": {
+   "bytes_src": 6461,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_10.webp"
+  },
+  "LDR_LLL1_11.png": {
+   "bytes_src": 6467,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_11.webp"
+  },
+  "LDR_LLL1_12.png": {
+   "bytes_src": 6490,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_12.webp"
+  },
+  "LDR_LLL1_13.png": {
+   "bytes_src": 6481,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_13.webp"
+  },
+  "LDR_LLL1_14.png": {
+   "bytes_src": 6476,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_14.webp"
+  },
+  "LDR_LLL1_15.png": {
+   "bytes_src": 6486,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_15.webp"
+  },
+  "LDR_LLL1_16.png": {
+   "bytes_src": 6467,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_16.webp"
+  },
+  "LDR_LLL1_17.png": {
+   "bytes_src": 6469,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_17.webp"
+  },
+  "LDR_LLL1_18.png": {
+   "bytes_src": 6470,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_18.webp"
+  },
+  "LDR_LLL1_19.png": {
+   "bytes_src": 6477,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_19.webp"
+  },
+  "LDR_LLL1_1_1.png": {
+   "bytes_src": 6487,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_1_1.webp"
+  },
+  "LDR_LLL1_2.png": {
+   "bytes_src": 100298,
+   "bytes_web": 65742,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_2.webp"
+  },
+  "LDR_LLL1_20.png": {
+   "bytes_src": 6483,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_20.webp"
+  },
+  "LDR_LLL1_21.png": {
+   "bytes_src": 6473,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_21.webp"
+  },
+  "LDR_LLL1_22.png": {
+   "bytes_src": 6497,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_22.webp"
+  },
+  "LDR_LLL1_23.png": {
+   "bytes_src": 6471,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_23.webp"
+  },
+  "LDR_LLL1_24.png": {
+   "bytes_src": 6493,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_24.webp"
+  },
+  "LDR_LLL1_25.png": {
+   "bytes_src": 6474,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_25.webp"
+  },
+  "LDR_LLL1_26.png": {
+   "bytes_src": 6483,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_26.webp"
+  },
+  "LDR_LLL1_27.png": {
+   "bytes_src": 6459,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_27.webp"
+  },
+  "LDR_LLL1_28.png": {
+   "bytes_src": 6476,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_28.webp"
+  },
+  "LDR_LLL1_29.png": {
+   "bytes_src": 6481,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_29.webp"
+  },
+  "LDR_LLL1_2_1.png": {
+   "bytes_src": 6479,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_2_1.webp"
+  },
+  "LDR_LLL1_3.png": {
+   "bytes_src": 6463,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_3.webp"
+  },
+  "LDR_LLL1_30.png": {
+   "bytes_src": 6496,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_30.webp"
+  },
+  "LDR_LLL1_31.png": {
+   "bytes_src": 6492,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_31.webp"
+  },
+  "LDR_LLL1_32.png": {
+   "bytes_src": 6469,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_32.webp"
+  },
+  "LDR_LLL1_33.png": {
+   "bytes_src": 6471,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_33.webp"
+  },
+  "LDR_LLL1_34.png": {
+   "bytes_src": 6470,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_34.webp"
+  },
+  "LDR_LLL1_35.png": {
+   "bytes_src": 6486,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_35.webp"
+  },
+  "LDR_LLL1_36.png": {
+   "bytes_src": 6471,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_36.webp"
+  },
+  "LDR_LLL1_37.png": {
+   "bytes_src": 6466,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_37.webp"
+  },
+  "LDR_LLL1_38.png": {
+   "bytes_src": 6472,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_38.webp"
+  },
+  "LDR_LLL1_39.png": {
+   "bytes_src": 6473,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_39.webp"
+  },
+  "LDR_LLL1_3_1.png": {
+   "bytes_src": 100316,
+   "bytes_web": 65742,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_3_1.webp"
+  },
+  "LDR_LLL1_4.png": {
+   "bytes_src": 6467,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_4.webp"
+  },
+  "LDR_LLL1_40.png": {
+   "bytes_src": 6472,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_40.webp"
+  },
+  "LDR_LLL1_41.png": {
+   "bytes_src": 6474,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_41.webp"
+  },
+  "LDR_LLL1_42.png": {
+   "bytes_src": 6480,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_42.webp"
+  },
+  "LDR_LLL1_43.png": {
+   "bytes_src": 6481,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_43.webp"
+  },
+  "LDR_LLL1_44.png": {
+   "bytes_src": 6481,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_44.webp"
+  },
+  "LDR_LLL1_45.png": {
+   "bytes_src": 6480,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_45.webp"
+  },
+  "LDR_LLL1_46.png": {
+   "bytes_src": 6471,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_46.webp"
+  },
+  "LDR_LLL1_47.png": {
+   "bytes_src": 6472,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_47.webp"
+  },
+  "LDR_LLL1_48.png": {
+   "bytes_src": 6472,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_48.webp"
+  },
+  "LDR_LLL1_49.png": {
+   "bytes_src": 6463,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_49.webp"
+  },
+  "LDR_LLL1_4_1.png": {
+   "bytes_src": 100315,
+   "bytes_web": 65742,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_4_1.webp"
+  },
+  "LDR_LLL1_5.png": {
+   "bytes_src": 6493,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_5.webp"
+  },
+  "LDR_LLL1_50.png": {
+   "bytes_src": 6469,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_50.webp"
+  },
+  "LDR_LLL1_51.png": {
+   "bytes_src": 6470,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_51.webp"
+  },
+  "LDR_LLL1_52.png": {
+   "bytes_src": 6481,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_52.webp"
+  },
+  "LDR_LLL1_53.png": {
+   "bytes_src": 6460,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_53.webp"
+  },
+  "LDR_LLL1_54.png": {
+   "bytes_src": 6473,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_54.webp"
+  },
+  "LDR_LLL1_55.png": {
+   "bytes_src": 6480,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_55.webp"
+  },
+  "LDR_LLL1_56.png": {
+   "bytes_src": 6472,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_56.webp"
+  },
+  "LDR_LLL1_57.png": {
+   "bytes_src": 6490,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_57.webp"
+  },
+  "LDR_LLL1_58.png": {
+   "bytes_src": 6474,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_58.webp"
+  },
+  "LDR_LLL1_59.png": {
+   "bytes_src": 6471,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_59.webp"
+  },
+  "LDR_LLL1_5_1.png": {
+   "bytes_src": 100254,
+   "bytes_web": 65742,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_5_1.webp"
+  },
+  "LDR_LLL1_6.png": {
+   "bytes_src": 6477,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_6.webp"
+  },
+  "LDR_LLL1_60.png": {
+   "bytes_src": 6472,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_60.webp"
+  },
+  "LDR_LLL1_61.png": {
+   "bytes_src": 6482,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_61.webp"
+  },
+  "LDR_LLL1_62.png": {
+   "bytes_src": 6474,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_62.webp"
+  },
+  "LDR_LLL1_63.png": {
+   "bytes_src": 6472,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_63.webp"
+  },
+  "LDR_LLL1_6_1.png": {
+   "bytes_src": 100288,
+   "bytes_web": 65742,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_6_1.webp"
+  },
+  "LDR_LLL1_7.png": {
+   "bytes_src": 6461,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_7.webp"
+  },
+  "LDR_LLL1_7_1.png": {
+   "bytes_src": 100261,
+   "bytes_web": 65742,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_7_1.webp"
+  },
+  "LDR_LLL1_8.png": {
+   "bytes_src": 6471,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_8.webp"
+  },
+  "LDR_LLL1_9.png": {
+   "bytes_src": 6490,
+   "bytes_web": 4190,
+   "resumed": true,
+   "web": "textures/LDR_LLL1_9.webp"
+  },
+  "LEMONMILK-Regular_SDF_Atlas.png": {
+   "bytes_src": 40509,
+   "bytes_web": 25356,
+   "resumed": true,
+   "web": "textures/LEMONMILK-Regular_SDF_Atlas.webp"
+  },
+  "LOD.png": {
+   "bytes_src": 44924,
+   "bytes_web": 8474,
+   "resumed": true,
+   "web": "textures/LOD.webp"
+  },
+  "LOD_Traffic_1.png": {
+   "bytes_src": 2969,
+   "bytes_web": 882,
+   "resumed": true,
+   "web": "textures/LOD_Traffic_1.webp"
+  },
+  "LOD_Traffic_2.png": {
+   "bytes_src": 3614,
+   "bytes_web": 1036,
+   "resumed": true,
+   "web": "textures/LOD_Traffic_2.webp"
+  },
+  "Languages.png": {
+   "bytes_src": 48123,
+   "bytes_web": 13194,
+   "resumed": true,
+   "web": "textures/Languages.webp"
+  },
+  "Leaf.png": {
+   "bytes_src": 72496,
+   "bytes_web": 27340,
+   "resumed": true,
+   "web": "textures/Leaf.webp"
+  },
+  "Lexend-Bold_SDF_Atlas.png": {
+   "bytes_src": 42235,
+   "bytes_web": 26726,
+   "resumed": true,
+   "web": "textures/Lexend-Bold_SDF_Atlas.webp"
+  },
+  "Lexend-Medium_SDF_Atlas.png": {
+   "bytes_src": 43033,
+   "bytes_web": 26918,
+   "resumed": true,
+   "web": "textures/Lexend-Medium_SDF_Atlas.webp"
+  },
+  "LiberationSans_SDF_Atlas.png": {
+   "bytes_src": 70,
+   "bytes_web": 72,
+   "resumed": true,
+   "web": "textures/LiberationSans_SDF_Atlas.webp"
+  },
+  "LiberationSans_SDF_Atlas_1.png": {
+   "bytes_src": 427933,
+   "bytes_web": 268528,
+   "resumed": true,
+   "web": "textures/LiberationSans_SDF_Atlas_1.webp"
+  },
+  "LiberationSans_SDF_Atlas_2.png": {
+   "bytes_src": 427933,
+   "bytes_web": 268528,
+   "resumed": true,
+   "web": "textures/LiberationSans_SDF_Atlas_2.webp"
+  },
+  "Liquid01_tiled.png": {
+   "bytes_src": 34362,
+   "bytes_web": 13556,
+   "resumed": true,
+   "web": "textures/Liquid01_tiled.webp"
+  },
+  "Liquid02.png": {
+   "bytes_src": 63858,
+   "bytes_web": 33324,
+   "resumed": true,
+   "web": "textures/Liquid02.webp"
+  },
+  "Live.png": {
+   "bytes_src": 2795,
+   "bytes_web": 1450,
+   "resumed": true,
+   "web": "textures/Live.webp"
+  },
+  "Lizard.png": {
+   "bytes_src": 443877,
+   "bytes_web": 158504,
+   "resumed": true,
+   "web": "textures/Lizard.webp"
+  },
+  "LizardGranade.png": {
+   "bytes_src": 34242,
+   "bytes_web": 6226,
+   "resumed": true,
+   "web": "textures/LizardGranade.webp"
+  },
+  "Lizard_Normal.png": {
+   "bytes_src": 2206711,
+   "bytes_web": 1230834,
+   "resumed": true,
+   "web": "textures/Lizard_Normal.webp"
+  },
+  "Locator.png": {
+   "bytes_src": 709,
+   "bytes_web": 406,
+   "resumed": true,
+   "web": "textures/Locator.webp"
+  },
+  "LogoTransWhite.png": {
+   "bytes_src": 9514,
+   "bytes_web": 4198,
+   "resumed": true,
+   "web": "textures/LogoTransWhite.webp"
+  },
+  "LogoTrans_F_1.png": {
+   "bytes_src": 22729,
+   "bytes_web": 9776,
+   "resumed": true,
+   "web": "textures/LogoTrans_F_1.webp"
+  },
+  "LogoTrans_F_2.png": {
+   "bytes_src": 9301,
+   "bytes_web": 4278,
+   "resumed": true,
+   "web": "textures/LogoTrans_F_2.webp"
+  },
+  "Logo_Phone.png": {
+   "bytes_src": 6479,
+   "bytes_web": 2332,
+   "resumed": true,
+   "web": "textures/Logo_Phone.webp"
+  },
+  "Logo_YT.png": {
+   "bytes_src": 8558,
+   "bytes_web": 3686,
+   "resumed": true,
+   "web": "textures/Logo_YT.webp"
+  },
+  "MainMenuContent.png": {
+   "bytes_src": 29539,
+   "bytes_web": 10272,
+   "resumed": true,
+   "web": "textures/MainMenuContent.webp"
+  },
+  "MainMenuContent_02.png": {
+   "bytes_src": 8718,
+   "bytes_web": 3862,
+   "resumed": true,
+   "web": "textures/MainMenuContent_02.webp"
+  },
+  "Male_Var01.png": {
+   "bytes_src": 302758,
+   "bytes_web": 32258,
+   "resumed": true,
+   "web": "textures/Male_Var01.webp"
+  },
+  "Male_Var01_LOD.png": {
+   "bytes_src": 28341,
+   "bytes_web": 9518,
+   "resumed": true,
+   "web": "textures/Male_Var01_LOD.webp"
+  },
+  "Male_Var01_Texture.png": {
+   "bytes_src": 304693,
+   "bytes_web": 25490,
+   "resumed": true,
+   "web": "textures/Male_Var01_Texture.webp"
+  },
+  "Male_Var02.png": {
+   "bytes_src": 302164,
+   "bytes_web": 31866,
+   "resumed": true,
+   "web": "textures/Male_Var02.webp"
+  },
+  "Male_Var02_LOD.png": {
+   "bytes_src": 29109,
+   "bytes_web": 9710,
+   "resumed": true,
+   "web": "textures/Male_Var02_LOD.webp"
+  },
+  "Male_Var02_Texture.png": {
+   "bytes_src": 234336,
+   "bytes_web": 21658,
+   "resumed": true,
+   "web": "textures/Male_Var02_Texture.webp"
+  },
+  "Mask_Body.png": {
+   "bytes_src": 88971,
+   "bytes_web": 47860,
+   "resumed": true,
+   "web": "textures/Mask_Body.webp"
+  },
+  "Mask_Head.png": {
+   "bytes_src": 80678,
+   "bytes_web": 47844,
+   "resumed": true,
+   "web": "textures/Mask_Head.webp"
+  },
+  "MasterVolume.png": {
+   "bytes_src": 21074,
+   "bytes_web": 1820,
+   "resumed": true,
+   "web": "textures/MasterVolume.webp"
+  },
+  "Metro_D.png": {
+   "bytes_src": 1613503,
+   "bytes_web": 95216,
+   "resumed": true,
+   "web": "textures/Metro_D.webp"
+  },
+  "MichaleDance.png": {
+   "bytes_src": 156095,
+   "bytes_web": 39174,
+   "resumed": true,
+   "web": "textures/MichaleDance.webp"
+  },
+  "MidBar.png": {
+   "bytes_src": 41157,
+   "bytes_web": 19738,
+   "resumed": true,
+   "web": "textures/MidBar.webp"
+  },
+  "MidBar_Ext.png": {
+   "bytes_src": 11764,
+   "bytes_web": 5582,
+   "resumed": true,
+   "web": "textures/MidBar_Ext.webp"
+  },
+  "Minimap_1.png": {
+   "bytes_src": 111573,
+   "bytes_web": 26716,
+   "resumed": true,
+   "web": "textures/Minimap_1.webp"
+  },
+  "Mirror.png": {
+   "bytes_src": 1126,
+   "bytes_web": 576,
+   "resumed": true,
+   "web": "textures/Mirror.webp"
+  },
+  "MiscsMap.png": {
+   "bytes_src": 91732,
+   "bytes_web": 25156,
+   "resumed": true,
+   "web": "textures/MiscsMap.webp"
+  },
+  "MissionSummary.png": {
+   "bytes_src": 115480,
+   "bytes_web": 40762,
+   "resumed": true,
+   "web": "textures/MissionSummary.webp"
+  },
+  "Morning_Front_F.png": {
+   "bytes_src": 816198,
+   "bytes_web": 71700,
+   "resumed": true,
+   "web": "textures/Morning_Front_F.webp"
+  },
+  "MotionBlur.png": {
+   "bytes_src": 33688,
+   "bytes_web": 4968,
+   "resumed": true,
+   "web": "textures/MotionBlur.webp"
+  },
+  "Mr.Fuser_D.png": {
+   "bytes_src": 625737,
+   "bytes_web": 48384,
+   "resumed": true,
+   "web": "textures/Mr.Fuser_D.webp"
+  },
+  "Mr.Fuser_N.png": {
+   "bytes_src": 815781,
+   "bytes_web": 309758,
+   "resumed": true,
+   "web": "textures/Mr.Fuser_N.webp"
+  },
+  "MrFuser_Preview.png": {
+   "bytes_src": 38988,
+   "bytes_web": 7778,
+   "resumed": true,
+   "web": "textures/MrFuser_Preview.webp"
+  },
+  "MusicVolume.png": {
+   "bytes_src": 22123,
+   "bytes_web": 1986,
+   "resumed": true,
+   "web": "textures/MusicVolume.webp"
+  },
+  "MutatedBody.png": {
+   "bytes_src": 277588,
+   "bytes_web": 24620,
+   "resumed": true,
+   "web": "textures/MutatedBody.webp"
+  },
+  "NPCPopulation.png": {
+   "bytes_src": 49325,
+   "bytes_web": 9444,
+   "resumed": true,
+   "web": "textures/NPCPopulation.webp"
+  },
+  "NPCVar.png": {
+   "bytes_src": 45385,
+   "bytes_web": 8608,
+   "resumed": true,
+   "web": "textures/NPCVar.webp"
+  },
+  "NewsPaper1.png": {
+   "bytes_src": 57431,
+   "bytes_web": 9948,
+   "resumed": true,
+   "web": "textures/NewsPaper1.webp"
+  },
+  "NewsPaper2.png": {
+   "bytes_src": 61529,
+   "bytes_web": 9702,
+   "resumed": true,
+   "web": "textures/NewsPaper2.webp"
+  },
+  "NewsPaper3.png": {
+   "bytes_src": 65931,
+   "bytes_web": 12484,
+   "resumed": true,
+   "web": "textures/NewsPaper3.webp"
+  },
+  "Night_F.png": {
+   "bytes_src": 893029,
+   "bytes_web": 87282,
+   "resumed": true,
+   "web": "textures/Night_F.webp"
+  },
+  "NoiseTile_Lizzy.png": {
+   "bytes_src": 47743,
+   "bytes_web": 5644,
+   "resumed": true,
+   "web": "textures/NoiseTile_Lizzy.webp"
+  },
+  "OverCast_F.png": {
+   "bytes_src": 576754,
+   "bytes_web": 38658,
+   "resumed": true,
+   "web": "textures/OverCast_F.webp"
+  },
+  "PaperBag_Preview.png": {
+   "bytes_src": 16009,
+   "bytes_web": 3648,
+   "resumed": true,
+   "web": "textures/PaperBag_Preview.webp"
+  },
+  "ParticlePlank.png": {
+   "bytes_src": 23568,
+   "bytes_web": 2396,
+   "resumed": true,
+   "web": "textures/ParticlePlank.webp"
+  },
+  "Patg.png": {
+   "bytes_src": 1598,
+   "bytes_web": 786,
+   "resumed": true,
+   "web": "textures/Patg.webp"
+  },
+  "Patg2.png": {
+   "bytes_src": 744,
+   "bytes_web": 356,
+   "resumed": true,
+   "web": "textures/Patg2.webp"
+  },
+  "Pause.png": {
+   "bytes_src": 2574,
+   "bytes_web": 910,
+   "resumed": true,
+   "web": "textures/Pause.webp"
+  },
+  "Pavement.png": {
+   "bytes_src": 170870,
+   "bytes_web": 69276,
+   "resumed": true,
+   "web": "textures/Pavement.webp"
+  },
+  "Phone.png": {
+   "bytes_src": 16486,
+   "bytes_web": 4582,
+   "resumed": true,
+   "web": "textures/Phone.webp"
+  },
+  "Phone_(3).png": {
+   "bytes_src": 4177,
+   "bytes_web": 1534,
+   "resumed": true,
+   "web": "textures/Phone_(3).webp"
+  },
+  "Phone_1.png": {
+   "bytes_src": 17999,
+   "bytes_web": 7552,
+   "resumed": true,
+   "web": "textures/Phone_1.webp"
+  },
+  "Phone_Base_color.png": {
+   "bytes_src": 4078,
+   "bytes_web": 530,
+   "resumed": true,
+   "web": "textures/Phone_Base_color.webp"
+  },
+  "Pigeon.png": {
+   "bytes_src": 18689,
+   "bytes_web": 2138,
+   "resumed": true,
+   "web": "textures/Pigeon.webp"
+  },
+  "Pigeon_Texture.png": {
+   "bytes_src": 4694,
+   "bytes_web": 878,
+   "resumed": true,
+   "web": "textures/Pigeon_Texture.webp"
+  },
+  "PipeTexture.png": {
+   "bytes_src": 90096,
+   "bytes_web": 9922,
+   "resumed": true,
+   "web": "textures/PipeTexture.webp"
+  },
+  "Pistol.png": {
+   "bytes_src": 8147,
+   "bytes_web": 1304,
+   "resumed": true,
+   "web": "textures/Pistol.webp"
+  },
+  "PixelGlass_Preview.png": {
+   "bytes_src": 7909,
+   "bytes_web": 2774,
+   "resumed": true,
+   "web": "textures/PixelGlass_Preview.webp"
+  },
+  "PizzaDelivery.png": {
+   "bytes_src": 74997,
+   "bytes_web": 29824,
+   "resumed": true,
+   "web": "textures/PizzaDelivery.webp"
+  },
+  "PizzaDeliveryCompleted.png": {
+   "bytes_src": 104887,
+   "bytes_web": 37012,
+   "resumed": true,
+   "web": "textures/PizzaDeliveryCompleted.webp"
+  },
+  "PizzaDeliveryProp_D.png": {
+   "bytes_src": 205178,
+   "bytes_web": 64250,
+   "resumed": true,
+   "web": "textures/PizzaDeliveryProp_D.webp"
+  },
+  "PizzaSlice.png": {
+   "bytes_src": 11953,
+   "bytes_web": 4858,
+   "resumed": true,
+   "web": "textures/PizzaSlice.webp"
+  },
+  "Pizzapit.png": {
+   "bytes_src": 181074,
+   "bytes_web": 39014,
+   "resumed": true,
+   "web": "textures/Pizzapit.webp"
+  },
+  "PlaceHolder.png": {
+   "bytes_src": 6404,
+   "bytes_web": 2070,
+   "resumed": true,
+   "web": "textures/PlaceHolder.webp"
+  },
+  "Plates.png": {
+   "bytes_src": 629581,
+   "bytes_web": 235812,
+   "resumed": true,
+   "web": "textures/Plates.webp"
+  },
+  "PlayCourt.png": {
+   "bytes_src": 217430,
+   "bytes_web": 18908,
+   "resumed": true,
+   "web": "textures/PlayCourt.webp"
+  },
+  "PlayCourtLOD.png": {
+   "bytes_src": 12623,
+   "bytes_web": 2474,
+   "resumed": true,
+   "web": "textures/PlayCourtLOD.webp"
+  },
+  "PoliceCar.png": {
+   "bytes_src": 37227,
+   "bytes_web": 4898,
+   "resumed": true,
+   "web": "textures/PoliceCar.webp"
+  },
+  "PoliceCar_SBL.png": {
+   "bytes_src": 3269,
+   "bytes_web": 2160,
+   "resumed": true,
+   "web": "textures/PoliceCar_SBL.webp"
+  },
+  "PolyFuser.png": {
+   "bytes_src": 65570,
+   "bytes_web": 11748,
+   "resumed": true,
+   "web": "textures/PolyFuser.webp"
+  },
+  "PolyFuser_Preview.png": {
+   "bytes_src": 43893,
+   "bytes_web": 9460,
+   "resumed": true,
+   "web": "textures/PolyFuser_Preview.webp"
+  },
+  "PresetPreview1.png": {
+   "bytes_src": 138794,
+   "bytes_web": 16702,
+   "resumed": true,
+   "web": "textures/PresetPreview1.webp"
+  },
+  "Profile.png": {
+   "bytes_src": 31420,
+   "bytes_web": 13776,
+   "resumed": true,
+   "web": "textures/Profile.webp"
+  },
+  "Props.png": {
+   "bytes_src": 363052,
+   "bytes_web": 135256,
+   "resumed": true,
+   "web": "textures/Props.webp"
+  },
+  "Props2.png": {
+   "bytes_src": 308164,
+   "bytes_web": 123028,
+   "resumed": true,
+   "web": "textures/Props2.webp"
+  },
+  "Props2_LOD.png": {
+   "bytes_src": 19812,
+   "bytes_web": 8656,
+   "resumed": true,
+   "web": "textures/Props2_LOD.webp"
+  },
+  "Props_LOD.png": {
+   "bytes_src": 25636,
+   "bytes_web": 10848,
+   "resumed": true,
+   "web": "textures/Props_LOD.webp"
+  },
+  "PrototypeSuit.png": {
+   "bytes_src": 1214863,
+   "bytes_web": 541936,
+   "resumed": true,
+   "web": "textures/PrototypeSuit.webp"
+  },
+  "PrototypeSuit_n.png": {
+   "bytes_src": 1260635,
+   "bytes_web": 484540,
+   "resumed": true,
+   "web": "textures/PrototypeSuit_n.webp"
+  },
+  "R-USER_Games.png": {
+   "bytes_src": 10169,
+   "bytes_web": 4940,
+   "resumed": true,
+   "web": "textures/R-USER_Games.webp"
+  },
+  "Radar.png": {
+   "bytes_src": 41287,
+   "bytes_web": 6180,
+   "resumed": true,
+   "web": "textures/Radar.webp"
+  },
+  "Radial_Shine.png": {
+   "bytes_src": 106996,
+   "bytes_web": 53032,
+   "resumed": true,
+   "web": "textures/Radial_Shine.webp"
+  },
+  "Redeem.png": {
+   "bytes_src": 1239,
+   "bytes_web": 756,
+   "resumed": true,
+   "web": "textures/Redeem.webp"
+  },
+  "Redo.png": {
+   "bytes_src": 1157,
+   "bytes_web": 606,
+   "resumed": true,
+   "web": "textures/Redo.webp"
+  },
+  "Refresh.png": {
+   "bytes_src": 1518,
+   "bytes_web": 840,
+   "resumed": true,
+   "web": "textures/Refresh.webp"
+  },
+  "ReptileEye.png": {
+   "bytes_src": 427496,
+   "bytes_web": 27534,
+   "resumed": true,
+   "web": "textures/ReptileEye.webp"
+  },
+  "Reptile_2.png": {
+   "bytes_src": 20142,
+   "bytes_web": 5548,
+   "resumed": true,
+   "web": "textures/Reptile_2.webp"
+  },
+  "Reset.png": {
+   "bytes_src": 1362,
+   "bytes_web": 644,
+   "resumed": true,
+   "web": "textures/Reset.webp"
+  },
+  "Resolution.png": {
+   "bytes_src": 30977,
+   "bytes_web": 5266,
+   "resumed": true,
+   "web": "textures/Resolution.webp"
+  },
+  "Rewind.png": {
+   "bytes_src": 1602,
+   "bytes_web": 688,
+   "resumed": true,
+   "web": "textures/Rewind.webp"
+  },
+  "Road.png": {
+   "bytes_src": 155768,
+   "bytes_web": 58184,
+   "resumed": true,
+   "web": "textures/Road.webp"
+  },
+  "Rock.png": {
+   "bytes_src": 32157,
+   "bytes_web": 5000,
+   "resumed": true,
+   "web": "textures/Rock.webp"
+  },
+  "Roof.png": {
+   "bytes_src": 315127,
+   "bytes_web": 32072,
+   "resumed": true,
+   "web": "textures/Roof.webp"
+  },
+  "Roof_1.png": {
+   "bytes_src": 349848,
+   "bytes_web": 148490,
+   "resumed": true,
+   "web": "textures/Roof_1.webp"
+  },
+  "Run.png": {
+   "bytes_src": 27017,
+   "bytes_web": 6482,
+   "resumed": true,
+   "web": "textures/Run.webp"
+  },
+  "Rysen.png": {
+   "bytes_src": 58893,
+   "bytes_web": 7422,
+   "resumed": true,
+   "web": "textures/Rysen.webp"
+  },
+  "SBL_Atlas.png": {
+   "bytes_src": 110935,
+   "bytes_web": 27672,
+   "resumed": true,
+   "web": "textures/SBL_Atlas.webp"
+  },
+  "SFXVolume.png": {
+   "bytes_src": 23799,
+   "bytes_web": 2358,
+   "resumed": true,
+   "web": "textures/SFXVolume.webp"
+  },
+  "Saturation.png": {
+   "bytes_src": 38835,
+   "bytes_web": 6364,
+   "resumed": true,
+   "web": "textures/Saturation.webp"
+  },
+  "ScreenShot_Atlas.png": {
+   "bytes_src": 686965,
+   "bytes_web": 79700,
+   "resumed": true,
+   "web": "textures/ScreenShot_Atlas.webp"
+  },
+  "Screenshot_2019-11-16-17-18-45-373_com.google.android.youtube.png": {
+   "bytes_src": 10597,
+   "bytes_web": 4084,
+   "resumed": true,
+   "web": "textures/Screenshot_2019-11-16-17-18-45-373_com.google.android.youtube.webp"
+  },
+  "SearchTex.png": {
+   "bytes_src": 148,
+   "bytes_web": 136,
+   "resumed": true,
+   "web": "textures/SearchTex.webp"
+  },
+  "SearchTex_1.png": {
+   "bytes_src": 148,
+   "bytes_web": 136,
+   "resumed": true,
+   "web": "textures/SearchTex_1.webp"
+  },
+  "Sensitivity.png": {
+   "bytes_src": 27983,
+   "bytes_web": 3216,
+   "resumed": true,
+   "web": "textures/Sensitivity.webp"
+  },
+  "SettingSelections.png": {
+   "bytes_src": 82380,
+   "bytes_web": 23346,
+   "resumed": true,
+   "web": "textures/SettingSelections.webp"
+  },
+  "SettingSelections2.png": {
+   "bytes_src": 6499,
+   "bytes_web": 3148,
+   "resumed": true,
+   "web": "textures/SettingSelections2.webp"
+  },
+  "Settings-icon-symbol-vector.png": {
+   "bytes_src": 1695,
+   "bytes_web": 900,
+   "resumed": true,
+   "web": "textures/Settings-icon-symbol-vector.webp"
+  },
+  "ShadowRes.png": {
+   "bytes_src": 35263,
+   "bytes_web": 6162,
+   "resumed": true,
+   "web": "textures/ShadowRes.webp"
+  },
+  "Shadow_Distance.png": {
+   "bytes_src": 40832,
+   "bytes_web": 6840,
+   "resumed": true,
+   "web": "textures/Shadow_Distance.webp"
+  },
+  "Shadows.png": {
+   "bytes_src": 33796,
+   "bytes_web": 6188,
+   "resumed": true,
+   "web": "textures/Shadows.webp"
+  },
+  "Sharpness2.png": {
+   "bytes_src": 55423,
+   "bytes_web": 9982,
+   "resumed": true,
+   "web": "textures/Sharpness2.webp"
+  },
+  "Shimmers01.png": {
+   "bytes_src": 16930,
+   "bytes_web": 6848,
+   "resumed": true,
+   "web": "textures/Shimmers01.webp"
+  },
+  "ShockWave_D.png": {
+   "bytes_src": 216959,
+   "bytes_web": 37318,
+   "resumed": true,
+   "web": "textures/ShockWave_D.webp"
+  },
+  "ShockWave_N.png": {
+   "bytes_src": 357342,
+   "bytes_web": 133890,
+   "resumed": true,
+   "web": "textures/ShockWave_N.webp"
+  },
+  "ShockWave_Preview.png": {
+   "bytes_src": 47288,
+   "bytes_web": 11412,
+   "resumed": true,
+   "web": "textures/ShockWave_Preview.webp"
+  },
+  "Shoe_Preview.png": {
+   "bytes_src": 21376,
+   "bytes_web": 5134,
+   "resumed": true,
+   "web": "textures/Shoe_Preview.webp"
+  },
+  "Shootline.png": {
+   "bytes_src": 276,
+   "bytes_web": 214,
+   "resumed": true,
+   "web": "textures/Shootline.webp"
+  },
+  "Side-Bar-Top.png": {
+   "bytes_src": 1346,
+   "bytes_web": 694,
+   "resumed": true,
+   "web": "textures/Side-Bar-Top.webp"
+  },
+  "Side-Bar.png": {
+   "bytes_src": 488,
+   "bytes_web": 240,
+   "resumed": true,
+   "web": "textures/Side-Bar.webp"
+  },
+  "Side.png": {
+   "bytes_src": 40005,
+   "bytes_web": 10874,
+   "resumed": true,
+   "web": "textures/Side.webp"
+  },
+  "SideWall.png": {
+   "bytes_src": 324493,
+   "bytes_web": 29090,
+   "resumed": true,
+   "web": "textures/SideWall.webp"
+  },
+  "SineWave.png": {
+   "bytes_src": 3108,
+   "bytes_web": 1712,
+   "resumed": true,
+   "web": "textures/SineWave.webp"
+  },
+  "SkillsIco.png": {
+   "bytes_src": 67272,
+   "bytes_web": 18714,
+   "resumed": true,
+   "web": "textures/SkillsIco.webp"
+  },
+  "Slingshot.png": {
+   "bytes_src": 9963,
+   "bytes_web": 3026,
+   "resumed": true,
+   "web": "textures/Slingshot.webp"
+  },
+  "Slipper_Preview.png": {
+   "bytes_src": 19219,
+   "bytes_web": 4572,
+   "resumed": true,
+   "web": "textures/Slipper_Preview.webp"
+  },
+  "Snow_Particle.png": {
+   "bytes_src": 905,
+   "bytes_web": 552,
+   "resumed": true,
+   "web": "textures/Snow_Particle.webp"
+  },
+  "Snow_Rain_F.png": {
+   "bytes_src": 763008,
+   "bytes_web": 65816,
+   "resumed": true,
+   "web": "textures/Snow_Rain_F.webp"
+  },
+  "SocialMediaIcons.png": {
+   "bytes_src": 11217,
+   "bytes_web": 5546,
+   "resumed": true,
+   "web": "textures/SocialMediaIcons.webp"
+  },
+  "Soft.png": {
+   "bytes_src": 5117,
+   "bytes_web": 2582,
+   "resumed": true,
+   "web": "textures/Soft.webp"
+  },
+  "SourceSans3-Medium_Atlas.png": {
+   "bytes_src": 18854,
+   "bytes_web": 10374,
+   "resumed": true,
+   "web": "textures/SourceSans3-Medium_Atlas.webp"
+  },
+  "Special.png": {
+   "bytes_src": 36708,
+   "bytes_web": 5970,
+   "resumed": true,
+   "web": "textures/Special.webp"
+  },
+  "SpectacularFuser.png": {
+   "bytes_src": 259330,
+   "bytes_web": 54154,
+   "resumed": true,
+   "web": "textures/SpectacularFuser.webp"
+  },
+  "SpectacularFuser_Preview.png": {
+   "bytes_src": 29792,
+   "bytes_web": 8052,
+   "resumed": true,
+   "web": "textures/SpectacularFuser_Preview.webp"
+  },
+  "Spikey_D.png": {
+   "bytes_src": 486452,
+   "bytes_web": 48662,
+   "resumed": true,
+   "web": "textures/Spikey_D.webp"
+  },
+  "Spikey_N.png": {
+   "bytes_src": 630777,
+   "bytes_web": 237174,
+   "resumed": true,
+   "web": "textures/Spikey_N.webp"
+  },
+  "Spikey_Preview.png": {
+   "bytes_src": 41450,
+   "bytes_web": 8616,
+   "resumed": true,
+   "web": "textures/Spikey_Preview.webp"
+  },
+  "Splash.png": {
+   "bytes_src": 1879,
+   "bytes_web": 864,
+   "resumed": true,
+   "web": "textures/Splash.webp"
+  },
+  "SpookyProps.png": {
+   "bytes_src": 335139,
+   "bytes_web": 36230,
+   "resumed": true,
+   "web": "textures/SpookyProps.webp"
+  },
+  "StarFilled.png": {
+   "bytes_src": 1286,
+   "bytes_web": 692,
+   "resumed": true,
+   "web": "textures/StarFilled.webp"
+  },
+  "StarOutline.png": {
+   "bytes_src": 1691,
+   "bytes_web": 956,
+   "resumed": true,
+   "web": "textures/StarOutline.webp"
+  },
+  "Starline_1.png": {
+   "bytes_src": 375754,
+   "bytes_web": 52372,
+   "resumed": true,
+   "web": "textures/Starline_1.webp"
+  },
+  "StoreFront.png": {
+   "bytes_src": 257787,
+   "bytes_web": 112908,
+   "resumed": true,
+   "web": "textures/StoreFront.webp"
+  },
+  "StreetLight_Cone.png": {
+   "bytes_src": 6747,
+   "bytes_web": 850,
+   "resumed": true,
+   "web": "textures/StreetLight_Cone.webp"
+  },
+  "Subtitle.png": {
+   "bytes_src": 36749,
+   "bytes_web": 6688,
+   "resumed": true,
+   "web": "textures/Subtitle.webp"
+  },
+  "SubtitlePreview.png": {
+   "bytes_src": 267390,
+   "bytes_web": 33656,
+   "resumed": true,
+   "web": "textures/SubtitlePreview.webp"
+  },
+  "Subway.png": {
+   "bytes_src": 255387,
+   "bytes_web": 24328,
+   "resumed": true,
+   "web": "textures/Subway.webp"
+  },
+  "SuitSelections.png": {
+   "bytes_src": 99471,
+   "bytes_web": 29812,
+   "resumed": true,
+   "web": "textures/SuitSelections.webp"
+  },
+  "SurfaceShaderToonRampItself.png": {
+   "bytes_src": 823,
+   "bytes_web": 178,
+   "resumed": true,
+   "web": "textures/SurfaceShaderToonRampItself.webp"
+  },
+  "Swing_Assist.png": {
+   "bytes_src": 46045,
+   "bytes_web": 7498,
+   "resumed": true,
+   "web": "textures/Swing_Assist.webp"
+  },
+  "Swinging_Web.png": {
+   "bytes_src": 22255,
+   "bytes_web": 7762,
+   "resumed": true,
+   "web": "textures/Swinging_Web.webp"
+  },
+  "Syringe.png": {
+   "bytes_src": 10142,
+   "bytes_web": 2746,
+   "resumed": true,
+   "web": "textures/Syringe.webp"
+  },
+  "Terrain.png": {
+   "bytes_src": 71067,
+   "bytes_web": 8866,
+   "resumed": true,
+   "web": "textures/Terrain.webp"
+  },
+  "TerrainBaked.png": {
+   "bytes_src": 62747,
+   "bytes_web": 2920,
+   "resumed": true,
+   "web": "textures/TerrainBaked.webp"
+  },
+  "TextureQuality.png": {
+   "bytes_src": 44983,
+   "bytes_web": 8570,
+   "resumed": true,
+   "web": "textures/TextureQuality.webp"
+  },
+  "Thug1_Var1.png": {
+   "bytes_src": 70479,
+   "bytes_web": 7482,
+   "resumed": true,
+   "web": "textures/Thug1_Var1.webp"
+  },
+  "Thug1_Var2.png": {
+   "bytes_src": 68320,
+   "bytes_web": 7578,
+   "resumed": true,
+   "web": "textures/Thug1_Var2.webp"
+  },
+  "Thug2_Var1.png": {
+   "bytes_src": 67691,
+   "bytes_web": 8430,
+   "resumed": true,
+   "web": "textures/Thug2_Var1.webp"
+  },
+  "Thug2_Var2.png": {
+   "bytes_src": 72694,
+   "bytes_web": 8584,
+   "resumed": true,
+   "web": "textures/Thug2_Var2.webp"
+  },
+  "Thug2_Var3.png": {
+   "bytes_src": 74981,
+   "bytes_web": 8818,
+   "resumed": true,
+   "web": "textures/Thug2_Var3.webp"
+  },
+  "Thumb.png": {
+   "bytes_src": 31577,
+   "bytes_web": 12924,
+   "resumed": true,
+   "web": "textures/Thumb.webp"
+  },
+  "ThumbFinger.png": {
+   "bytes_src": 38806,
+   "bytes_web": 16034,
+   "resumed": true,
+   "web": "textures/ThumbFinger.webp"
+  },
+  "ThumbsDown.png": {
+   "bytes_src": 1298,
+   "bytes_web": 678,
+   "resumed": true,
+   "web": "textures/ThumbsDown.webp"
+  },
+  "TimeOfDayIcons.png": {
+   "bytes_src": 18179,
+   "bytes_web": 6336,
+   "resumed": true,
+   "web": "textures/TimeOfDayIcons.webp"
+  },
+  "TimeOfDayPhoneIcons.png": {
+   "bytes_src": 14673,
+   "bytes_web": 6210,
+   "resumed": true,
+   "web": "textures/TimeOfDayPhoneIcons.webp"
+  },
+  "Timeline.png": {
+   "bytes_src": 2297,
+   "bytes_web": 1248,
+   "resumed": true,
+   "web": "textures/Timeline.webp"
+  },
+  "Top.png": {
+   "bytes_src": 5950,
+   "bytes_web": 2604,
+   "resumed": true,
+   "web": "textures/Top.webp"
+  },
+  "Top_1.png": {
+   "bytes_src": 1012,
+   "bytes_web": 496,
+   "resumed": true,
+   "web": "textures/Top_1.webp"
+  },
+  "Trace.png": {
+   "bytes_src": 3154,
+   "bytes_web": 1692,
+   "resumed": true,
+   "web": "textures/Trace.webp"
+  },
+  "Traffic_Civilian_Atlas.png": {
+   "bytes_src": 119576,
+   "bytes_web": 17248,
+   "resumed": true,
+   "web": "textures/Traffic_Civilian_Atlas.webp"
+  },
+  "Traffic_Civilian_AtlasLOD.png": {
+   "bytes_src": 30995,
+   "bytes_web": 5538,
+   "resumed": true,
+   "web": "textures/Traffic_Civilian_AtlasLOD.webp"
+  },
+  "TrainLod.png": {
+   "bytes_src": 20583,
+   "bytes_web": 6458,
+   "resumed": true,
+   "web": "textures/TrainLod.webp"
+  },
+  "Train_D.png": {
+   "bytes_src": 443189,
+   "bytes_web": 187664,
+   "resumed": true,
+   "web": "textures/Train_D.webp"
+  },
+  "Tree3.png": {
+   "bytes_src": 448619,
+   "bytes_web": 219784,
+   "resumed": true,
+   "web": "textures/Tree3.webp"
+  },
+  "TreeBark.png": {
+   "bytes_src": 57282,
+   "bytes_web": 7398,
+   "resumed": true,
+   "web": "textures/TreeBark.webp"
+  },
+  "Tree_LOD.png": {
+   "bytes_src": 59770,
+   "bytes_web": 27736,
+   "resumed": true,
+   "web": "textures/Tree_LOD.webp"
+  },
+  "Tree_LOD2.png": {
+   "bytes_src": 8076,
+   "bytes_web": 4060,
+   "resumed": true,
+   "web": "textures/Tree_LOD2.webp"
+  },
+  "Tree_Leaf.png": {
+   "bytes_src": 7883,
+   "bytes_web": 4488,
+   "resumed": true,
+   "web": "textures/Tree_Leaf.webp"
+  },
+  "Tunnel.png": {
+   "bytes_src": 202459,
+   "bytes_web": 23262,
+   "resumed": true,
+   "web": "textures/Tunnel.webp"
+  },
+  "Tyre.png": {
+   "bytes_src": 5553,
+   "bytes_web": 712,
+   "resumed": true,
+   "web": "textures/Tyre.webp"
+  },
+  "Tyre_Spin.png": {
+   "bytes_src": 5034,
+   "bytes_web": 580,
+   "resumed": true,
+   "web": "textures/Tyre_Spin.webp"
+  },
+  "UIMask.png": {
+   "bytes_src": 221,
+   "bytes_web": 114,
+   "resumed": true,
+   "web": "textures/UIMask.webp"
+  },
+  "UISprite.png": {
+   "bytes_src": 737,
+   "bytes_web": 410,
+   "resumed": true,
+   "web": "textures/UISprite.webp"
+  },
+  "Underwear_Preview.png": {
+   "bytes_src": 45037,
+   "bytes_web": 7510,
+   "resumed": true,
+   "web": "textures/Underwear_Preview.webp"
+  },
+  "Undies.png": {
+   "bytes_src": 722065,
+   "bytes_web": 162760,
+   "resumed": true,
+   "web": "textures/Undies.webp"
+  },
+  "Undies_Mask.png": {
+   "bytes_src": 215,
+   "bytes_web": 134,
+   "resumed": true,
+   "web": "textures/Undies_Mask.webp"
+  },
+  "Undo.png": {
+   "bytes_src": 1110,
+   "bytes_web": 590,
+   "resumed": true,
+   "web": "textures/Undo.webp"
+  },
+  "UnitySplash-HolographicTrackingLoss.png": {
+   "bytes_src": 1082,
+   "bytes_web": 232,
+   "resumed": true,
+   "web": "textures/UnitySplash-HolographicTrackingLoss.webp"
+  },
+  "UnityWatermark-dev.png": {
+   "bytes_src": 1312,
+   "bytes_web": 1748,
+   "resumed": true,
+   "web": "textures/UnityWatermark-dev.webp"
+  },
+  "UnityWatermark-edu.png": {
+   "bytes_src": 1532,
+   "bytes_web": 2116,
+   "resumed": true,
+   "web": "textures/UnityWatermark-edu.webp"
+  },
+  "UnityWatermark-proto.png": {
+   "bytes_src": 1000,
+   "bytes_web": 1408,
+   "resumed": true,
+   "web": "textures/UnityWatermark-proto.webp"
+  },
+  "UnityWatermark-trial-big.png": {
+   "bytes_src": 6758,
+   "bytes_web": 5812,
+   "resumed": true,
+   "web": "textures/UnityWatermark-trial-big.webp"
+  },
+  "UnityWatermark-trial.png": {
+   "bytes_src": 895,
+   "bytes_web": 1224,
+   "resumed": true,
+   "web": "textures/UnityWatermark-trial.webp"
+  },
+  "Unknown.png": {
+   "bytes_src": 140739,
+   "bytes_web": 12220,
+   "resumed": true,
+   "web": "textures/Unknown.webp"
+  },
+  "Untitled.png": {
+   "bytes_src": 5411,
+   "bytes_web": 986,
+   "resumed": true,
+   "web": "textures/Untitled.webp"
+  },
+  "Upscaler.png": {
+   "bytes_src": 44302,
+   "bytes_web": 8364,
+   "resumed": true,
+   "web": "textures/Upscaler.webp"
+  },
+  "VendingMachine_LOD.png": {
+   "bytes_src": 5596,
+   "bytes_web": 800,
+   "resumed": true,
+   "web": "textures/VendingMachine_LOD.webp"
+  },
+  "VendingMachine_T.png": {
+   "bytes_src": 92221,
+   "bytes_web": 33216,
+   "resumed": true,
+   "web": "textures/VendingMachine_T.webp"
+  },
+  "Vignette.png": {
+   "bytes_src": 9610,
+   "bytes_web": 4274,
+   "resumed": true,
+   "web": "textures/Vignette.webp"
+  },
+  "Walls.png": {
+   "bytes_src": 1711577,
+   "bytes_web": 584040,
+   "resumed": true,
+   "web": "textures/Walls.webp"
+  },
+  "WarningSign.png": {
+   "bytes_src": 1573,
+   "bytes_web": 1438,
+   "resumed": true,
+   "web": "textures/WarningSign.webp"
+  },
+  "WaterBump.png": {
+   "bytes_src": 142862,
+   "bytes_web": 55948,
+   "resumed": true,
+   "web": "textures/WaterBump.webp"
+  },
+  "WaterBump2.png": {
+   "bytes_src": 142862,
+   "bytes_web": 55948,
+   "resumed": true,
+   "web": "textures/WaterBump2.webp"
+  },
+  "WaterDrain_Down.png": {
+   "bytes_src": 97281,
+   "bytes_web": 10966,
+   "resumed": true,
+   "web": "textures/WaterDrain_Down.webp"
+  },
+  "WaterDrain_Top.png": {
+   "bytes_src": 16509,
+   "bytes_web": 4332,
+   "resumed": true,
+   "web": "textures/WaterDrain_Top.webp"
+  },
+  "WaterQuality.png": {
+   "bytes_src": 31397,
+   "bytes_web": 4868,
+   "resumed": true,
+   "web": "textures/WaterQuality.webp"
+  },
+  "WaterSplash2.png.png": {
+   "bytes_src": 160621,
+   "bytes_web": 28656,
+   "resumed": true,
+   "web": "textures/WaterSplash2.png.webp"
+  },
+  "Water_LOW_Q.png": {
+   "bytes_src": 91995,
+   "bytes_web": 8480,
+   "resumed": true,
+   "web": "textures/Water_LOW_Q.webp"
+  },
+  "WaveAtlas.png": {
+   "bytes_src": 32889,
+   "bytes_web": 9734,
+   "resumed": true,
+   "web": "textures/WaveAtlas.webp"
+  },
+  "WebWingsss.png": {
+   "bytes_src": 12232,
+   "bytes_web": 1560,
+   "resumed": true,
+   "web": "textures/WebWingsss.webp"
+  },
+  "WebWingsss_1.png": {
+   "bytes_src": 20202,
+   "bytes_web": 4332,
+   "resumed": true,
+   "web": "textures/WebWingsss_1.webp"
+  },
+  "White.png": {
+   "bytes_src": 70,
+   "bytes_web": 44,
+   "resumed": true,
+   "web": "textures/White.webp"
+  },
+  "White_Base_color.png": {
+   "bytes_src": 271347,
+   "bytes_web": 101416,
+   "resumed": true,
+   "web": "textures/White_Base_color.webp"
+  },
+  "Wind.png": {
+   "bytes_src": 230066,
+   "bytes_web": 82934,
+   "resumed": true,
+   "web": "textures/Wind.webp"
+  },
+  "Wind2.png": {
+   "bytes_src": 47379,
+   "bytes_web": 3370,
+   "resumed": true,
+   "web": "textures/Wind2.webp"
+  },
+  "Yacht.png": {
+   "bytes_src": 89973,
+   "bytes_web": 16986,
+   "resumed": true,
+   "web": "textures/Yacht.webp"
+  },
+  "YoutubeChannel_Image.png": {
+   "bytes_src": 10206,
+   "bytes_web": 3474,
+   "resumed": true,
+   "web": "textures/YoutubeChannel_Image.webp"
+  },
+  "Zapster_D.png": {
+   "bytes_src": 519304,
+   "bytes_web": 67090,
+   "resumed": true,
+   "web": "textures/Zapster_D.webp"
+  },
+  "Zapster_N.png": {
+   "bytes_src": 794180,
+   "bytes_web": 295518,
+   "resumed": true,
+   "web": "textures/Zapster_N.webp"
+  },
+  "Zapster_Preview.png": {
+   "bytes_src": 35554,
+   "bytes_web": 6988,
+   "resumed": true,
+   "web": "textures/Zapster_Preview.webp"
+  },
+  "ZipUp.png": {
+   "bytes_src": 7119,
+   "bytes_web": 2538,
+   "resumed": true,
+   "web": "textures/ZipUp.webp"
+  },
+  "Zip_1.png": {
+   "bytes_src": 8883,
+   "bytes_web": 2984,
+   "resumed": true,
+   "web": "textures/Zip_1.webp"
+  },
+  "Zombie_D.png": {
+   "bytes_src": 114613,
+   "bytes_web": 34878,
+   "resumed": true,
+   "web": "textures/Zombie_D.webp"
+  },
+  "ao.png": {
+   "bytes_src": 182552,
+   "bytes_web": 19356,
+   "resumed": true,
+   "web": "textures/ao.webp"
+  },
+  "backward.png": {
+   "bytes_src": 385,
+   "bytes_web": 210,
+   "resumed": true,
+   "web": "textures/backward.webp"
+  },
+  "backward2.png": {
+   "bytes_src": 421,
+   "bytes_web": 234,
+   "resumed": true,
+   "web": "textures/backward2.webp"
+  },
+  "backward_2.png": {
+   "bytes_src": 533,
+   "bytes_web": 294,
+   "resumed": true,
+   "web": "textures/backward_2.webp"
+  },
+  "bgbump.png": {
+   "bytes_src": 1771621,
+   "bytes_web": 724592,
+   "resumed": true,
+   "web": "textures/bgbump.webp"
+  },
+  "box.png": {
+   "bytes_src": 183,
+   "bytes_web": 136,
+   "resumed": true,
+   "web": "textures/box.webp"
+  },
+  "button.png": {
+   "bytes_src": 221,
+   "bytes_web": 206,
+   "resumed": true,
+   "web": "textures/button.webp"
+  },
+  "button_active.png": {
+   "bytes_src": 380,
+   "bytes_web": 220,
+   "resumed": true,
+   "web": "textures/button_active.webp"
+  },
+  "button_hover.png": {
+   "bytes_src": 219,
+   "bytes_web": 208,
+   "resumed": true,
+   "web": "textures/button_hover.webp"
+  },
+  "button_on.png": {
+   "bytes_src": 228,
+   "bytes_web": 222,
+   "resumed": true,
+   "web": "textures/button_on.webp"
+  },
+  "button_on_hover.png": {
+   "bytes_src": 220,
+   "bytes_web": 198,
+   "resumed": true,
+   "web": "textures/button_on_hover.webp"
+  },
+  "camera.png": {
+   "bytes_src": 1467,
+   "bytes_web": 734,
+   "resumed": true,
+   "web": "textures/camera.webp"
+  },
+  "cheap_plastic.png": {
+   "bytes_src": 65557,
+   "bytes_web": 5564,
+   "resumed": true,
+   "web": "textures/cheap_plastic.webp"
+  },
+  "copy.png": {
+   "bytes_src": 553,
+   "bytes_web": 324,
+   "resumed": true,
+   "web": "textures/copy.webp"
+  },
+  "cratebarrelColor.png": {
+   "bytes_src": 116150,
+   "bytes_web": 44340,
+   "resumed": true,
+   "web": "textures/cratebarrelColor.webp"
+  },
+  "cross.png": {
+   "bytes_src": 537,
+   "bytes_web": 338,
+   "resumed": true,
+   "web": "textures/cross.webp"
+  },
+  "crosshair0742.png": {
+   "bytes_src": 1790,
+   "bytes_web": 1458,
+   "resumed": true,
+   "web": "textures/crosshair0742.webp"
+  },
+  "dirt_02.png": {
+   "bytes_src": 22104,
+   "bytes_web": 11822,
+   "resumed": true,
+   "web": "textures/dirt_02.webp"
+  },
+  "exclamation.png": {
+   "bytes_src": 593,
+   "bytes_web": 284,
+   "resumed": true,
+   "web": "textures/exclamation.webp"
+  },
+  "explodedecal.png": {
+   "bytes_src": 20382,
+   "bytes_web": 8778,
+   "resumed": true,
+   "web": "textures/explodedecal.webp"
+  },
+  "flashes-1.png": {
+   "bytes_src": 54037,
+   "bytes_web": 21058,
+   "resumed": true,
+   "web": "textures/flashes-1.webp"
+  },
+  "flatDark01.png": {
+   "bytes_src": 606,
+   "bytes_web": 232,
+   "resumed": true,
+   "web": "textures/flatDark01.webp"
+  },
+  "flatDark03.png": {
+   "bytes_src": 861,
+   "bytes_web": 308,
+   "resumed": true,
+   "web": "textures/flatDark03.webp"
+  },
+  "flicker_hard.png": {
+   "bytes_src": 186,
+   "bytes_web": 116,
+   "resumed": true,
+   "web": "textures/flicker_hard.webp"
+  },
+  "flowmap.png": {
+   "bytes_src": 34388,
+   "bytes_web": 2310,
+   "resumed": true,
+   "web": "textures/flowmap.webp"
+  },
+  "foosa.png": {
+   "bytes_src": 69037,
+   "bytes_web": 13356,
+   "resumed": true,
+   "web": "textures/foosa.webp"
+  },
+  "gaLogo.png": {
+   "bytes_src": 1796,
+   "bytes_web": 1112,
+   "resumed": true,
+   "web": "textures/gaLogo.webp"
+  },
+  "glow.png": {
+   "bytes_src": 2412,
+   "bytes_web": 1172,
+   "resumed": true,
+   "web": "textures/glow.webp"
+  },
+  "glow_colored_sharp.png": {
+   "bytes_src": 1395,
+   "bytes_web": 666,
+   "resumed": true,
+   "web": "textures/glow_colored_sharp.webp"
+  },
+  "horizontal_scrollbar.png": {
+   "bytes_src": 273,
+   "bytes_web": 204,
+   "resumed": true,
+   "web": "textures/horizontal_scrollbar.webp"
+  },
+  "horizontal_scrollbar_thumb.png": {
+   "bytes_src": 231,
+   "bytes_web": 192,
+   "resumed": true,
+   "web": "textures/horizontal_scrollbar_thumb.webp"
+  },
+  "horizontalslider.png": {
+   "bytes_src": 159,
+   "bytes_web": 128,
+   "resumed": true,
+   "web": "textures/horizontalslider.webp"
+  },
+  "import.png": {
+   "bytes_src": 794,
+   "bytes_web": 368,
+   "resumed": true,
+   "web": "textures/import.webp"
+  },
+  "information.png": {
+   "bytes_src": 755,
+   "bytes_web": 364,
+   "resumed": true,
+   "web": "textures/information.webp"
+  },
+  "lg_gallery.png": {
+   "bytes_src": 3486,
+   "bytes_web": 1242,
+   "resumed": true,
+   "web": "textures/lg_gallery.webp"
+  },
+  "locked.png": {
+   "bytes_src": 299,
+   "bytes_web": 184,
+   "resumed": true,
+   "web": "textures/locked.webp"
+  },
+  "menuList.png": {
+   "bytes_src": 987,
+   "bytes_web": 488,
+   "resumed": true,
+   "web": "textures/menuList.webp"
+  },
+  "musicOn.png": {
+   "bytes_src": 464,
+   "bytes_web": 248,
+   "resumed": true,
+   "web": "textures/musicOn.webp"
+  },
+  "news.png": {
+   "bytes_src": 994,
+   "bytes_web": 506,
+   "resumed": true,
+   "web": "textures/news.webp"
+  },
+  "no-internet-icon.png": {
+   "bytes_src": 5572,
+   "bytes_web": 2706,
+   "resumed": true,
+   "web": "textures/no-internet-icon.webp"
+  },
+  "pixel.png": {
+   "bytes_src": 70,
+   "bytes_web": 44,
+   "resumed": true,
+   "web": "textures/pixel.webp"
+  },
+  "radar_challenge.png": {
+   "bytes_src": 2318,
+   "bytes_web": 982,
+   "resumed": true,
+   "web": "textures/radar_challenge.webp"
+  },
+  "radar_crime.png": {
+   "bytes_src": 2314,
+   "bytes_web": 944,
+   "resumed": true,
+   "web": "textures/radar_crime.webp"
+  },
+  "radar_granade.png": {
+   "bytes_src": 2665,
+   "bytes_web": 984,
+   "resumed": true,
+   "web": "textures/radar_granade.webp"
+  },
+  "radar_house.png": {
+   "bytes_src": 3057,
+   "bytes_web": 1194,
+   "resumed": true,
+   "web": "textures/radar_house.webp"
+  },
+  "radar_live.png": {
+   "bytes_src": 3323,
+   "bytes_web": 1520,
+   "resumed": true,
+   "web": "textures/radar_live.webp"
+  },
+  "radar_mapTower.png": {
+   "bytes_src": 3467,
+   "bytes_web": 1218,
+   "resumed": true,
+   "web": "textures/radar_mapTower.webp"
+  },
+  "radar_objective.png": {
+   "bytes_src": 3102,
+   "bytes_web": 1062,
+   "resumed": true,
+   "web": "textures/radar_objective.webp"
+  },
+  "radar_pizza.png": {
+   "bytes_src": 3514,
+   "bytes_web": 1170,
+   "resumed": true,
+   "web": "textures/radar_pizza.webp"
+  },
+  "radar_player.png": {
+   "bytes_src": 2606,
+   "bytes_web": 1070,
+   "resumed": true,
+   "web": "textures/radar_player.webp"
+  },
+  "radar_poision.png": {
+   "bytes_src": 3926,
+   "bytes_web": 1374,
+   "resumed": true,
+   "web": "textures/radar_poision.webp"
+  },
+  "radar_reptile.png": {
+   "bytes_src": 3658,
+   "bytes_web": 1608,
+   "resumed": true,
+   "web": "textures/radar_reptile.webp"
+  },
+  "radar_waypoint.png": {
+   "bytes_src": 2519,
+   "bytes_web": 998,
+   "resumed": true,
+   "web": "textures/radar_waypoint.webp"
+  },
+  "radar_zombie.png": {
+   "bytes_src": 3451,
+   "bytes_web": 1298,
+   "resumed": true,
+   "web": "textures/radar_zombie.webp"
+  },
+  "rain.png": {
+   "bytes_src": 739,
+   "bytes_web": 444,
+   "resumed": true,
+   "web": "textures/rain.webp"
+  },
+  "ramptex.png": {
+   "bytes_src": 129,
+   "bytes_web": 88,
+   "resumed": true,
+   "web": "textures/ramptex.webp"
+  },
+  "rename.png": {
+   "bytes_src": 1290,
+   "bytes_web": 652,
+   "resumed": true,
+   "web": "textures/rename.webp"
+  },
+  "ring.png": {
+   "bytes_src": 10984,
+   "bytes_web": 4694,
+   "resumed": true,
+   "web": "textures/ring.webp"
+  },
+  "rysendawn.png": {
+   "bytes_src": 23676,
+   "bytes_web": 5344,
+   "resumed": true,
+   "web": "textures/rysendawn.webp"
+  },
+  "rysendawn_trynow.png": {
+   "bytes_src": 235394,
+   "bytes_web": 34174,
+   "resumed": true,
+   "web": "textures/rysendawn_trynow.webp"
+  },
+  "sPARK_New.png": {
+   "bytes_src": 4673,
+   "bytes_web": 1784,
+   "resumed": true,
+   "web": "textures/sPARK_New.webp"
+  },
+  "save.png": {
+   "bytes_src": 703,
+   "bytes_web": 326,
+   "resumed": true,
+   "web": "textures/save.webp"
+  },
+  "seamless-pixelated-tv-noise-texture-color-television-signal-noise-grain-screen-interferences_497399-942.png": {
+   "bytes_src": 45939,
+   "bytes_web": 11220,
+   "resumed": true,
+   "web": "textures/seamless-pixelated-tv-noise-texture-color-television-signal-noise-grain-screen-interferences_497399-942.webp"
+  },
+  "share1.png": {
+   "bytes_src": 939,
+   "bytes_web": 458,
+   "resumed": true,
+   "web": "textures/share1.webp"
+  },
+  "sharkrage.png": {
+   "bytes_src": 16186,
+   "bytes_web": 4924,
+   "resumed": true,
+   "web": "textures/sharkrage.webp"
+  },
+  "sharkrage_trynow.png": {
+   "bytes_src": 261220,
+   "bytes_web": 41928,
+   "resumed": true,
+   "web": "textures/sharkrage_trynow.webp"
+  },
+  "shortMuzzleFires.png": {
+   "bytes_src": 3251,
+   "bytes_web": 1458,
+   "resumed": true,
+   "web": "textures/shortMuzzleFires.webp"
+  },
+  "slider_thumb.png": {
+   "bytes_src": 199,
+   "bytes_web": 194,
+   "resumed": true,
+   "web": "textures/slider_thumb.webp"
+  },
+  "slider_thumb_active.png": {
+   "bytes_src": 203,
+   "bytes_web": 176,
+   "resumed": true,
+   "web": "textures/slider_thumb_active.webp"
+  },
+  "slidert_humb_hover.png": {
+   "bytes_src": 205,
+   "bytes_web": 154,
+   "resumed": true,
+   "web": "textures/slidert_humb_hover.webp"
+  },
+  "smoke-trails-for-missile-3d-render-png_(1).png": {
+   "bytes_src": 87727,
+   "bytes_web": 29190,
+   "resumed": true,
+   "web": "textures/smoke-trails-for-missile-3d-render-png_(1).webp"
+  },
+  "smoke5x5.png": {
+   "bytes_src": 55422,
+   "bytes_web": 22630,
+   "resumed": true,
+   "web": "textures/smoke5x5.webp"
+  },
+  "smoke_cloudy.png": {
+   "bytes_src": 23568,
+   "bytes_web": 7062,
+   "resumed": true,
+   "web": "textures/smoke_cloudy.webp"
+  },
+  "snowcrystal.png": {
+   "bytes_src": 974,
+   "bytes_web": 590,
+   "resumed": true,
+   "web": "textures/snowcrystal.webp"
+  },
+  "spritesheet_(11).png": {
+   "bytes_src": 457915,
+   "bytes_web": 200200,
+   "resumed": true,
+   "web": "textures/spritesheet_(11).webp"
+  },
+  "textfield.png": {
+   "bytes_src": 204,
+   "bytes_web": 204,
+   "resumed": true,
+   "web": "textures/textfield.webp"
+  },
+  "textfield_hover.png": {
+   "bytes_src": 227,
+   "bytes_web": 218,
+   "resumed": true,
+   "web": "textures/textfield_hover.webp"
+  },
+  "textfield_on.png": {
+   "bytes_src": 228,
+   "bytes_web": 228,
+   "resumed": true,
+   "web": "textures/textfield_on.webp"
+  },
+  "tick-sign.png": {
+   "bytes_src": 899,
+   "bytes_web": 428,
+   "resumed": true,
+   "web": "textures/tick-sign.webp"
+  },
+  "toggle.png": {
+   "bytes_src": 247,
+   "bytes_web": 232,
+   "resumed": true,
+   "web": "textures/toggle.webp"
+  },
+  "toggle_active.png": {
+   "bytes_src": 236,
+   "bytes_web": 240,
+   "resumed": true,
+   "web": "textures/toggle_active.webp"
+  },
+  "toggle_hover.png": {
+   "bytes_src": 241,
+   "bytes_web": 232,
+   "resumed": true,
+   "web": "textures/toggle_hover.webp"
+  },
+  "toggle_on.png": {
+   "bytes_src": 333,
+   "bytes_web": 302,
+   "resumed": true,
+   "web": "textures/toggle_on.webp"
+  },
+  "toggle_on_active.png": {
+   "bytes_src": 313,
+   "bytes_web": 296,
+   "resumed": true,
+   "web": "textures/toggle_on_active.webp"
+  },
+  "toggle_on_hover.png": {
+   "bytes_src": 323,
+   "bytes_web": 278,
+   "resumed": true,
+   "web": "textures/toggle_on_hover.webp"
+  },
+  "touch_rotate_right.png": {
+   "bytes_src": 2066,
+   "bytes_web": 720,
+   "resumed": true,
+   "web": "textures/touch_rotate_right.webp"
+  },
+  "touch_swipe_two_move.png": {
+   "bytes_src": 2310,
+   "bytes_web": 920,
+   "resumed": true,
+   "web": "textures/touch_swipe_two_move.webp"
+  },
+  "touch_zoom_in.png": {
+   "bytes_src": 2093,
+   "bytes_web": 818,
+   "resumed": true,
+   "web": "textures/touch_zoom_in.webp"
+  },
+  "touch_zoom_out.png": {
+   "bytes_src": 2232,
+   "bytes_web": 746,
+   "resumed": true,
+   "web": "textures/touch_zoom_out.webp"
+  },
+  "trashcanOpen.png": {
+   "bytes_src": 438,
+   "bytes_web": 270,
+   "resumed": true,
+   "web": "textures/trashcanOpen.webp"
+  },
+  "trashcanOpen_1.png": {
+   "bytes_src": 776,
+   "bytes_web": 394,
+   "resumed": true,
+   "web": "textures/trashcanOpen_1.webp"
+  },
+  "ui_fx_gleam.png": {
+   "bytes_src": 12985,
+   "bytes_web": 6630,
+   "resumed": true,
+   "web": "textures/ui_fx_gleam.webp"
+  },
+  "ui_score_boilerplate.png": {
+   "bytes_src": 2172,
+   "bytes_web": 974,
+   "resumed": true,
+   "web": "textures/ui_score_boilerplate.webp"
+  },
+  "ui_searcharea_boilerplate.png": {
+   "bytes_src": 479,
+   "bytes_web": 208,
+   "resumed": true,
+   "web": "textures/ui_searcharea_boilerplate.webp"
+  },
+  "vertical_scrollbar.png": {
+   "bytes_src": 238,
+   "bytes_web": 192,
+   "resumed": true,
+   "web": "textures/vertical_scrollbar.webp"
+  },
+  "vertical_scrollbar_thumb.png": {
+   "bytes_src": 229,
+   "bytes_web": 192,
+   "resumed": true,
+   "web": "textures/vertical_scrollbar_thumb.webp"
+  },
+  "verticalslider.png": {
+   "bytes_src": 149,
+   "bytes_web": 126,
+   "resumed": true,
+   "web": "textures/verticalslider.webp"
+  },
+  "warning.png": {
+   "bytes_src": 1114,
+   "bytes_web": 550,
+   "resumed": true,
+   "web": "textures/warning.webp"
+  },
+  "window.png": {
+   "bytes_src": 306,
+   "bytes_web": 268,
+   "resumed": true,
+   "web": "textures/window.webp"
+  },
+  "window_on.png": {
+   "bytes_src": 355,
+   "bytes_web": 328,
+   "resumed": true,
+   "web": "textures/window_on.webp"
+  },
+  "www.rusergames.com.png": {
+   "bytes_src": 4071,
+   "bytes_web": 1952,
+   "resumed": true,
+   "web": "textures/www.rusergames.com.webp"
+  },
+  "yPER_Logo.png": {
+   "bytes_src": 32437,
+   "bytes_web": 10894,
+   "resumed": true,
+   "web": "textures/yPER_Logo.webp"
+  },
+  "youtube-logo-with-subscribe-channel-png-19.png": {
+   "bytes_src": 16305,
+   "bytes_web": 4374,
+   "resumed": true,
+   "web": "textures/youtube-logo-with-subscribe-channel-png-19.webp"
+  }
+ },
+ "videos": {
+  "Catapull.m4v": {
+   "bytes_src": 147491,
+   "bytes_web": 147491,
+   "passthrough": true,
+   "web": "videos/Catapull.m4v"
+  },
+  "Combat.m4v": {
+   "bytes_src": 68274,
+   "bytes_web": 68274,
+   "passthrough": true,
+   "web": "videos/Combat.m4v"
+  },
+  "CornerDive_1.m4v": {
+   "bytes_src": 69623,
+   "bytes_web": 69623,
+   "passthrough": true,
+   "web": "videos/CornerDive_1.m4v"
+  },
+  "CornerDive_2.m4v": {
+   "bytes_src": 62518,
+   "bytes_web": 62518,
+   "passthrough": true,
+   "web": "videos/CornerDive_2.m4v"
+  },
+  "CornerDive_3.m4v": {
+   "bytes_src": 63160,
+   "bytes_web": 63160,
+   "passthrough": true,
+   "web": "videos/CornerDive_3.m4v"
+  },
+  "Dash_Attack_5.m4v": {
+   "bytes_src": 51370,
+   "bytes_web": 51370,
+   "passthrough": true,
+   "web": "videos/Dash_Attack_5.m4v"
+  },
+  "Dodge_Var_2.m4v": {
+   "bytes_src": 89459,
+   "bytes_web": 89459,
+   "passthrough": true,
+   "web": "videos/Dodge_Var_2.m4v"
+  },
+  "Dodge_Var_3.m4v": {
+   "bytes_src": 65280,
+   "bytes_web": 65280,
+   "passthrough": true,
+   "web": "videos/Dodge_Var_3.m4v"
+  },
+  "FrameEffect.m4v": {
+   "bytes_src": 273708,
+   "bytes_web": 273708,
+   "passthrough": true,
+   "web": "videos/FrameEffect.m4v"
+  },
+  "FrameRate.m4v": {
+   "bytes_src": 96730,
+   "bytes_web": 96730,
+   "passthrough": true,
+   "web": "videos/FrameRate.m4v"
+  },
+  "Moonwalk.m4v": {
+   "bytes_src": 317087,
+   "bytes_web": 317087,
+   "passthrough": true,
+   "web": "videos/Moonwalk.m4v"
+  },
+  "NoirEffect.m4v": {
+   "bytes_src": 238719,
+   "bytes_web": 238719,
+   "passthrough": true,
+   "web": "videos/NoirEffect.m4v"
+  },
+  "Point_Launch_1.m4v": {
+   "bytes_src": 46685,
+   "bytes_web": 46685,
+   "passthrough": true,
+   "web": "videos/Point_Launch_1.m4v"
+  },
+  "Point_Launch_2.m4v": {
+   "bytes_src": 79789,
+   "bytes_web": 79789,
+   "passthrough": true,
+   "web": "videos/Point_Launch_2.m4v"
+  },
+  "Power_Jump_1.m4v": {
+   "bytes_src": 123507,
+   "bytes_web": 123507,
+   "passthrough": true,
+   "web": "videos/Power_Jump_1.m4v"
+  },
+  "Power_Jump_2.m4v": {
+   "bytes_src": 96570,
+   "bytes_web": 96570,
+   "passthrough": true,
+   "web": "videos/Power_Jump_2.m4v"
+  },
+  "Power_Jump_3.m4v": {
+   "bytes_src": 87022,
+   "bytes_web": 87022,
+   "passthrough": true,
+   "web": "videos/Power_Jump_3.m4v"
+  },
+  "Swing.m4v": {
+   "bytes_src": 166278,
+   "bytes_web": 166278,
+   "passthrough": true,
+   "web": "videos/Swing.m4v"
+  },
+  "Take_Down_2.m4v": {
+   "bytes_src": 116812,
+   "bytes_web": 116812,
+   "passthrough": true,
+   "web": "videos/Take_Down_2.m4v"
+  },
+  "Wall_Slide.m4v": {
+   "bytes_src": 52663,
+   "bytes_web": 52663,
+   "passthrough": true,
+   "web": "videos/Wall_Slide.m4v"
+  },
+  "Wall_Zip_1.m4v": {
+   "bytes_src": 74093,
+   "bytes_web": 74093,
+   "passthrough": true,
+   "web": "videos/Wall_Zip_1.m4v"
+  },
+  "Wall_Zip_2.m4v": {
+   "bytes_src": 57147,
+   "bytes_web": 57147,
+   "passthrough": true,
+   "web": "videos/Wall_Zip_2.m4v"
+  },
+  "Water_Surf.m4v": {
+   "bytes_src": 144860,
+   "bytes_web": 144860,
+   "passthrough": true,
+   "web": "videos/Water_Surf.m4v"
+  },
+  "Zip.m4v": {
+   "bytes_src": 39329,
+   "bytes_web": 39329,
+   "passthrough": true,
+   "web": "videos/Zip.m4v"
+  },
+  "rysendawn.m4v": {
+   "bytes_src": 300113,
+   "bytes_web": 300113,
+   "passthrough": true,
+   "web": "videos/rysendawn.m4v"
+  },
+  "sharkrage.m4v": {
+   "bytes_src": 292505,
+   "bytes_web": 292505,
+   "passthrough": true,
+   "web": "videos/sharkrage.m4v"
+  }
+ }
+}

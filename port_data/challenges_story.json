@@ -1,0 +1,158 @@
+{
+ "_provenance": "Serialized challenge/story structures ([S]); story signal arc and mission flow are [D] in GAMEPLAY_LOGIC.md \u00a73.",
+ "traversal_challenge_levels": [
+  {
+   "_path_id": null,
+   "data": {
+    "_marker": {
+     "ptr": 13543
+    },
+    "_logo": {
+     "ptr": 4999
+    },
+    "saveIndexID": 3,
+    "_challenges": [
+     {
+      "ptr": 13353
+     },
+     {
+      "ptr": 13190
+     },
+     {
+      "ptr": 13844
+     },
+     {
+      "ptr": 13767
+     },
+     {
+      "ptr": 13191
+     }
+    ],
+    "_currentChallenges": {
+     "ptr": 0
+    }
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "_marker": {
+     "ptr": 13408
+    },
+    "_logo": {
+     "ptr": 6842
+    },
+    "saveIndexID": 2,
+    "_challenges": [
+     {
+      "ptr": 13391
+     },
+     {
+      "ptr": 13153
+     },
+     {
+      "ptr": 13709
+     },
+     {
+      "ptr": 13352
+     },
+     {
+      "ptr": 14177
+     }
+    ],
+    "_currentChallenges": {
+     "ptr": 0
+    }
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "_marker": {
+     "ptr": 13563
+    },
+    "_logo": {
+     "ptr": 5129
+    },
+    "saveIndexID": 0,
+    "_challenges": [
+     {
+      "ptr": 13880
+     },
+     {
+      "ptr": 13765
+     },
+     {
+      "ptr": 14241
+     },
+     {
+      "ptr": 13406
+     },
+     {
+      "ptr": 13326
+     }
+    ],
+    "_currentChallenges": {
+     "ptr": 0
+    }
+   }
+  },
+  {
+   "_path_id": null,
+   "data": {
+    "_marker": {
+     "ptr": 13454
+    },
+    "_logo": {
+     "ptr": 5314
+    },
+    "saveIndexID": 1,
+    "_challenges": [
+     {
+      "ptr": 13692
+     },
+     {
+      "ptr": 14146
+     },
+     {
+      "ptr": 13817
+     },
+     {
+      "ptr": 13232
+     },
+     {
+      "ptr": 13603
+     }
+    ],
+    "_currentChallenges": {
+     "ptr": 0
+    }
+   }
+  }
+ ],
+ "traversal_challenge": {
+  "count": 20
+ },
+ "challenge_checkpoint": {
+  "count": 203
+ },
+ "chapter_level_select": [
+  {
+   "_path_id": null,
+   "data": {
+    "ButtonPrefab": {
+     "ptr": 84
+    },
+    "Container": {
+     "ptr": 2482
+    }
+   }
+  }
+ ],
+ "story_progress": {
+  "count": 1
+ },
+ "cutscene_list": {
+  "count": 1
+ }
+}
