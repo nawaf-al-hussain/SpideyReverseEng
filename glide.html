@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Playable recreation of Spider Fuser's glide mechanic — FuserGlide.UpdateGlide/AirPushUp/SuddentStopGlide ported from the decompile, with wing dissolve, wind overlay and updrafts.">
+<meta property="og:title" content="SpiderFuser RE — glide preview (recreation)">
+<meta property="og:description" content="Playable recreation of Spider Fuser's glide mechanic — FuserGlide.UpdateGlide/AirPushUp/SuddentStopGlide ported from the decompile, with wing dissolve, wind overlay and updrafts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1420'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23e6b422' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.2' fill='%23e6b422'/%3E%3C/svg%3E">
+<title>SpiderFuser RE — glide preview (recreation)</title>
+<style>
+  :root{
+    --bg:#0e1420; --panel:#151d2e; --panel2:#1b2537; --line:#26314a;
+    --text:#dfe6f3; --dim:#8fa0bd; --acc:#e6b422; --acc2:#4da3ff; --ok:#3ecf8e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+  a{color:var(--acc2);text-decoration:none}
+  header{padding:18px 22px 14px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#131b2b,#0e1420)}
+  h1{margin:0;font-size:19px;letter-spacing:.3px}
+  h1 .red{color:var(--acc)}
+  .sub{color:var(--dim);margin-top:4px;max-width:980px;font-size:13px}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 18px}
+  .toprow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  .badge-rec{background:#3a2c05;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:4px 12px;font-size:12px;font-weight:700;letter-spacing:.8px}
+  .badge-style{background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:12px;color:var(--dim)}
+  .badge-style b{color:var(--text)}
+  .stage{position:relative;background:#101827;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:14px}
+  canvas{display:block;width:100%;height:600px}
+  .hud{position:absolute;top:8px;left:10px;font:12px monospace;color:var(--dim);white-space:pre;pointer-events:none}
+  .badge{position:absolute;top:8px;right:10px;background:#0009;border:1px solid var(--acc);border-radius:6px;padding:3px 8px;font-size:12px;color:var(--acc);font-weight:700}
+  .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:12px}
+  button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 16px;cursor:pointer;font-size:13px}
+  button:hover{border-color:var(--acc)}
+  button.on{background:var(--acc);color:#141414;border-color:var(--acc);font-weight:600}
+  select{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
+  select:hover{border-color:var(--acc)}
+  .slabel{color:var(--dim);font-size:12px}
+  label.chk{display:flex;gap:6px;align-items:center;color:var(--dim);font-size:13px;cursor:pointer}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  @media(max-width:900px){.cols{grid-template-columns:1fr}}
+  .note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;padding:12px 14px;color:var(--dim);font-size:13px}
+  .note.ok{border-left-color:var(--ok)}
+  .note b{color:var(--text)}
+  ul{margin:6px 0;padding-left:18px} li{margin:3px 0}
+  footer{padding:18px;color:var(--dim);font-size:12px;text-align:center}
+  #load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#101827cc;font-size:13px;color:var(--dim)}
+  table{border-collapse:collapse;font-size:12px;color:var(--dim)}
+  td{padding:2px 10px 2px 0} td.v{color:var(--text);font-family:monospace}
+  code{color:var(--acc2);font-size:12px}
+  .keys{display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-family:monospace;font-size:12px;color:var(--text)}
+  :focus-visible{outline:2px solid var(--acc2);outline-offset:1px}
+  body{overflow-wrap:anywhere}
+  h1,h2{text-wrap:balance}
+  @media(max-width:960px){ input[type=search],select{font-size:16px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>SpiderFuser <span class="red">Reverse Engineering</span> — glide preview</h1>
+    <div class="sub">The glide <b>mechanic itself</b>, rebuilt from the game's decompiled code:
+      <code>FuserGlide.UpdateGlide</code> (0xbbe070) / <code>UpdateInputLogics</code> (0xbbf7f0) /
+      <code>AirPushUp</code> (0xbc021c) / <code>SuddentStopGlide</code> (0xbc051c) run here with the
+      <b>field offsets read out of the build's own metadata</b> (<code>downFall</code> 0x1c,
+      <code>momentum</code> 0x14, <code>_forceUp</code> 0x30 …) and the <code>FuserGlide..ctor</code> defaults
+      (<code>pitchErrorFix 15</code>, <code>minimumGlideHeight 5</code>) plus the disassembled rodata literals
+      (<code>downFall += dt·1.1</code>, <code>momentum += force·0.025</code>, clamp <code>−2</code>,
+      pitch clamp <code>−75°</code>, speed ceiling <code>115</code>). The <b>Fuser.state enum</b> was resolved from the
+      DummyDll: <code>Gliding = 32772</code> (<code>state &gt;&gt; 8 == 0x80</code> → animator <code>Mode = 2</code>,
+      the <code>AnimLayerControl</code> switch at 0xbdca6c). The <b>FuserWings dissolve</b> coroutine drives the staged
+      wing planes in/out. This is a <b>recreation</b>, not game footage.</div>
+    <div class="toprow">
+      <div class="badge-rec">RECREATION — decompile-faithful glide, staged city</div>
+      <div class="badge-style" id="phaseBadge">glide —</div>
+      <div class="badge-style" id="clipBadge">clip —</div>
+      <div class="badge-style" id="modeBadge">mode —</div>
+      <div class="badge-style"><a href="./index.html">← full viewer</a> · <a href="./swing.html">swing</a> · <a href="./zip.html">zip</a> · <a href="./crawl.html">wall crawl</a></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stage">
+    <canvas id="c" aria-label="3D preview — drag to orbit, wheel to zoom"></canvas>
+    <div class="hud" id="hud">loading…</div>
+    <div class="badge">RECREATION</div>
+    <div id="load">loading glide clips from the extracted GLB…</div>
+  </div>
+
+  <div class="bar">
+    <button id="bPlay">▶ Play</button>
+    <button id="bReset">⟲ Reset</button>
+    <button id="bGlide" title="grounded entry — UpdateInputLogics: InputManager.Glide → CrossFade(GlideStartAnimation, layer 2)">🪂 Glide (G)</button>
+    <button id="bStop" title="SuddentStopGlide (0xbc051c): DissolveWings(true) + fall crossfade">✖ Stop glide (X)</button>
+    <span style="color:var(--dim);font-size:12px" id="tRead">t = 0.00 s</span>
+    <span style="flex:1"></span>
+    <span class="slabel">motion</span>
+    <select id="modeSel" aria-label="Motion mode">
+      <option value="mechanic" selected>mechanic (UpdateGlide/AirPushUp/SuddentStop)</option>
+      <option value="captured">captured root motion (v16 staging)</option>
+    </select>
+    <span class="slabel">start anim</span>
+    <select id="startSel" aria-label="Glide start clip">
+      <option value="Glide_Start_New" selected>Glide_Start_New (default)</option>
+      <option value="Glide_Start_Fall">Glide_Start_Fall</option>
+      <option value="Glide_Start_FallBack">Glide_Start_FallBack</option>
+    </select>
+    <label class="chk"><input type="checkbox" id="wings" checked>wings (FuserWings)</label>
+    <label class="chk"><input type="checkbox" id="wind" checked>wind layer (Glide_Wind)</label>
+    <label class="chk"><input type="checkbox" id="updraft" checked>updraft zones</label>
+    <label class="chk"><input type="checkbox" id="trail" checked>arc trail</label>
+    <label class="chk"><input type="checkbox" id="grid" checked>grid</label>
+    <span style="color:var(--dim);font-size:11px">drag = orbit · <span class="keys">W/S</span> pitch · <span class="keys">A/D</span> lean · <span class="keys">Shift</span> tuck (dive) · <span class="keys">G</span> glide · <span class="keys">X</span> stop · <span class="keys">R</span> reset</span>
+  </div>
+
+  <div class="cols">
+    <div class="note ok">
+      <b>What is real (decompiled code + extracted game data)</b>
+      <ul>
+        <li><b>Field offsets</b> — read out of the build's own <code>Il2CppClass</code> data via the DummyDll:
+          <code>fuser 0x8 · transform 0xc · glider 0x10 · momentum 0x14 · momentumNormalized 0x18 ·
+          downFall 0x1c · pitchErrorFix 0x20 · minimumGlideHeight 0x24 · _pitch 0x28 · _breakAir 0x2c ·
+          breakDown 0x2d · _forceUp 0x30 · velocity 0x34 · _message 0x40</code>.</li>
+        <li><b>ctor defaults</b> — <code>FuserGlide..ctor</code> (0xbc063c) stores
+          <code>[0x20] = 15.0</code> → <code>pitchErrorFix</code> and <code>[0x24] = 5.0</code> →
+          <code>minimumGlideHeight</code>; the remaining fields start at 0.</li>
+        <li><b>UpdateGlide</b> (0xbbe070) — decompile-literal flow: <code>UpdateInputLogics()</code> first; the
+          <code>Fuser.state &gt;&gt; 8 == 0x80</code> (Gliding) gate; <code>downFall += dt · 1.1</code> (pool
+          literal at the accumulate line); <code>isTagPlaying(…, layer 2)</code> checks;
+          <code>Transform.get_forward</code> + <code>get_eulerAngles</code> +
+          <code>Quaternion.Internal_FromEulerRad</code> / <code>op_Multiply</code> +
+          <code>Utilities.ExactEulerAngles</code> orientation compose; <code>Vector3Extensions.SetY</code> height
+          clamp; euler clamps <code>−70° / −35° / 35° / 45°</code> and the pitch floor
+          <code>−75°</code> (−1.3089969 rad); speed ceiling <code>115</code>; normalize epsilon <code>1e-5</code>;
+          <code>momentumNormalized = 0</code> on the not-gliding exit.</li>
+        <li><b>UpdateInputLogics</b> (0xbbf7f0) — <code>InputManager.Glide</code> entry →
+          <code>CrossFadeInFixedTime(Fuser.get_GlideStartAnimation(), …, layer 2)</code>,
+          <code>FuserMovement.ForceNoFall</code> + <code>JumpReset</code>,
+          <code>FuserWings.DissolveWings</code> (wings in), <code>GameManager.CreateGlideBox</code> (tutorial box),
+          <code>RandomAudioClip.Play</code> (wind SFX), the start→loop wait
+          (<code>GetCurrentAnimatorStateInfo + IsName + IsInTransition + GetFloat</code>),
+          <code>Utilities.ReverseLerp</code> blending, <code>FuserController.SetCooldown</code>.</li>
+        <li><b>AirPushUp(force)</b> (0xbc021c) — statement-exact: gate <code>state&gt;&gt;8 == 0x80</code>;
+          <code>momentum += force · 0.025</code> (pool literal 0x3C4CCCCD);
+          <code>_forceUp = force</code>; <code>downFall = max(downFall, −2.0)</code> (vmov −2.0);
+          <code>Animator.SetBool</code> + <code>CrossFadeInFixedTime(…, 0.1, layer 2)</code> → the
+          <code>GlideUp</code> state. Bound to the page's updraft columns.</li>
+        <li><b>SuddentStopGlide</b> (0xbc051c) — <code>FuserWings.DissolveWings(true)</code>;
+          if <code>!isNamePlayingAbs(anim, …, layer 2)</code>: pick fall 1/2 from a bool
+          (<code>[Fuser+0x21]</code>) → <code>CrossFadeInFixedTime(…, 0.1, layer 2)</code> to
+          <code>Glide_Start_Fall</code> / <code>Glide_Start_FallBack</code>.</li>
+        <li><b>Lean</b> — <code>AnimLayerControl</code> (0xbdca6c) reads
+          <code>|velocity.x| / 30</code> into the animator <code>Lean</code> float
+          (verified: <code>vabs</code> + <code>/30.0</code> in the decompile listing).</li>
+        <li><b>FuserWings</b> (0xbd61a0 family) — <code>DissolveWings(bool)</code> stops the running coroutine,
+          starts <code>DissolveGlide</code>; the dissolve is a <code>_dissolveLerp</code> ramp on a
+          <code>MaterialPropertyBlock</code> property (<code>_dissolvePropID</code>).</li>
+        <li><b>Clips</b> — the pose data is the game's own export: <code>Glide_Start_New</code>,
+          <code>Glide_New_slow/fast</code> (0.4 s loop blend), <code>GlideL/GlideR</code> (lean),
+          <code>GlideUp</code>, <code>Glide_Start_Fall/FallBack</code>, <code>GlideWindAdd</code> (layer 8
+          <code>Glide_Wind</code> overlay) — all RootT-baked via the npm <code>unity-asset-reader</code> pipeline.</li>
+        <li><b>State → Mode</b> — the <code>Fuser.state</code> enum resolved from the DummyDll metadata
+          (<code>Gliding = 32772</code>, <code>state &gt;&gt; 8 = 128 = 0x80</code> → <code>Animator.SetInteger("Mode", 2)</code>
+          in the <code>AnimLayerControl</code> switch; layer 2 weight on, <code>sb</code> flag set).</li>
+      </ul>
+    </div>
+    <div class="note">
+      <b>What is approximated (why this is still labelled a recreation)</b>
+      <ul>
+        <li><b>Animator string literals</b> — the crossfade/getter names are runtime-metadata usages
+          (packed pointer slots initialize at runtime; the literals are unrecoverable from shipped data).
+          Staged by the layer-2 state list extracted from the controller
+          (<code>Glide_Start · Glide · Glide_End · Glide_Start_Fall · Glide_Start_FallBack · GlideUp</code>) mapped
+          onto the exported clip names: <code>Glide_Start_New</code> entry, the <code>Glide_New_*</code> 0.4 s
+          loop blend, <code>GlideL/GlideR</code> lean crossfades, <code>GlideUp</code> updraft,
+          <code>Glide_Start_Fall/FallBack</code> endings.</li>
+        <li><b>The speed model</b> — <code>momentum/momentumNormalized</code> feed a speed curve whose
+          controller-side blend tree is not in the shipped data; staged as
+          <code>speed = 8 + momentumNormalized · 37</code> (m/s) with the decompile's 115 ceiling driving the
+          <code>Glide_New_slow → Glide_New → Glide_New_fast</code> blend. The sink rate applies the accumulated
+          <code>downFall</code> (×1.1/s) scaled by pitch: diving converts altitude into speed.</li>
+        <li><b>The turn model</b> — the decompile composes yaw from the stick through
+          <code>LookRotation/FromEulerRad/op_Multiply/ExactEulerAngles</code>; the numeric yaw rate behind the
+          composition is not decompiled. Staged: stick <code>A/D</code> yaw at 60°/s, eased; the pitch target
+          clamps to the decompile's −75° floor and 35° ceiling with the <code>pitchErrorFix = 15</code> gain.</li>
+        <li><b>Wings visual</b> — the game's wingsuit mesh is not part of the extracted character GLB; the page
+          stages two translucent planes whose opacity follows the recreation of the
+          <code>_dissolveLerp</code> ramp (toggled by <code>DissolveWings</code>), labelled on the HUD.</li>
+        <li><b>Updraft zones</b> — <code>FuserWindBlow</code> (force + <code>OnTriggerEnter</code>) supplies
+          updrafts in-game; this page stages 3 trigger columns calling <code>AirPushUp(40)</code>.</li>
+        <li><b>Wind overlay</b> — layer 8 <code>Glide_Wind</code> weight ramp (<code>WindAdd</code>) staged to
+          follow the speed blend; the layer-8 controller curve is not extracted.</li>
+        <li><b>CharacterController physics</b> — the movement integrator (<code>FuserMovement</code>) is not
+          decompiled; gravity is staged at −20 m/s² with terminal −30 m/s (same stand-in as the zip preview).</li>
+        <li><b>Captured mode</b> replays the real RootT arcs of <code>Glide_Start_New</code> →
+          <code>Glide_Start_Fall</code> → <code>Glide_Start_FallBack</code> chained end-to-end.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note" style="margin-top:14px">
+    <b>Measured at load / live</b> (mechanic state from the decompile formulas, game metres)
+    <table id="meas" style="margin-top:6px"></table>
+  </div>
+</div>
+<footer>
+  Research/educational showcase — <b>recreation preview</b>, not game footage. Spider Fuser © R-USER Games.
+  <a href="./index.html">Full model &amp; animation viewer</a> · <a href="./swing.html">Swing</a> ·
+  <a href="./zip.html">Zip</a> · <a href="./crawl.html">Wall crawl</a>.
+</footer>
+
+<script>
+window.__errs=[];
+window.onerror=function(msg,src,line,col){ window.__errs.push('E: '+msg+' @'+line+':'+col); };
+window.addEventListener('unhandledrejection', e=>{ window.__errs.push('R: '+(e.reason&&e.reason.message||e.reason)); });
+</script>
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.js","srgb-linear":"./vendor/three.module.js","three/addons/loaders/GLTFLoader.js":"./vendor/GLTFLoader.js"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const GLB_URL = './assets/spiderman-animations.glb';
+
+/* ---------- decompile constants (rodata pools + ctor stores + field offsets) --------------------------- */
+const K = {
+  downFallGain: 1.1,        // UpdateGlide pool literal — downFall += dt * 1.1 (gliding branch)
+  airPushMomentum: 0.025,   // AirPushUp pool 0x3C4CCCCD — momentum += force * 0.025
+  downFallClamp: -2.0,      // AirPushUp vmov −2.0 — downFall = max(downFall, −2)
+  pitchFloor: -75.0,        // −1.3089969 rad (UpdateGlide pool)
+  pitchCeil: 35.0,          // euler clamp
+  pitchClamp2: -70.0,       // euler clamp
+  rollClampA: -35.0,        // euler clamp
+  rollClampB: 45.0,         // euler clamp
+  speedCeil: 115.0,         // UpdateGlide pool — speed ceiling
+  eps: 1e-5,                // normalize epsilon
+  leanDiv: 30.0,            // AnimLayerControl: Lean = |velocity.x| / 30
+  pitchFix: 15.0,           // ctor [0x20] — pitchErrorFix
+  minGlideHeight: 5.0,      // ctor [0x24] — minimumGlideHeight
+  crossFade: 0.1,           // AirPushUp / SuddentStopGlide CrossFadeInFixedTime arg
+  gravity: -20, gravTerm: -30,   // STAGED integrator (FuserMovement not decompiled)
+  speedBase: 8.0, speedSpan: 37.0,  // STAGED speed model (blend tree not extracted)
+};
+/* staged FuserWindBlow updraft columns (game: OnTriggerEnter → AirPushUp) */
+const UPDRAFTS = [
+  [ -6, 16,  2 ], [ 0, 22, -6 ], [ 7, 14,  5 ],
+];
+
+/* ---------- Unity-style math helpers ------------------------------------------------------------------ */
+const V3 = (x=0,y=0,z=0)=>new THREE.Vector3(x,y,z);
+const clamp = (v,a,b)=>Math.max(a,Math.min(b,v));
+const clamp01 = v=>clamp(v,0,1);
+const DEG = Math.PI/180;
+function normalize(v, fallback){ const l=v.length(); if (l<=K.eps) return fallback?fallback.clone():V3(); return v.clone().multiplyScalar(1/l); }
+
+/* ---------- the Fuser state (decompile fields the glide code touches) ---------------------------------- */
+const fuser = {
+  stateShifted: 0,          // Fuser.state >> 8 (AnimLayerControl compares 0x40/0x80/1/2/3/4/0x20)
+  get State(){ return this.stateShifted; },
+  set State(v){ this.stateShifted = v; },
+  isGrounded: true, isJumping: false, isGlideFalling: false,
+  TraversalSpeed: 0, TraversalSpeedLimit: 30,
+  get TraversalSpeedNormalized(){ return clamp01(this.TraversalSpeed / this.TraversalSpeedLimit); },
+};
+const MODE_BY_STATE = { 1:'Locomotion', 2:'Air', 4:'WallCrawling', 8:'ZipToPoint', 16:'Crouch',
+  32:'WaterSurf', 64:'Swinging', 128:'Gliding', 256:'Interaction', 0:'Combat' };
+/* AnimLayerControl switch (0xbdca6c): state>>8 → Mode integer + glide/air sb flag */
+function modeFromState(s){
+  if (s === 64) return 1;    // Swinging
+  if (s === 128) return 2;   // Gliding
+  if (s === 1) return 0;     // Locomotion
+  if (s === 2) return 4;     // Air
+  if (s === 4) return 3;     // WallCrawling
+  if (s === 32) return 5;    // WaterSurf
+  return -1;                 // Crouch/ZipToPoint/Combat/Interaction default
+}
+
+/* FuserGlide fields at their decompiled offsets */
+const glide = {
+  momentum: 0,              // 0x14
+  momentumNormalized: 0,    // 0x18
+  downFall: 0,              // 0x1c — ctor 0; += dt*1.1 while gliding; AirPushUp clamps ≥ −2
+  pitchErrorFix: K.pitchFix,// 0x20 — ctor 15.0
+  minimumGlideHeight: K.minGlideHeight, // 0x24 — ctor 5.0
+  _pitch: 0,                // 0x28
+  _breakAir: false,         // 0x2c
+  breakDown: false,         // 0x2d
+  _forceUp: 0,              // 0x30
+  velocity: V3(),           // 0x34
+};
+/* FuserWings fields */
+const wings = { _dissolveLerp: 0, _routine: null, wantVisible: false }; // 0x1c / 0x20
+
+/* ---------- scene -------------------------------------------------------------------------------------- */
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x101827);
+const cam = new THREE.PerspectiveCamera(35, 1, 0.05, 400);
+const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(3,6,4); scene.add(key);
+const fill = new THREE.DirectionalLight(0x88aaff, 0.7); fill.position.set(-4,2,-3); scene.add(fill);
+scene.add(new THREE.AmbientLight(0xffffff, 1.15));
+const grid = new THREE.GridHelper(60, 60, 0x3a4a6a, 0x22304a); scene.add(grid);
+function resize(){ const r=canvas.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); cam.aspect=r.width/r.height; cam.updateProjectionMatrix(); }
+addEventListener('resize', resize);
+
+let drag=false, px=0, py=0, dist=10, height=3.2, yaw=0.6;
+const camTarget=new THREE.Vector3(0,2,0);
+function applyCam(){ cam.position.set(camTarget.x + dist*Math.sin(yaw)*0.7, camTarget.y + height, camTarget.z + dist*Math.cos(yaw)*0.7); cam.lookAt(camTarget); }
+canvas.addEventListener('pointerdown', e=>{drag=true; px=e.clientX; py=e.clientY;});
+addEventListener('pointerup', ()=>drag=false);
+addEventListener('pointermove', e=>{ if(!drag) return; const dx=e.clientX-px, dy=e.clientY-py; yaw += dx*0.008; height = Math.max(0.5, Math.min(26, height + dy*0.008)); px=e.clientX; py=e.clientY; applyCam(); });
+canvas.addEventListener('wheel', e=>{ dist = Math.max(3, Math.min(60, dist + e.deltaY*0.004)); applyCam(); }, {passive:true});
+
+/* launch platform + staged buildings (city stand-in) */
+const platform = new THREE.Mesh(new THREE.CylinderGeometry(3, 3.4, 0.5, 24), new THREE.MeshStandardMaterial({color:0x2a3550, roughness:0.8}));
+platform.position.y = 12; scene.add(platform);
+const pillar = new THREE.Mesh(new THREE.CylinderGeometry(0.8, 1.1, 11.75, 16), new THREE.MeshStandardMaterial({color:0x1d2740, roughness:0.9}));
+pillar.position.y = 5.9; scene.add(pillar);
+const bldgs = [[-14,9,-8,6],[16,12,-10,7],[-18,14,10,6],[12,8,12,8],[ -6,16,-20,9],[20,10,6,5]];
+for (const [bx,bh,bz,bw] of bldgs){
+  const b = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, bw), new THREE.MeshStandardMaterial({color:0x182238, roughness:0.9}));
+  b.position.set(bx, bh/2, bz); scene.add(b);
+}
+/* updraft columns (FuserWindBlow staged triggers) */
+const updraftGroup = new THREE.Group(); scene.add(updraftGroup);
+const updraftMeshes = [];
+UPDRAFTS.forEach(([ux,uy,uz])=>{
+  const g = new THREE.Mesh(new THREE.CylinderGeometry(1.6, 1.6, uy, 20, 1, true),
+    new THREE.MeshBasicMaterial({color:0x4da3ff, transparent:true, opacity:0.10, side:THREE.DoubleSide, depthWrite:false}));
+  g.position.set(ux, uy/2, uz); updraftGroup.add(g); updraftMeshes.push(g);
+});
+
+/* wings (staged visual — the game's wingsuit mesh is not in the character GLB) */
+const wingGroup = new THREE.Group();
+const wingMat = new THREE.MeshBasicMaterial({color:0xb8203a, transparent:true, opacity:0, side:THREE.DoubleSide, depthWrite:false});
+const wingL = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 0.8), wingMat); wingL.rotation.y = Math.PI*0.5; wingL.position.set(-0.9, 0.1, -0.15);
+const wingR = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 0.8), wingMat); wingR.rotation.y = -Math.PI*0.5; wingR.position.set(0.9, 0.1, -0.15);
+wingGroup.add(wingL); wingGroup.add(wingR);
+
+/* arc trail */
+const TRAIL_MAX = 4096;
+const trailPos = new Float32Array(TRAIL_MAX*3);
+const trailGeo = new THREE.BufferGeometry();
+trailGeo.setAttribute('position', new THREE.BufferAttribute(trailPos, 3));
+trailGeo.setDrawRange(0, 0);
+const trailGroup = new THREE.Group(); scene.add(trailGroup);
+const trailLine = new THREE.Line(trailGeo, new THREE.LineBasicMaterial({color:0x4da3ff, transparent:true, opacity:0.4}));
+trailGroup.add(trailLine);
+let trailCount = 0;
+function trailPush(v){
+  if(trailCount >= TRAIL_MAX) return;
+  trailPos[trailCount*3]=v.x; trailPos[trailCount*3+1]=v.y; trailPos[trailCount*3+2]=v.z;
+  trailCount++;
+  trailGeo.setDrawRange(0, trailCount);
+  trailGeo.attributes.position.needsUpdate = true;
+}
+function trailClear(){ trailCount=0; trailGeo.setDrawRange(0,0); }
+
+/* ---------- helpers ------------------------------------------------------------------------------------ */
+let model=null, mixer=null, mixerProbe=null, bones=null, rigNode=null, worldGroup=null, animations=null;
+const _v=new THREE.Vector3();
+function findBone(suffix){
+  let hit=null;
+  model.traverse(o=>{ if(hit || !o.name) return; if(o.name.endsWith(suffix) && (o.isBone || o.type==='Bone')) hit=o; });
+  return hit;
+}
+function rigWorld(){ model.updateMatrixWorld(true); return rigNode.getWorldPosition(new THREE.Vector3()); }
+
+/* pose-only clip cache: mechanic mode strips the baked hips/rig position track (root motion)
+   so the decompile's glide mechanic owns the body path. */
+const poseClipCache = {};
+function poseOnlyClip(clip){
+  if (poseClipCache[clip.name]) return poseClipCache[clip.name];
+  const tracks = clip.tracks.filter(tr => !(tr.name.endsWith('.position') && /Hips|FuserRig/.test(tr.name)));
+  const c = clip.clone();
+  c.tracks = tracks;
+  c.duration = clip.duration;
+  c.name = clip.name + '::pose';
+  poseClipCache[clip.name] = c;
+  return c;
+}
+
+/* ---------- page state --------------------------------------------------------------------------------- */
+const state = {
+  ready:false, paused:true, mode:'mechanic',
+  phase:'ground',         // ground | start | glide | updraft | fall | land
+  clipName:'—', dur:0, t:0,
+  speed:0, lean:0, yawDeg:0, pitchDeg:0,
+  pitchTarget:0, yawTarget:0,
+  windWeight:0, glideBox:0, sfx:0,
+  fallType:0,             // SuddentStopGlide's 1/2 selection ([Fuser+0x21] read)
+  startY:0, maxHeight:0, dives:0, updrafts:0, stops:0,
+  trace:[],
+};
+function trace(e){ if (state.trace.length < 200) state.trace.push((performance.now()/1000).toFixed(2)+' '+e); }
+window.__glideReady = false;
+window.__glideState = () => JSON.parse(JSON.stringify({
+  phase: state.phase, clip: state.clipName, t: state.t, dur: state.dur,
+  speed: state.speed, lean: state.lean, pitchDeg: mech.pitch,
+  downFall: glide.downFall, momentum: glide.momentum, forceUp: glide._forceUp,
+  wingLerp: wings._dissolveLerp, windWeight: state.windWeight,
+  mode: modeFromState(fuser.State), stateShifted: fuser.State,
+  y: worldGroup ? worldGroup.position.y : 0, maxHeight: state.maxHeight,
+  updrafts: state.updrafts, stops: state.stops, dives: state.dives,
+  errs: window.__errs,
+}));
+window.__glideInput = (inp) => { glideInput(inp); };
+window.__glideDebug = () => ({ paused: state.paused, actTime: act?act.time:-1, actPaused: act?act.paused:null,
+  mixerTime: mixer?mixer.time:-1, mixerNull: !mixer, actNull: !act, mode: state.mode, ready: state.ready });
+window.__trace = () => state.trace;
+
+const hud = document.getElementById('hud');
+const loadEl = document.getElementById('load');
+const bPlay = document.getElementById('bPlay');
+function setPlayLabel(){ bPlay.textContent = state.paused ? '▶ Play' : '⏸ Pause'; bPlay.classList.toggle('on', !state.paused); }
+
+/* ---------- clip playback ------------------------------------------------------------------------------ */
+let act = null;
+function stopAllActions(){ if(mixer) mixer.stopAllAction(); act=null; }
+function playPoseOnly(name, loop, paused){
+  const clip = animations.find(a=>a.name===name);
+  if (!clip){ window.__errs.push('E: clip missing '+name); return null; }
+  stopAllActions();
+  const a = mixer.clipAction(poseOnlyClip(clip));
+  if (loop){ a.setLoop(THREE.LoopRepeat); } else { a.setLoop(THREE.LoopOnce, 1); a.clampWhenFinished = true; }
+  a.reset().play(); a.paused = paused !== undefined ? paused : state.paused;
+  mixer.update(0);
+  act = a;
+  state.clipName = clip.name; state.dur = clip.duration; state.t = 0;
+  return a;
+}
+
+/* ---------- FuserGlide mechanic (decompile port) -------------------------------------------------------- */
+const mech = { vel: V3(), yaw: 0, pitch: 0, blend: { slow:null, mid:null, fast:null }, loopSpeed: 0 };
+
+/* UpdateInputLogics (0xbbf7f0) entry: InputManager.Glide → CrossFade(GlideStartAnimation, layer 2),
+   DissolveWings(false), ForceNoFall + JumpReset, SetCooldown. Staged start anim by selector. */
+function startGlide(){
+  if (!state.ready || state.mode !== 'mechanic') return;
+  trace('UpdateInputLogics: Glide input → CrossFade('+startAnim()+', layer 2)');
+  state.paused = false; setPlayLabel();          // unpause BEFORE the crossfade action is created
+  playPoseOnly(startAnim(), false);
+  fuser.State = 128; fuser.isGrounded = false;
+  wings.wantVisible = true;                       // DissolveWings(false) — wings in
+  glide.downFall = 0; glide.momentum = 0; glide._forceUp = 0;
+  mech.vel.copy(rigForward().multiplyScalar(K.speedBase));
+  state.phase = 'start';
+  state.startY = worldGroup.position.y;
+  state.fallType = worldGroup.position.y >= 8 ? 1 : 2;   // [Fuser+0x21] read → fall 1/2 selection
+  setPhaseBadge('start · <b>Glide_Start_New</b> (layer 2 crossfade)');
+  state.paused = false; setPlayLabel();
+  fillMeas();
+}
+function startAnim(){ return document.getElementById('startSel').value || 'Glide_Start_New'; }
+
+/* AirPushUp(force) (0xbc021c) — statement-exact */
+function airPushUp(force){
+  if (fuser.State !== 128) return;                // gate: state>>8 == 0x80 (Gliding)
+  glide.momentum += force * K.airPushMomentum;    // momentum += force * 0.025
+  glide._forceUp = force;                         // _forceUp = force
+  glide.downFall = Math.max(glide.downFall, K.downFallClamp); // downFall = max(downFall, −2)
+  state.updrafts++;
+  // Animator.SetBool + CrossFadeInFixedTime(…, 0.1, 2) → GlideUp
+  playPoseOnly('GlideUp', false);
+  state.phase = 'updraft';
+  setPhaseBadge('updraft · <b>AirPushUp('+force+')</b> → GlideUp crossfade 0.1 s');
+  trace('AirPushUp('+force+'): momentum '+glide.momentum.toFixed(2)+' · downFall '+glide.downFall.toFixed(2)+' · _forceUp '+glide._forceUp);
+  fillMeas();
+}
+
+/* SuddentStopGlide (0xbc051c) — statement-exact */
+function suddentStopGlide(){
+  if (!state.ready || state.mode !== 'mechanic') return;
+  if (fuser.State !== 128) return;
+  trace('SuddentStopGlide: DissolveWings(true) + fall type '+state.fallType);
+  wings.wantVisible = false;                      // DissolveWings(true) — wings out
+  fuser.isGlideFalling = true;
+  // isNamePlayingAbs gate → the fall pick: bool [Fuser+0x21] → Glide_Start_Fall (1) / Glide_Start_FallBack (2)
+  playPoseOnly(state.fallType === 1 ? 'Glide_Start_Fall' : 'Glide_Start_FallBack', false);
+  state.phase = 'fall';
+  state.stops++;
+  setPhaseBadge('stop · <b>SuddentStopGlide</b> → '+(state.fallType===1?'Glide_Start_Fall':'Glide_Start_FallBack'));
+  fillMeas();
+}
+
+function rigForward(){
+  const q = rigNode.getWorldQuaternion(new THREE.Quaternion());
+  return V3(0,0,1).applyQuaternion(q);
+}
+
+/* UpdateGlide (0xbbe070) per-frame — decompile-literal where the decompile is complete */
+function updateGlide(dt, input){
+  if (fuser.State !== 128) return;
+  // downFall += dt * 1.1 (pool literal at the accumulate line)
+  glide.downFall += dt * K.downFallGain;
+  // steering: stick → yaw/pitch targets, pitchErrorFix gain drives the pitch approach
+  state.pitchTarget = clamp(input.pitch * 45, K.pitchFloor, K.pitchCeil);   // clamp set: −75°…35°
+  state.yawTarget += input.yaw * 60 * dt;
+  const fix = clamp(state.pitchTarget - mech.pitch, -1, 1) * K.pitchFix;    // pitchErrorFix = 15
+  mech.pitch += clamp(fix, -60*dt, 60*dt);
+  mech.pitch = clamp(mech.pitch, K.pitchFloor, K.pitchCeil);
+  mech.yaw = state.yawTarget;
+  // speed model (staged blend tree): momentumNormalized drives slow→fast, ceiling 115
+  glide.momentumNormalized = clamp01(Math.abs(mech.vel.length()) / K.speedCeil);
+  state.speed = Math.min(K.speedCeil, K.speedBase + glide.momentumNormalized * K.speedSpan + glide.downFall * 1.6 * Math.max(0, -mech.pitch) / 75);
+  // orientation from euler compose (FromEulerRad/op_Multiply/ExactEulerAngles stand-in)
+  // three.js +Z-forward convention: positive rotation.x pitches the nose DOWN → -pitch
+  rigNode.rotation.set(-mech.pitch * DEG, mech.yaw * DEG, 0, 'YXZ');
+  // forward integration + sink (downFall accumulates at dt·1.1) — staged integrator
+  const fwd = rigForward();
+  mech.vel.copy(fwd).multiplyScalar(state.speed);
+  const diveK = 0.4 + 0.6 * clamp01(Math.abs(mech.pitch) / 75);   // level glide sinks slower than a dive
+  mech.vel.y += (K.gravity * 0.45 - glide.downFall * 1.8) * dt * diveK;
+  if (mech.vel.y < K.gravTerm) mech.vel.y = K.gravTerm;
+  if (glide._forceUp > 0) mech.vel.y += glide._forceUp * 0.9;   // _forceUp lift (updraft)
+  glide._forceUp = Math.max(0, glide._forceUp - 26*dt);         // staged force decay (coroutine stand-in)
+  worldGroup.position.addScaledVector(mech.vel, dt);
+  // Vector3Extensions.SetY height clamp stand-in + minimumGlideHeight gate (ctor 5.0)
+  if (worldGroup.position.y < 0.02){
+    worldGroup.position.y = 0.02;
+    landSequence();
+    return;
+  }
+  if (worldGroup.position.y < glide.minimumGlideHeight && state.phase === 'glide'){
+    trace('minimumGlideHeight '+glide.minimumGlideHeight+' reached → SuddentStopGlide');
+    suddentStopGlide();
+    return;
+  }
+  state.maxHeight = Math.max(state.maxHeight, worldGroup.position.y);
+  // Lean = |velocity.x| / 30 (AnimLayerControl listing)
+  state.lean = Math.min(1, Math.abs(mech.vel.x) / K.leanDiv);
+  // wind overlay weight (layer 8 Glide_Wind, staged ramp; checkbox disables)
+  const windOn = document.getElementById('wind').checked;
+  state.windWeight = windOn ? clamp01((state.speed - 10) / 30) : 0;
+  // updraft triggers (FuserWindBlow OnTriggerEnter stand-in)
+  if (document.getElementById('updraft').checked){
+    for (const [ux,uy,uz] of UPDRAFTS){
+      const p = worldGroup.position;
+      if (Math.abs(p.x-ux) < 1.7 && Math.abs(p.z-uz) < 1.7 && p.y < uy){
+        airPushUp(40);
+        break;
+      }
+    }
+  }
+}
+
+/* loop blend: the 0.4 s Glide_New_* family crossfades by speed (staged blend tree) */
+function glideLoopBlend(){
+  if (state.phase !== 'glide' && state.phase !== 'updraft') return;
+  const loopName = state.speed > 24 ? 'Glide_New_fast' : (state.speed > 14 ? 'Glide_New' : 'Glide_New_slow');
+  if (state.clipName !== loopName){
+    const wasPaused = state.paused;
+    playPoseOnly(loopName, true, wasPaused);
+    setPhaseBadge('glide · <b>'+loopName+'</b> (blend '+state.speed.toFixed(0)+' m/s)');
+  }
+}
+
+function landSequence(){
+  fuser.State = 0; fuser.isGrounded = true; fuser.isGlideFalling = false;
+  wings.wantVisible = false;
+  glide.downFall = 0; glide.momentum = 0; glide.momentumNormalized = 0;   // momentumNormalized = 0 (not-gliding exit)
+  mech.vel.set(0,0,0); mech.pitch = 0;
+  state.phase = 'land';
+  playPoseOnly('Land', false);
+  setPhaseBadge('land · <b>Land</b> (state→0, momentum reset)');
+  fillMeas();
+}
+
+/* ---------- input -------------------------------------------------------------------------------------- */
+const keysDown = {};
+addEventListener('keydown', e=>{
+  keysDown[e.code]=true;
+  if (e.key==='g'||e.key==='G') startGlide();
+  if (e.key==='x'||e.key==='X') suddentStopGlide();
+  if (e.key==='r'||e.key==='R') doReset();
+});
+addEventListener('keyup', e=>{ keysDown[e.code]=false; });
+function glideInput(inp){
+  keysDown['KeyW'] = !!inp.pitchUp;
+  keysDown['KeyS'] = !!inp.pitchDown;
+  keysDown['KeyA'] = !!inp.yawL;
+  keysDown['KeyD'] = !!inp.yawR;
+  keysDown['ShiftLeft'] = !!inp.tuck;
+}
+function inputFrame(){
+  return {
+    pitch: (keysDown['KeyW']?1:0) - (keysDown['KeyS']?1:0),
+    yaw: (keysDown['KeyD']?1:0) - (keysDown['KeyA']?1:0),
+    tuck: !!keysDown['ShiftLeft'],
+  };
+}
+
+/* ---------- mechanic frame ------------------------------------------------------------------------------ */
+const perfNow = ()=>performance.now()/1000;
+function mechFrame(dt){
+  const inp = inputFrame();
+  switch (state.phase){
+    case 'ground': break;
+    case 'start': {
+      // UpdateInputLogics start→loop wait: GetCurrentAnimatorStateInfo + IsName + IsInTransition stand-in
+      if (act && act.time >= Math.min(state.dur - 0.15, 0.9)){
+        state.phase = 'glide';
+        playPoseOnly('Glide_New_slow', true);
+        setPhaseBadge('glide · <b>Glide_New_slow</b> (loop blend)');
+        trace('start→loop crossfade (IsName/IsInTransition gate)');
+      }
+      break;
+    }
+    case 'glide':
+    case 'updraft': {
+      updateGlide(dt, inp);
+      if (inp.tuck){ state.dives++; }
+      glideLoopBlend();
+      break;
+    }
+    case 'fall': {
+      const vel = mech.vel;
+      vel.y += K.gravity*dt; if (vel.y < K.gravTerm) vel.y = K.gravTerm;
+      worldGroup.position.addScaledVector(vel, dt);
+      if (worldGroup.position.y <= 0.02){ worldGroup.position.y = 0.02; landSequence(); }
+      break;
+    }
+    case 'land': {
+      if (act && act.time >= state.dur - 0.02){
+        state.phase = 'ground';
+        playPoseOnly('Idle', true);
+        setPhaseBadge('ground · <b>Idle</b>');
+        fillMeas();
+      }
+      break;
+    }
+  }
+  if (model && !state.paused){
+    bones.hips.getWorldPosition(_v);
+    if (state.phase === 'glide' || state.phase === 'updraft' || state.phase === 'fall' || state.phase === 'start') trailPush(_v.clone());
+  }
+}
+
+/* ---------- wings dissolve (FuserWings.DissolveGlide recreation) ---------------------------------------- */
+function wingsFrame(dt){
+  if (!model || !state.ready) return;
+  if (!document.getElementById('wings').checked){ wingMat.opacity = 0; return; }
+  // _dissolveLerp ramps toward the DissolveWings target (1 = shown, 0 = dissolved)
+  const want = wings.wantVisible ? 1 : 0;
+  wings._dissolveLerp += (want - wings._dissolveLerp) * Math.min(1, dt * 2.5);
+  wingMat.opacity = 0.55 * wings._dissolveLerp;
+  const pos = bones.spine1 ? bones.spine1.getWorldPosition(new THREE.Vector3()) : rigWorld();
+  wingGroup.position.copy(pos);
+  wingGroup.quaternion.copy(rigNode.getWorldQuaternion(new THREE.Quaternion()));
+}
+
+/* ---------- captured mode (real RootT of the glide clips, chained) -------------------------------------- */
+const capChain = ['Glide_Start_New', 'Glide', 'Glide_Start_Fall', 'Glide_Start_FallBack'];
+let capIdx = 0, capAct = null, capOffset = V3();
+function capNext(){
+  if (!state.ready) return;
+  const name = capChain[capIdx % capChain.length]; capIdx++;
+  const clip = animations.find(a=>a.name===name);
+  if (!clip){ window.__errs.push('E: clip missing '+name); return; }
+  const probeAct = mixerProbe.clipAction(clip);
+  probeAct.setLoop(THREE.LoopRepeat); probeAct.reset().play();
+  worldGroup.position.set(0,0,0);
+  mixerProbe.setTime(0); model.updateMatrixWorld(true);
+  const R0 = rigNode.getWorldPosition(_v).clone();
+  mixerProbe.setTime(Math.max(0, clip.duration-1e-3)); model.updateMatrixWorld(true);
+  const R1 = rigNode.getWorldPosition(_v).clone();
+  probeAct.stop(); mixerProbe.update(0);
+  state.paused = false; setPlayLabel();
+  stopAllActions();
+  capAct = mixer.clipAction(clip);
+  capAct.setLoop(THREE.LoopOnce, 1); capAct.clampWhenFinished = true;
+  capAct.reset().play(); capAct.paused = false;
+  mixer.update(0);
+  capOffset.add(new THREE.Vector3().subVectors(state.capLastEnd || R0, R0));
+  worldGroup.position.copy(capOffset);
+  state.capLastEnd = R1.clone().add(capOffset);
+  state.clipName = clip.name; state.dur = clip.duration; state.t = 0;
+  state.phase = 'captured';
+  document.getElementById('clipBadge').innerHTML = 'captured · <b>'+clip.name+'</b> · '+clip.duration.toFixed(2)+' s';
+  wingMat.opacity = 0;
+  fillMeas();
+}
+
+/* ---------- mode switch / reset ------------------------------------------------------------------------ */
+function setMode(mode){
+  state.mode = mode;
+  document.getElementById('modeBadge').innerHTML = 'mode · <b>'+(mode==='mechanic'?'mechanic (decompile)':'captured (RootT)')+'</b>';
+  updraftGroup.visible = mode==='mechanic';
+  document.getElementById('bGlide').style.display = mode==='mechanic' ? '' : 'none';
+  document.getElementById('bStop').style.display = mode==='mechanic' ? '' : 'none';
+  if (mode==='captured'){ capIdx = 0; state.capLastEnd = null; capNext(); }
+  else doReset(true);
+}
+function doReset(silent){
+  stopAllActions(); trailClear();
+  wings._dissolveLerp = 0; wings.wantVisible = false; wingMat.opacity = 0;
+  fuser.State = 0; fuser.isGrounded = true; fuser.isGlideFalling = false;
+  glide.downFall = 0; glide.momentum = 0; glide.momentumNormalized = 0; glide._forceUp = 0;
+  mech.vel.set(0,0,0); mech.yaw = 0; mech.pitch = 0; state.yawTarget = 0;
+  state.phase='ground'; state.speed=0; state.lean=0; state.windWeight=0;
+  state.updrafts=0; state.stops=0; state.dives=0; state.maxHeight=0;
+  worldGroup.position.set(0, 12.02, 0);
+  rigNode.rotation.set(0,0,0);
+  playPoseOnly('Idle', true);
+  setPhaseBadge('ground · <b>on the launch platform (y=12)</b>');
+  model.updateMatrixWorld(true);
+  const r = rigWorld();
+  camTarget.set(r.x, Math.max(1.5, r.y*0.6), r.z);
+  dist=10; height=3.2; applyCam();
+  if (!silent) fillMeas();
+}
+function setPhaseBadge(html){ document.getElementById('phaseBadge').innerHTML = html; }
+
+/* ---------- measurements -------------------------------------------------------------------------------- */
+function fmt(n, d=2){ return (typeof n==='number'&&isFinite(n))?n.toFixed(d):String(n); }
+function fillMeas(){
+  const rows = [];
+  if (state.mode==='mechanic'){
+    rows.push(['motion source', 'mechanic — UpdateGlide / UpdateInputLogics / AirPushUp / SuddentStopGlide (decompile port)',
+      'gates + field semantics statement-exact; clip root-motion stripped in this mode']);
+    rows.push(['animator Mode', modeFromState(fuser.State)+' ('+(MODE_BY_STATE[fuser.State]||'—')+')',
+      'AnimLayerControl switch: state>>8 → SetInteger("Mode") — Gliding(0x80) → 2']);
+    rows.push(['glide fields', 'downFall '+fmt(glide.downFall)+' · momentum '+fmt(glide.momentum)+' · _forceUp '+fmt(glide._forceUp),
+      'offsets 0x1c / 0x14 / 0x30 from the build metadata · ctor: pitchErrorFix 15 · minimumGlideHeight 5']);
+    rows.push(['speed', fmt(state.speed,1)+' m/s (ceiling '+K.speedCeil+') · lean '+fmt(state.lean,2),
+      'Lean = |velocity.x|/30 (AnimLayerControl) · blend tree staged, '+state.clipName]);
+    rows.push(['pitch / yaw', fmt(mech.pitch,1)+'° / '+fmt(((mech.yaw%360)+360)%360,1)+'°',
+      'pitch clamp −75°…35° (pool −1.3089969 rad) · pitchErrorFix 15 gain · yaw rate staged 60°/s']);
+    rows.push(['wings', 'dissolveLerp '+fmt(wings._dissolveLerp,2),
+      'FuserWings.DissolveWings coroutine recreation — staged visual planes (wingsuit mesh not in GLB)']);
+    rows.push(['wind layer', 'WindAdd weight '+fmt(state.windWeight,2),
+      'layer 8 Glide_Wind overlay, staged ramp on speed']);
+    rows.push(['counters', 'updrafts '+state.updrafts+' · stops '+state.stops+' · tuck-dives '+state.dives+' · max height '+fmt(state.maxHeight,1)+' m',
+      'AirPushUp(40) from the staged FuserWindBlow columns · SuddentStopGlide → Glide_Start_Fall/FallBack']);
+  } else {
+    rows.push(['motion source', 'captured root motion (v16 staging)', 'each glide clip’s real RootT with the body-CoM formula, chained']);
+    rows.push(['clip', state.clipName+' · '+fmt(state.dur)+' s', 'real extracted RootT arc, start X/Z removed']);
+    rows.push(['chain', capChain.join(' → '), 'glide start → loop → fall variants']);
+  }
+  document.getElementById('meas').innerHTML = rows.map(r=>`<tr><td>${r[0]}</td><td class="v">${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+}
+
+/* ---------- controls ------------------------------------------------------------------------------------ */
+bPlay.onclick=()=>{
+  state.paused=!state.paused;
+  const a = state.mode==='mechanic' ? act : capAct;
+  if(a) a.paused=state.paused;
+  setPlayLabel();
+};
+document.getElementById('bGlide').onclick=()=>startGlide();
+document.getElementById('bStop').onclick=()=>suddentStopGlide();
+document.getElementById('bReset').onclick=()=>doReset();
+document.getElementById('modeSel').onchange=e=>setMode(e.target.value);
+document.getElementById('startSel').onchange=()=>fillMeas();
+document.getElementById('trail').onchange=e=>{ trailGroup.visible=e.target.checked; };
+document.getElementById('grid').onchange=e=>{ grid.visible=e.target.checked; };
+document.getElementById('updraft').onchange=e=>{ updraftGroup.visible=e.target.checked && state.mode==='mechanic'; };
+document.getElementById('wings').onchange=()=>fillMeas();
+
+/* ---------- load ----------------------------------------------------------------------------------------- */
+new GLTFLoader().load(GLB_URL, g=>{
+  model=g.scene;
+  worldGroup=new THREE.Group(); scene.add(worldGroup); worldGroup.add(model);
+  const bb=new THREE.Box3().setFromObject(model);
+  const size=bb.getSize(new THREE.Vector3()), bc=bb.getCenter(new THREE.Vector3());
+  const psc=1.7/Math.max(size.x,size.y,size.z,1e-9);
+  state.psc=psc;
+  model.scale.multiplyScalar(psc);
+  model.position.set(-bc.x*psc, -bb.min.y*psc, -bc.z*psc);
+  model.updateMatrixWorld(true);
+  mixer=new THREE.AnimationMixer(model);
+  mixerProbe=new THREE.AnimationMixer(model);
+  animations=g.animations;
+  bones={
+    hips:findBone('Hips'),
+    spine1:findBone('Spine1'),
+    spine:findBone('Spine'),
+    handL:findBone('LeftHand'), handR:findBone('RightHand'),
+  };
+  rigNode=model.getObjectByName('FuserRig');
+  worldGroup.add(wingGroup);       // staged wings follow the chest
+  setModeBadge();
+  doReset(true);
+  fillMeas();
+  state.ready=true; window.__glideReady=true;
+  loadEl.style.display='none';
+}, (p)=>{ if(p.total) loadEl.textContent='loading glide clips… '+((p.loaded/p.total*100)|0)+'%'; },
+(e)=>{ loadEl.textContent='ERROR loading GLB'; window.__errs.push('E: glb '+e); });
+function setModeBadge(){ document.getElementById('modeBadge').innerHTML = 'mode · <b>'+(state.mode==='mechanic'?'mechanic (decompile)':'captured (RootT)')+'</b>'; }
+
+/* ---------- frame loop ----------------------------------------------------------------------------------- */
+const clock=new THREE.Clock();
+function frame(){
+  requestAnimationFrame(frame);
+  const dt=Math.min(clock.getDelta(), 0.05);
+  if (mixer && !state.paused) mixer.update(dt);
+  if (model) model.updateMatrixWorld(true);
+
+  if (state.ready && state.mode==='mechanic'){
+    mechFrame(dt);
+    state.t = act ? act.time : 0;
+    wingsFrame(dt);
+  } else if (state.ready){
+    state.t = capAct ? capAct.time : 0;
+    if (capAct && capAct.time >= capAct.getClip().duration - 0.02 && !state.paused){
+      capNext();
+    }
+  }
+
+  if (model && state.ready){
+    const focus = rigWorld();
+    bones.hips.getWorldPosition(_v);
+    camTarget.x += (focus.x-camTarget.x)*0.3;
+    camTarget.z += (focus.z-camTarget.z)*0.3;
+    camTarget.y += (Math.max(0.8, _v.y)-camTarget.y)*0.3;
+    applyCam();
+    grid.position.set(focus.x, 0, focus.z);
+
+    document.getElementById('tRead').textContent =
+      't = '+state.t.toFixed(2)+' s'+(state.paused?'  (paused)':'  (playing)')+'  ·  '+state.phase;
+    hud.textContent =
+      `motion: ${state.mode==='mechanic'?'UpdateGlide (decompile)':'captured RootT'}\n`+
+      `phase: ${state.phase} · clip ${state.clipName} · Mode ${modeFromState(fuser.State)} (state ${fuser.State})\n`+
+      (state.mode==='mechanic'
+        ? `speed ${state.speed.toFixed(1)} m/s · pitch ${mech.pitch.toFixed(1)}° · downFall ${glide.downFall.toFixed(2)} · momentum ${glide.momentum.toFixed(2)}\n`+
+          `wings ${wings._dissolveLerp.toFixed(2)} · wind ${state.windWeight.toFixed(2)} · lean ${state.lean.toFixed(2)} · y ${worldGroup.position.y.toFixed(1)} m\n`
+        : `chain ${capChain.join(' → ')}\n`)+
+      `RECREATION — decompile-faithful glide, staged blend + visuals`;
+  }
+  renderer.render(scene, cam);
+}
+resize(); frame();
+</script>
+</body>
+</html>

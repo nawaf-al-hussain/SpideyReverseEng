@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Playable recreation of Spider Fuser's zip-to-point — UpdateAirZip/AirZipTo and the ZipForce coroutine ported from the decompile, with the FuserIK hand layer and ManualHeadIK.">
+<meta property="og:title" content="SpiderFuser RE — zip-to-point preview (recreation)">
+<meta property="og:description" content="Playable recreation of Spider Fuser's zip-to-point — UpdateAirZip/AirZipTo and the ZipForce coroutine ported from the decompile, with the FuserIK hand layer and ManualHeadIK.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1420'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23e6b422' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.2' fill='%23e6b422'/%3E%3C/svg%3E">
+<title>SpiderFuser RE — zip-to-point preview (recreation)</title>
+<style>
+  :root{
+    --bg:#0e1420; --panel:#151d2e; --panel2:#1b2537; --line:#26314a;
+    --text:#dfe6f3; --dim:#8fa0bd; --acc:#e6b422; --acc2:#4da3ff; --ok:#3ecf8e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+  a{color:var(--acc2);text-decoration:none}
+  header{padding:18px 22px 14px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#131b2b,#0e1420)}
+  h1{margin:0;font-size:19px;letter-spacing:.3px}
+  h1 .red{color:var(--acc)}
+  .sub{color:var(--dim);margin-top:4px;max-width:980px;font-size:13px}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 18px}
+  .toprow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  .badge-rec{background:#3a2c05;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:4px 12px;font-size:12px;font-weight:700;letter-spacing:.8px}
+  .badge-style{background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:12px;color:var(--dim)}
+  .badge-style b{color:var(--text)}
+  .stage{position:relative;background:#101827;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:14px}
+  canvas{display:block;width:100%;height:600px}
+  .hud{position:absolute;top:8px;left:10px;font:12px monospace;color:var(--dim);white-space:pre;pointer-events:none}
+  .badge{position:absolute;top:8px;right:10px;background:#0009;border:1px solid var(--acc);border-radius:6px;padding:3px 8px;font-size:12px;color:var(--acc);font-weight:700}
+  .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:12px}
+  button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 16px;cursor:pointer;font-size:13px}
+  button:hover{border-color:var(--acc)}
+  button.on{background:var(--acc);color:#141414;border-color:var(--acc);font-weight:600}
+  select{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
+  select:hover{border-color:var(--acc)}
+  .slabel{color:var(--dim);font-size:12px}
+  label.chk{display:flex;gap:6px;align-items:center;color:var(--dim);font-size:13px;cursor:pointer}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  @media(max-width:900px){.cols{grid-template-columns:1fr}}
+  .note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;padding:12px 14px;color:var(--dim);font-size:13px}
+  .note.ok{border-left-color:var(--ok)}
+  .note b{color:var(--text)}
+  ul{margin:6px 0;padding-left:18px} li{margin:3px 0}
+  footer{padding:18px;color:var(--dim);font-size:12px;text-align:center}
+  #load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#101827cc;font-size:13px;color:var(--dim)}
+  table{border-collapse:collapse;font-size:12px;color:var(--dim)}
+  td{padding:2px 10px 2px 0} td.v{color:var(--text);font-family:monospace}
+  code{color:var(--acc2);font-size:12px}
+  .keys{display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-family:monospace;font-size:12px;color:var(--text)}
+  :focus-visible{outline:2px solid var(--acc2);outline-offset:1px}
+  body{overflow-wrap:anywhere}
+  h1,h2{text-wrap:balance}
+  @media(max-width:960px){ input[type=search],select{font-size:16px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>SpiderFuser <span class="red">Reverse Engineering</span> — zip-to-point preview</h1>
+    <div class="sub">The zip-to-point <b>mechanic itself</b>, rebuilt from the game's decompiled code:
+      <code>UpdateAirZip</code> (0xbcf588) / <code>AirZipTo</code> (0xbcf18c) and the <code>&lt;ZipForce&gt;d__59</code>
+      coroutine (<code>MoveNext</code> 0xbd0408, disassembled statement-for-statement this round) run here as pure
+      functions with the decompile's constants and the extracted <code>FuserSwing..ctor</code> values
+      (<code>airZipForce 45 · airZipHeight 4 · airZipJumpForce 6</code>), driving the character through the real
+      extracted zip clips (<code>ZiptoP</code>, <code>ZipToPointTransition</code>, <code>Front_Zip</code> family).
+      The <b>FuserIK hand layer</b> (<code>OnAnimatorIK → FuserIK.UpdateIK</code>, 0xbdee74) reaches the web hand at
+      the game's 3 m goal. A <b>captured-root-motion mode</b> replays the zip clips' real RootT for comparison.
+      This is a <b>recreation</b>, not game footage.</div>
+    <div class="toprow">
+      <div class="badge-rec">RECREATION — decompile-faithful zip, staged points</div>
+      <div class="badge-style" id="phaseBadge">zip —</div>
+      <div class="badge-style" id="clipBadge">clip —</div>
+      <div class="badge-style" id="modeBadge">mode —</div>
+      <div class="badge-style"><a href="./index.html">← full viewer</a> · <a href="./swing.html">swing preview</a></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stage">
+    <canvas id="c" aria-label="3D preview — drag to orbit, wheel to zoom"></canvas>
+    <div class="hud" id="hud">loading…</div>
+    <div class="badge">RECREATION</div>
+    <div id="load">loading zip clips from the extracted GLB…</div>
+  </div>
+
+  <div class="bar">
+    <button id="bPlay">▶ Play</button>
+    <button id="bReset">⟲ Reset</button>
+    <button id="bZip" title="grounded → point launch · airborne → UpdateAirZip gate (game: Zip input)">⚡ Zip (Space)</button>
+    <button id="bJump" title="get airborne so the air-zip gate (Fuser.State == 2) applies">↯ Jump</button>
+    <span style="color:var(--dim);font-size:12px" id="tRead">t = 0.00 s</span>
+    <span style="flex:1"></span>
+    <span class="slabel">motion</span>
+    <select id="modeSel" aria-label="Motion mode">
+      <option value="mechanic" selected>mechanic (UpdateAirZip/AirZipTo/ZipForce)</option>
+      <option value="captured">captured root motion (v16/v19 staging)</option>
+    </select>
+    <span class="slabel">zip point</span>
+    <select id="pointSel" aria-label="Zip target point"></select>
+    <span class="slabel">AirZip skill</span>
+    <select id="skillSel" aria-label="Skill tier">
+      <option value="1">level 1 — 1 zip-jump per airtime</option>
+      <option value="2" selected>level 2 — 2 zip-jumps per airtime</option>
+      <option value="3">level 3 — always zip-jump</option>
+    </select>
+    <label class="chk"><input type="checkbox" id="handIk" checked>FuserIK hand layer</label>
+    <label class="chk"><input type="checkbox" id="headIk" checked>ManualHeadIK (LateUpdate)</label>
+    <label class="chk"><input type="checkbox" id="web" checked>web lines</label>
+    <label class="chk"><input type="checkbox" id="trail" checked>arc trail</label>
+    <label class="chk"><input type="checkbox" id="grid" checked>grid</label>
+    <span style="color:var(--dim);font-size:11px">drag = orbit · wheel = zoom · space = zip · J = jump · R = reset</span>
+  </div>
+
+  <div class="cols">
+    <div class="note ok">
+      <b>What is real (decompiled code + extracted game data)</b>
+      <ul>
+        <li><b>The zip motion</b> — <code>&lt;ZipForce&gt;d__59.MoveNext</code> (ELF 0xbd0408, exported this round from
+          <code>libil2cpp.so</code>) ported as a literal state machine: state 0 → <code>FuserTracker.IncreaseTrackerValue(14)</code>,
+          <code>_zipJump</code> gating (<code>AirZip skill == 1 &amp;&amp; zipTries ≥ 1</code> or <code>== 2 &amp;&amp; zipTries ≥ 2</code> kills the jump;
+          <code>_abs</code> forces it), <code>WaitForSeconds(0.2)</code>; state 1 → <code>WebLine.field48 = 2.0</code>,
+          <code>WebLine.StartGrapple(tetherPos, rightHand)</code>, <code>zipTries++</code>, <code>Fuser.forceRoll = true</code>,
+          another 0.2 s wait; state 2 → <code>isFallingBack = false</code> and, on the <code>_abs</code> path, the
+          impulse body; end state → <code>WebLine.StopAndCreateFake</code> + <code>fallTimer = 0</code>.</li>
+        <li><b>The impulse formula</b> — the motion body, statement-exact:
+          <code>velocity = (forward · airZipForce · (zipJump ? 1 : 0.75) + G · airZipJumpForce) · ZipVelocity() · (1 + TraversalSpeedNormalized · 0.5)</code>,
+          then <code>movement.field58 = airZipJumpForce</code> when <code>_zipJump</code>,
+          <code>Fuser.AddTraversalSpeed(10)</code> and the <code>ValuePulseModifier.AddInOutEvent</code> camera pulse (10 → 1.2 over 0.1 s).</li>
+        <li><b>AirZipTo</b> (0xbcf18c) — tether placed at the target, player <code>LookRotation</code> snapped onto it,
+          the <code>movement.field58 = field20 · 3</code> speed boost, <code>Fuser.isJumping = true</code>, zip-side
+          <code>SetBool</code> from the target's local X sign, glide stop, 0.2 s crossfade into the AirZip state, then
+          <code>ZipForce(2.0, rightHand = localX &gt; 0, abs = true)</code>.</li>
+        <li><b>UpdateAirZip</b> (0xbcf588) — the airborne gate: <code>Zip</code> input while <code>Fuser.State == 2</code>,
+          <code>AirZip skill &gt; 0</code>, <code>!isPointLaunch</code>, <code>!isQuickZip</code>, swing cooldown expired,
+          then <code>FuserGrapplePoint.WebAttachPoint(player, 0.35)</code>, a minimum-distance gate, the same tether/side
+          setup and <code>ZipForce(ZipVelocity(), rightHand, abs = false)</code> — where the non-abs path routes through
+          <code>isGrounded / isWallCrash / State == 2</code> exactly as decompiled.</li>
+        <li><b>Constants</b> — <code>airZipForce 45 / airZipHeight 4 / airZipJumpForce 6</code> from
+          <code>FuserSwing..ctor</code> (extracted serialized defaults); the 0.2 s waits (<code>0x3E4CCCCD</code>),
+          the 3.0 m hand-goal and the 0.35 attach radius (<code>0x3EB33333</code>) from the rodata literals.</li>
+        <li><b>The hand-IK layer</b> — <code>FuserIK.UpdateIK</code> (0xbc2464, tail-called from
+          <code>FuserController.OnAnimatorIK</code> at 0xbdee54): the grabbing hand's goal is
+          <code>playerPos + normalize(tether − playerPos) · 3.0</code> (deliberately out of reach, so the arm fully
+          extends toward the web), the released hand's weight target is 0, and weights follow the decompile's
+          <code>weight += (target − weight)</code> per frame. Unity's engine-side <code>SetIKPosition</code> is stood in
+          by a two-bone analytic solver.</li>
+        <li><b>ManualHeadIK (LateUpdate)</b> — <code>FuserIK.ManualHeadIK</code> (0xbc28c8, called from
+          <code>FuserController.LateUpdate</code> 0xbde7dc), the game's head/torso stabilization layer, ported
+          statement-for-statement: <code>headBone = anim.GetBoneTransform(10)</code> (avatar <b>Chest</b> →
+          <code>mixamorig:Spine1</code>), <code>neckBone = anim.GetBoneTransform(9)</code> (avatar <b>Spine</b> →
+          <code>mixamorig:Spine</code> — the mapping read out of the <code>Fuser_RigAvatar</code> human table);
+          runtime defaults from <code>FuserIK..ctor</code>: <code>smooth 5, maxYaw 60°, maxPitch 40°,
+          neckRatio 0.3, headRatio 0.7</code>; look target = <code>camera.position + (camera.forward +
+          manualLook·(−0.1))·30</code> (the −0.1 and 30 m are rodata literals); direction transformed into
+          <code>headBone.parent</code> space, decomposed to <code>yaw = atan2(x,z)·Rad2Deg</code> /
+          <code>pitch = asin(y)·(−Rad2Deg)</code> (pool literals 57.29578 / −57.29578 / Deg2Rad 0.0174533 / eps 1e-5),
+          clamped to ±maxYaw/±maxPitch; <code>_lookWeight</code> ramps to the gate target at 5/s; the neck/head
+          targets <code>Slerp(E, M⊗E, 0.3)</code> / <code>Slerp(M, M⊗E, 0.7)</code> are temporally smoothed by
+          <code>dt·smooth</code> into the persisted <code>_smoothNeckIK/_smoothHeadIK</code> and applied over the
+          animated pose by <code>_lookWeight</code>. The gate (weight target 1) requires grounded
+          <code>State == Locomotion(1) + isNamePlaying(…) + GetFloat(…) &lt; 0.1</code> or
+          <code>State == Crouch(16) + GetFloat(…) &lt; 0.1</code>, and <code>fwdViewTimer ≤ 3 s</code> — the timer
+          accumulates while <code>dot(bodyForward, cameraForward) &lt; −0.5</code> (looking away from the camera for
+          over 3 s disables the stabilization), which is why the layer sits at weight 0 during the zip/air phases
+          here and ramps up on the grounded Idle pose.</li>
+        <li><b>Zip clips</b> — the pose/motion data is the game's own export: <code>ZiptoP</code>,
+          <code>ZipToPointTransition</code>, <code>Front_Zip</code>, <code>Front_Zip_Fall</code>, <code>Front_Zip_FallBack</code>,
+          <code>ZipUpF</code>, <code>ZipTank</code>, <code>WallZip2</code> (all RootT-baked via the npm
+          <code>unity-asset-reader</code> pipeline, v16 body-CoM formula).</li>
+      </ul>
+    </div>
+    <div class="note">
+      <b>What is approximated (why this is still labelled a recreation)</b>
+      <ul>
+        <li><b>ManualHeadIK gate strings + manual-look source</b> — the layer's two animator string literals
+          (<code>isNamePlaying(&lt;locomotion state&gt;)</code> and the <code>GetFloat(…)</code> parameter, compared
+          <code>&lt; 0.1</code>) are runtime metadata in the protected build (usage slots initialize at runtime, so the
+          literals are unrecoverable from shipped data). Staged here as "the Idle clip is playing" and
+          <code>Speed = 0</code> — the only reading consistent with the <code>&lt; 0.1</code> compare (the controller's
+          real <code>Speed</code> float gates locomotion blends). The 3-float manual-look vector belongs to the game's
+          camera-controller internals (not extracted) — staged to this page's orbit drag deltas through the
+          decompile's −0.1 multiplier. The <code>Crouch(16)</code> gate branch is ported but never reached on this
+          page (no crouch flow here).</li>
+        <li><b>AirZipAnimation / ZipPointAnimation state names</b> — the getters (<code>Fuser.get_AirZipAnimation</code>,
+          0xbdb664) return static Animator state hashes whose values live in <code>global-metadata.dat</code> default-value
+          tables not present in this build. The mapping here is staged by clip name:
+          <code>ZiptoP</code> = the zip-to-point strike, <code>ZipToPointTransition</code> = the entry transition,
+          the <code>Front_Zip</code> family = the forward zip variants.</li>
+        <li><b>Zip points</b> — the game searches level geometry (<code>FuserGrapplePoint.WebAttachPoint</code> +
+          2,853 <code>FuserZipPoints</code> markers). This page stages 8 marker points; "auto" picks the nearest
+          eligible one, and the min-distance gate uses a staged 3 m (the decompile's constant lives behind an
+          unresolved static slot).</li>
+        <li><b>The static impulse vector G</b> — the motion body adds a static <code>Vector3</code> (read through an
+          unresolved class-static slot) scaled by <code>airZipJumpForce</code>. Staged here as world-up (a zip-jump
+          boost), which is the only reading consistent with the <code>_zipJump</code> name.</li>
+        <li><b>ZipVelocity()</b> — the decompile shows a constant tail (<code>1.5</code>, 0x3FC00000) after a
+          <code>CharacterController.velocity</code> read whose normalizing divisor is not decompiled. Staged at 0.5
+          so the impulse lands on the staged points; the page prints the live formula with all factors.</li>
+        <li><b>Point-launch pathing</b> — the grounded zip drives through <code>FuserZipMove.paths</code>, whose
+          construction is not decompiled; this page drives a straight, speed-boosted path
+          (<code>movement.field20 · 3</code>) to the point.</li>
+        <li><b>swingIk curve</b> — serialized on the prefab's <code>FuserController.inverseKinematics</code>, absent
+          from the extracted data; the hand-IK weight ramp over <code>swingIKLerp</code> is staged. On this page the
+          layer also reaches during the zip strike (the game's <code>UpdateIK</code> is gated to the swing state
+          0x40 — the AirZip clip poses the arm there), which is a disclosed extension, off-able.</li>
+        <li><b>Captured mode</b> replays the real RootT arcs of the zip clips (v16 body-CoM, start X/Z removed)
+          chained end-to-end for comparison with the mechanic's own path.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note" style="margin-top:14px">
+    <b>Measured at load / live</b> (mechanic state from the decompile formulas, game metres)
+    <table id="meas" style="margin-top:6px"></table>
+  </div>
+</div>
+<footer>
+  Research/educational showcase — <b>recreation preview</b>, not game footage. Spider Fuser © R-USER Games.
+  <a href="./index.html">Full model &amp; animation viewer</a> · <a href="./swing.html">Swing preview</a>.
+</footer>
+
+<script>
+window.__errs=[];
+window.onerror=function(msg,src,line,col){ window.__errs.push('E: '+msg+' @'+line+':'+col); };
+window.addEventListener('unhandledrejection', e=>{ window.__errs.push('R: '+(e.reason&&e.reason.message||e.reason)); });
+</script>
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.js","srgb-linear":"./vendor/three.module.js","three/addons/loaders/GLTFLoader.js":"./vendor/GLTFLoader.js"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { FuserIK } from './utils/fuser-ik.js';
+
+const GLB_URL = './assets/spiderman-animations.glb';
+
+/* ---------- decompile constants (rodata + extracted FuserSwing..ctor) -------------------------------- */
+const K = {
+  airZipForce: 45.0,          // FuserSwing..ctor (extracted serialized default)
+  airZipHeight: 4.0,          // FuserSwing..ctor
+  airZipJumpForce: 6.0,       // FuserSwing..ctor
+  zipWait: 0.2,               // WaitForSeconds(0.2) — 0x3E4CCCCD, twice in MoveNext
+  webLenField: 2.0,           // WebLine.field48 = 2.0 (MoveNext state 1)
+  handReach: 3.0,             // FuserIK.UpdateIK: playerPos + dir*3.0
+  attachRadius: 0.35,         // WebAttachPoint arg 0x3EB33333
+  speedBoost3: 3.0,           // AirZipTo: movement.field58 = movement.field20 * 3.0
+  traversalAdd: 10.0,         // Fuser.AddTraversalSpeed(10.0) (motion body)
+  pulseFrom: 10.0, pulseTo: 1.2, pulseDur: 0.1,  // ValuePulseModifier.AddInOutEvent args
+  zipVelocity: 0.5,           // STAGED — decompile tail shows 1.5 behind an unresolved divisor
+  minZipDist: 3.0,            // STAGED — UpdateAirZip min attach distance
+  arriveDist: 0.7,            // STAGED — zip arrive radius (game: CharacterController collision)
+  eps: 1e-5,                  // decompile-literal normalize epsilon
+};
+/* staged zip marker points (the game searches level geometry — 2,853 FuserZipPoints).
+   [x, y, z] in game metres, building-attach heights. */
+const ZIP_POINTS = [
+  [  3.2, 5.2,  4.5], [ -4.6, 4.4,  3.8], [  5.5, 7.0, -3.2], [ -3.4, 6.2, -4.8],
+  [  7.8, 3.6,  1.5], [ -7.2, 3.9, -1.2], [  1.8, 8.2, -6.4], [ -1.5, 5.8,  7.6],
+];
+
+/* ---------- Unity-style math helpers ------------------------------------------------------------------ */
+const V3 = (x=0,y=0,z=0)=>new THREE.Vector3(x,y,z);
+const clamp = (v,a,b)=>Math.max(a,Math.min(b,v));
+const clamp01 = v=>clamp(v,0,1);
+function normalize(v, fallback){ const l=v.length(); if (l<=K.eps) return fallback?fallback.clone():V3(); return v.clone().multiplyScalar(1/l); }
+function lookRotation(fwd, up){
+  const z = normalize(fwd); if (z.lengthSq()<1e-12) return new THREE.Quaternion();
+  let x = new THREE.Vector3().crossVectors(up||V3(0,1,0), z);
+  if (x.lengthSq()<1e-12){ x = V3(1,0,0).cross(z); if (x.lengthSq()<1e-12) x = V3(0,0,1).cross(z); }
+  x.normalize();
+  const y = new THREE.Vector3().crossVectors(z, x);
+  return new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(x, y, z));
+}
+
+/* ---------- the Fuser state (decompile fields the zip code touches) ----------------------------------- */
+const fuser = {
+  State: 1,               // 1 grounded / 2 air (decompile: UpdateAirZip gate State == 2)
+  isGrounded: true, isJumping: false, isFallingBack: false, isPointLaunch: false,
+  isQuickZip: false, isWallCrash: false, forceRoll: false,
+  TraversalSpeed: 0, TraversalSpeedLimit: 30,   // limit staged (SetTraversalSpeedNormalized normalizes by it)
+  get TraversalSpeedNormalized(){ return clamp01(this.TraversalSpeed / this.TraversalSpeedLimit); },
+};
+const controller = {
+  movement: { velocity: V3(), field20: 3.0, field58: 0, field5C: false },   // field20 = base speed (staged)
+  skills: { airZipLevel: 2 },   // FuserSkills.AirZip (skill level — page selector)
+  webLine: { field48: 0, springDone: false },                                   // WebLine fields the code touches
+};
+const swingCfg = { airZipForce: K.airZipForce, airZipHeight: K.airZipHeight, airZipJumpForce: K.airZipJumpForce, zipTries: 0 };
+let zipCooldownUntil = 0;     // SetSwingCooldown gate in UpdateAirZip
+
+/* ---------- <ZipForce>d__59 coroutine — literal MoveNext port ------------------------------------------ */
+/* states: 0 entry → wait 0.2 → 1 grapple → wait 0.2 → 2 route → motion body → WaitUntil → 4 cleanup END.
+   Routes (decompile): abs → motion body directly; !abs → isGrounded → WaitUntil→state3(crossfade+cleanup);
+   !abs && isWallCrash → StopAndCreateFake+END; !abs && State==2 → motion body; else END.                 */
+const zipForce = {
+  on:false, state:0, t:0, zipJump:true, rightHand:true, abs:true, lastVelocity:2.0,
+  predInTransition:true, predWebLine:false,   // WaitUntil predicates (b__59_0/b__59_1 stand-ins)
+  entered:false, log:[],
+};
+function zipForceReset(lastVelocity, rightHand, abs){
+  const z = zipForce;
+  z.on = true; z.state = 0; z.t = 0;
+  z.zipJump = true; z.rightHand = !!rightHand; z.abs = !!abs;
+  z.lastVelocity = lastVelocity; z.predInTransition = true; z.predWebLine = false;
+  z.entered = false; z.log = [];
+}
+function zipForceTick(dt){
+  const z = zipForce;
+  if (!z.on) return;
+  z.t += dt;
+  // MoveNext semantics: each state's body runs ONCE on entry, waits/yields hold the rest.
+  switch (z.state){
+    case 0: {
+      if (!z.entered){
+        z.entered = true;
+        state.tracker14++;                                  // FuserTracker.IncreaseTrackerValue(_, 14)
+        z.zipJump = true;
+        if (controller.skills.airZipLevel === 1 && swingCfg.zipTries >= 1) z.zipJump = false;
+        if (controller.skills.airZipLevel === 2 && swingCfg.zipTries >= 2) z.zipJump = false;
+        if (z.abs) z.zipJump = true;                        // _abs override
+      }
+      if (z.t >= K.zipWait){ z.state = 1; z.t = 0; z.entered = false; }   // WaitForSeconds(0.2)
+      break;
+    }
+    case 1: {
+      if (!z.entered){
+        z.entered = true;
+        controller.webLine.field48 = K.webLenField;
+        startGrapple(z.rightHand);
+        controller.movement.field5C = true;
+        swingCfg.zipTries++;
+        fuser.forceRoll = true;
+        z.log.push('state1: grapple '+(z.rightHand?'right':'left')+' · zipTries '+swingCfg.zipTries);
+      }
+      if (z.t >= K.zipWait){ z.state = 2; z.t = 0; z.entered = false; }   // WaitForSeconds(0.2)
+      break;
+    }
+    case 2: {
+      if (!z.entered){
+        z.entered = true;
+        fuser.isFallingBack = false;
+        if (z.abs){ motionBody(); z.state = 3.5; z.t = 0; }
+        else if (fuser.isGrounded){ z.state = 3; z.t = 0; z.entered = false; }   // grounded → WaitUntil → crossfade exit
+        else if (fuser.isWallCrash){ endZipForce('wallCrash'); }
+        else if (fuser.State === 2){ motionBody(); z.state = 3.5; z.t = 0; }
+        else endZipForce('notAir');
+      }
+      break;
+    }
+    case 3.5: {
+      // motion body done → yield WaitUntil(pred) → state 4
+      if (!z.predInTransition && z.predWebLine){ z.state = 4; z.t = 0; }
+      break;
+    }
+    case 3: {
+      // !abs grounded route: WaitUntil → crossfade exit hash 0.1 + StopAndCreateFake + zipMove.field18 = 0
+      if (!z.predInTransition && z.predWebLine){
+        crossfadeExit();
+        stopAndCreateFake();
+        z.log.push('state3: exit crossfade 0.1 + fake line');
+        endZipForce('groundedRoute');
+      }
+      break;
+    }
+    case 4: {
+      // MoveNext state 4 (cleanup): StopAndCreateFake(webLine); Fuser.fallTimer = 0; END
+      stopAndCreateFake();
+      endZipForce('motionDone');
+      break;
+    }
+  }
+}
+function endZipForce(reason){
+  const z = zipForce;
+  z.on = false;
+  z.log.push('END ('+reason+')');
+  state.zipEnds++;
+}
+
+/* ---------- motion body (decompile-literal impulse formula) ------------------------------------------- */
+let lastImpulse = V3();
+function motionBody(){
+  const z = zipForce;
+  const rigQ = rigNode.getWorldQuaternion(new THREE.Quaternion());
+  const forward = normalize(V3(0,0,1).applyQuaternion(rigQ), V3(0,0,1));
+  const zipScale = z.zipJump ? 1.0 : 0.75;                       // decompile: zipJump ? 1.0 : 0.75
+  const v = forward.multiplyScalar(swingCfg.airZipForce * zipScale);
+  v.addScaledVector(V3(0,1,0), swingCfg.airZipJumpForce);        // + G_staged(up) * airZipJumpForce
+  v.multiplyScalar(z.lastVelocity);                              // · lastVelocity
+  v.multiplyScalar(1 + fuser.TraversalSpeedNormalized * 0.5);    // · (1 + TraversalSpeedNormalized*0.5)
+  controller.movement.velocity.copy(v);
+  if (z.zipJump) controller.movement.field58 = swingCfg.airZipJumpForce;   // movement.field58 = airZipJumpForce
+  fuser.TraversalSpeed += K.traversalAdd;                        // Fuser.AddTraversalSpeed(10.0)
+  state.pulseT = 0;                                              // ValuePulseModifier.AddInOutEvent(10 → 1.2, 0.1 s)
+  state.speedLines = true;
+  lastImpulse.copy(v);
+  state.impulses.push([v.x, v.y, v.z]);
+  state.flight = true;
+  z.log.push('impulse ('+v.x.toFixed(1)+', '+v.y.toFixed(1)+', '+v.z.toFixed(1)+') m/s · zipJump '+z.zipJump);
+}
+
+/* ---------- AirZipTo (0xbcf18c) — decompile-literal --------------------------------------------------- */
+function airZipTo(target, abs){
+  state.tetherPos.copy(target);                                  // tether.position = _to
+  // LookRotation(target - playerPos) snapped onto the rig (staged up = camera up)
+  const playerPos = rigWorld();
+  const delta = target.clone().sub(playerPos);
+  const q = lookRotation(delta, V3(0,1,0));
+  const eul = new THREE.Euler().setFromQuaternion(q, 'YXZ');
+  mechSt.rigQ.copy(q);
+  rigNode.rotation.set(0, eul.y + (state.yawFix||0), 0);
+  model.updateMatrixWorld(true);
+  // movement.field58 = movement.field20 * 3.0 (speed boost)
+  controller.movement.field58 = controller.movement.field20 * K.speedBoost3;
+  fuser.isJumping = true;                                        // Fuser+0x23
+  // zip-side SetBool: target.x in player local space > 0
+  const inv = rigQ.clone().invert();
+  const local = delta.clone().applyQuaternion(inv);
+  const rightHand = local.x > 0;
+  state.zipSide = rightHand ? 'right' : 'left';
+  // FuserGlide.SuddentStopGlide() — no glide in this preview (noop, noted on the HUD)
+  // CrossFadeInFixedTime(AirZipAnimation, 0.2, layer) — staged: ZipToPointTransition → ZiptoP
+  playZipStrike();
+  // StartCoroutine(ZipForce(2.0 (0x40000000) | ZipVelocity(), rightHand, abs))
+  const lastV = abs ? 2.0 : K.zipVelocity;
+  zipForceReset(lastV, rightHand, abs);
+  state.zipCount++;
+}
+
+/* ---------- UpdateAirZip (0xbcf588) — decompile-literal gate ------------------------------------------ */
+function updateAirZip(now){
+  if (fuser.State !== 2) return false;                           // gate: State == 2 (air)
+  if (controller.skills.airZipLevel <= 0) return false;          // gate: AirZip skill > 0
+  if (fuser.isPointLaunch) return false;                         // gate: !isPointLaunch (0x4e)
+  if (fuser.isQuickZip) return false;                            // gate: !isQuickZip (0x32)
+  if (now < zipCooldownUntil) return false;                      // gate: swingCooldown expired (this+0x60)
+  // WebAttachPoint(player, 0.35) → nearest staged point, then the min-distance gate
+  const playerPos = rigWorld();
+  let best = null, bestD = Infinity;
+  for (const p of ZIP_POINTS){
+    const v = V3(p[0], p[1], p[2]);
+    const d = v.distanceTo(playerPos);
+    if (d >= K.minZipDist && d < bestD){ best = v; bestD = d; }
+  }
+  if (!best) return false;                                       // gate: distSq >= staged minimum
+  state.attachDist = bestD;
+  zipCooldownUntil = now + 0.5;                                  // SetSwingCooldown stand-in
+  quickZipTo(best);
+  return true;
+}
+
+/* UpdateAirZip's inline variant (no LookRotation snap in the decompile): tether set,
+   zip-side bool from the point's local X in the PLAYER's current space, glide stop,
+   0.2 s crossfade on layer 0, audio, ZipForce(ZipVelocity(), rightHand, abs = false). */
+function quickZipTo(point){
+  trace('quickZipTo');
+  state.tetherPos.copy(point);
+  const playerPos = rigWorld();
+  const rigQ = rigNode.getWorldQuaternion(new THREE.Quaternion());
+  const local = point.clone().sub(playerPos).applyQuaternion(rigQ.clone().invert());
+  const rightHand = local.x > 0;
+  state.zipSide = rightHand ? 'right' : 'left';
+  // FuserGlide.SuddentStopGlide() — noop here (no glide in this preview)
+  playZipStrike();
+  zipForceReset(K.zipVelocity, rightHand, false);                // abs = false → decompile route checks
+  state.zipCount++;
+}
+
+/* ---------- grounded point launch (zipToPoint / FuserZipMove paths stand-in) -------------------------- */
+function pointLaunch(target){
+  trace('pointLaunch');
+  fuser.isPointLaunch = true;
+  state.tetherPos.copy(target);
+  const playerPos = rigWorld();
+  state.attachDist = target.distanceTo(playerPos);
+  const delta = target.clone().sub(playerPos);
+  const q = lookRotation(delta, V3(0,1,0));
+  const eul = new THREE.Euler().setFromQuaternion(q, 'YXZ');
+  mechSt.rigQ.copy(q);
+  rigNode.rotation.set(0, eul.y + (state.yawFix||0), 0);
+  const local = delta.applyQuaternion(rigNode.getWorldQuaternion(new THREE.Quaternion()).invert());
+  const rightHand = local.x > 0;
+  state.zipSide = rightHand ? 'right' : 'left';
+  playZipStrike();
+  zipForceReset(K.zipVelocity, rightHand, true);                 // abs path (AirZipTo-style entry)
+  state.pathFrom = playerPos.clone();
+  state.pathTo = target.clone();
+  state.pathT = 0;
+  state.pathDur = 2.0;                                           // staged: dash runs until the impulse fires
+  state.zipCount++;
+  state.pointLaunches++;
+}
+
+/* ---------- scene -------------------------------------------------------------------------------------- */
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x101827);
+const cam = new THREE.PerspectiveCamera(35, 1, 0.05, 300);
+const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(3,6,4); scene.add(key);
+const fill = new THREE.DirectionalLight(0x88aaff, 0.7); fill.position.set(-4,2,-3); scene.add(fill);
+scene.add(new THREE.AmbientLight(0xffffff, 1.15));
+const grid = new THREE.GridHelper(30, 30, 0x3a4a6a, 0x22304a); scene.add(grid);
+function resize(){ const r=canvas.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); cam.aspect=r.width/r.height; cam.updateProjectionMatrix(); }
+addEventListener('resize', resize);
+
+let drag=false, px=0, py=0, dist=9.0, height=2.4, yaw=0.5;
+let dragYawDelta=0, dragHeightDelta=0;   // per-frame orbit deltas → the game's camera-controller manual look (staged)
+const camTarget=new THREE.Vector3(0,1.5,0);
+function applyCam(){ cam.position.set(camTarget.x + dist*Math.sin(yaw)*0.7, camTarget.y + height, camTarget.z + dist*Math.cos(yaw)*0.7); cam.lookAt(camTarget.x, camTarget.y, camTarget.z); }
+canvas.addEventListener('pointerdown', e=>{drag=true; px=e.clientX; py=e.clientY;});
+addEventListener('pointerup', ()=>drag=false);
+addEventListener('pointermove', e=>{ if(!drag) return; const dx=e.clientX-px, dy=e.clientY-py; yaw += dx*0.008; height = Math.max(-0.5, Math.min(10, height + dy*0.008)); dragYawDelta += dx*0.008; dragHeightDelta += dy*0.008; px=e.clientX; py=e.clientY; applyCam(); });
+canvas.addEventListener('wheel', e=>{ dist = Math.max(2, Math.min(40, dist + e.deltaY*0.004)); applyCam(); }, {passive:true});
+
+/* zip point markers (staged FuserZipPoints stand-ins) */
+const pointGroup = new THREE.Group(); scene.add(pointGroup);
+const pointMarkers = [];
+ZIP_POINTS.forEach((p, i)=>{
+  const m = new THREE.Mesh(new THREE.OctahedronGeometry(0.16), new THREE.MeshBasicMaterial({color:0xe6b422, transparent:true, opacity:0.9}));
+  m.position.set(p[0], p[1], p[2]);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(0.4, 0.02, 8, 32), new THREE.MeshBasicMaterial({color:0xe6b422, transparent:true, opacity:0.35}));
+  ring.rotation.x = Math.PI/2; ring.position.copy(m.position);
+  pointGroup.add(m); pointGroup.add(ring);
+  pointMarkers.push(m);
+});
+
+/* web rig (single line + fake-line fade — WebLine.StartGrapple / StopAndCreateFake stand-ins) */
+const webGroup = new THREE.Group(); scene.add(webGroup);
+const webGeo = new THREE.BufferGeometry().setFromPoints([V3(), V3()]);
+const webMat = new THREE.LineBasicMaterial({color:0xffffff, transparent:true, opacity:0.95});
+const webLine = new THREE.Line(webGeo, webMat);
+webGroup.add(webLine);
+const fakeGeo = new THREE.BufferGeometry().setFromPoints([V3(), V3()]);
+const fakeMat = new THREE.LineBasicMaterial({color:0xbfc9dd, transparent:true, opacity:0});
+const fakeLine = new THREE.Line(fakeGeo, fakeMat);
+webGroup.add(fakeLine);
+const anchorMarker = new THREE.Mesh(new THREE.OctahedronGeometry(0.09), new THREE.MeshBasicMaterial({color:0xe6b422, transparent:true, opacity:0}));
+webGroup.add(anchorMarker);
+let webFade = 0, fakeFade = 0, webActive = false;
+
+/* arc trail */
+const TRAIL_MAX = 4096;
+const trailPos = new Float32Array(TRAIL_MAX*3);
+const trailGeo = new THREE.BufferGeometry();
+trailGeo.setAttribute('position', new THREE.BufferAttribute(trailPos, 3));
+trailGeo.setDrawRange(0, 0);
+const trailGroup = new THREE.Group(); scene.add(trailGroup);
+const trailLine = new THREE.Line(trailGeo, new THREE.LineBasicMaterial({color:0x4da3ff, transparent:true, opacity:0.4}));
+trailGroup.add(trailLine);
+let trailCount = 0;
+function trailPush(v){
+  if(trailCount >= TRAIL_MAX) return;
+  trailPos[trailCount*3]=v.x; trailPos[trailCount*3+1]=v.y; trailPos[trailCount*3+2]=v.z;
+  trailCount++;
+  trailGeo.setDrawRange(0, trailCount);
+  trailGeo.attributes.position.needsUpdate = true;
+}
+function trailClear(){ trailCount=0; trailGeo.setDrawRange(0,0); }
+
+/* ---------- helpers ------------------------------------------------------------------------------------ */
+let model=null, mixer=null, mixerProbe=null, bones=null, rigNode=null, worldGroup=null, animations=null;
+const _v=new THREE.Vector3();
+function findBone(suffix){
+  let hit=null;
+  model.traverse(o=>{ if(hit || !o.name) return; if(o.name.endsWith(suffix) && (o.isBone || o.type==='Bone')) hit=o; });
+  return hit;
+}
+function rigWorld(){ model.updateMatrixWorld(true); return rigNode.getWorldPosition(new THREE.Vector3()); }
+
+/* pose-only clip cache: mechanic mode strips the baked hips/rig position track (root motion)
+   so the decompile's zip mechanic owns the body path. */
+const poseClipCache = {};
+function poseOnlyClip(clip){
+  if (poseClipCache[clip.name]) return poseClipCache[clip.name];
+  const tracks = clip.tracks.filter(tr => !(tr.name.endsWith('.position') && /Hips|FuserRig/.test(tr.name)));
+  const c = clip.clone();
+  c.tracks = tracks;
+  c.duration = clip.duration;
+  c.name = clip.name + '::pose';
+  poseClipCache[clip.name] = c;
+  return c;
+}
+
+/* ---------- page state --------------------------------------------------------------------------------- */
+const state = {
+  ready:false, paused:true, mode:'mechanic',
+  phase:'idle',            // idle | launch | zip | flight | fall | land
+  clipName:'—', dur:0, t:0,
+  zipCount:0, pointLaunches:0, zipEnds:0, tracker14:0,
+  attachDist:0, zipSide:'—', impulses:[], lastJumpVy:0,
+  pathFrom:null, pathTo:null, pathT:0, pathDur:2.0,
+  pulseT:99, speedLines:false, yawFix:0,
+  tetherPos:V3(0,5,0),
+  aimErr:null,
+  headIK:null, headErrDeg:null,
+  trace:[],
+};
+function trace(e){ if (state.trace.length < 200) state.trace.push((performance.now()/1000).toFixed(2)+' '+e); }
+window.__zipReady = false;
+window.__zipState = () => JSON.parse(JSON.stringify({
+  phase: state.phase, clip: state.clipName, t: state.t, dur: state.dur,
+  zipCount: state.zipCount, pointLaunches: state.pointLaunches, zipEnds: state.zipEnds,
+  tracker14: state.tracker14, zipSide: state.zipSide, attachDist: state.attachDist,
+  impulse: lastImpulse.toArray(), zipJump: zipForce.zipJump, zipState: zipForce.state,
+  zipTries: swingCfg.zipTries, traversal: fuser.TraversalSpeed,
+  traversalNorm: fuser.TraversalSpeedNormalized, aimErr: state.aimErr,
+  headIK: state.headIK ? { lookWeight: state.headIK.lookWeight, fwdViewTimer: state.headIK.fwdViewTimer,
+    weightTarget: state.headIK.weightTarget, applied: state.headIK.applied,
+    yaw: state.headIK.yaw, pitch: state.headIK.pitch } : null,
+  headErrDeg: state.headErrDeg, headErrOffDeg: state.headErrOffDeg,
+  root: worldGroup ? worldGroup.position.toArray() : [0,0,0],
+  errs: window.__errs,
+}));
+window.__doJump = () => doJump();
+window.__requestZip = () => requestZip();
+window.__trace = () => state.trace;
+/* ManualHeadIK debug probe: chest/neck world axes, camera geometry, look target — used by
+   the local check to verify the layer's effect on the posed bones. */
+window.__headDebug = () => {
+  if (!fuserIK || !fuserIK.headBone) return null;
+  const f = fuserIK.headBone;
+  const z = new THREE.Vector3(); f.getWorldDirection(z);
+  const y = new THREE.Vector3(0, 1, 0).applyQuaternion(f.getWorldQuaternion(new THREE.Quaternion()));
+  const cf = new THREE.Vector3(); cam.getWorldDirection(cf);
+  const cp = cam.getWorldPosition(new THREE.Vector3());
+  const lt = cp.clone().addScaledVector(cf, 30);
+  const p = f.getWorldPosition(new THREE.Vector3());
+  const to = lt.clone().sub(p).normalize();
+  const rf = new THREE.Vector3(); (fuserIK.transform || model).getWorldDirection(rf);
+  const deg = (d) => THREE.MathUtils.radToDeg(Math.acos(Math.max(-1, Math.min(1, d))));
+  return {
+    yaw: +yaw.toFixed(2), height: +height.toFixed(2), dist: +dist.toFixed(1),
+    chestZ: [z.x, z.y, z.z].map(v => +v.toFixed(2)),
+    chestY: [y.x, y.y, y.z].map(v => +v.toFixed(2)),
+    rigFwd: [rf.x, rf.y, rf.z].map(v => +v.toFixed(2)),
+    camFwd: [cf.x, cf.y, cf.z].map(v => +v.toFixed(2)),
+    chestZ_vs_lookDeg: +deg(z.dot(to)).toFixed(1),
+    rigFwd_vs_camFwdDeg: +deg(rf.dot(cf)).toFixed(1),
+    chestWorld: [p.x, p.y, p.z].map(v => +v.toFixed(2)),
+  };
+};
+
+const mechSt = {
+  rigQ: new THREE.Quaternion(), vel: V3(), vy: 0, act: null, landAct: null,
+};
+
+const hud = document.getElementById('hud');
+const loadEl = document.getElementById('load');
+const bPlay = document.getElementById('bPlay');
+function setPlayLabel(){ bPlay.textContent = state.paused ? '▶ Play' : '⏸ Pause'; bPlay.classList.toggle('on', !state.paused); }
+function setModeBadge(){ document.getElementById('modeBadge').innerHTML = 'mode · <b>'+(state.mode==='mechanic'?'mechanic (decompile)':'captured (RootT)')+'</b>'; }
+
+/* ---------- clip playback ------------------------------------------------------------------------------ */
+function stopAllActions(){ if(mixer) mixer.stopAllAction(); mechSt.act=null; }
+function playPoseOnly(name, loop, paused){
+  const clip = animations.find(a=>a.name===name);
+  if (!clip){ window.__errs.push('E: clip missing '+name); return null; }
+  stopAllActions();
+  const act = mixer.clipAction(poseOnlyClip(clip));
+  if (loop){ act.setLoop(THREE.LoopRepeat); } else { act.setLoop(THREE.LoopOnce, 1); act.clampWhenFinished = true; }
+  act.reset().play(); act.paused = paused !== undefined ? paused : state.paused;
+  mixer.update(0);
+  mechSt.act = act;
+  state.clipName = clip.name; state.dur = clip.duration; state.t = 0;
+  return act;
+}
+/* staged AirZip crossfade: ZipToPointTransition (0.2 s crossfade) → ZiptoP strike */
+function playZipStrike(){
+  playPoseOnly('ZipToPointTransition', false);
+  state.phase = 'zip';
+  state.strikeAt = 0.2;
+  state.strikePlayed = false;
+  state.strikeStart = perfNow();
+  document.getElementById('phaseBadge').innerHTML = 'zip · <b>ZipToPointTransition → ZiptoP</b>'+(zipForce.abs?' (abs)':' (quick)');
+}
+function crossfadeExit(){
+  // MoveNext state 3 (grounded !abs route): CrossFadeInFixedTime(exit hash, 0.1) — staged: Fall_Start
+  playPoseOnly('Fall_Start', false);
+}
+function stopAndCreateFake(){
+  // WebLine.StopAndCreateFake: freeze the drawn line, fade it out
+  if (webActive){
+    const p = webGeo.attributes.position;
+    fakeGeo.setFromPoints([V3(p.getX(0),p.getY(0),p.getZ(0)), V3(p.getX(1),p.getY(1),p.getZ(1))]);
+    fakeFade = 1;
+  }
+  webActive = false;
+}
+function startGrapple(rightHand){
+  // WebLine.StartGrapple(webLine, tetherPos, rightHand, 1, 0): spring the line from the side hand
+  model.updateMatrixWorld(true);
+  const hb = rightHand ? bones.handR : bones.handL;
+  hb.getWorldPosition(_v);
+  webGeo.setFromPoints([_v.clone(), state.tetherPos.clone()]);
+  webActive = true; webFade = 0;
+  zipForce.predWebLine = false;          // the spring takes ~0.15 s to land (b__59_1 stand-in)
+  state.springT = 0;
+  anchorMarker.position.copy(state.tetherPos);
+}
+
+/* ---------- input -------------------------------------------------------------------------------------- */
+const keysDown = {};
+addEventListener('keydown', e=>{
+  keysDown[e.code]=true;
+  if (e.code==='Space'){ e.preventDefault(); requestZip(); }
+  if (e.key==='j'||e.key==='J') doJump();
+  if (e.key==='r'||e.key==='R') doReset();
+});
+addEventListener('keyup', e=>{ keysDown[e.code]=false; });
+function requestZip(){
+  if (!state.ready) return;
+  if (state.mode !== 'mechanic') { capNextZip(); return; }
+  const now = performance.now()/1000;
+  if (fuser.State === 2){
+    if (updateAirZip(now)) { state.paused = false; setPlayLabel(); }
+  } else {
+    const target = pickPoint();
+    if (target){ pointLaunch(target); state.paused = false; setPlayLabel(); }
+  }
+}
+function doJump(){
+  trace('doJump (State '+fuser.State+', phase '+state.phase+')');
+  if (!state.ready || state.mode !== 'mechanic') return;
+  if (fuser.State !== 1) return;
+  // staged jump: the game's Jump_High + FuserMovement (not decompiled) — gentle arc, State 2
+  playPoseOnly('Jump_High', false);
+  controller.movement.velocity.set(0, 8.0, 0);   // staged jump velocity (FuserMovement not decompiled) — apex ~1.6 m, airtime ~0.8 s
+  fuser.State = 2; fuser.isGrounded = false;
+  state.phase = 'fall';
+  document.getElementById('phaseBadge').innerHTML = 'air · <b>Fuser.State = 2</b> — zip gate open';
+}
+function pickPoint(){
+  const sel = document.getElementById('pointSel').value;
+  if (sel !== 'auto'){
+    const i = parseInt(sel,10);
+    return V3(ZIP_POINTS[i][0], ZIP_POINTS[i][1], ZIP_POINTS[i][2]);
+  }
+  const p = rigWorld();
+  let best=null, bd=Infinity;
+  ZIP_POINTS.forEach((q,i)=>{
+    const v = V3(q[0],q[1],q[2]);
+    const d = v.distanceTo(p);
+    const eligible = fuser.State === 2 ? d >= K.minZipDist : true;
+    if (eligible && d < bd){ best=v; bd=d; }
+  });
+  return best;
+}
+
+/* ---------- hand-IK layer (FuserIK port) ---------------------------------------------------------------- */
+let fuserIK = null;
+function ikUpdate(dt){
+  if (!fuserIK || !state.ready) return;
+  const want = document.getElementById('handIk').checked;
+  const active = want && (state.phase === 'zip' || state.phase === 'flight');
+  const grip = state.zipSide === 'left' ? 'left' : 'right';
+  fuserIK.updateIK({
+    active,
+    grip,
+    playerPos: rigWorld(),
+    tetherPos: state.tetherPos,
+    ikLerp: state.phase === 'zip' ? clamp01(state.t / Math.max(0.3, state.dur)) : 1,
+    mirror: false,
+  });
+  const out = fuserIK.apply(model);
+  if (out && (out.R || out.L)){
+    const side = grip === 'left' ? 'L' : 'R';
+    if (out[side]){
+      const eIK = fuserIK.aimErrorDeg(model, side, state.tetherPos);
+      state.aimErr = { ik: eIK };
+    }
+  }
+}
+
+/* ---------- ManualHeadIK layer (FuserIK port, LateUpdate order) ---------------------------------------- */
+function headIkUpdate(dt){
+  if (!fuserIK || !model || !state.ready) return;
+  const want = document.getElementById('headIk').checked;
+  // FuserController.LateUpdate gate inputs. Preview mapping (documented in the notes):
+  //   grounded ← State==1 · isNamePlaying(<locomotion state>) ← the Idle clip playing
+  //   GetFloat(<0.1) ← the Speed float (0 while idle) · State: 1 Locomotion / 2 Air
+  //   (Crouch=16 is ported but never reached on this page) · manual look ← orbit deltas
+  const idlePlaying = state.phase==='idle' && state.clipName==='Idle';
+  const camDir = new THREE.Vector3(); cam.getWorldDirection(camDir);
+  // A/B observable, measured BEFORE the layer runs: the chest is still in the animation pose
+  // here (the hand layer only touches the arms), so this is exactly the layer-off look error.
+  const lt = cam.getWorldPosition(new THREE.Vector3()).addScaledVector(camDir, 30);
+  state.headErrOffDeg = fuserIK.headLookErrorDeg(model, lt);
+  const res = fuserIK.manualHeadIK(dt, {
+    cutsceneMode: !want,                 // unchecked → the gate's cutscene branch (weight ramps to 0)
+    grounded: fuser.State === 1,
+    jumpHold: fuser.isJumping,
+    hurting: false,
+    dontMove: false,
+    state: fuser.State === 1 ? 1 : 2,
+    locomotionStatePlaying: idlePlaying,
+    speedFloat: 0,
+    manualLook: { x: dragYawDelta, y: dragHeightDelta, z: 0 },
+    fallbackForward: camDir,
+  });
+  dragYawDelta = 0; dragHeightDelta = 0;
+  state.headIK = res;
+  if (res && res.applied){
+    // live look-error metric vs the decompile's look target (camPos + camFwd·30), layer applied
+    state.headErrDeg = fuserIK.headLookErrorDeg(model, lt);
+  }
+}
+
+/* ---------- mechanic frame ------------------------------------------------------------------------------ */
+const perfNow = ()=>performance.now()/1000;
+function mechFrame(dt){
+  // zipForce coroutine ticks first (MoveNext order)
+  if (zipForce.on) zipForceTick(dt);
+  // web-line spring (b__59_1 stand-in: line lands after ~0.15 s)
+  if (webActive){
+    state.springT = (state.springT||0) + dt;
+    if (state.springT > 0.15) zipForce.predWebLine = true;
+  }
+  // WaitUntil(b__59_0) stand-in: the strike's animator transition settles ~0.35 s after
+  // the staged crossfade starts (the game waits on the AirZip layer's transition)
+  if (state.strikeStart !== undefined && (perfNow() - state.strikeStart) > 0.35) zipForce.predInTransition = false;
+
+  switch (state.phase){
+    case 'idle': break;
+    case 'zip': {
+      // the impulse (motion body) hands the root over to ballistic flight
+      if (state.flight){ state.phase = 'flight'; break; }
+      // ZipToPointTransition → ZiptoP crossfade at 0.2 s (staged AirZip crossfade)
+      if (!state.strikePlayed && state.t >= state.strikeAt){
+        state.strikePlayed = true;
+        const act = playPoseOnly('ZiptoP', false);
+        document.getElementById('phaseBadge').innerHTML = 'zip · <b>ZiptoP strike</b>';
+      }
+      // point-launch pathing (FuserZipMove.paths stand-in) drives the grounded zip
+      if (state.pathFrom && !state.flight){
+        state.pathT += dt * controller.movement.field58 / controller.movement.field20; // boost ×3
+        const k = clamp01(state.pathT / state.pathDur);
+        const p = state.pathFrom.clone().lerp(state.pathTo, k);
+        worldGroup.position.copy(p);
+        if (k >= 1){
+          state.pathFrom = null;
+          arrive();
+        }
+      }
+      break;
+    }
+    case 'flight': {
+      // ballistic on the decompile impulse (movement.velocity + staged gravity — FuserMovement not decompiled)
+      const vel = controller.movement.velocity;
+      vel.y += -20 * dt;
+      if (vel.y < -30) vel.y = -30;
+      const p = worldGroup.position.addScaledVector(vel, dt);
+      // arrive at the zip point (staged CharacterController collision stand-in)
+      if (p.distanceTo(state.tetherPos) < K.arriveDist){
+        arrive();
+        break;
+      }
+      const floorY = 0.0;
+      if (p.y <= floorY){
+        p.y = floorY; vel.set(0,0,0);
+        landSequence('ground');
+        break;
+      }
+      // strike clip finished mid-flight → fall pose
+      if (mechSt.act && mechSt.act.time >= state.dur - 0.02 && state.clipName === 'ZiptoP'){
+        playPoseOnly(fuser.isFallingBack ? 'Fall_Back' : 'Fall_Start', false);
+        document.getElementById('phaseBadge').innerHTML = 'flight · <b>fall</b>';
+      }
+      break;
+    }
+    case 'fall': {
+      if (!zipForce.on && !state.flight){
+        const vel = controller.movement.velocity;
+        vel.y += -20*dt; if (vel.y < -30) vel.y = -30;
+        worldGroup.position.addScaledVector(vel, dt);
+        if (worldGroup.position.y <= 0){ worldGroup.position.y = 0; vel.set(0,0,0); landSequence('ground'); }
+      }
+      break;
+    }
+    case 'land': {
+      if (mechSt.act && mechSt.act.time >= state.dur - 0.02){
+        // grounded again: ResetZipTries + State 1 + Idle
+        swingCfg.zipTries = 0;                     // ResetZipTries (0xbc8ef4) on landing
+        fuser.State = 1; fuser.isGrounded = true; fuser.isJumping = false; fuser.isPointLaunch = false;
+        fuser.forceRoll = false;
+        controller.movement.field58 = 0; controller.movement.field5C = false;
+        controller.movement.velocity.set(0,0,0);
+        state.flight = false; state.phase = 'idle';
+        playPoseOnly('Idle', true);
+        document.getElementById('phaseBadge').innerHTML = 'idle · <b>zipTries reset</b>';
+        fillMeas();
+      }
+      break;
+    }
+  }
+  // camera FOV pulse (ValuePulseModifier.AddInOutEvent 10 → 1.2 over 0.1 s, staged onto FOV)
+  if (state.pulseT < K.pulseDur){
+    state.pulseT += dt;
+    const k = clamp01(state.pulseT / K.pulseDur);
+    cam.fov = 35 + (1-k) * K.pulseFrom * 0.35;
+    cam.updateProjectionMatrix();
+  } else if (cam.fov !== 35){ cam.fov = 35; cam.updateProjectionMatrix(); }
+
+  // trail
+  if (model && !state.paused){
+    bones.hips.getWorldPosition(_v);
+    if (state.phase === 'zip' || state.phase === 'flight' || state.phase === 'fall') trailPush(_v.clone());
+  }
+}
+function arrive(){
+  // reached the zip point: hold there, play the land
+  worldGroup.position.copy(state.tetherPos);
+  stopAndCreateFake();
+  state.flight = false;
+  landSequence('point');
+}
+function landSequence(where){
+  trace('landSequence '+where+' (from '+state.phase+')');
+  fuser.State = 1; fuser.isGrounded = true;
+  fuser.isPointLaunch = false;                 // the point-launch drive ends on landing
+  fuser.forceRoll = false;
+  state.flight = false;                        // flight integration ends on any landing
+  controller.movement.velocity.set(0,0,0);
+  const clip = state.hardLand ? 'Land' : 'HeroLand';
+  playPoseOnly(clip, false);
+  state.phase = 'land';
+  document.getElementById('phaseBadge').innerHTML = 'land · <b>'+clip+'</b> ('+where+')';
+  fillMeas();
+}
+
+/* ---------- captured mode (real RootT of the zip clips, chained) ---------------------------------------- */
+const capChain = ['ZiptoP', 'Front_Zip', 'ZipUpF', 'Front_Zip_Fall', 'Front_Zip_FallBack'];
+let capIdx = 0, capAct = null, capOffset = V3(), capStart = V3();
+function capNextZip(){
+  if (!state.ready) return;
+  const name = capChain[capIdx % capChain.length]; capIdx++;
+  const clip = animations.find(a=>a.name===name);
+  if (!clip){ window.__errs.push('E: clip missing '+name); return; }
+  // continuity: align each clip's first rig position onto the previous clip's last
+  const probeAct = mixerProbe.clipAction(clip);
+  probeAct.setLoop(THREE.LoopRepeat); probeAct.reset().play();
+  worldGroup.position.set(0,0,0);
+  mixerProbe.setTime(0); model.updateMatrixWorld(true);
+  const R0 = rigNode.getWorldPosition(_v).clone();
+  mixerProbe.setTime(Math.max(0, clip.duration-1e-3)); model.updateMatrixWorld(true);
+  const R1 = rigNode.getWorldPosition(_v).clone();
+  probeAct.stop(); mixerProbe.update(0);
+  state.paused = false; setPlayLabel();
+  stopAllActions();
+  capAct = mixer.clipAction(clip);
+  capAct.setLoop(THREE.LoopOnce, 1); capAct.clampWhenFinished = true;
+  capAct.reset().play(); capAct.paused = false;
+  mixer.update(0);
+  capStart.copy(R0);
+  capOffset.add(new THREE.Vector3().subVectors(state.capLastEnd || R0, R0));
+  capOffset.y = 0;
+  worldGroup.position.copy(capOffset);        // continuity: this clip starts where the last ended
+  state.capLastEnd = R1.clone().add(capOffset);
+  state.clipName = clip.name; state.dur = clip.duration; state.t = 0;
+  state.phase = 'captured';
+  document.getElementById('clipBadge').innerHTML = 'captured · <b>'+clip.name+'</b> · '+clip.duration.toFixed(2)+' s';
+  webGroup.visible = false;
+  fillMeas();
+}
+
+/* ---------- mode switch / reset ------------------------------------------------------------------------ */
+function setMode(mode){
+  state.mode = mode; setModeBadge();
+  webGroup.visible = mode==='mechanic';
+  pointGroup.visible = mode==='mechanic';
+  document.getElementById('bZip').style.display = mode==='mechanic' ? '' : 'none';
+  document.getElementById('bJump').style.display = mode==='mechanic' ? '' : 'none';
+  if (mode==='captured'){ capIdx = 0; state.capLastEnd = null; capNextZip(); }
+  else doReset(true);
+}
+function doReset(silent){
+  stopAllActions(); trailClear(); trailCount=0; trailGeo.setDrawRange(0,0);
+  fakeFade = 0; fakeMat.opacity = 0; webActive=false; webFade=0;
+  zipForce.on = false; zipForce.state = 0;
+  swingCfg.zipTries = 0;
+  fuser.State = 1; fuser.isGrounded = true; fuser.isPointLaunch = false; fuser.isJumping = false;
+  fuser.isFallingBack = false; fuser.forceRoll = false; fuser.TraversalSpeed = 0;
+  controller.movement.velocity.set(0,0,0); controller.movement.field58 = 0; controller.movement.field5C = false;
+  controller.webLine.field48 = 0;
+  state.phase='idle'; state.zipCount=0; state.pointLaunches=0; state.zipEnds=0; state.tracker14=0;
+  state.impulses=[]; state.flight=false; state.pathFrom=null; state.aimErr=null;
+  worldGroup.position.set(0,0,0);
+  rigNode.rotation.set(0,0,0);
+  mechSt.rigQ.identity(); mechSt.vel.set(0,0,0); mechSt.vy=0;
+  controller.movement.velocity.set(0,0,0); controller.movement.field58 = 0;
+  playPoseOnly('Idle', true);
+  document.getElementById('phaseBadge').innerHTML = 'idle · <b>grounded</b>';
+  model.updateMatrixWorld(true);
+  const r = rigWorld();
+  camTarget.set(r.x, Math.max(1.0, r.y+1), r.z);
+  dist=9.0; height=2.4; applyCam();
+  if (!silent) fillMeas();
+}
+
+/* ---------- measurements -------------------------------------------------------------------------------- */
+function fmt(n, d=2){ return (typeof n==='number'&&isFinite(n))?n.toFixed(d):String(n); }
+function fillMeas(){
+  const rows = [];
+  if (state.mode==='mechanic'){
+    rows.push(['motion source', 'mechanic — UpdateAirZip / AirZipTo / ZipForce MoveNext (decompile port)',
+      'state machine, gates and impulse formula statement-exact; clip root-motion stripped in this mode']);
+    rows.push(['zip clip', state.clipName+' · '+fmt(state.dur)+' s',
+      'staged AirZip mapping: ZipToPointTransition (0.2 s crossfade) → ZiptoP strike']);
+    rows.push(['coroutine state', '<ZipForce>d__59 state '+zipForce.state+(zipForce.on?' (running)':' (done)'),
+      '0 entry+gating → 0.2 s → 1 grapple/zipTries++ → 0.2 s → 2 route → motion body → WaitUntil → 4 cleanup']);
+    rows.push(['_zipJump / zipTries', (zipForce.zipJump?'true':'false')+' · tries '+swingCfg.zipTries,
+      'AirZip skill '+controller.skills.airZipLevel+' → budget '+(controller.skills.airZipLevel>=3?'∞':controller.skills.airZipLevel)+' zip-jumps per airtime (MoveNext gating)']);
+    rows.push(['impulse (motion body)', '('+fmt(lastImpulse.x,1)+', '+fmt(lastImpulse.y,1)+', '+fmt(lastImpulse.z,1)+') m/s',
+      '(fwd · '+K.airZipForce+' · '+(zipForce.zipJump?'1':'0.75')+' + up · '+K.airZipJumpForce+') · '+fmt(zipForce.lastVelocity,2)+' · (1 + '+fmt(fuser.TraversalSpeedNormalized,2)+'·0.5)']);
+    rows.push(['traversal speed', fmt(fuser.TraversalSpeed,1)+' / '+fuser.TraversalSpeedLimit+' → norm '+fmt(fuser.TraversalSpeedNormalized,2),
+      'AddTraversalSpeed(10.0) per zip (decompile); limit staged']);
+    rows.push(['gates at last zip', 'attach dist '+fmt(state.attachDist)+' m · side '+state.zipSide,
+      'UpdateAirZip: State==2 · skill>0 · !isPointLaunch · !isQuickZip · cooldown · min-dist '+K.minZipDist+' m (staged)']);
+    rows.push(['FuserIK hand layer', document.getElementById('handIk').checked?'on':'off',
+      'goal = player + dir·3.0 m (unreachable → full extension) · weight += (target−weight) per frame · aim err '+
+      (state.aimErr ? fmt(state.aimErr.ik,1)+'° (IK on)' : '—')]);
+    rows.push(['ManualHeadIK (LateUpdate)', document.getElementById('headIk').checked?'on':'off',
+      'FuserIK.ManualHeadIK 0xbc28c8 · gate '+((state.headIK&&state.headIK.weightTarget)?'pass → lookWeight '+fmt(state.headIK.lookWeight,2):'blocked → lookWeight '+fmt(state.headIK?state.headIK.lookWeight:0,2))+
+      ' · look '+fmt(state.headErrDeg||0,1)+'° · smooth 5 · yaw/pitch clamp 60°/40° · ratios 0.3/0.7']);
+    rows.push(['counters', 'zips '+state.zipCount+' · point launches '+state.pointLaunches+' · ends '+state.zipEnds+' · tracker(14) '+state.tracker14,
+      'FuserTracker.IncreaseTrackerValue(_, 14) fires once per ZipForce start (state 0)']);
+  } else {
+    rows.push(['motion source', 'captured root motion (v16/v19 staging)', 'each zip clip’s real RootT with the body-CoM formula, chained']);
+    rows.push(['clip', state.clipName+' · '+fmt(state.dur)+' s', 'real extracted RootT arc, start X/Z removed']);
+    rows.push(['chain', capChain.join(' → '), 'zip strike → front zips → fall variants']);
+  }
+  document.getElementById('meas').innerHTML = rows.map(r=>`<tr><td>${r[0]}</td><td class="v">${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+}
+
+/* ---------- controls ------------------------------------------------------------------------------------ */
+bPlay.onclick=()=>{
+  state.paused=!state.paused;
+  const act = state.mode==='mechanic' ? mechSt.act : capAct;
+  if(act) act.paused=state.paused;
+  setPlayLabel();
+};
+document.getElementById('bZip').onclick=()=>requestZip();
+document.getElementById('bJump').onclick=()=>doJump();
+document.getElementById('bReset').onclick=()=>doReset();
+document.getElementById('modeSel').onchange=e=>setMode(e.target.value);
+document.getElementById('skillSel').onchange=e=>{ controller.skills.airZipLevel=parseInt(e.target.value,10); fillMeas(); };
+document.getElementById('pointSel').onchange=()=>fillMeas();
+document.getElementById('web').onchange=e=>{ webGroup.visible=e.target.checked; };
+document.getElementById('trail').onchange=e=>{ trailGroup.visible=e.target.checked; };
+document.getElementById('grid').onchange=e=>{ grid.visible=e.target.checked; };
+
+/* ---------- load ----------------------------------------------------------------------------------------- */
+new GLTFLoader().load(GLB_URL, g=>{
+  model=g.scene;
+  worldGroup=new THREE.Group(); scene.add(worldGroup); worldGroup.add(model);
+  const bb=new THREE.Box3().setFromObject(model);
+  const size=bb.getSize(new THREE.Vector3()), bc=bb.getCenter(new THREE.Vector3());
+  const psc=1.7/Math.max(size.x,size.y,size.z,1e-9);
+  state.psc=psc;
+  model.scale.multiplyScalar(psc);
+  model.position.set(-bc.x*psc, -bb.min.y*psc, -bc.z*psc);
+  model.updateMatrixWorld(true);
+  mixer=new THREE.AnimationMixer(model);
+  mixerProbe=new THREE.AnimationMixer(model);
+  animations=g.animations;
+  bones={
+    hips:findBone('Hips'),
+    handL:findBone('LeftHand'), handR:findBone('RightHand'),
+    armL:findBone('LeftArm'), armR:findBone('RightArm'),
+    foreL:findBone('LeftForeArm'), foreR:findBone('RightForeArm'),
+    shoulderL:findBone('LeftShoulder'), shoulderR:findBone('RightShoulder'),
+    spine:findBone('Spine'), spine1:findBone('Spine1'),
+  };
+  rigNode=model.getObjectByName('FuserRig');
+  // FuserIK hand layer (decompile port) — chains: UpperArm → ForeArm → Hand
+  fuserIK = new FuserIK({
+    R: { upper: bones.armR, fore: bones.foreR, hand: bones.handR },
+    L: { upper: bones.armL, fore: bones.foreL, hand: bones.handL },
+  });
+  /* ManualHeadIK (FuserIK.Initialize port): headBone = GetBoneTransform(10) = avatar Chest
+     = mixamorig:Spine1; neckBone = GetBoneTransform(9) = avatar Spine = mixamorig:Spine
+     (mapping confirmed against the Fuser_RigAvatar human table). _camera = controller.cam. */
+  fuserIK.initHeadIK({
+    headBone: bones.spine1,
+    neckBone: bones.spine,
+    camera: cam,
+    transform: rigNode || model,
+  });
+  // zip point selector
+  const pSel=document.getElementById('pointSel');
+  const oAuto=document.createElement('option');
+  oAuto.value='auto'; oAuto.textContent='auto — WebAttachPoint (nearest eligible)';
+  pSel.appendChild(oAuto);
+  ZIP_POINTS.forEach((p,i)=>{
+    const o=document.createElement('option');
+    o.value=i; o.textContent='point '+i+'  ('+p[0]+', '+p[1]+', '+p[2]+')';
+    pSel.appendChild(o);
+  });
+  pSel.value='auto';
+  // A/B aim-error check at load: with vs without IK on the first zip strike (error-gated enable)
+  try {
+    const clip = animations.find(a=>a.name==='ZiptoP');
+    if (clip){
+      const probe = mixerProbe.clipAction(clip);
+      probe.setLoop(THREE.LoopRepeat); probe.reset().play();
+      const tether = V3(2.2, 4.6, 2.4);   // staged sample tether in front-right of the rig
+      const res = fuserIK.sampleAimError(model, 'R', tether, ()=>rigWorld(), t=>{
+        mixerProbe.setTime(clip.duration*t);
+        mixerProbe.update(0);
+        model.updateMatrixWorld(true);
+      });
+      probe.stop(); mixerProbe.update(0);
+      state.aimCheck = res;
+    }
+  } catch(e){ window.__errs.push('E: aimCheck '+e.message); }
+  setModeBadge();
+  doReset(true);
+  fillMeas();
+  state.ready=true; window.__zipReady=true;
+  loadEl.style.display='none';
+}, (p)=>{ if(p.total) loadEl.textContent='loading zip clips… '+((p.loaded/p.total*100)|0)+'%'; },
+(e)=>{ loadEl.textContent='ERROR loading GLB'; window.__errs.push('E: glb '+e); });
+
+/* ---------- frame loop ----------------------------------------------------------------------------------- */
+const clock=new THREE.Clock();
+function frame(){
+  requestAnimationFrame(frame);
+  const dt=Math.min(clock.getDelta(), 0.05);
+  if (mixer && !state.paused) mixer.update(dt);
+  if (model) model.updateMatrixWorld(true);
+
+  if (state.ready && state.mode==='mechanic'){
+    mechFrame(dt);
+    state.t = mechSt.act ? mechSt.act.time : 0;
+    ikUpdate(dt);
+    headIkUpdate(dt);   // LateUpdate order: after OnAnimatorIK (hand layer), stabilises the animated pose
+  } else if (state.ready){
+    state.t = capAct ? capAct.time : 0;
+    if (capAct && capAct.time >= capAct.getClip().duration - 0.02 && !state.paused){
+      // chain the next captured zip clip
+      capNextZip();
+    }
+  }
+
+  if (model && state.ready){
+    // web line follows the shooting hand
+    if (webActive){
+      const hb = state.zipSide==='left' ? bones.handL : bones.handR;
+      hb.getWorldPosition(_v);
+      const p = webGeo.attributes.position;
+      p.setXYZ(0, _v.x, _v.y, _v.z);
+      p.needsUpdate = true;
+      webFade += (1-webFade)*0.25;
+    } else webFade += (0-webFade)*0.2;
+    webMat.opacity = 0.95*webFade;
+    anchorMarker.material.opacity = webFade;
+    fakeFade = Math.max(0, fakeFade - dt*2.2);   // StopAndCreateFake line fades out
+    fakeMat.opacity = 0.5*fakeFade;
+
+    const focus = rigWorld();
+    bones.hips.getWorldPosition(_v);
+    camTarget.x += (focus.x-camTarget.x)*0.35;
+    camTarget.z += (focus.z-camTarget.z)*0.35;
+    camTarget.y += (Math.max(0.6, _v.y)-camTarget.y)*0.35;
+    applyCam();
+    grid.position.set(focus.x, 0, focus.z);
+
+    document.getElementById('tRead').textContent =
+      't = '+state.t.toFixed(2)+' s'+(state.paused?'  (paused)':'  (playing)')+'  ·  '+state.phase;
+    hud.textContent =
+      `motion: ${state.mode==='mechanic'?'UpdateAirZip/AirZipTo/ZipForce (decompile)':'captured RootT'}\n`+
+      `phase: ${state.phase} · clip ${state.clipName} · zipTries ${swingCfg.zipTries} · State ${fuser.State===2?'2 (air)':'1 (ground)'}\n`+
+      (state.mode==='mechanic'
+        ? `ZipForce: state ${zipForce.state} · zipJump ${zipForce.zipJump} · impulse (${lastImpulse.x.toFixed(1)}, ${lastImpulse.y.toFixed(1)}, ${lastImpulse.z.toFixed(1)}) m/s\n`+
+          `traversal ${fuser.TraversalSpeed.toFixed(0)} (norm ${fuser.TraversalSpeedNormalized.toFixed(2)}) · zips ${state.zipCount} · launches ${state.pointLaunches}\n`
+        : `chain ${capChain.join(' → ')}\n`)+
+      `RECREATION — decompile-faithful zip, staged points, approximated curves`;
+  }
+  renderer.render(scene, cam);
+}
+resize(); frame();
+</script>
+</body>
+</html>

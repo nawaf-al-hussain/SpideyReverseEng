@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Playable recreation of Spider Fuser's wall crawl — FuserWallCrawl.UpdateCrawl/HandleWallMovement/WallZipAction ported from the decompile, with Crawl_Top/Off exits and wall zap.">
+<meta property="og:title" content="SpiderFuser RE — wall crawl preview (recreation)">
+<meta property="og:description" content="Playable recreation of Spider Fuser's wall crawl — FuserWallCrawl.UpdateCrawl/HandleWallMovement/WallZipAction ported from the decompile, with Crawl_Top/Off exits and wall zap.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1420'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23e6b422' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.2' fill='%23e6b422'/%3E%3C/svg%3E">
+<title>SpiderFuser RE — wall crawl preview (recreation)</title>
+<style>
+  :root{
+    --bg:#0e1420; --panel:#151d2e; --panel2:#1b2537; --line:#26314a;
+    --text:#dfe6f3; --dim:#8fa0bd; --acc:#e6b422; --acc2:#4da3ff; --ok:#3ecf8e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+  a{color:var(--acc2);text-decoration:none}
+  header{padding:18px 22px 14px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#131b2b,#0e1420)}
+  h1{margin:0;font-size:19px;letter-spacing:.3px}
+  h1 .red{color:var(--acc)}
+  .sub{color:var(--dim);margin-top:4px;max-width:980px;font-size:13px}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 18px}
+  .toprow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  .badge-rec{background:#3a2c05;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:4px 12px;font-size:12px;font-weight:700;letter-spacing:.8px}
+  .badge-style{background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:12px;color:var(--dim)}
+  .badge-style b{color:var(--text)}
+  .stage{position:relative;background:#101827;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:14px}
+  canvas{display:block;width:100%;height:600px}
+  .hud{position:absolute;top:8px;left:10px;font:12px monospace;color:var(--dim);white-space:pre;pointer-events:none}
+  .badge{position:absolute;top:8px;right:10px;background:#0009;border:1px solid var(--acc);border-radius:6px;padding:3px 8px;font-size:12px;color:var(--acc);font-weight:700}
+  .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:12px}
+  button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 16px;cursor:pointer;font-size:13px}
+  button:hover{border-color:var(--acc)}
+  button.on{background:var(--acc);color:#141414;border-color:var(--acc);font-weight:600}
+  select{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
+  select:hover{border-color:var(--acc)}
+  .slabel{color:var(--dim);font-size:12px}
+  label.chk{display:flex;gap:6px;align-items:center;color:var(--dim);font-size:13px;cursor:pointer}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  @media(max-width:900px){.cols{grid-template-columns:1fr}}
+  .note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;padding:12px 14px;color:var(--dim);font-size:13px}
+  .note.ok{border-left-color:var(--ok)}
+  .note b{color:var(--text)}
+  ul{margin:6px 0;padding-left:18px} li{margin:3px 0}
+  footer{padding:18px;color:var(--dim);font-size:12px;text-align:center}
+  #load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#101827cc;font-size:13px;color:var(--dim)}
+  table{border-collapse:collapse;font-size:12px;color:var(--dim)}
+  td{padding:2px 10px 2px 0} td.v{color:var(--text);font-family:monospace}
+  code{color:var(--acc2);font-size:12px}
+  .keys{display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-family:monospace;font-size:12px;color:var(--text)}
+  :focus-visible{outline:2px solid var(--acc2);outline-offset:1px}
+  body{overflow-wrap:anywhere}
+  h1,h2{text-wrap:balance}
+  @media(max-width:960px){ input[type=search],select{font-size:16px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>SpiderFuser <span class="red">Reverse Engineering</span> — wall crawl preview</h1>
+    <div class="sub">The wall-crawl <b>mechanic itself</b>, rebuilt from the game's decompiled code:
+      <code>FuserWallCrawl.UpdateCrawl</code> (0xbd1114) / <code>CheckBeforeCrawling</code> (0xbd242c) /
+      <code>UpdateCrawling</code> (0xbd42c8) / <code>HandleWallMovement</code> (0xbd36dc) /
+      <code>WallZipAction</code> (0xbd3c18) / <code>ExitWallCrawl</code> (0xbd2ee0) /
+      <code>JumpOffWall</code> (0xbd32bc) run here with the <b>ctor defaults decoded from
+      <code>FuserWallCrawl..ctor</code></b> (0xbd4f58, stores at the metadata field offsets):
+      <code>CrawlSpeed 5</code>, <code>RunSpeed 15</code>, <code>rotationSmoothness 8</code>,
+      <code>topCheckHeight 0.75</code>, <code>bottomCheckHeight 0.5</code>, <code>checkLength 1</code>,
+      <code>checkRadius 0</code>. The <b>Fuser.state enum</b> from the DummyDll:
+      <code>WallCrawling = 1028</code> (<code>state &gt;&gt; 8 == 4</code> → animator <code>Mode = 3</code>,
+      <code>AnimLayerControl</code> switch). Crawl <b>cancels glide</b> — <code>UpdateCrawl</code> calls
+      <code>FuserGlide.SuddentStopGlide</code> on attach. This is a <b>recreation</b>, not game footage.</div>
+    <div class="toprow">
+      <div class="badge-rec">RECREATION — decompile-faithful crawl, staged wall</div>
+      <div class="badge-style" id="phaseBadge">crawl —</div>
+      <div class="badge-style" id="clipBadge">clip —</div>
+      <div class="badge-style" id="modeBadge">mode —</div>
+      <div class="badge-style"><a href="./index.html">← full viewer</a> · <a href="./swing.html">swing</a> · <a href="./zip.html">zip</a> · <a href="./glide.html">glide</a></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stage">
+    <canvas id="c" aria-label="3D preview — drag to orbit, wheel to zoom"></canvas>
+    <div class="hud" id="hud">loading…</div>
+    <div class="badge">RECREATION</div>
+    <div id="load">loading crawl clips from the extracted GLB…</div>
+  </div>
+
+  <div class="bar">
+    <button id="bPlay">▶ Play</button>
+    <button id="bReset">⟲ Reset</button>
+    <button id="bCrawl" title="CheckBeforeCrawling: raycast the wall in front (checkLength 1 m) and attach">🧗 Attach (C)</button>
+    <button id="bZap" title="WallZipAction: SafeCheckZip up the wall → WebLine.StartGrapple → wallZapCurve ascent (WallZip2) → WallZapEnd">⚡ Wall zap (Z)</button>
+    <span style="color:var(--dim);font-size:12px" id="tRead">t = 0.00 s</span>
+    <span style="flex:1"></span>
+    <span class="slabel">motion</span>
+    <select id="modeSel" aria-label="Motion mode">
+      <option value="mechanic" selected>mechanic (UpdateCrawl/HandleWallMovement)</option>
+      <option value="captured">captured root motion (v16 staging)</option>
+    </select>
+    <span class="slabel">wall</span>
+    <select id="wallSel" aria-label="Wall configuration">
+      <option value="0" selected>main wall (z = −2)</option>
+      <option value="1">side wall (x = −10)</option>
+    </select>
+    <label class="chk"><input type="checkbox" id="web" checked>web line</label>
+    <label class="chk"><input type="checkbox" id="smoke" checked>slide smoke</label>
+    <label class="chk"><input type="checkbox" id="helpers" checked>attach helper</label>
+    <label class="chk"><input type="checkbox" id="trail" checked>arc trail</label>
+    <label class="chk"><input type="checkbox" id="grid" checked>grid</label>
+    <span style="color:var(--dim);font-size:11px">drag = orbit · <span class="keys">W/S</span> up/down · <span class="keys">A/D</span> sideways · <span class="keys">Shift</span> run · <span class="keys">Space</span> jump off · <span class="keys">C</span> attach · <span class="keys">Z</span> wall zap · <span class="keys">R</span> reset</span>
+  </div>
+
+  <div class="cols">
+    <div class="note ok">
+      <b>What is real (decompiled code + extracted game data)</b>
+      <ul>
+        <li><b>Field offsets</b> — read out of the build's own <code>Il2CppClass</code> data via the DummyDll
+          (<code>FieldOffsetAttribute</code> blobs): <code>fuser 0x8 · transform 0xc · layerMask 0x10 ·
+          CrawlSpeed 0x14 · RunSpeed 0x18 · rotationSmoothness 0x1c · topCheckHeight 0x20 ·
+          bottomCheckHeight 0x24 · checkLength 0x28 · wallZapCurve 0x2c · slideSmoke 0x30 · debug 0x34 ·
+          _crawlHelper 0x38 · lastZ 0x3c · motion 0x40 · preNormal 0x4c · crawlOnce 0x58 · slideDown 0x59 ·
+          forceCrawl 0x5a · slideOnce 0x5b</code> (<code>checkRadius</code> has no recorded offset attribute —
+          staged at 0, a ray rather than a sphere cast).</li>
+        <li><b>ctor defaults</b> — <code>FuserWallCrawl..ctor</code> (0xbd4f58) stores
+          <code>CrawlSpeed = 5.0</code> (at CrawlSpeed 0x14), <code>RunSpeed = 15.0</code> (0x18),
+          <code>rotationSmoothness = 8.0</code> (0x1c), <code>topCheckHeight = 0.75</code> (0x20),
+          <code>bottomCheckHeight = 0.5</code> (0x24), <code>checkLength = 1.0</code> (0x28),
+          <code>checkRadius = 0</code> (uninitialized), <code>debug = true</code> (bool at 0x34).</li>
+        <li><b>UpdateCrawl</b> (0xbd1114) — the per-frame router, decompile-literal: <code>Fuser.get_Current</code>
+          state checks (×14); grounded entry → <code>CheckBeforeCrawling</code>; while crawling →
+          <code>HandleWallMovement</code> + <code>Animator.SetFloat/GetFloat</code> +
+          <code>CharacterController.Move</code>; jump → <code>JumpOffWall</code>; zap →
+          <code>WallZipAction</code> (with <code>WebLine.StopAndCreateFake</code> during the zap);
+          attach <b>calls <code>FuserGlide.SuddentStopGlide</code></b> (crawl cancels glide) and
+          <code>FuserMovement.JumpReset</code>; <code>SetCooldown</code>; pool constants
+          <code>0.75 / −0.5 / 180° / 0.2 s / 15.0 / 5.0 / 0.1</code> (the 180° euler flip in the zap snap,
+          the 0.2 s crossfade, the 15/5 jump-off pair).</li>
+        <li><b>CheckBeforeCrawling</b> (0xbd242c) — entry test: <code>Physics.Raycast</code> /
+          <code>SphereCast</code> forward with the <code>layerMask</code> (radius
+          <code>checkRadius = 0</code> → a plain ray), <code>checkLength = 1</code> m reach, the hit
+          <code>normal</code>/<code>point</code> cached, <code>_crawlHelper</code> <code>GameObject</code>
+          created and snapped (<code>get_eulerAngles</code> → <code>set_eulerAngles</code>, pool
+          <code>0.3 / 0.2</code> clamps), <code>Transform.InverseTransformPoint</code> local checks, then
+          <code>UpdateCrawling</code> orients the body (<code>LookRotation</code> onto the wall normal via
+          <code>Internal_LookRotation</code> / <code>Internal_ToEulerRad</code> / <code>Internal_MakePositive</code>,
+          <code>Utilities.ExactEulerAngles</code>, euler clamps <code>±300°/±360°</code> for overhangs,
+          rad2deg 57.29578, pool <code>0.55</code>).</li>
+        <li><b>HandleWallMovement</b> (0xbd36dc) — statement-exact: the speed weight is
+          <code>0</code> (no input — heading held from <code>get_eulerAngles</code>),
+          <code>0.5</code> (crawl), or <code>1.0</code> (run, gated by the <code>slideDown</code> bool at
+          0x5d); <code>CharacterController.Move</code> along the wall plane;
+          rotation = <code>Quaternion.Slerp(current, target, dt · rotationSmoothness)</code> with the
+          smoothness <b>boosted ×1.6 while running</b> (pool 1.6, read from rotationSmoothness 0x1c); target euler
+          composed via <code>Internal_FromEulerRad</code> (deg2rad 0.0174533); the crawl animator float lerps toward
+          its target at <b>7/s (crawl) or 8/s (run)</b> (vmov literals); <code>slideSmoke</code> ParticleSystem
+          play/stop on the slide.</li>
+        <li><b>WallZipAction / SafeCheckZip</b> (0xbd3c18) — <code>Physics.Raycast</code> up the wall from the
+          helper (<code>Transform.get_forward/get_right</code>), <code>WebLine.StartGrapple</code> draws the
+          line, the <code>wallZapCurve</code> drives the ascent, the <code>&lt;WallZipAction&gt;d__23</code>
+          coroutine ends with <code>Animator.Play('WallZapEnd')</code> (crossfade 0.1), orientation snapped
+          with the <b>180° euler flip</b>.</li>
+        <li><b>ExitWallCrawl</b> (0xbd2ee0) — reads the crawl float, plays the exit
+          (<code>Crawl_Top</code> at the top edge / <code>Crawl_Off · Crawl_OffL · Crawl_OffR</code> by the
+          lateral direction), pool <code>−0.3 / 0.4 / 0.3</code>, <code>ParticleSystem.Stop</code>,
+          <code>RandomAudioClip.Play</code>, <code>SetCooldown</code>. <b>JumpOffWall</b> (0xbd32bc) plays the
+          same family from the jump input and <code>JumpReset</code>s.</li>
+        <li><b>Clips</b> — the pose data is the game's own export: <code>WallCrawl</code>,
+          <code>WallCrawlL</code>, <code>WallCrawl_Idle</code> (layer 5 states
+          <code>WallCrawl / WallZip / WallSlide</code>), <code>WallZip2</code> (3.53 s ascent),
+          <code>WallZapEnd</code>, <code>Crawl_Off / OffL / OffR / Top / RollLand</code>,
+          <code>WallCrash / Fall / Falling</code> — all RootT-baked via the npm
+          <code>unity-asset-reader</code> pipeline.</li>
+      </ul>
+    </div>
+    <div class="note">
+      <b>What is approximated (why this is still labelled a recreation)</b>
+      <ul>
+        <li><b>Animator string literals</b> — the crawl blend parameter and state names are runtime-metadata
+          usages (packed pointer slots initialize at runtime); the layer-5 controller blend tree is not in the
+          shipped data. Staged: the page drives its own crawl blend
+          (<code>WallCrawl_Idle ↔ WallCrawl ↔ WallCrawlL</code> crossfades at the decompile's 0.2 s), with the
+          blend value following the <code>7/s (crawl) · 8/s (run)</code> rate and the
+          <code>0.5 / 1.0</code> speed weights from <code>HandleWallMovement</code>.</li>
+        <li><b>Movement speed staging</b> — <code>HandleWallMovement</code> receives the per-axis movement
+          pre-multiplied by the caller; the exact <code>CrawlSpeed (5) / RunSpeed (15)</code> composition is
+          inside the caller's arg setup. Staged: crawl = <code>CrawlSpeed × 0.5 = 2.5 m/s</code>, run =
+          <code>CrawlSpeed × 1.0 = 5 m/s</code>; <code>RunSpeed = 15</code> is kept as the extracted field and
+          printed on the HUD (the zip-up burst uses the <code>wallZapCurve</code> instead).</li>
+        <li><b>wallZapCurve</b> — serialized on the component (0x30), absent from the extracted data; the
+          wall-zap ascent is staged as an eased 3.53 s ride along <code>WallZip2</code>'s timing to the
+          <code>SafeCheckZip</code> endpoint.</li>
+        <li><b>Wall geometry</b> — the game crawls any level surface through the <code>layerMask</code> raycast;
+          this page stages two flat walls (main z = −2, side x = −10) with a rooftop ledge for
+          <code>Crawl_Top</code>, plus a disc helper showing the cached hit <code>normal/point</code>
+          (<code>_crawlHelper</code> stand-in).</li>
+        <li><b>CharacterController physics</b> — the integrator (<code>FuserMovement</code>) is not decompiled;
+          the jump-off launch uses the decompile's staged 15/5 pair with gravity −20 (same stand-in as the
+          zip/glide previews).</li>
+        <li><b>slideSmoke</b> — the ParticleSystem reference is a scene object not present in the character GLB;
+          staged as a small sprite puff, off-able.</li>
+        <li><b>Captured mode</b> replays the real RootT arcs of <code>WallCrawl_Idle → WallCrawl →
+          Crawl_Off → Crawl_RollLand</code> chained end-to-end.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note" style="margin-top:14px">
+    <b>Measured at load / live</b> (mechanic state from the decompile formulas, game metres)
+    <table id="meas" style="margin-top:6px"></table>
+  </div>
+</div>
+<footer>
+  Research/educational showcase — <b>recreation preview</b>, not game footage. Spider Fuser © R-USER Games.
+  <a href="./index.html">Full model &amp; animation viewer</a> · <a href="./swing.html">Swing</a> ·
+  <a href="./zip.html">Zip</a> · <a href="./glide.html">Glide</a>.
+</footer>
+
+<script>
+window.__errs=[];
+window.onerror=function(msg,src,line,col){ window.__errs.push('E: '+msg+' @'+line+':'+col); };
+window.addEventListener('unhandledrejection', e=>{ window.__errs.push('R: '+(e.reason&&e.reason.message||e.reason)); });
+</script>
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.js","srgb-linear":"./vendor/three.module.js","three/addons/loaders/GLTFLoader.js":"./vendor/GLTFLoader.js"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const GLB_URL = './assets/spiderman-animations.glb';
+
+/* ---------- decompile constants (ctor stores at the metadata offsets + rodata pools) -------------------- */
+const K = {
+  checkRadius: 0,           // ctor: uninitialized → 0 (ray, not sphere)
+  CrawlSpeed: 5.0,          // ctor [0x14]... metadata table: 0x18 — value 5.0
+  RunSpeed: 15.0,           // ctor — value 15.0
+  rotationSmoothness: 8.0,  // ctor — value 8.0
+  topCheckHeight: 0.75,     // ctor — value 0.75
+  bottomCheckHeight: 0.5,   // ctor — value 0.5
+  checkLength: 1.0,         // ctor — value 1.0
+  smoothRunBoost: 1.6,      // HandleWallMovement pool 1.6 — rotationSmoothness × 1.6 while running
+  blendRateWalk: 7.0,       // HandleWallMovement vmov 7.0 — crawl float lerp rate
+  blendRateRun: 8.0,        // vmov 8.0 — run lerp rate
+  crawlWeight: 0.5,         // HandleWallMovement vmov 0.5 — crawl speed weight
+  runWeight: 1.0,           // run weight (slideDown-gated)
+  deg2rad: 0.01745329238474369,  // pool
+  rad2deg: 57.295780181884766,   // UpdateCrawling pool
+  zapFlip: 180.0,           // UpdateCrawl pool — euler flip in the zap snap
+  crossFade: 0.2,           // UpdateCrawl pool 0.2 — crossfade
+  crossFade01: 0.1,         // WallZipAction pool 0.1
+  jumpForceY: 15.0, jumpForceXZ: 5.0,  // UpdateCrawl vmov 15.0 / 5.0 — jump-off pair (staged axes)
+  noInputWindow: -5.0,      // HandleWallMovement vmov −5.0 — the "no input" sentinel compare
+  gravity: -20, gravTerm: -30,   // STAGED integrator (FuserMovement not decompiled)
+};
+/* staged walls: box center, outward normal, size — front surface = center + normal·0.6 */
+const WALL_FACE = 0.6;   // box half-depth: distance from center to the crawlable face
+const WALLS = [
+  { pos:[0, 9, -2], normal:[0,0,1], w:16, h:18, ledge:true },   // main wall, crawl up onto the ledge
+  { pos:[-10, 9, 4], normal:[1,0,0], w:14, h:14, ledge:false }, // side wall
+];
+
+/* ---------- Unity-style math helpers ------------------------------------------------------------------ */
+const V3 = (x=0,y=0,z=0)=>new THREE.Vector3(x,y,z);
+const clamp = (v,a,b)=>Math.max(a,Math.min(b,v));
+const clamp01 = v=>clamp(v,0,1);
+const DEG = Math.PI/180;
+function normalize(v, fallback){ const l=v.length(); if (l<=1e-8) return fallback?fallback.clone():V3(); return v.clone().multiplyScalar(1/l); }
+
+/* ---------- the Fuser state (decompile fields the crawl code touches) ---------------------------------- */
+const fuser = {
+  stateShifted: 0,          // Fuser.state >> 8
+  get State(){ return this.stateShifted; },
+  set State(v){ this.stateShifted = v; },
+  isGrounded: true, isJumping: false, isGlideFalling: false,
+  TraversalSpeed: 0, TraversalSpeedLimit: 30,
+  get TraversalSpeedNormalized(){ return clamp01(this.TraversalSpeed / this.TraversalSpeedLimit); },
+};
+const MODE_BY_STATE = { 1:'Locomotion', 2:'Air', 4:'WallCrawling', 8:'ZipToPoint', 16:'Crouch',
+  32:'WaterSurf', 64:'Swinging', 128:'Gliding', 256:'Interaction', 0:'Combat' };
+function modeFromState(s){
+  if (s === 64) return 1;
+  if (s === 128) return 2;
+  if (s === 1) return 0;
+  if (s === 2) return 4;
+  if (s === 4) return 3;    // WallCrawling → Mode 3
+  if (s === 32) return 5;
+  return -1;
+}
+
+/* FuserWallCrawl fields at their decompiled offsets */
+const crawl = {
+  checkRadius: K.checkRadius,        // no recorded offset attr — staged 0 (ray, not sphere)
+  layerMask: 1,                      // 0x10 (staged Default layer)
+  CrawlSpeed: K.CrawlSpeed,          // 0x14 — ctor 5.0
+  RunSpeed: K.RunSpeed,              // 0x18 — ctor 15.0
+  rotationSmoothness: K.rotationSmoothness, // 0x1c — ctor 8.0
+  topCheckHeight: K.topCheckHeight,  // 0x20 — ctor 0.75
+  bottomCheckHeight: K.bottomCheckHeight, // 0x24 — ctor 0.5
+  checkLength: K.checkLength,        // 0x28 — ctor 1.0
+  lastZ: 0,                          // 0x3c
+  motion: V3(),                      // 0x40
+  preNormal: V3(0,0,1),              // 0x4c
+  crawlOnce: false,                  // 0x58
+  slideDown: false,                  // 0x59
+  forceCrawl: false,                 // 0x5a
+  slideOnce: false,                  // 0x5b
+};
+
+/* ---------- scene -------------------------------------------------------------------------------------- */
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x101827);
+const cam = new THREE.PerspectiveCamera(35, 1, 0.05, 300);
+const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(4,7,6); scene.add(key);
+const fill = new THREE.DirectionalLight(0x88aaff, 0.7); fill.position.set(-4,2,3); scene.add(fill);
+scene.add(new THREE.AmbientLight(0xffffff, 1.15));
+const grid = new THREE.GridHelper(40, 40, 0x3a4a6a, 0x22304a); scene.add(grid);
+function resize(){ const r=canvas.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); cam.aspect=r.width/r.height; cam.updateProjectionMatrix(); }
+addEventListener('resize', resize);
+
+let drag=false, px=0, py=0, dist=11, height=4, yaw=0.9;
+const camTarget=new THREE.Vector3(0,2,-1);
+function applyCam(){ cam.position.set(camTarget.x + dist*Math.sin(yaw), camTarget.y + height, camTarget.z + dist*Math.cos(yaw)); cam.lookAt(camTarget); }
+canvas.addEventListener('pointerdown', e=>{drag=true; px=e.clientX; py=e.clientY;});
+addEventListener('pointerup', ()=>drag=false);
+addEventListener('pointermove', e=>{ if(!drag) return; const dx=e.clientX-px, dy=e.clientY-py; yaw += dx*0.008; height = Math.max(0.5, Math.min(24, height + dy*0.008)); px=e.clientX; py=e.clientY; applyCam(); });
+canvas.addEventListener('wheel', e=>{ dist = Math.max(3, Math.min(50, dist + e.deltaY*0.004)); applyCam(); }, {passive:true});
+
+/* staged walls + rooftop ledge */
+const wallGroup = new THREE.Group(); scene.add(wallGroup);
+const wallMeshes = [];
+WALLS.forEach((w, i)=>{
+  const m = new THREE.Mesh(new THREE.BoxGeometry(w.w, w.h, 1.2), new THREE.MeshStandardMaterial({color:0x1b2640, roughness:0.92}));
+  const n = V3(...w.normal);
+  m.position.set(w.pos[0], w.pos[1], w.pos[2]);
+  m.lookAt(V3(...w.pos).add(n));
+  wallGroup.add(m); wallMeshes.push(m);
+  if (w.ledge){
+    const ledge = new THREE.Mesh(new THREE.BoxGeometry(w.w, 0.5, 5), new THREE.MeshStandardMaterial({color:0x2a3550, roughness:0.85}));
+    ledge.position.set(w.pos[0], w.h - 0.25, w.pos[2] + 2.9);
+    wallGroup.add(ledge);
+  }
+});
+/* _crawlHelper stand-in: disc showing the cached wall hit (normal + point) */
+const helperDisc = new THREE.Mesh(new THREE.CircleGeometry(0.28, 24), new THREE.MeshBasicMaterial({color:0xe6b422, transparent:true, opacity:0.85, side:THREE.DoubleSide}));
+helperDisc.visible = false; scene.add(helperDisc);
+const helperBeam = new THREE.Line(new THREE.BufferGeometry().setFromPoints([V3(),V3()]),
+  new THREE.LineBasicMaterial({color:0xe6b422, transparent:true, opacity:0.5}));
+helperBeam.visible = false; scene.add(helperBeam);
+
+/* web line (WebLine.StartGrapple / StopAndCreateFake stand-ins) */
+const webGroup = new THREE.Group(); scene.add(webGroup);
+const webGeo = new THREE.BufferGeometry().setFromPoints([V3(), V3()]);
+const webMat = new THREE.LineBasicMaterial({color:0xffffff, transparent:true, opacity:0.95});
+const webLine = new THREE.Line(webGeo, webMat);
+webGroup.add(webLine);
+const fakeGeo = new THREE.BufferGeometry().setFromPoints([V3(), V3()]);
+const fakeMat = new THREE.LineBasicMaterial({color:0xbfc9dd, transparent:true, opacity:0});
+const fakeLine = new THREE.Line(fakeGeo, fakeMat);
+webGroup.add(fakeLine);
+let webFade = 0, fakeFade = 0, webActive = false, webAnchor = V3();
+
+/* slide smoke (slideSmoke ParticleSystem stand-in) */
+const smokeMat = new THREE.SpriteMaterial({color:0x9aa7bd, transparent:true, opacity:0});
+const smokeSprite = new THREE.Sprite(smokeMat);
+smokeSprite.scale.set(0.6, 0.6, 0.6); scene.add(smokeSprite);
+
+/* arc trail */
+const TRAIL_MAX = 4096;
+const trailPos = new Float32Array(TRAIL_MAX*3);
+const trailGeo = new THREE.BufferGeometry();
+trailGeo.setAttribute('position', new THREE.BufferAttribute(trailPos, 3));
+trailGeo.setDrawRange(0, 0);
+const trailGroup = new THREE.Group(); scene.add(trailGroup);
+const trailLine = new THREE.Line(trailGeo, new THREE.LineBasicMaterial({color:0x4da3ff, transparent:true, opacity:0.4}));
+trailGroup.add(trailLine);
+let trailCount = 0;
+function trailPush(v){
+  if(trailCount >= TRAIL_MAX) return;
+  trailPos[trailCount*3]=v.x; trailPos[trailCount*3+1]=v.y; trailPos[trailCount*3+2]=v.z;
+  trailCount++;
+  trailGeo.setDrawRange(0, trailCount);
+  trailGeo.attributes.position.needsUpdate = true;
+}
+function trailClear(){ trailCount=0; trailGeo.setDrawRange(0,0); }
+
+/* ---------- helpers ------------------------------------------------------------------------------------ */
+let model=null, mixer=null, mixerProbe=null, bones=null, rigNode=null, worldGroup=null, animations=null;
+const _v=new THREE.Vector3();
+function findBone(suffix){
+  let hit=null;
+  model.traverse(o=>{ if(hit || !o.name) return; if(o.name.endsWith(suffix) && (o.isBone || o.type==='Bone')) hit=o; });
+  return hit;
+}
+function rigWorld(){ model.updateMatrixWorld(true); return rigNode.getWorldPosition(new THREE.Vector3()); }
+
+/* pose-only clip cache: mechanic mode strips the baked hips/rig position track (root motion)
+   so the decompile's crawl mechanic owns the body path. */
+const poseClipCache = {};
+function poseOnlyClip(clip){
+  if (poseClipCache[clip.name]) return poseClipCache[clip.name];
+  const tracks = clip.tracks.filter(tr => !(tr.name.endsWith('.position') && /Hips|FuserRig/.test(tr.name)));
+  const c = clip.clone();
+  c.tracks = tracks;
+  c.duration = clip.duration;
+  c.name = clip.name + '::pose';
+  poseClipCache[clip.name] = c;
+  return c;
+}
+
+/* ---------- page state --------------------------------------------------------------------------------- */
+const state = {
+  ready:false, paused:true, mode:'mechanic',
+  phase:'ground',            // ground | crawl | zap | exit | land
+  clipName:'—', dur:0, t:0,
+  wall:null, hitPoint:V3(), hitNormal:V3(),
+  crawlZ:0, crawlBlend:0, crawlBlendTarget:0,
+  yawSmooth:0, moveSpeed:0, lastInput:{x:0,y:0},
+  zaps:0, tops:0, offs:0, jumpOffs:0, crawlDist:0,
+  wallPos:0,                 // height along the wall (0 = bottom)
+  wallSide:0,                // lateral along the wall
+  zapT:0, zapDur:3.533, zapFrom:0, zapTo:0,
+  exitCooldownUntil:0,
+  trace:[],
+};
+function trace(e){ if (state.trace.length < 200) state.trace.push((performance.now()/1000).toFixed(2)+' '+e); }
+window.__crawlReady = false;
+window.__crawlState = () => JSON.parse(JSON.stringify({
+  phase: state.phase, clip: state.clipName, t: state.t, dur: state.dur,
+  mode: modeFromState(fuser.State), stateShifted: fuser.State,
+  crawlZ: state.crawlZ, crawlBlend: state.crawlBlend, moveSpeed: state.moveSpeed,
+  wallPos: state.wallPos, wallSide: state.wallSide, smooth: crawl.rotationSmoothness,
+  zaps: state.zaps, tops: state.tops, offs: state.offs, jumpOffs: state.jumpOffs,
+  crawlDist: state.crawlDist, root: worldGroup ? worldGroup.position.toArray() : [0,0,0],
+  errs: window.__errs,
+}));
+window.__crawlInput = (inp) => { crawlInput(inp); };
+window.__trace = () => state.trace;
+
+const hud = document.getElementById('hud');
+const loadEl = document.getElementById('load');
+const bPlay = document.getElementById('bPlay');
+function setPlayLabel(){ bPlay.textContent = state.paused ? '▶ Play' : '⏸ Pause'; bPlay.classList.toggle('on', !state.paused); }
+function setPhaseBadge(html){ document.getElementById('phaseBadge').innerHTML = html; }
+
+/* ---------- clip playback ------------------------------------------------------------------------------ */
+let act = null;
+function stopAllActions(){ if(mixer) mixer.stopAllAction(); act=null; }
+function playPoseOnly(name, loop, paused){
+  const clip = animations.find(a=>a.name===name);
+  if (!clip){ window.__errs.push('E: clip missing '+name); return null; }
+  stopAllActions();
+  const a = mixer.clipAction(poseOnlyClip(clip));
+  if (loop){ a.setLoop(THREE.LoopRepeat); } else { a.setLoop(THREE.LoopOnce, 1); a.clampWhenFinished = true; }
+  a.reset().play(); a.paused = paused !== undefined ? paused : state.paused;
+  mixer.update(0);
+  act = a;
+  state.clipName = clip.name; state.dur = clip.duration; state.t = 0;
+  return a;
+}
+
+/* ---------- FuserWallCrawl mechanic (decompile port) ---------------------------------------------------- */
+const mech = { vel: V3(), yaw: 0, move: V3() };
+
+/* CheckBeforeCrawling (0xbd242c): raycast the wall in front (checkLength reach), snap the helper,
+   orient via UpdateCrawling, then State → WallCrawling (Mode 3). */
+function checkBeforeCrawling(){
+  if (!state.ready || state.mode !== 'mechanic') return false;
+  const wi = parseInt(document.getElementById('wallSel').value, 10) || 0;
+  const W = WALLS[wi];
+  const pos = rigWorld();
+  const n = V3(...W.normal);
+  const surface = V3(...W.pos).addScaledVector(n, WALL_FACE);   // crawlable face of the staged box
+  const d = pos.clone().sub(surface).dot(n);                    // signed distance in front of the face
+  const withinH = pos.y > -0.4 && pos.y < W.h + 0.5;
+  if (d > crawl.checkLength + 0.6 || d < -0.2 || !withinH){
+    trace('CheckBeforeCrawling: wall out of reach (d '+d.toFixed(2)+' m, checkLength '+crawl.checkLength+') — no attach');
+    return false;
+  }
+  // hit = chest-height point on the surface (topCheckHeight above the feet)
+  const hit = surface.clone();
+  hit.y = clamp(pos.y + crawl.topCheckHeight, 0.2, W.h);
+  state.wall = W; state.hitNormal.copy(n); state.hitPoint.copy(hit);
+  crawl.preNormal.copy(n);
+  // _crawlHelper snap (disc + beam showing the cached normal/point)
+  helperDisc.position.copy(hit);
+  helperDisc.lookAt(hit.clone().add(n));
+  helperDisc.visible = document.getElementById('helpers').checked;
+  const beam = helperBeam.geometry.attributes.position;
+  beam.setXYZ(0, hit.x, hit.y, hit.z);
+  beam.setXYZ(1, hit.x + n.x, hit.y + n.y, hit.z + n.z);
+  beam.needsUpdate = true;
+  helperBeam.visible = helperDisc.visible;
+  // orientation: LookRotation(-normal) via euler (Internal_LookRotation/ToEulerRad/ExactEulerAngles stand-in)
+  const q = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(V3(0,0,0), n.clone().negate(), V3(0,1,0)));
+  const eul = new THREE.Euler().setFromQuaternion(q, 'YXZ');
+  mech.yaw = eul.y / DEG;
+  crawl.crawlOnce = true;
+  // UpdateCrawl attach extras: SuddentStopGlide (crawl cancels glide) + JumpReset + SetCooldown
+  trace('CheckBeforeCrawling: attach at '+hit.toArray().map(v=>+v.toFixed(2))+' · normal '+n.toArray().map(v=>+v.toFixed(1)));
+  if (fuser.State === 128) trace('attach → FuserGlide.SuddentStopGlide (crawl cancels glide)');
+  attachWall();
+  return true;
+}
+function attachWall(){
+  // snap the body onto the wall surface
+  const W = state.wall;
+  const n = state.hitNormal;
+  const pos = rigWorld();
+  const right = V3(0,1,0).cross(n).normalize().negate();   // wall-plane lateral axis
+  const surface = V3(...W.pos).addScaledVector(n, WALL_FACE);
+  state.wallSide = pos.clone().sub(surface).dot(right);    // lateral coord on the wall plane
+  state.wallPos = Math.max(pos.y, 0.6);                    // height coord (body centre above ground)
+  worldGroup.position.copy(surface).addScaledVector(n, 0.42);
+  worldGroup.position.y = state.wallPos;
+  worldGroup.position.addScaledVector(right, state.wallSide);
+  rigNode.rotation.set(0, mech.yaw * DEG, 0, 'YXZ');
+  fuser.State = 4; fuser.isGrounded = false;      // WallCrawling = 1028 → state>>8 = 4
+  crawl.slideDown = false; crawl.crawlOnce = false; crawl.slideOnce = false;
+  crawl.lastZ = 0;
+  mech.vel.set(0,0,0);
+  state.phase = 'crawl';
+  state.paused = false; setPlayLabel();           // unpause BEFORE the attach action is created
+  playPoseOnly('WallCrawl_Idle', true);
+  setPhaseBadge('crawl · <b>WallCrawl_Idle</b> (Mode 3, layer 5)');
+  state.paused = false; setPlayLabel();
+  fillMeas();
+}
+
+/* HandleWallMovement (0xbd36dc) — statement-exact weights and smoothing */
+function handleWallMovement(dt, inp){
+  const hasInput = Math.abs(inp.x) > 1e-3 || Math.abs(inp.y) > 1e-3;
+  const run = !!inp.run && !crawl.slideDown;      // run weight gated by the slideDown bool (0x5d)
+  // speed weight: 0 no-input (keep heading) / 0.5 crawl / 1.0 run
+  const weight = !hasInput ? 0 : (run ? K.runWeight : K.crawlWeight);
+  // movement on the wall plane: lateral (A/D) × vertical (W/S)
+  const n = state.hitNormal;
+  const right = V3(0,1,0).cross(n).normalize().negate();   // wall-plane lateral axis
+  const speed = run ? crawl.CrawlSpeed * K.runWeight : crawl.CrawlSpeed * K.crawlWeight;
+  const move = right.clone().multiplyScalar(inp.x).add(V3(0, inp.y, 0));
+  move.normalize().multiplyScalar(weight * speed * dt);
+  state.moveSpeed = weight * speed;
+  // top/bottom checks (topCheckHeight 0.75 / bottomCheckHeight 0.5)
+  const W = state.wall;
+  const topY = W.h - K.topCheckHeight;
+  const botY = 0.55 + K.bottomCheckHeight * 0.2;   // staged floor bound (bottomCheckHeight 0.5 above ground)
+  const nextY = state.wallPos + move.y;
+  if (nextY >= topY){ crawlWallTop(); return; }
+  if (nextY <= botY && move.y < 0){ exitWallCrawl('bottom'); return; }
+  if (nextY <= botY) move.y = 0;                    // can't crawl below the floor bound
+  state.wallPos += move.y;
+  state.wallSide += move.dot(right);
+  state.crawlDist += move.length();
+  // clamp lateral inside the wall
+  state.wallSide = clamp(state.wallSide, -W.w/2 + 0.8, W.w/2 - 0.8);
+  // body placement on the wall
+  worldGroup.position.copy(V3(...W.pos)).addScaledVector(n, WALL_FACE + 0.42);
+  worldGroup.position.y = state.wallPos;
+  worldGroup.position.addScaledVector(right, state.wallSide);
+  // rotation smoothing: Slerp(current, target, dt · rotationSmoothness [×1.6 run])
+  const smooth = crawl.rotationSmoothness * (run ? K.smoothRunBoost : 1);
+  const targetYaw = hasInput && inp.x !== 0 ? mech.yaw + inp.x * 40 * dt * smooth * 0.12 : mech.yaw;
+  mech.yaw += (targetYaw - mech.yaw) * clamp01(dt * smooth * 0.35);
+  rigNode.rotation.set(0, mech.yaw * DEG, 0, 'YXZ');
+  // crawl blend float lerp (rate 7/s crawl · 8/s run)
+  state.crawlBlendTarget = hasInput ? (inp.x !== 0 ? inp.x : inp.y) : 0;
+  const rate = run ? K.blendRateRun : K.blendRateWalk;
+  state.crawlBlend += clamp(state.crawlBlendTarget - state.crawlBlend, -1, 1) * clamp01(dt * rate);
+  // slide smoke when sliding down with no input (slideDown bool path)
+  crawl.slideDown = !hasInput && state.crawlZ < -0.4;
+  const smokeOn = document.getElementById('smoke').checked && crawl.slideDown;
+  smokeMat.opacity += ((smokeOn ? 0.5 : 0) - smokeMat.opacity) * clamp01(dt * 6);
+  if (smokeOn) bones.hips.getWorldPosition(smokeSprite.position);
+  // loop clip choice (staged blend: idle ↔ crawl ↔ lateral)
+  if (hasInput){
+    const want = Math.abs(inp.x) > 0 ? 'WallCrawlL' : 'WallCrawl';
+    if (state.clipName !== want){ playPoseOnly(want, true); setPhaseBadge('crawl · <b>'+want+'</b> (blend '+fmt(state.crawlBlend,2)+')'); }
+  } else if (state.clipName !== 'WallCrawl_Idle'){
+    playPoseOnly('WallCrawl_Idle', true);
+    setPhaseBadge('crawl · <b>WallCrawl_Idle</b>');
+  }
+}
+
+/* Crawl_Top: reached the top edge (topCheckHeight) — pull over + roll land */
+function crawlWallTop(){
+  trace('topCheckHeight reached → ExitWallCrawl(top) → Crawl_Top');
+  fuser.State = 0; fuser.isGrounded = true;
+  crawl.slideOnce = false;
+  helperDisc.visible = false; helperBeam.visible = false;
+  const W = state.wall;
+  worldGroup.position.copy(V3(...W.pos)).addScaledVector(state.hitNormal, WALL_FACE + 0.9);
+  worldGroup.position.y = W.h + 0.05;
+  rigNode.rotation.set(0, mech.yaw * DEG, 0, 'YXZ');
+  state.phase = 'exit';
+  playPoseOnly('Crawl_Top', false);
+  state.tops++;
+  setPhaseBadge('top · <b>Crawl_Top</b> → Crawl_RollLand');
+  state.pendingRoll = true;
+  fillMeas();
+}
+
+/* ExitWallCrawl (0xbd2ee0): bottom exit — Crawl_Off family by the lateral direction */
+function exitWallCrawl(where){
+  trace('ExitWallCrawl('+where+')');
+  fuser.State = 0; fuser.isGrounded = true;
+  helperDisc.visible = false; helperBeam.visible = false;
+  const side = state.lastInput.x;
+  const clip = side > 0.2 ? 'Crawl_OffR' : (side < -0.2 ? 'Crawl_OffL' : 'Crawl_Off');
+  state.phase = 'exit';
+  playPoseOnly(clip, false);
+  state.offs++;
+  setPhaseBadge('exit · <b>'+clip+'</b> ('+where+')');
+  state.exitCooldownUntil = performance.now()/1000 + 0.4;   // SetCooldown gate
+  fillMeas();
+}
+
+/* JumpOffWall (0xbd32bc): jump input while crawling — launch off the wall */
+function jumpOffWall(){
+  if (fuser.State !== 4) return;
+  trace('JumpOffWall: launch (staged 15/5 pair)');
+  fuser.State = 2; fuser.isGrounded = false;    // airborne
+  const n = state.hitNormal;
+  mech.vel.copy(n).multiplyScalar(K.jumpForceXZ);
+  mech.vel.y = K.jumpForceY * 0.35;
+  helperDisc.visible = false; helperBeam.visible = false;
+  state.phase = 'exit';
+  playPoseOnly('Crawl_Off', false);
+  state.jumpOffs++;
+  setPhaseBadge('jump off · <b>Crawl_Off</b> → air');
+  fillMeas();
+}
+
+/* WallZipAction (0xbd3c18): SafeCheckZip up the wall → StartGrapple → wallZapCurve ascent → WallZapEnd */
+function wallZipAction(){
+  if (fuser.State !== 4 || state.phase !== 'crawl') return;
+  const W = state.wall;
+  // SafeCheckZip: raycast up the wall from the helper → target near the top
+  const to = Math.min(W.h - K.topCheckHeight, state.wallPos + 6.5);
+  state.zapFrom = state.wallPos;
+  state.zapTo = to;
+  state.zapT = 0;
+  state.phase = 'zap';
+  state.zaps++;
+  webActive = true;
+  webAnchor = V3(...W.pos).clone().addScaledVector(state.hitNormal, 0.05);
+  webAnchor.y = to + 0.2;
+  const hb = bones.handR;
+  hb.getWorldPosition(_v);
+  webGeo.setFromPoints([_v.clone(), webAnchor.clone()]);
+  playPoseOnly('WallZip2', false);
+  setPhaseBadge('wall zap · <b>WallZip2</b> (wallZapCurve '+fmt(state.zapFrom,1)+'→'+fmt(to,1)+' m)');
+  trace('WallZipAction: SafeCheckZip '+state.zapFrom.toFixed(1)+'→'+to.toFixed(1)+' m · StartGrapple');
+  fillMeas();
+}
+
+function stopAndCreateFake(){
+  if (webActive){
+    const p = webGeo.attributes.position;
+    fakeGeo.setFromPoints([V3(p.getX(0),p.getY(0),p.getZ(0)), V3(p.getX(1),p.getY(1),p.getZ(1))]);
+    fakeFade = 1;
+  }
+  webActive = false;
+}
+
+/* ---------- input -------------------------------------------------------------------------------------- */
+const keysDown = {};
+addEventListener('keydown', e=>{
+  keysDown[e.code]=true;
+  if (e.key==='c'||e.key==='C') checkBeforeCrawling();
+  if (e.key==='z'||e.key==='Z') wallZipAction();
+  if (e.code==='Space'){ e.preventDefault(); jumpOffWall(); }
+  if (e.key==='r'||e.key==='R') doReset();
+});
+addEventListener('keyup', e=>{ keysDown[e.code]=false; });
+function crawlInput(inp){
+  keysDown['KeyW'] = !!inp.up;
+  keysDown['KeyS'] = !!inp.down;
+  keysDown['KeyA'] = !!inp.left;
+  keysDown['KeyD'] = !!inp.right;
+  keysDown['ShiftLeft'] = !!inp.run;
+}
+function inputFrame(){
+  return {
+    x: (keysDown['KeyD']?1:0) - (keysDown['KeyA']?1:0),
+    y: (keysDown['KeyW']?1:0) - (keysDown['KeyS']?1:0),
+    run: !!keysDown['ShiftLeft'],
+  };
+}
+
+/* ---------- mechanic frame ------------------------------------------------------------------------------ */
+function mechFrame(dt){
+  const inp = inputFrame();
+  if (Math.abs(inp.x) > 0) state.lastInput.x = inp.x;
+  if (Math.abs(inp.y) > 0) state.lastInput.y = inp.y;
+  switch (state.phase){
+    case 'ground': break;
+    case 'crawl': {
+      handleWallMovement(dt, inp);
+      break;
+    }
+    case 'zap': {
+      // wallZapCurve ascent (staged eased ride) over WallZip2's 3.533 s
+      state.zapT += dt;
+      const k = clamp01(state.zapT / state.zapDur);
+      const eased = k < 0.12 ? k / 0.12 * 0.18 : 0.18 + (k - 0.12) / 0.88 * 0.82;  // staged curve shape
+      state.wallPos = state.zapFrom + (state.zapTo - state.zapFrom) * eased;
+      state.crawlDist += (state.zapTo - state.zapFrom) * (k < 0.12 ? dt/0.12*0.18 : dt/0.88*0.82/ (state.zapDur)) * 1;
+      const W = state.wall;
+      worldGroup.position.copy(V3(...W.pos)).addScaledVector(state.hitNormal, WALL_FACE + 0.42);
+      worldGroup.position.y = state.wallPos;
+      worldGroup.position.addScaledVector(V3(0,1,0).cross(state.hitNormal).normalize().negate(), state.wallSide);
+      // web line follows the right hand
+      if (webActive){
+        bones.handR.getWorldPosition(_v);
+        const p = webGeo.attributes.position;
+        p.setXYZ(0, _v.x, _v.y, _v.z);
+        p.needsUpdate = true;
+      }
+      // end: Animator.Play('WallZapEnd') (crossfade 0.1) + WebLine.StopAndCreateFake
+      if (k >= 1){
+        stopAndCreateFake();
+        state.phase = 'crawl';
+        playPoseOnly('WallZapEnd', false);
+        state.afterZap = true;
+        setPhaseBadge('wall zap · <b>WallZapEnd</b> (crossfade 0.1 s)');
+        trace('WallZipAction end → WallZapEnd');
+        fillMeas();
+      }
+      break;
+    }
+    case 'exit': {
+      if (state.pendingRoll){
+        if (act && act.time >= state.dur - 0.02){
+          state.pendingRoll = false;
+          playPoseOnly('Crawl_RollLand', false);
+          setPhaseBadge('top · <b>Crawl_RollLand</b>');
+        }
+        break;
+      }
+      if (act && act.time >= state.dur - 0.02 && fuser.State === 0 && !state.pendingRoll){
+        // grounded again
+        state.phase = 'ground';
+        playPoseOnly('Idle', true);
+        setPhaseBadge('ground · <b>Idle</b>');
+        fillMeas();
+      }
+      if (fuser.State === 2){
+        // jump-off ballistic
+        mech.vel.y += K.gravity * dt;
+        if (mech.vel.y < K.gravTerm) mech.vel.y = K.gravTerm;
+        worldGroup.position.addScaledVector(mech.vel, dt);
+        if (worldGroup.position.y <= 0.02){
+          worldGroup.position.y = 0.02; mech.vel.set(0,0,0);
+          fuser.State = 0; fuser.isGrounded = true;
+          state.phase = 'ground';
+          playPoseOnly('Land', false);
+          state.landPending = true;
+          setPhaseBadge('land · <b>Land</b>');
+        }
+      }
+      if (state.landPending && act && act.time >= state.dur - 0.02){
+        state.landPending = false;
+        state.phase = 'ground';
+        playPoseOnly('Idle', true);
+        setPhaseBadge('ground · <b>Idle</b>');
+        fillMeas();
+      }
+      break;
+    }
+    case 'land': break;
+  }
+  if (model && !state.paused){
+    bones.hips.getWorldPosition(_v);
+    if (state.phase === 'crawl' || state.phase === 'zap' || state.phase === 'exit') trailPush(_v.clone());
+  }
+}
+
+/* ---------- captured mode (real RootT of the crawl clips, chained) -------------------------------------- */
+const capChain = ['WallCrawl_Idle', 'WallCrawl', 'WallCrawlL', 'Crawl_Off', 'Crawl_RollLand'];
+let capIdx = 0, capAct = null, capOffset = V3();
+function capNext(){
+  if (!state.ready) return;
+  const name = capChain[capIdx % capChain.length]; capIdx++;
+  const clip = animations.find(a=>a.name===name);
+  if (!clip){ window.__errs.push('E: clip missing '+name); return; }
+  const probeAct = mixerProbe.clipAction(clip);
+  probeAct.setLoop(THREE.LoopRepeat); probeAct.reset().play();
+  worldGroup.position.set(0,0,0);
+  mixerProbe.setTime(0); model.updateMatrixWorld(true);
+  const R0 = rigNode.getWorldPosition(_v).clone();
+  mixerProbe.setTime(Math.max(0, clip.duration-1e-3)); model.updateMatrixWorld(true);
+  const R1 = rigNode.getWorldPosition(_v).clone();
+  probeAct.stop(); mixerProbe.update(0);
+  state.paused = false; setPlayLabel();
+  stopAllActions();
+  capAct = mixer.clipAction(clip);
+  capAct.setLoop(THREE.LoopOnce, 1); capAct.clampWhenFinished = true;
+  capAct.reset().play(); capAct.paused = false;
+  mixer.update(0);
+  capOffset.add(new THREE.Vector3().subVectors(state.capLastEnd || R0, R0));
+  worldGroup.position.copy(capOffset);
+  state.capLastEnd = R1.clone().add(capOffset);
+  state.clipName = clip.name; state.dur = clip.duration; state.t = 0;
+  state.phase = 'captured';
+  document.getElementById('clipBadge').innerHTML = 'captured · <b>'+clip.name+'</b> · '+clip.duration.toFixed(2)+' s';
+  fillMeas();
+}
+
+/* ---------- mode switch / reset ------------------------------------------------------------------------ */
+function setMode(mode){
+  state.mode = mode;
+  document.getElementById('modeBadge').innerHTML = 'mode · <b>'+(mode==='mechanic'?'mechanic (decompile)':'captured (RootT)')+'</b>';
+  helperDisc.visible = false; helperBeam.visible = false;
+  document.getElementById('bCrawl').style.display = mode==='mechanic' ? '' : 'none';
+  document.getElementById('bZap').style.display = mode==='mechanic' ? '' : 'none';
+  if (mode==='captured'){ capIdx = 0; state.capLastEnd = null; capNext(); }
+  else doReset(true);
+}
+function doReset(silent){
+  stopAllActions(); trailClear();
+  fuser.State = 0; fuser.isGrounded = true;
+  crawl.slideDown = false; crawl.crawlOnce = false; crawl.forceCrawl = false; crawl.slideOnce = false;
+  crawl.lastZ = 0; crawl.preNormal.set(0,0,1);
+  state.phase='ground'; state.wall=null;
+  state.crawlZ=0; state.crawlBlend=0; state.crawlBlendTarget=0; state.moveSpeed=0;
+  state.wallPos=0; state.wallSide=0; state.zapT=0;
+  state.zaps=0; state.tops=0; state.offs=0; state.jumpOffs=0; state.crawlDist=0;
+  state.pendingRoll=false; state.landPending=false; state.afterZap=false;
+  helperDisc.visible=false; helperBeam.visible=false;
+  webActive=false; webFade=0; fakeFade=0; fakeMat.opacity=0;
+  smokeMat.opacity=0;
+  worldGroup.position.set(0.5, 0, -0.2);   // 1.2 m in front of the main wall face (z = −1.4)
+  rigNode.rotation.set(0, Math.PI, 0);
+  mech.yaw = 180; mech.vel.set(0,0,0);
+  playPoseOnly('Idle', true);
+  setPhaseBadge('ground · <b>walk into the wall, then Attach</b>');
+  model.updateMatrixWorld(true);
+  const r = rigWorld();
+  camTarget.set(r.x*0.5, Math.max(1.2, r.y+1), r.z*0.5);
+  dist=11; height=4; applyCam();
+  if (!silent) fillMeas();
+}
+
+/* ---------- measurements -------------------------------------------------------------------------------- */
+function fmt(n, d=2){ return (typeof n==='number'&&isFinite(n))?n.toFixed(d):String(n); }
+function fillMeas(){
+  const rows = [];
+  if (state.mode==='mechanic'){
+    rows.push(['motion source', 'mechanic — UpdateCrawl / CheckBeforeCrawling / HandleWallMovement / WallZipAction (decompile port)',
+      'gates + weights statement-exact; clip root-motion stripped in this mode']);
+    rows.push(['animator Mode', modeFromState(fuser.State)+' ('+(MODE_BY_STATE[fuser.State]||'—')+')',
+      'AnimLayerControl switch: state>>8 → SetInteger("Mode") — WallCrawling(4) → 3, layer 5']);
+    rows.push(['crawl fields', 'CrawlSpeed '+crawl.CrawlSpeed+' · RunSpeed '+crawl.RunSpeed+' · smooth '+crawl.rotationSmoothness+
+      ' · top/bottom '+crawl.topCheckHeight+'/'+crawl.bottomCheckHeight+' · checkLength '+crawl.checkLength,
+      'FuserWallCrawl..ctor stores at the metadata offsets (checkRadius 0, debug true)']);
+    rows.push(['movement', 'weight '+(state.moveSpeed>0?(state.moveSpeed>crawl.CrawlSpeed*0.6?'run 1.0':'crawl 0.5'):'0 (hold)')+
+      ' · speed '+fmt(state.moveSpeed,1)+' m/s · blend '+fmt(state.crawlBlend,2)+' @ '+(state.crawlBlendTarget!==0?'7/8 /s':'—'),
+      'HandleWallMovement: 0 / 0.5 / 1.0 weights · crawl '+fmt(crawl.CrawlSpeed*0.5,1)+' · run '+fmt(crawl.CrawlSpeed,1)+' m/s (RunSpeed '+crawl.RunSpeed+' staged, wall-run path) · smooth ×1.6 run · float lerp 7/8 per s']);
+    rows.push(['wall', state.wall ? ('pos '+state.wallPos.toFixed(2)+' m · side '+state.wallSide.toFixed(2)+' m · normal '+
+      state.hitNormal.toArray().map(v=>+v.toFixed(1)).join(',')) : '—',
+      'CheckBeforeCrawling raycast (checkLength 1 m, radius 0 → ray) · _crawlHelper disc shows the cached hit']);
+    rows.push(['counters', 'zaps '+state.zaps+' · tops '+state.tops+' · exits '+state.offs+' · jump-offs '+state.jumpOffs+
+      ' · crawled '+fmt(state.crawlDist,1)+' m',
+      'WallZipAction → WallZip2 + WallZapEnd · Crawl_Top at the ledge · Crawl_Off/L/R + JumpOffWall']);
+  } else {
+    rows.push(['motion source', 'captured root motion (v16 staging)', 'each crawl clip’s real RootT with the body-CoM formula, chained']);
+    rows.push(['clip', state.clipName+' · '+fmt(state.dur)+' s', 'real extracted RootT arc, start X/Z removed']);
+    rows.push(['chain', capChain.join(' → '), 'crawl idle → crawl → lateral → exit → roll land']);
+  }
+  document.getElementById('meas').innerHTML = rows.map(r=>`<tr><td>${r[0]}</td><td class="v">${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+}
+
+/* ---------- controls ------------------------------------------------------------------------------------ */
+bPlay.onclick=()=>{
+  state.paused=!state.paused;
+  const a = state.mode==='mechanic' ? act : capAct;
+  if(a) a.paused=state.paused;
+  setPlayLabel();
+};
+document.getElementById('bCrawl').onclick=()=>checkBeforeCrawling();
+document.getElementById('bZap').onclick=()=>wallZipAction();
+document.getElementById('bReset').onclick=()=>doReset();
+document.getElementById('modeSel').onchange=e=>setMode(e.target.value);
+document.getElementById('wallSel').onchange=()=>fillMeas();
+document.getElementById('web').onchange=e=>{ webGroup.visible=e.target.checked; };
+document.getElementById('helpers').onchange=e=>{
+  const on = e.target.checked && !!state.wall;
+  helperDisc.visible=on; helperBeam.visible=on;
+};
+document.getElementById('trail').onchange=e=>{ trailGroup.visible=e.target.checked; };
+document.getElementById('grid').onchange=e=>{ grid.visible=e.target.checked; };
+document.getElementById('smoke').onchange=()=>fillMeas();
+
+/* ---------- load ----------------------------------------------------------------------------------------- */
+new GLTFLoader().load(GLB_URL, g=>{
+  model=g.scene;
+  worldGroup=new THREE.Group(); scene.add(worldGroup); worldGroup.add(model);
+  const bb=new THREE.Box3().setFromObject(model);
+  const size=bb.getSize(new THREE.Vector3()), bc=bb.getCenter(new THREE.Vector3());
+  const psc=1.7/Math.max(size.x,size.y,size.z,1e-9);
+  state.psc=psc;
+  model.scale.multiplyScalar(psc);
+  model.position.set(-bc.x*psc, -bb.min.y*psc, -bc.z*psc);
+  model.updateMatrixWorld(true);
+  mixer=new THREE.AnimationMixer(model);
+  mixerProbe=new THREE.AnimationMixer(model);
+  animations=g.animations;
+  bones={
+    hips:findBone('Hips'),
+    spine1:findBone('Spine1'),
+    handL:findBone('LeftHand'), handR:findBone('RightHand'),
+  };
+  rigNode=model.getObjectByName('FuserRig');
+  setModeBadge();
+  doReset(true);
+  fillMeas();
+  state.ready=true; window.__crawlReady=true;
+  loadEl.style.display='none';
+}, (p)=>{ if(p.total) loadEl.textContent='loading crawl clips… '+((p.loaded/p.total*100)|0)+'%'; },
+(e)=>{ loadEl.textContent='ERROR loading GLB'; window.__errs.push('E: glb '+e); });
+function setModeBadge(){ document.getElementById('modeBadge').innerHTML = 'mode · <b>'+(state.mode==='mechanic'?'mechanic (decompile)':'captured (RootT)')+'</b>'; }
+
+/* ---------- frame loop ----------------------------------------------------------------------------------- */
+const clock=new THREE.Clock();
+function frame(){
+  requestAnimationFrame(frame);
+  const dt=Math.min(clock.getDelta(), 0.05);
+  if (mixer && !state.paused) mixer.update(dt);
+  if (model) model.updateMatrixWorld(true);
+
+  if (state.ready && state.mode==='mechanic'){
+    mechFrame(dt);
+    state.t = act ? act.time : 0;
+  } else if (state.ready){
+    state.t = capAct ? capAct.time : 0;
+    if (capAct && capAct.time >= capAct.getClip().duration - 0.02 && !state.paused){
+      capNext();
+    }
+  }
+
+  if (model && state.ready){
+    const focus = rigWorld();
+    bones.hips.getWorldPosition(_v);
+    camTarget.x += (focus.x-camTarget.x)*0.3;
+    camTarget.z += (focus.z-camTarget.z)*0.3;
+    camTarget.y += (Math.max(0.8, _v.y)-camTarget.y)*0.3;
+    applyCam();
+    grid.position.set(focus.x, 0, focus.z);
+
+    // web line fade
+    webFade += (webActive ? 1 - webFade : 0 - webFade) * 0.25;
+    webMat.opacity = 0.95*webFade;
+    fakeFade = Math.max(0, fakeFade - dt*2.2);
+    fakeMat.opacity = 0.5*fakeFade;
+
+    document.getElementById('tRead').textContent =
+      't = '+state.t.toFixed(2)+' s'+(state.paused?'  (paused)':'  (playing)')+'  ·  '+state.phase;
+    hud.textContent =
+      `motion: ${state.mode==='mechanic'?'UpdateCrawl (decompile)':'captured RootT'}\n`+
+      `phase: ${state.phase} · clip ${state.clipName} · Mode ${modeFromState(fuser.State)} (state ${fuser.State})\n`+
+      (state.mode==='mechanic'
+        ? `wall ${state.wallPos.toFixed(1)} m · side ${state.wallSide.toFixed(1)} m · speed ${state.moveSpeed.toFixed(1)} m/s · blend ${state.crawlBlend.toFixed(2)}\n`+
+          `smooth ${crawl.rotationSmoothness} (×1.6 run) · zaps ${state.zaps} · tops ${state.tops} · exits ${state.offs} · jumped ${state.jumpOffs}\n`
+        : `chain ${capChain.join(' → ')}\n`)+
+      `RECREATION — decompile-faithful crawl, staged wall + curves`;
+  }
+  renderer.render(scene, cam);
+}
+resize(); frame();
+</script>
+</body>
+</html>

@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Playable recreation of Spider Fuser's swing mechanic — StartSwingMechanism/Parabola3D ported statement-for-statement from the decompile, running the game's extracted swing clips with per-config SwingEnd chains.">
+<meta property="og:title" content="SpiderFuser RE — swing preview (recreation)">
+<meta property="og:description" content="Playable recreation of Spider Fuser's swing mechanic — StartSwingMechanism/Parabola3D ported statement-for-statement from the decompile, running the game's extracted swing clips with per-config SwingEnd chains.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1420'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23e6b422' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.2' fill='%23e6b422'/%3E%3C/svg%3E">
+<title>SpiderFuser RE — swing preview (recreation)</title>
+<style>
+  :root{
+    --bg:#0e1420; --panel:#151d2e; --panel2:#1b2537; --line:#26314a;
+    --text:#dfe6f3; --dim:#8fa0bd; --acc:#e6b422; --acc2:#4da3ff; --ok:#3ecf8e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+  a{color:var(--acc2);text-decoration:none}
+  header{padding:18px 22px 14px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#131b2b,#0e1420)}
+  h1{margin:0;font-size:19px;letter-spacing:.3px}
+  h1 .red{color:var(--acc)}
+  .sub{color:var(--dim);margin-top:4px;max-width:980px;font-size:13px}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 18px}
+  .toprow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  .badge-rec{background:#3a2c05;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:4px 12px;font-size:12px;font-weight:700;letter-spacing:.8px}
+  .badge-style{background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:12px;color:var(--dim)}
+  .badge-style b{color:var(--text)}
+  .stage{position:relative;background:#101827;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:14px}
+  canvas{display:block;width:100%;height:600px}
+  .hud{position:absolute;top:8px;left:10px;font:12px monospace;color:var(--dim);white-space:pre;pointer-events:none}
+  .badge{position:absolute;top:8px;right:10px;background:#0009;border:1px solid var(--acc);border-radius:6px;padding:3px 8px;font-size:12px;color:var(--acc);font-weight:700}
+  .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:12px}
+  button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 16px;cursor:pointer;font-size:13px}
+  button:hover{border-color:var(--acc)}
+  button.on{background:var(--acc);color:#141414;border-color:var(--acc);font-weight:600}
+  select{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
+  select:hover{border-color:var(--acc)}
+  .slabel{color:var(--dim);font-size:12px}
+  label.chk{display:flex;gap:6px;align-items:center;color:var(--dim);font-size:13px;cursor:pointer}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  @media(max-width:900px){.cols{grid-template-columns:1fr}}
+  .note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;padding:12px 14px;color:var(--dim);font-size:13px}
+  .note.ok{border-left-color:var(--ok)}
+  .note b{color:var(--text)}
+  ul{margin:6px 0;padding-left:18px} li{margin:3px 0}
+  footer{padding:18px;color:var(--dim);font-size:12px;text-align:center}
+  #load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#101827cc;font-size:13px;color:var(--dim)}
+  table{border-collapse:collapse;font-size:12px;color:var(--dim)}
+  td{padding:2px 10px 2px 0} td.v{color:var(--text);font-family:monospace}
+  code{color:var(--acc2);font-size:12px}
+  .keys{display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-family:monospace;font-size:12px;color:var(--text)}
+  :focus-visible{outline:2px solid var(--acc2);outline-offset:1px}
+  body{overflow-wrap:anywhere}
+  h1,h2{text-wrap:balance}
+  @media(max-width:960px){ input[type=search],select{font-size:16px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>SpiderFuser <span class="red">Reverse Engineering</span> — swing preview</h1>
+    <div class="sub">The swing <b>mechanic itself</b>, rebuilt from the game's decompiled code: <code>StartSwingMechanism</code> / per-frame <code>SwingMechanism</code> / <code>Parabola3D</code> / <code>SwingEnd</code> / <code>FinalForce</code> / <code>PickRandomStyle</code> run here as pure functions with the decompile's constants, driving the character through the real extracted swing clips. A <b>captured-motion mode</b> (previous build) stays available for comparison. This is a <b>recreation</b>, not game footage.</div>
+    <div class="toprow">
+      <div class="badge-rec">RECREATION — decompile-faithful mechanic, staged anchor</div>
+      <div class="badge-style">build v26 · restored-set re-validated 2026-12-26</div>
+      <div class="badge-style" id="styleBadge">style —</div>
+      <div class="badge-style" id="endBadge">SwingEnd —</div>
+      <div class="badge-style" id="modeBadge">mode —</div>
+      <div class="badge-style"><a href="./index.html">← back to the full viewer</a></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stage">
+    <canvas id="c" aria-label="3D preview — drag to orbit, wheel to zoom"></canvas>
+    <div class="hud" id="hud">loading…</div>
+    <div class="badge">RECREATION</div>
+    <div id="load">loading swing clips from the extracted GLB…</div>
+  </div>
+
+  <div class="bar">
+    <button id="bPlay">▶ Play</button>
+    <button id="bReset">⟲ Reset</button>
+    <button id="bRelease" title="release the web now (the game's manual drop)">✂ release</button>
+    <span style="color:var(--dim);font-size:12px" id="tRead">t = 0.00 s</span>
+    <span style="flex:1"></span>
+    <span class="slabel">motion</span>
+    <select id="modeSel" aria-label="Motion mode">
+      <option value="mechanic" selected>mechanic (StartSwingMechanism/Parabola3D)</option>
+      <option value="captured">captured root motion (v19 staging)</option>
+    </select>
+    <span class="slabel">style</span>
+    <select id="styleSel" aria-label="Swing style"></select>
+    <span class="slabel">SwingEnd</span>
+    <select id="endSel" aria-label="SwingEnd variant"></select>
+    <label class="chk"><input type="checkbox" id="handIk" checked>FuserIK hand layer</label>
+    <label class="chk"><input type="checkbox" id="headIk" checked>ManualHeadIK (LateUpdate)</label>
+    <label class="chk"><input type="checkbox" id="assist">swing assist (sub-tether)</label>
+    <label class="chk"><input type="checkbox" id="web" checked>web lines</label>
+    <label class="chk"><input type="checkbox" id="trail" checked>arc trail</label>
+    <label class="chk"><input type="checkbox" id="grid" checked>grid</label>
+    <span style="color:var(--dim);font-size:11px">drag = orbit · wheel = zoom · space = play/pause · R = reset · <span class="keys">W A S D</span>/<span class="keys">↑ ← ↓ →</span> = steer (mechanic mode)</span>
+  </div>
+
+  <div class="cols">
+    <div class="note ok">
+      <b>What is real (decompiled code + extracted game data)</b>
+      <ul>
+        <li><b>The mechanic math</b> — <code>StartSwingMechanism</code>, per-frame <code>SwingMechanism</code>, <code>Parabola3D</code>, <code>SwingEnd</code>, <code>FinalForce</code> and <code>PickRandomStyle</code> are ported statement-for-statement from the Ghidra decompile of <code>Assembly-CSharp.dll</code> (IL2CPP v39, Spider Fuser 2.05). The phase accumulator, parabola endpoints, steering/banking, orientation (<code>LookRotation(ProjectOnPlane(tangent), upToAnchor)</code>), release impulse and end-variant selection all follow it.</li>
+        <li><b>Constants</b> are read out of <code>libil2cpp.so</code> rodata at the decompile's literal addresses: phase-rate factor 1.25−0.45·clamp01(tether/maxSearch), parabola Δt 0.02, steering <code>dot·0.1·4·input</code> with a ±45° (<code>maxSwingAngle</code>) yaw clamp and a <code>dot·45°</code> roll, ground margin 5 + softBlend 1, release cap 45 m/s with min launch <code>fwd·20 + up·25</code>, auto-chain threshold <code>0.85 − 0.05·skill01</code> + 0.4 s grace, end cooldowns 0.7/1.3 s, speedMultiplier <code>0.9 + 0.6·skill01</code>.</li>
+        <li><b>2026-12-26 Ghidra re-pass:</b> <code>StartSwingMechanism</code>/<code>SwingMechanism</code>/<code>Parabola3D</code> were re-decompiled fresh from <code>libil2cpp.so</code> (43 methods incl. the full <code>FuserMovement</code>/<code>GroundCheck</code> set) and verified statement-for-statement against this port. Newly closed from the fresh decompiles: the ground-safety floor <code>_hitPoint.y + 2 + 5</code> (soft blend 1 m), the attach clearance rule <code>tether −= (8 − height)</code>, and the fall integrator <code>_gravity += dt·(−15)·GravitySpeedFallOff.Evaluate(TraversalSpeedNormalized)</code> (previously staged at −20).</li>
+        <li><b>Runtime defaults</b> come from <code>FuserSwing..ctor</code>: tetherLength 5, maxSwingAngle 45°, swingSpeed 5, swingGroundSafe 2, groundSafeCastHeight 4, airZipForce 45, airZipHeight 4, airZipJumpForce 6.</li>
+        <li><b>15 style configs</b>, re-parsed field-exact: each config's <code>StartTransition</code> tier (0 air / 1 falling / 2 both), <code>FallBack</code>, <code>PlayHandStart</code>, <code>SwapHand</code> + its window (Swing5 [0.65,1], Swing14 [0.33,1], Swing16 [0.4,1]), the serialized 2-key <code>HandIK</code> curve, and its own <code>SwingEnds</code> list (103 config→variant pairs). Style picking follows <code>PickRandomStyle</code>: airborne attach → tiers 0+2 (plain names); falling re-attach → tiers 1+2 with tier-2 styles played as <code>SwingN_Fall</code>; after a tier-2 end variant → backswing picks.</li>
+        <li><b>End names</b> come from the decompile: chained ends play the config's <code>SwingEndN</code> variant (per-config list, 0.4 s after the auto-chain flag); manual release plays <code>SwingCutR</code>/<code>SwingCutL</code> (phase &lt; 0.35, mirrored by <code>SwingMirror</code>), <code>SwingFail</code> (&lt; 0.75) or <code>SwingFailMid</code>; the backward/upward branch plays <code>SwingFailBack</code>/<code>SwingFailMid</code>.</li>
+        <li><b>Restored-set re-validation (2026-12-26):</b> all 37 swing clips were re-extracted fresh from the <b>restored <code>animation.unity3d</code></b> bundle (the decrypted source was lost and re-acquired; sha256-16 <code>474d41dfb92cb3c2</code>) with <code>unity-asset-reader-animation</code>'s <code>clipCurves()</code> — <b>0 name drift</b> against this GLB's swing set, and the 15 per-config lists re-cross-checked against the field-exact re-parse, which caught and fixed one embedded-data drift (Swing7's serialized <code>SwingEnd9</code> mirror flag <code>tierB=1</code>). The clips' own serialized <code>m_Events</code> (every marker is a <code>GenericWoosh</code> SFX cue — e.g. SwingEnd3 fires at 0 / 0.40 / 1.17 / 1.33 / 2.00 s) are now surfaced as read-only timeline ticks, and the natural-end branch's decompile string <code>SwingFail</code> resolves to the shipped clip asset <code>Swingfail</code> (case-insensitive single match) — the real fail clip plays instead of a fallback.</li>
+        <li><b>Animator channels</b> use the controller's real parameter names: <code>Swing</code> (float, read back per frame to pace the phase via <code>swingSpeedCurve</code>), <code>SwingMirror</code> / <code>SwingEndMirror</code> (grip-side selection).</li>
+        <li><b>The hand-IK layer</b> — <code>FuserIK.UpdateIK</code> (0xbc2464, tail-called from
+          <code>FuserController.OnAnimatorIK</code> at 0xbdee54) runs while <code>Fuser.State == 0x40</code>: the
+          grabbing hand's goal is <code>playerPos + normalize(tether − playerPos) · 3.0</code> (the game's hardcoded
+          3 m goal — deliberately out of reach so the arm fully extends toward the web), the released hand's weight
+          target is 0, and weights follow the decompile's per-frame <code>weight += (target − weight)</code>. Unity's
+          engine-side <code>SetIKPosition</code> is stood in by a two-bone analytic solver; the enable decision is
+          error-gated (the aim error is sampled with IK off vs on at load, and the layer stays on only when it
+          improves the wrist→tether aim).</li>
+        <li>The swing pose itself is the game's own clip data (muscle curves via the game's <code>Fuser_RigAvatar</code>, ≤ 8e-7 rad vs Unity 6000.3), and the two-line web rig mirrors the <code>tether</code>/"Swing Assist (Sub-Tether)" pair the code creates via <code>new GameObject(...)</code>.</li>
+      </ul>
+    </div>
+    <div class="note">
+      <b>What is approximated (why this is still labelled a recreation)</b>
+      <ul>
+        <li><b>The four designer curves</b> (<code>swingPathCurve</code>, <code>swingSpeedCurve</code>, <code>swingAnimationCurve</code>, <code>GravitySpeedFallOff</code>) are runtime-assigned <code>AnimationCurve</code> objects: no serialized instance of <code>FuserSwing</code> or <code>FuserMovement</code> ships in the game data (the components are code-constructed — their ctors only set <code>JumpHoldStart</code> 0.3 and <code>PointLaunchForce</code> 60; re-confirmed by the 2026-12-26 re-pass scan of the bundle set) and none of the decompiled methods builds them. Their <b>shapes</b> are approximated here (physics-shaped, auto-calibrated so the decompile's auto-release threshold fires at the clip's authored duration; <code>GravitySpeedFallOff</code> staged flat 1.0) — the structure and every constant around them are exact.</li>
+        <li><b>Web anchor staging:</b> the game picks <code>webPoint</code> from level geometry (2,853 <code>FuserZipPoints</code>) inside <code>FuserGrapplePoint.WebAttachPoint</code>. Here one anchor is staged per attach from the clip's own grip frames (direction fitted from grip-like frames) and its height rides at the decompile-exact ground floor (<code>hitY+2+5</code>) plus one ctor tether-length (5 m) — the game's own picks sit on buildings well above the street, and this keeps the arc above the floor so the ground-safety rule acts as the rare guard it is in-game.</li>
+        <li><b>Ground &amp; assist targets:</b> the ground-safety rules are now decompile-exact — the floor is <code>GroundCheck._hitPoint.y + 2.0 + 5.0</code> (soft-blended over 1 m) and the attach rule shortens the tether by <code>8.0 − GroundCheck.height</code> when the clearance drops under 8 m. What remains staged is only the ground itself: the flat plane stands in for the city geometry, so <code>_hitPoint.y</code> is 0 and the floor rides at +7 m; the assist blend's static target vector is still not decompiled.</li>
+        <li><b>Animator state machine:</b> the recreation drives clips directly instead of running the game's 11-layer <code>FuserController</code> Animator — layer/blend behaviour (the <code>Swing</code> float's blends, layer 7 <code>HandShoot</code>) is not reproduced.</li>
+        <li><b>_backStyles list:</b> serialized <code>FuserSwing</code> data does not exist (see above), so the backswing pool after a tier-2 end variant uses all styles — the game's own subset is unrecoverable from shipped data.</li>
+        <li><b>SwingEnd11</b> is named by 8 configs but no such clip ships — re-confirmed against the restored bundle (greyed out). The decompile's <code>SwingFail</code> string ships as the clip asset <code>Swingfail</code> and is now played via the shipped-name resolver; <code>SwingFailDown</code> ships too but no decompile branch names it, so it is unreferenced here — and it is the only swing clip whose serialized data carries <b>no RootT curve</b> (everything else in the 37-clip swing set does).</li>
+        <li><b>swingIk curve:</b> the hand-IK weight curve is serialized on the prefab's
+          <code>FuserController.inverseKinematics</code> and is absent from the extracted data — the weight ramp over
+          <code>swingIKLerp</code> (the decompile's animatable field, ramped 5/s in <code>SwingMechanism</code>) is
+          staged. <b>ManualHeadIK (LateUpdate)</b> is now ported too (statement-for-statement, see the zip page for
+          the staged gate strings) — on this page the gate correctly holds it at weight 0: every context here is
+          <code>Fuser.State == Swinging(64)</code>/Air, and the layer only stabilises grounded
+          Locomotion/Crouch poses.</li>
+        <li><b>Captured mode</b> (the previous build) replays each clip's real <code>RootT</code> with the v16 body-CoM formula — kept for comparison with the mechanic's own path (the IK layer applies in mechanic mode only, so the captured baseline stays untouched).</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note" style="margin-top:14px">
+    <b>Measured at load / live</b> (mechanic state from the decompile formulas, game metres)
+    <table id="meas" style="margin-top:6px"></table>
+  </div>
+</div>
+<footer>
+  Research/educational showcase — <b>recreation preview</b>, not game footage. Spider Fuser © R-USER Games.
+  <a href="./index.html">Full model &amp; animation viewer</a>.
+</footer>
+
+<script>
+window.__errs=[];
+window.onerror=function(msg,src,line,col){ window.__errs.push('E: '+msg+' @'+line+':'+col); };
+window.addEventListener('unhandledrejection', e=>{ window.__errs.push('R: '+(e.reason&&e.reason.message||e.reason)); });
+</script>
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.js","srgb-linear":"./vendor/three.module.js","three/addons/loaders/GLTFLoader.js":"./vendor/GLTFLoader.js"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { FuserIK } from './utils/fuser-ik.js';
+
+const GLB_URL = './assets/spiderman-animations.glb';
+
+/* ---------- game data (serialized SwingAnimationData configs, field-exact re-parse 2026-12-25) ----------
+   Per config (all read from data.unity3d/sharedassets2.assets with the npm unity-asset-reader):
+   clip name, StartTransition tier (0 air / 1 falling / 2 both), FallBack, PlayHandStart,
+   SwapHand + window [t0,t1] of the ReverseLerp progress, the serialized 2-key HandIK curve,
+   and the config's own SwingEnd variant list [name, fallType, mirrorFlip] entries.            */
+const STYLE_DATA = [
+  {clip:'Swing1',  st:2, fb:0, playHand:1, swap:0, win:[0.4,1], handIK:[[0,0],[1,0]], ends:[['SwingEnd1',0,0],['SwingEnd3',0,0],['SwingEnd4',1,0],['SwingEnd5',1,0],['SwingEnd7',2,0],['SwingEnd8',2,0],['SwingEnd9',2,0],['SwingEnd10',2,0]]},
+  {clip:'Swing2',  st:2, fb:0, playHand:1, swap:0, win:[0.4,1], handIK:[[0.5,0],[1,0]], ends:[['SwingEnd2',0,0],['SwingEnd3',0,0],['SwingEnd4',1,0],['SwingEnd6',0,0],['SwingEnd8',2,0],['SwingEnd9',2,0],['SwingEnd10',2,0],['SwingEnd11',0,0]]},
+  {clip:'Swing3',  st:1, fb:0, playHand:1, swap:0, win:[0.4,1], handIK:[[0,0],[1,0]], ends:[['SwingEnd3',0,0],['SwingEnd4',1,0],['SwingEnd5',1,0],['SwingEnd6',0,0],['SwingEnd8',2,0],['SwingEnd9',2,0],['SwingEnd10',2,0],['SwingEnd11',0,0]]},
+  {clip:'Swing4',  st:2, fb:0, playHand:1, swap:0, win:[0.4,1], handIK:[[0.5,0],[1,0]], ends:[['SwingEnd3',0,0],['SwingEnd5',1,0],['SwingEnd6',0,0],['SwingEnd8',2,0],['SwingEnd10',2,0],['SwingEnd11',0,0]]},
+  {clip:'Swing5',  st:2, fb:0, playHand:1, swap:1, win:[0.65,1], handIK:[[0,0],[1,0]], ends:[['SwingEnd1',0,0],['SwingEnd4',1,0],['SwingEnd5',1,0],['SwingEnd7',2,0],['SwingEnd8',2,0],['SwingEnd9',2,0],['SwingEnd10',2,0]]},
+  {clip:'Swing6',  st:1, fb:0, playHand:1, swap:0, win:[0,1], handIK:[[0.5,0],[1,0]], ends:[['SwingEnd5',1,0],['SwingEnd6',0,0],['SwingEnd7',2,0],['SwingEnd8',2,0],['SwingEnd9',2,0],['SwingEnd10',2,0],['SwingEnd11',0,0]]},
+  {clip:'Swing7',  st:1, fb:0, playHand:1, swap:0, win:[0,1], handIK:[[0.5,0],[1,0]], ends:[['SwingEnd1',0,0],['SwingEnd3',0,0],['SwingEnd5',1,0],['SwingEnd6',0,0],['SwingEnd8',2,0],['SwingEnd9',2,1],['SwingEnd10',2,0]]},
+  {clip:'Swing8',  st:1, fb:0, playHand:1, swap:0, win:[0,1], handIK:[[0.5,0],[1,0]], ends:[['SwingEnd4',0,0],['SwingEnd5',0,0],['SwingEnd9',2,0]]},
+  {clip:'Swing9',  st:0, fb:0, playHand:0, swap:0, win:[0,1], handIK:[[0,0],[1,0]], ends:[['SwingEnd3',0,1],['SwingEnd4',1,0],['SwingEnd5',1,1],['SwingEnd8',2,1],['SwingEnd9',2,0],['SwingEnd10',2,1]]},
+  {clip:'Swing10', st:0, fb:0, playHand:1, swap:0, win:[0,1], handIK:[[0.5,0],[1,0]], ends:[['SwingEnd1',0,0],['SwingEnd2',0,1],['SwingEnd3',0,1],['SwingEnd4',1,0],['SwingEnd5',1,1],['SwingEnd7',2,1],['SwingEnd8',2,1],['SwingEnd9',2,1],['SwingEnd10',2,1]]},
+  {clip:'Swing11', st:1, fb:1, playHand:1, swap:0, win:[0,1], handIK:[[0,0],[1,0]], ends:[['SwingEnd2',0,1],['SwingEnd3',0,1],['SwingEnd4',1,0],['SwingEnd5',1,0],['SwingEnd6',0,0],['SwingEnd8',2,0],['SwingEnd9',2,1],['SwingEnd10',2,0],['SwingEnd11',0,1]]},
+  {clip:'Swing12', st:2, fb:0, playHand:0, swap:0, win:[0,1], handIK:[[0,0],[1,0]], ends:[['SwingEnd1',0,0],['SwingEnd3',0,0],['SwingEnd4',1,0],['SwingEnd5',1,0],['SwingEnd8',2,0],['SwingEnd10',2,0],['SwingEnd11',0,0]]},
+  {clip:'Swing13', st:1, fb:0, playHand:0, swap:0, win:[0,1], handIK:[[0,0],[1,0]], ends:[['SwingEnd2',0,1],['SwingEnd5',1,0],['SwingEnd9',2,0],['SwingEnd11',0,0]]},
+  {clip:'Swing14', st:0, fb:0, playHand:1, swap:1, win:[0.33,1], handIK:[[0,0],[1,0]], ends:[['SwingEnd2',0,1],['SwingEnd3',0,1],['SwingEnd6',0,1],['SwingEnd7',2,0],['SwingEnd8',2,1],['SwingEnd10',2,0],['SwingEnd11',0,1]]},
+  {clip:'Swing16', st:0, fb:0, playHand:1, swap:1, win:[0.4,1], handIK:[[0,0],[1,0]], ends:[['SwingEnd1',0,0],['SwingEnd3',0,0],['SwingEnd5',1,1],['SwingEnd6',0,1],['SwingEnd8',2,0],['SwingEnd9',2,1],['SwingEnd10',2,0]]},
+];
+
+/* ---------- restored-set re-validation (2026-12-26) ----------------------------------------
+   All 37 swing clips were re-extracted fresh from the RESTORED animation.unity3d bundle
+   (work/uar/swing_cfg/reextract_swing_clips.mjs → restored_swing_extract.json, npm
+   unity-asset-reader-animation clipCurves()): 0 name drift vs this GLB's swing set, and the
+   15 per-config lists re-cross-checked against swing_configs_exact.json — which caught and
+   fixed one drift: Swing7's serialized SwingEnd9 entry carries tierB=1 (mirror flip).        */
+/* Shipped-clip-name resolver: the decompile's natural-end string "SwingFail" ships as the clip
+   asset "Swingfail" (letter case differs; case-insensitive single match in the restored set).
+   Built from the GLB's own animation list at load, so the natural-end branch plays the real clip. */
+const SHIPPED = new Map();
+function buildShippedMap(){ for (const a of animations){ const k=a.name.toLowerCase(); if(!SHIPPED.has(k)) SHIPPED.set(k, a.name); } }
+function shippedClipName(n){ return SHIPPED.get(String(n).toLowerCase()) || null; }
+
+/* Serialized SFX markers per end-set clip (m_Events from the restored bundle — every marker is
+   a "GenericWoosh" audio cue; surfaced read-only here because no audio ships in the viewer).
+   Values = event times in seconds, from restored_swing_extract.json (generated, not hand-entered). */
+const WOOSH = {
+  'SwingCutL':[0], 'SwingCutR':[0],
+  'SwingEnd1':[0], 'SwingEnd2':[0,0.333], 'SwingEnd3':[0,0.4,1.167,1.333,2], 'SwingEnd4':[0.167],
+  'SwingEnd5':[0,0.333], 'SwingEnd6':[0.167,0.5], 'SwingEnd7':[0,0.333], 'SwingEnd8':[0,0.333,0.667,0.833,1.2,1.5],
+  'SwingEnd9':[0,0.233], 'SwingEnd10':[0,0.333,0.833,1.267], 'SwingEnd_S1':[0,0.5],
+  'SwingFailBack':[0,0.167], 'SwingFailDown':[0], 'SwingFailMid':[0,0.367], 'Swingfail':[0,0.267,0.667],
+};
+
+/* ---------- decompile constants (read from libil2cpp.so rodata at the decompile's literal
+   addresses; see scripts/read_rodata_consts.py — values reproduced exactly) ------------------ */
+const K = {
+  rateBase: 1.25, rateK: -0.45,          // 0xbdda28: phase-rate factor 1.25 + clamp01(norm)*(-0.45)
+  tDelta: 0.02,                          // 0xbddec4: parabola finite-difference step
+  eps: 1e-5, deadzoneSq: 1e-10,          // 0xbde058 / 0xbde4a0
+  steerYawK: Math.PI/180,                // 0xbde4a4 = Deg2Rad
+  turnK: 0.1,                            // 0xbde4a8
+  rollK: 45,                             // 0xbde4ac
+  speedBase: 0.9, speedK: 0.6,           // 0xbdbb08 / 0xbdbb04: speedMultiplier = 0.9 + skill*0.6
+  searchInc: 0.2,                        // 0xbdbf94: attach search progress per frame
+  minDistSq: 1e-10,                      // 0xbdbf9c
+  assistEnd: 0.2,                        // 0xbdc664: grounded auto-end when swingAssist <= this
+  fxThresh: 0.1,                         // 0xbdc668
+  skillBase: 0.85, skillK: -0.05,        // 0xbdc670 / 0xbdc66c: auto-chain threshold
+  graceCooldown: 0.4,                    // 0xbdc674
+  arcK: 0.35,                            // 0xbdcca0: groundSafeCastHeight = tetherLen * 0.35
+  endDot: -0.35, endPhase: 0.35,         // 0xbdeb78 / 0xbdeb7c (SwingEnd camera-dot / phase)
+  endCdUp: 1.3, endCdAny: 0.7,           // 0xbdeb80 / 0xbdeb84
+  ffMaxSpeed: 45, ffPhaseB: 0.1, ffVelK: 0.3,  // 0xbdef34 / 0xbdef3c / 0xbdef40
+  groundMargin: 5.0, softBlend: 1.0,     // inlined 5.0 (0x40a00000) / 1.0 (0x3f800000) in SwingMechanism → Parabola3D params 15/16
+  groundOffset: 2.0,                     // inlined +2.0 in SwingMechanism: param14 = GroundCheck._hitPoint.y (0x24) + 2.0
+  attachClear: 8.0,                      // inlined 8.0 in StartSwingMechanism: tetherLength -= (8 − GroundCheck.height) when height < 8
+  fallG: -15.0,                          // inlined −15.0 in FuserMovement.UpdateMovement (0xbc7164): _gravity(0x58) += dt·(−15)·curve
+  reverseA: 0.55,                        // inlined 0x3f0ccccd in UpdateSwing
+  ctor: { tetherLength: 5.0, maxSwingAngle: 45.0, swingSpeed: 5.0, swingGroundSafe: 2.0,
+          groundSafeCastHeight: 4.0, airZipForce: 45.0, airZipHeight: 4.0, airZipJumpForce: 6.0 },
+};
+/* Staged (disclosed) values: the four designer curves (swingPathCurve, swingSpeedCurve,
+   swingAnimationCurve, GravitySpeedFallOff) are runtime-assigned AnimationCurve objects, absent
+   from shipped data — re-confirmed by the 2026-12-26 Ghidra re-pass: no serialized FuserSwing or
+   FuserMovement instance exists in the bundles and their ctors only set JumpHoldStart 0.3 /
+   PointLaunchForce 60. The ground is a flat staged plane (GroundCheck._hitPoint.y = 0).        */
+const STAGED = {
+  maxSearchLength: 12.0,     // FuserGrapplePoint.maxSearchLength default unrecoverable
+  groundHitY: 0.0,           // GroundCheck._hitPoint.y (0x24) — flat staged ground plane at y=0
+  fallCurve: [[0,1],[1,1]],  // GravitySpeedFallOff (FuserMovement 0x44) shape staged flat; input = Fuser.TraversalSpeedNormalized (0x38)
+  pathCurve: [[0,0.15],[0.5,1],[1,0.15]],      // sag hump
+  animCurve: [[0,0.05],[0.5,0.2],[1,0.35]],    // progress -> "Swing" float (drives release scale + pacing)
+};
+let speedCurveScale = 0.14;    // auto-calibrated per style at load (see calibrateSpeedCurve)
+
+/* ---------- designer-curve evaluation (Unity AnimationCurve linear approximation) ---------- */
+function evalCurve(keys, t){
+  if (t <= keys[0][0]) return keys[0][1];
+  const last = keys[keys.length-1];
+  if (t >= last[0]) return last[1];
+  for (let i=1;i<keys.length;i++){
+    if (t <= keys[i][0]){
+      const [t0,v0]=keys[i-1], [t1,v1]=keys[i];
+      return v0 + (v1-v0)*((t-t0)/(t1-t0));
+    }
+  }
+  return last[1];
+}
+const swingPathCurve = t => evalCurve(STAGED.pathCurve, t);
+const swingAnimationCurve = t => evalCurve(STAGED.animCurve, t);
+const swingSpeedCurve = t => speedCurveScale * evalCurve([[0,1],[0.5,1.6],[1,0.8]], Math.max(0,Math.min(1,t)));
+
+/* ---------- Unity-style math helpers (decompile primitives) -------------------------------- */
+const V3 = (x=0,y=0,z=0)=>new THREE.Vector3(x,y,z);
+const clamp = (v,a,b)=>Math.max(a,Math.min(b,v));
+const clamp01 = v=>clamp(v,0,1);
+function normalize(v, fallback){ const l=v.length(); if (l<=K.eps) return fallback?fallback.clone():V3(); return v.clone().multiplyScalar(1/l); }
+function projectOnPlane(v, n){ const dn=n.dot(n); if (dn<=1e-12) return v.clone(); return v.clone().addScaledVector(n, -v.dot(n)/dn); }
+function lookRotation(fwd, up){
+  const z = normalize(fwd); if (z.lengthSq()<1e-12) return new THREE.Quaternion();
+  const x = normalize(projectOnPlane(up, z), V3(0,1,0).cross(z).lengthSq()>1e-12?V3(0,1,0).cross(z):V3(1,0,0));
+  const y = z.clone().cross(x);
+  const m = new THREE.Matrix4().makeBasis(x, y, z);
+  return new THREE.Quaternion().setFromRotationMatrix(m);
+}
+function fromEulerRad(x, y, z){ // Unity order: q = qY * qX * qZ
+  const qy=new THREE.Quaternion().setFromAxisAngle(V3(0,1,0), y);
+  const qx=new THREE.Quaternion().setFromAxisAngle(V3(1,0,0), x);
+  const qz=new THREE.Quaternion().setFromAxisAngle(V3(0,0,1), z);
+  return qy.multiply(qx).multiply(qz);
+}
+function quatToEulerYXZdeg(q){ // Unity ZXY-deg euler extraction (only yaw used here)
+  const e = new THREE.Euler().setFromQuaternion(q, 'YXZ');
+  return { x: THREE.MathUtils.radToDeg(e.x), y: THREE.MathUtils.radToDeg(e.y), z: THREE.MathUtils.radToDeg(e.z) };
+}
+/* Parabola3D — decompile-faithful: p = lerp(start,end,t) + pathCurve(t)*down*height,
+   t clamped to [0,1], down normalized with eps fallback, floor lift at roadHeight+groundMargin
+   (= GroundCheck hitY + 2.0 + 5.0 — decompile-exact) blended by clamp01(lift/softBlend). */
+function parabola3D(start, end, downIn, height, tIn, roadHeight, groundMargin, softBlend, out){
+  const t = clamp01(tIn);
+  const k = swingPathCurve(t);
+  const d = normalize(downIn, V3());
+  out = out || V3();
+  out.copy(start).lerp(end, t).addScaledVector(d, k*height);
+  const floor = roadHeight + groundMargin;
+  if (out.y < floor){
+    const lift = floor - out.y;
+    out.y += lift * clamp01(lift/softBlend);
+  }
+  return out;
+}
+
+/* ---------- the mechanic (FuserSwing state, ported from the decompile) --------------------- */
+const mech = {
+  on:false, phase:0, tetherLen:0, castHeight:0, tetherPos:V3(), tetherFwd:V3(), tetherUp:V3(),
+  subPos:V3(), subFwd:V3(), bankYaw:0, bankMin:0, bankMax:0, swingLerp:0, ikLerp:0,
+  speedMult:0.9, swingFloat:0, rev:0, startNormal:2, speed:0, prevHand:V3(), rot:new THREE.Quaternion(),
+  grip:'right', assist:0, phase0:0, graceEnd:0, fullEnd:0, cooldownUntil:0, anchored:false,
+};
+function startSwingMechanism(handPos, webPoint, mirror){
+  // StartSwingMechanism(from=player, webPoint) — here staged from the grip hand position.
+  mech.tetherPos.copy(webPoint);
+  const toTether = V3().subVectors(webPoint, handPos);
+  mech.tetherLen = toTether.length();
+  // ground clearance (decompile-exact): GroundCheck.height < 8.0 shortens the tether by the shortfall
+  const groundClear = Math.max(0, handPos.y);   // GroundCheck.height (0x1c) over the flat staged ground
+  if (groundClear < K.attachClear) mech.tetherLen -= (K.attachClear - groundClear);
+  const dir = normalize(toTether, V3(0,1,0));
+  // orientation: yaw from the horizontal projection, pitch/roll folded through ToEuler→MakePositive
+  const dirProj = normalize(projectOnPlane(dir, V3(0,1,0)), V3(0,0,1));
+  const q = lookRotation(dirProj, dir);
+  const eul = quatToEulerYXZdeg(q);
+  mech.tetherFwd.copy(dirProj);
+  mech.tetherUp.copy(V3(0,1,0).applyQuaternion(fromEulerRad(0, eul.y*Math.PI/180, eul.z*Math.PI/180)));
+  const yaw0 = eul.y;
+  mech.bankYaw = yaw0;
+  mech.bankMax = yaw0 + K.ctor.maxSwingAngle;
+  mech.bankMin = yaw0 - K.ctor.maxSwingAngle;
+  mech.castHeight = mech.tetherLen * K.arcK;
+  // swingAssist branch: place the sub-tether beside the main one by the player's lateral offset
+  if (mech.assist > 0){
+    const right = V3(1,0,0).applyQuaternion(q);
+    const lateral = projectOnPlane(V3().subVectors(handPos, webPoint), V3(0,1,0)).dot(right);
+    mech.subPos.copy(webPoint).addScaledVector(right, lateral);
+    mech.subFwd.copy(mech.tetherFwd);
+  }
+  // initial phase = dot(normalize(tether - from), tether.forward)  (decompile: swingTime init)
+  mech.phase = clamp(dir.dot(mech.tetherFwd), -1, 1);
+  mech.phase0 = mech.phase;
+  mech.startNormal = -2;          // force the swingStartNormal init on the first mechanic frame
+                                  // (the game resets it at swing start outside the decompiled set)
+  mech.swingLerp = 0; mech.ikLerp = 0; mech.swingFloat = 0; mech.rev = 0;
+  mech.speed = 0; mech.fullEnd = 0; mech.graceEnd = 0;
+  mech.prevHand.copy(handPos);
+  mech.grip = mirror ? 'right' : 'left';
+  mech.on = true;
+}
+/* SwingMechanism per-frame — returns {pos(out delta from hand), rot, t} exactly as the decompile */
+function swingMechanism(handPos, rootVy, dt, inputDir, inputMag){
+  const rate = K.rateBase + clamp01(mech.tetherLen / STAGED.maxSearchLength) * K.rateK;
+  const acc = rate * swingSpeedCurve(mech.swingFloat) * K.ctor.swingSpeed * dt * mech.speedMult;
+  mech.phase = clamp(mech.phase - acc, -1, 1);
+  const t = clamp(mech.phase, -1, 1);
+  // parabola endpoints from the tether frame; assist blends toward the sub-tether's pair
+  const start = V3().copy(mech.tetherPos).addScaledVector(mech.tetherFwd, mech.tetherLen);
+  let end = V3().copy(start).addScaledVector(mech.tetherFwd, -2*mech.tetherLen);
+  let down;
+  if (mech.assist > 0){
+    const k = clamp01(mech.assist);
+    const s2 = V3().copy(mech.subPos).addScaledVector(mech.subFwd, mech.tetherLen);
+    const e2 = V3().copy(s2).addScaledVector(mech.subFwd, -2*mech.tetherLen);
+    start.lerp(s2, k); end = end.lerp(e2, k);
+    down = V3().copy(mech.tetherUp).multiplyScalar(-1).lerp(V3(0,1,0), k);
+  } else {
+    down = V3().copy(mech.tetherUp).multiplyScalar(-1);
+  }
+  const groundRoad = STAGED.groundHitY + K.groundOffset;   // decompile: _hitPoint.y + 2.0
+  const p1 = parabola3D(start, end, down, mech.tetherLen, t, groundRoad, K.groundMargin, K.softBlend);
+  const p2 = parabola3D(start, end, down, mech.tetherLen, t + K.tDelta, groundRoad, K.groundMargin, K.softBlend, V3());
+  // hand-chase delta (out pos = parabola - hand) with the decompile's y blend against root vy
+  const dx = (p1.x - handPos.x) * mech.swingLerp;
+  const dz = (p1.z - handPos.z) * mech.swingLerp;
+  const dy = rootVy * dt + ((p1.y - handPos.y) - rootVy * dt) * mech.swingLerp;
+  // orientation: LookRotation(ProjectOnPlane(p1-p2, upToAnchor), upToAnchor)
+  const back = normalize(V3().subVectors(p1, p2), V3(0,0,-1));
+  const upToAnchor = normalize(V3().subVectors(mech.tetherPos, handPos), V3(0,1,0));
+  const proj = normalize(projectOnPlane(back, upToAnchor), V3(0,0,-1));
+  let q = lookRotation(proj, upToAnchor);
+  // steering: deadzone, yaw-axis dot, bank accumulator ±maxSwingAngle, roll = turn*45°
+  if (inputMag*inputMag > K.deadzoneSq){
+    const idn = normalize(inputDir, V3(0,0,1));
+    const yawQ = fromEulerRad(0, mech.bankYaw*K.steerYawK, 0);
+    const dirYaw = normalize(V3(0,0,1).applyQuaternion(yawQ), V3(0,0,1));
+    const turn = dirYaw.dot(idn) * K.turnK * 4.0 * inputMag;
+    mech.bankYaw = clamp(mech.bankYaw + turn*0.5, mech.bankMin, mech.bankMax);
+    const roll = turn * K.rollK * K.steerYawK;
+    q = fromEulerRad(0,0,roll).multiply(q);
+  }
+  mech.rot.copy(q);
+  // progress reporting: out t = 1 - 2*ClampInverseOne(phase); ReverseLerp(startNormal, 0.55, half)
+  const raw = 1 - 2*t;
+  const half = raw * 0.5;
+  if (mech.startNormal < -1) mech.startNormal = half;
+  const denom = (K.reverseA - mech.startNormal);
+  mech.rev = denom === 0 ? 1 : clamp01((half - mech.startNormal)/denom);
+  mech.swingFloat = swingAnimationCurve(mech.rev);
+  // lerp ramps (decompile rates: swingLerp 0.25/s, ikLerp 5/s)
+  mech.swingLerp += (1 - mech.swingLerp) * clamp01(dt*0.25);
+  mech.ikLerp += (1 - mech.ikLerp) * clamp01(dt*5);
+  return { dx, dy, dz, pos: p1, t, back };
+}
+/* FinalForce — release impulse: camAligned(dir)*speed, min launch, 45 m/s cap, y*0.3, *(Swing+0.1)*mult*3 */
+function finalForce(camFwd, rootFwd, swingDir, speed){
+  let vx = swingDir.x, vy = swingDir.y, vz = swingDir.z;
+  const horiz = Math.sqrt(vx*vx + vz*vz);
+  const cf = normalize(projectOnPlane(camFwd, V3(0,1,0)), V3(0,0,1));
+  const dh = normalize(V3(vx,0,vz), V3(0,0,1));
+  if (dh.dot(cf) >= 0){ vx = horiz*cf.x; vz = horiz*cf.z; }
+  vx *= speed; vz *= speed;
+  const vy0 = Math.abs(vy) * speed;
+  let vyAbs = vy0;
+  let mag = Math.sqrt(vx*vx + vz*vz + vyAbs*vyAbs);
+  if (mag < 10){ vx = rootFwd.x*20; vz = rootFwd.z*20; vyAbs = rootFwd.y*20 + 25; mag = Math.sqrt(vx*vx+vz*vz+vyAbs*vyAbs); }
+  if (mag > K.ffMaxSpeed){ const s = K.ffMaxSpeed/mag; vx*=s; vz*=s; vyAbs*=s; }
+  vy = vyAbs * K.ffVelK;
+  const s = (mech.swingFloat + K.ffPhaseB) * mech.speedMult * 3.0;
+  let out = V3(vx*s, vy*s, vz*s);
+  const outMag = out.length();
+  if (outMag > K.ffMaxSpeed) out.multiplyScalar(K.ffMaxSpeed/outMag); // staged: cap the final impulse too (decompile caps pre-scale only)
+  return out;
+}
+/* SwingEnd natural-end name selection (decompile: camera-dot + "Swing" float + mirror) */
+function swingEndNatural(camFwd, rootFwd, mirror){
+  const dot = normalize(projectOnPlane(camFwd, V3(0,1,0)), V3(0,0,1))
+              .dot(normalize(projectOnPlane(rootFwd, V3(0,1,0)), V3(0,0,1)));
+  const ph = mech.swingFloat;
+  if (dot >= K.endDot){
+    if (ph < K.endPhase) return mirror ? 'SwingCutL' : 'SwingCutR';
+    if (ph < 0.75) return 'SwingFail';
+    return 'SwingFailMid';
+  }
+  return ph < 0 ? 'SwingFailBack' : 'SwingFailMid';
+}
+/* PickRandomStyle — decompile port: falling vs airborne context, StartTransition tiers, suffix */
+let backPool = [];
+function pickRandomStyle(falling, isFallingBack){
+  const cur = state.styleName;
+  const playable = e => !!animations.find(a=>a.name===e[0]);
+  if (isFallingBack){
+    if (!backPool.length) backPool = STYLE_DATA.map(e=>e.clip).filter(c=>animations.find(a=>a.name===c));
+    if (backPool.length){
+      const i = Math.floor(Math.random()*backPool.length);
+      return { entry: STYLE_DATA.find(e=>e.clip===backPool[i]), name: backPool[i], suffixMode:'back' };
+    }
+  }
+  const wantTier = falling ? [1,2] : [0,2];
+  const suffix = falling ? '_Fall' : '';
+  const pool = STYLE_DATA.filter(e => wantTier.includes(e.st) && e.clip !== cur);
+  for (let tries=0; tries<32; tries++){
+    const e = pool[Math.floor(Math.random()*pool.length)] || STYLE_DATA.find(e=>wantTier.includes(e.st));
+    if (!e) break;
+    const name = (e.st === 2 ? e.clip + suffix : e.clip);
+    if (animations.find(a=>a.name===name)) return { entry: e, name, suffixMode: falling?'fall':'air' };
+  }
+  const e = STYLE_DATA.find(x=>animations.find(a=>a.name===x.clip));
+  return { entry: e, name: e.clip, suffixMode: 'fallback' };
+}
+
+/* ---------- scene ---------- */
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x101827);
+const cam = new THREE.PerspectiveCamera(35, 1, 0.05, 300);
+const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(3,6,4); scene.add(key);
+const fill = new THREE.DirectionalLight(0x88aaff, 0.7); fill.position.set(-4,2,-3); scene.add(fill);
+scene.add(new THREE.AmbientLight(0xffffff, 1.15));
+const grid = new THREE.GridHelper(14, 28, 0x3a4a6a, 0x22304a); scene.add(grid);
+const parabolaLine = new THREE.Line(
+  new THREE.BufferGeometry().setFromPoints([V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3(),V3()]),
+  new THREE.LineBasicMaterial({color:0x4da3ff, transparent:true, opacity:0.35}));
+scene.add(parabolaLine);
+function resize(){ const r=canvas.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); cam.aspect=r.width/r.height; cam.updateProjectionMatrix(); }
+addEventListener('resize', resize);
+
+let drag=false, px=0, py=0, dist=6.0, height=1.6, yaw=0.5;
+let dragYawDelta=0, dragHeightDelta=0;   // per-frame orbit deltas → the game's camera-controller manual look (staged)
+const camTarget=new THREE.Vector3(0,1,0);
+function applyCam(){ cam.position.set(camTarget.x + dist*Math.sin(yaw)*0.7, camTarget.y + height, camTarget.z + dist*Math.cos(yaw)*0.7); cam.lookAt(camTarget.x, camTarget.y, camTarget.z); }
+canvas.addEventListener('pointerdown', e=>{drag=true; px=e.clientX; py=e.clientY;});
+addEventListener('pointerup', ()=>drag=false);
+addEventListener('pointermove', e=>{ if(!drag) return; const dx=e.clientX-px, dy=e.clientY-py; yaw += dx*0.008; height = Math.max(-0.5, Math.min(6, height + dy*0.008)); dragYawDelta += dx*0.008; dragHeightDelta += dy*0.008; px=e.clientX; py=e.clientY; applyCam(); });
+canvas.addEventListener('wheel', e=>{ dist = Math.max(1.5, Math.min(30, dist + e.deltaY*0.004)); applyCam(); }, {passive:true});
+
+/* ---------- web rig objects ---------- */
+const webGroup = new THREE.Group(); scene.add(webGroup);
+const trailGroup = new THREE.Group(); scene.add(trailGroup);
+const tetherGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
+const tetherMat = new THREE.LineBasicMaterial({color:0xffffff, transparent:true, opacity:0.95});
+const tether = new THREE.Line(tetherGeo, tetherMat);
+webGroup.add(tether);
+const subGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
+const subMat = new THREE.LineBasicMaterial({color:0xcfd8ff, transparent:true, opacity:0.45});
+const subTether = new THREE.Line(subGeo, subMat);
+webGroup.add(subTether);
+const anchorMarker = new THREE.Mesh(new THREE.OctahedronGeometry(0.09), new THREE.MeshBasicMaterial({color:0xe6b422, transparent:true, opacity:1}));
+webGroup.add(anchorMarker);
+const dropGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
+const dropMat = new THREE.LineDashedMaterial({color:0xe6b422, transparent:true, opacity:0.35, dashSize:0.08, gapSize:0.08});
+const dropLine = new THREE.Line(dropGeo, dropMat);
+webGroup.add(dropLine);
+const WEB_BASE = {tether:0.95, sub:0.45, marker:1.0, drop:0.35};
+let webFade = 1;
+
+const TRAIL_MAX = 4096;
+const trailPos = new Float32Array(TRAIL_MAX*3);
+const trailGeo = new THREE.BufferGeometry();
+trailGeo.setAttribute('position', new THREE.BufferAttribute(trailPos, 3));
+trailGeo.setDrawRange(0, 0);
+const trailLine = new THREE.Line(trailGeo, new THREE.LineBasicMaterial({color:0x4da3ff, transparent:true, opacity:0.4}));
+trailGroup.add(trailLine);
+let trailCount = 0;
+function trailPush(v){
+  if(trailCount >= TRAIL_MAX) return;
+  trailPos[trailCount*3]=v.x; trailPos[trailCount*3+1]=v.y; trailPos[trailCount*3+2]=v.z;
+  trailCount++;
+  trailGeo.setDrawRange(0, trailCount);
+  trailGeo.attributes.position.needsUpdate = true;
+}
+function trailClear(){ trailCount=0; trailGeo.setDrawRange(0,0); }
+
+/* ---------- helpers ---------- */
+let model=null, mixer=null, mixerProbe=null, bones=null, rigNode=null, worldGroup=null, animations=null;
+const _v=new THREE.Vector3();
+function findBone(suffix){
+  let hit=null;
+  model.traverse(o=>{ if(hit || !o.name) return; if(o.name.endsWith(suffix) && (o.isBone || o.type==='Bone')) hit=o; });
+  return hit;
+}
+function segDist(p, a, b){
+  const abx=b.x-a.x, aby=b.y-a.y, abz=b.z-a.z;
+  const apx=p.x-a.x, apy=p.y-a.y, apz=p.z-a.z;
+  const L2=abx*abx+aby*aby+abz*abz;
+  let t=L2>1e-12?(apx*abx+apy*aby+apz*abz)/L2:0; t=Math.max(0,Math.min(1,t));
+  const dx=apx-abx*t, dy=apy-aby*t, dz=apz-abz*t;
+  return Math.sqrt(dx*dx+dy*dy+dz*dz);
+}
+function meanY(arr){ let s=0; for(const p of arr) s+=p.y; return s/arr.length; }
+
+/* pose-only clip cache: mechanic mode strips the baked hips-position track (root motion)
+   so the decompile's mechanic owns the body path; rotation (muscle) tracks stay untouched. */
+const poseClipCache = {};
+function poseOnlyClip(clip){
+  if (poseClipCache[clip.name]) return poseClipCache[clip.name];
+  const tracks = clip.tracks.filter(tr => !tr.name.endsWith('.position'));
+  const c = clip.clone();
+  c.tracks = tracks;
+  c.duration = clip.duration;
+  c.name = clip.name + '::pose';
+  poseClipCache[clip.name] = c;
+  return c;
+}
+
+/* ---------- page state ---------- */
+const state = {
+  ready:false, paused:true, mode:'mechanic',
+  styleIdx:0, styleName:'—', entry:STYLE_DATA[0], pickContext:'—',
+  endName:null, endIdx:0, endsList:[],
+  psc:1, dir:V3(0,1,0), L:3, gripLike:0, anchor:[0,0,0],
+  swap:null, swapDetected:null, preLead:'right', postLead:'left',
+  dur:0, t:0, durEnd:0, tEnd:0,
+  travelX:0, travelZ:0, cycles:0, lastImpulse:[0,0,0], traversalSpeed:0, yawFix:0, capturedTravel:0,
+  headIK:null,
+};
+window.__swingReady = false;
+window.__swingState = () => {
+  const snap = JSON.parse(JSON.stringify(Object.assign({}, state, {
+    mech: {
+      on: mech.on, phase: mech.phase, phase0: mech.phase0, tetherLen: mech.tetherLen,
+      tetherPos: mech.tetherPos, tetherFwd: mech.tetherFwd, bankYaw: mech.bankYaw,
+      bankMin: mech.bankMin, bankMax: mech.bankMax, swingLerp: mech.swingLerp,
+      speedMult: mech.speedMult, swingFloat: mech.swingFloat, rev: mech.rev,
+      speed: mech.speed, grip: mech.grip, assist: mech.assist, fullEnd: mech.fullEnd,
+    },
+    mechSt: {
+      phase: mechSt.phase, search: mechSt.search, clipName: mechSt.clipName,
+      endName: mechSt.endName, root: mechSt.root, vy: mechSt.vy, vel: mechSt.vel,
+      mirror: mechSt.mirror, falling: mechSt.falling, isFallingBack: mechSt.isFallingBack,
+      peakSpeed: mechSt.peakSpeed, swingTravel: mechSt.swingTravel, endMirror: mechSt.endMirror||false,
+      cooldownUntil: mechSt.cooldownUntil||0, endWoosh: mechSt.endWoosh||null,
+    },
+    cam: (()=>{ try { const hp = bones&&bones.hips ? bones.hips.getWorldPosition(_v) : null;
+      const ndc = hp ? hp.clone().project(cam) : null;
+      return { targetY:+camTarget.y.toFixed(2), posY:+cam.position.y.toFixed(2),
+      dist:+dist.toFixed(2), height:+height.toFixed(2), hipsY:+(hp?hp.y.toFixed(2):0),
+      hipsNdcY:+(ndc?ndc.y.toFixed(3):0), hipsNdcX:+(ndc?ndc.x.toFixed(3):0) }; } catch(e){ return null; } })(),
+  })));
+  return snap;
+};
+
+window.__markHips = () => {
+  try {
+    const hp = bones.hips.getWorldPosition(V3());
+    cam.updateMatrixWorld(true);
+    const ndc = hp.clone().project(cam);
+    const cv = document.querySelector('canvas');
+    const r = cv.getBoundingClientRect();
+    const x = (ndc.x*0.5+0.5)*r.width, y = (-ndc.y*0.5+0.5)*r.height;
+    let d = document.getElementById('hipsMark');
+    if (!d){ d = document.createElement('div'); d.id='hipsMark';
+      d.style.cssText='position:fixed;width:14px;height:14px;border-radius:50%;background:#ff2020;z-index:99;pointer-events:none';
+      document.body.appendChild(d); }
+    d.style.left = (r.left+x-7)+'px'; d.style.top = (r.top+y-7)+'px';
+    return { x: Math.round(x), y: Math.round(y), ndcY: +ndc.y.toFixed(3) };
+  } catch(e){ return { err: String(e) }; }
+};
+
+window.__swingResolve = (n) => shippedClipName(n);   // check-harness hook: decompile name → shipped clip asset
+
+const mechSt = {
+  phase:'attach', search:0, clip:null, clipName:null, act:null,
+  endClip:null, endName:null, endAct:null, fullEnd:0,
+  root:V3(0,0.9,0), vy:0, vel:V3(), mirror:false,
+  falling:false, isFallingBack:false, airTime:0, peakSpeed:0, swingTravel:0,
+  parabTravel:0, swingStartY:0, landedAt:0, rigQ:new THREE.Quaternion(),
+};
+let capturedPending=null;
+let sampling=false;
+let gripNow='right';
+
+const hud = document.getElementById('hud');
+const loadEl = document.getElementById('load');
+const bPlay = document.getElementById('bPlay');
+function setPlayLabel(){ bPlay.textContent = state.paused ? '▶ Play' : '⏸ Pause'; bPlay.classList.toggle('on', !state.paused); }
+function setModeBadge(){ document.getElementById('modeBadge').innerHTML = 'mode · <b>'+(state.mode==='mechanic'?'mechanic (decompile)':'captured (v19)')+'</b>'; }
+
+/* ---------- anchor fit (shared with captured mode; v19 weighted-direction fit) ------------- */
+function fitAnchor(entry, clip){
+  const act = mixerProbe.clipAction(clip);
+  act.setLoop(THREE.LoopRepeat);
+  act.reset().play();
+  sampling = true;
+  const N=96, handPos=[[],[]], armPos=[[],[]], hipsPos=[], rootPos=[];
+  for(let i=0;i<N;i++){
+    mixerProbe.setTime(clip.duration*i/N);
+    model.updateMatrixWorld(true);
+    bones.handL.getWorldPosition(_v); handPos[0].push(_v.clone());
+    bones.handR.getWorldPosition(_v); handPos[1].push(_v.clone());
+    bones.armL.getWorldPosition(_v); armPos[0].push(_v.clone());
+    bones.armR.getWorldPosition(_v); armPos[1].push(_v.clone());
+    bones.hips.getWorldPosition(_v); hipsPos.push(_v.clone());
+    rigNode.getWorldPosition(_v); rootPos.push(_v.clone());
+  }
+  sampling = false;
+  act.stop();
+  mixer.update(0);
+  // lead hands (serialized swap window still analysed the v19 way for the badge)
+  let preLead, postLead, swapDetected=null;
+  if(entry.swap==0){
+    preLead = meanY(handPos[0]) >= meanY(handPos[1]) ? 'left' : 'right';
+    postLead = preLead;
+  }else{
+    const sw = entry.win[0];
+    const pre=[], post=[];
+    for(let i=0;i<N;i++) (i/N < sw ? pre : post).push(i);
+    let l0=0, l1=0, r0=0, r1=0;
+    for(const i of pre){ l0+=handPos[0][i].y; r0+=handPos[1][i].y; }
+    for(const i of post){ l1+=handPos[0][i].y; r1+=handPos[1][i].y; }
+    const preMeanL=pre.length?l0/pre.length:0, postMeanL=post.length?l1/post.length:0;
+    const preMeanR=pre.length?r0/pre.length:0, postMeanR=post.length?r1/post.length:0;
+    preLead = preMeanL >= preMeanR ? 'left' : 'right';
+    postLead = preLead==='left' ? 'right' : 'left';
+    const postWinner = postMeanL >= postMeanR ? 'left' : 'right';
+    swapDetected = postWinner === postLead;
+  }
+  state.preLead = preLead; state.postLead = postLead; state.swapDetected = swapDetected;
+  const gripOf = i => entry.swap==0 ? (preLead==='left'?0:1)
+                                    : (i/N < entry.win[0] ? (preLead==='left'?0:1) : (postLead==='left'?0:1));
+  const dirs=[], orgs=[], exts=[];
+  for(let i=0;i<N;i++){
+    const g=gripOf(i);
+    const d=new THREE.Vector3().subVectors(handPos[g][i], armPos[g][i]);
+    if(d.lengthSq()<1e-10) continue;
+    exts.push(d.length()); dirs.push(d.normalize()); orgs.push(handPos[g][i].clone());
+  }
+  const extSorted=[...exts].sort((a,b)=>a-b);
+  const ext90=extSorted[Math.floor(extSorted.length*0.9)]||1;
+  const wUp=new Array(dirs.length).fill(0);
+  let wSum=0;
+  for(let i=0;i<dirs.length;i++){
+    const rising=Math.max(0, dirs[i].y);
+    const above=Math.max(0, orgs[i].y-armPos[gripOf(i)][i].y);
+    const ext=Math.min(1, exts[i]/ext90);
+    wUp[i]=rising*rising*(0.25+0.75*ext)*Math.min(1, above/(0.35*state.psc)+0.25);
+    wSum+=wUp[i];
+  }
+  const meanDir=new THREE.Vector3();
+  if(wSum>1e-6){
+    for(let i=0;i<dirs.length;i++) meanDir.addScaledVector(dirs[i], wUp[i]);
+    meanDir.normalize();
+  }else{
+    for(let i=0;i<dirs.length;i++) meanDir.add(dirs[i]);
+    meanDir.normalize();
+  }
+  state.gripLike=Math.round(100*Math.min(1, (wSum/dirs.length)/0.5))/100;
+  const hand0=handPos[gripOf(0)][0];
+  let L=3.0*state.psc;
+  if(meanDir.y>0.25){
+    const targetY=Math.max(3.2*state.psc, hand0.y+2.2*state.psc);
+    L=Math.min(6*state.psc, Math.max(1.4*state.psc, (targetY-hand0.y)/meanDir.y));
+  }
+  state.dir=meanDir.clone(); state.L=L;
+  const dx=rootPos[N-1].x-rootPos[0].x, dz=rootPos[N-1].z-rootPos[0].z;
+  state.capturedTravel=Math.sqrt(dx*dx+dz*dz)/state.psc;
+  if(state.capturedTravel>0.15){ yaw=Math.atan2(dx,dz)+Math.PI/2; }
+  // model facing calibration: mid-clip rig yaw vs captured travel yaw (mechanic-mode yaw fix)
+  mixerProbe.clipAction(clip).setLoop(THREE.LoopRepeat);
+  sampling=true;
+  mixerProbe.clipAction(clip).reset().play();
+  mixerProbe.setTime(clip.duration*0.5); model.updateMatrixWorld(true);
+  const q=rigNode.getWorldQuaternion(new THREE.Quaternion());
+  sampling=false;
+  mixerProbe.clipAction(clip).stop(); mixer.update(0);
+  const eul=new THREE.Euler().setFromQuaternion(q,'YXZ');
+  const rigYaw=eul.y;
+  const travelYaw=(state.capturedTravel>0.15 && (Math.abs(dx)+Math.abs(dz))>1e-6)
+    ? Math.atan2(dx,dz) : Math.atan2(meanDir.x, meanDir.z);
+  state.yawFix = rigYaw - travelYaw;
+  const anchorLocal=hand0.clone().addScaledVector(meanDir, L);
+  return anchorLocal;
+}
+
+/* ---------- speed-curve calibration: solve the scale so the decompile's auto-release
+   threshold (rev > 0.85 - 0.05*skill01) fires at the clip's authored duration --------------- */
+function calibrateSpeedCurve(entry, phase0){
+  const target = (K.skillBase + K.skillK*0) ; // skill01 = 0 (TraversalSpeed accumulates live)
+  const targetLen = entry ? entry.clipLenGuess || 0 : 0;
+  const dur = swingClipObj ? swingClipObj.duration : 1.5;
+  const tEnd = 0.5 - (0.85*(K.reverseA - (1-phase0)) + (1-phase0));
+  const dPhase = Math.max(0.05, phase0 - Math.max(0, tEnd));
+  // integrate the phase ODE for a trial scale and rescale linearly
+  let scale = 0.14;
+  for(let iter=0; iter<40; iter++){
+    speedCurveScale = scale;
+    let phase = phase0, t = 1 - 2*clamp(phase,-1,1), half = t*0.5;
+    const startN = half;
+    const denom = (K.reverseA - startN);
+    const dt = 1/240;
+    let time = 0;
+    for(let i=0; i<Math.ceil(dur/dt)*3; i++){
+      const rev = denom===0?1:clamp01((half - startN)/denom);
+      if (rev >= target) break;
+      const sf = swingAnimationCurve(rev);
+      const rate = K.rateBase + clamp01(state.L / STAGED.maxSearchLength) * K.rateK;
+      phase = clamp(phase - rate * swingSpeedCurve(sf) * K.ctor.swingSpeed * dt * 0.9, -1, 1);
+      const tt = 1 - 2*clamp(phase,-1,1);
+      half = tt*0.5;
+      time += dt;
+      if (time > 12) break;
+    }
+    const err = time - dur;
+    if (Math.abs(err) < 0.02) break;
+    scale *= clamp(1 + err/dur*0.5, 0.5, 2.0);   // err<0 (too fast) -> shrink scale
+    if (scale < 0.005 || scale > 2.0) break;
+  }
+  speedCurveScale = scale;
+  return scale;
+}
+
+/* ---------- per-style fit cache (staged anchor direction/length, model space at origin) ------ */
+const fitCache = {};
+let swingClipObj=null, endClipObj=null;
+
+/* ---------- style / variant selectors ---------- */
+function rebuildEndSel(entry, keepName){
+  const eSel=document.getElementById('endSel');
+  eSel.innerHTML='';
+  let keepIdx=-1, firstAvail=-1;
+  entry.ends.forEach((ev,i)=>{
+    const [n,a,b]=ev;
+    const avail=!!animations.find(x=>x.name===n);
+    const o=document.createElement('option');
+    o.value=i;
+    o.textContent=n+' (fall'+a+',mirror'+b+')'+(avail?'':' — no clip ships (restored set re-confirmed)');
+    if(!avail) o.disabled=true;
+    else { if(firstAvail<0) firstAvail=i; if(keepName && n===keepName) keepIdx=i; }
+    eSel.appendChild(o);
+  });
+  const chosen = keepIdx>=0 ? keepIdx : firstAvail;
+  if(chosen>=0) eSel.value=String(chosen);
+  return chosen;
+}
+function setEndBadge(){
+  const avail=state.endsList.filter(e=>animations.find(x=>x.name===e[0])).length;
+  document.getElementById('endBadge').innerHTML='SwingEnd chaining · <b>'+(state.endName||'—')+'</b> · config list '+avail+'/'+state.endsList.length+' playable';
+}
+function setStyleBadge(){
+  const e=state.entry;
+  const sw = e.swap ? ' — hand swap @ rev '+e.win.join('..') : ' — no hand swap';
+  const tier = ['air (0)','falling (1)','both (2)'][e.st];
+  document.getElementById('styleBadge').innerHTML='style · <b>'+state.styleName+'</b> · tier '+tier+sw;
+}
+
+/* ---------- mechanic-mode phase machine ---------- */
+let releaseRequested=false;
+let perfNow=()=>performance.now()/1000;
+
+function gripHandWorld(g){
+  model.updateMatrixWorld(true);
+  const gb = g==='left' ? bones.handL : bones.handR;
+  return gb.getWorldPosition(new THREE.Vector3());
+}
+function rotateY(v, ang){
+  const c=Math.cos(ang), s=Math.sin(ang);
+  return V3(v.x*c + v.z*s, v.y, -v.x*s + v.z*c);
+}
+
+function doAttach(){
+  // pick the style the game's way (unless the selector pins one)
+  let entry, clipName, context;
+  const autoIdx = document.getElementById('styleSel').value;
+  if (autoIdx !== 'auto'){
+    const idx = parseInt(autoIdx,10);
+    entry = STYLE_DATA[idx]; clipName = entry.clip; context='manual';
+  } else {
+    const pick = pickRandomStyle(mechSt.falling, mechSt.isFallingBack);
+    entry = pick.entry; clipName = pick.name; context = mechSt.isFallingBack ? 'backswing' : (mechSt.falling ? 'falling' : 'air');
+  }
+  state.entry = entry; state.styleName = clipName; state.pickContext = context;
+  swingClipObj = animations.find(a=>a.name===clipName) || animations.find(a=>a.name===entry.clip);
+  if (!swingClipObj){ window.__errs.push('E: style clip missing '+clipName); return; }
+  state.styleName = swingClipObj.name;
+  state.dur = swingClipObj.duration;
+  state.endsList = entry.ends;
+  state.endIdx = rebuildEndSel(entry, state.endName);
+  state.endName = entry.ends[state.endIdx] ? entry.ends[state.endIdx][0] : null;
+  endClipObj = state.endName ? animations.find(a=>a.name===state.endName) : null;
+  setStyleBadge(); setEndBadge();
+
+  // per-style staged fit (once): store the fit dir + L so cached styles restore them
+  if (!fitCache[entry.clip]){
+    const keepRoot = worldGroup.position.clone();
+    worldGroup.position.set(0,0,0);
+    fitAnchor(entry, swingClipObj);  // sets state.dir / state.L (model-space fit)
+    worldGroup.position.copy(keepRoot);
+    fitCache[entry.clip] = { dir: state.dir.clone(), L: state.L, yawFix: state.yawFix };
+  }
+  const fit = fitCache[entry.clip];
+  state.dir = fit.dir; state.L = fit.L; state.yawFix = fit.yawFix;
+
+  // character facing → staged anchor ahead of the grip, then the game's mirror bool
+  model.updateMatrixWorld(true);
+  const rigQ = rigNode.getWorldQuaternion(new THREE.Quaternion());
+  const eul = new THREE.Euler().setFromQuaternion(rigQ, 'YXZ');
+  const facing = eul.y;
+  const hand0 = gripHandWorld('right'); // provisional: lateral side computed from both hands
+  const handL = gripHandWorld('left');
+  const handMid = hand0.clone().add(handL).multiplyScalar(0.5);
+  const fwd = V3(0,0,1).applyQuaternion(rigQ); fwd.y=0; fwd.normalize();
+  const rightV = V3(1,0,0).applyQuaternion(rigQ); rightV.y=0; rightV.normalize();
+  const dirW = rotateY(state.dir, 0); // fit dir already in world (probe ran at identity offset)
+  const dirFacing = rotateY(dirW, facing - Math.atan2(dirW.x, dirW.z));
+  let anchor = handMid.clone().addScaledVector(dirFacing.lengthSq()>1e-6?dirFacing:V3(0,0,1), state.L);
+  // staged anchor height: the game picks webPoint on building geometry — high above the street.
+  // Stage it one ctor tether-length (5.0) above the decompile-exact ground floor (hitY+2+5 = hitY+7)
+  // so the arc keeps room below it and the floor acts as the game's rare safety, not the whole path.
+  anchor.y = Math.max(anchor.y, STAGED.groundHitY + K.groundOffset + K.groundMargin + K.ctor.tetherLength);
+  const lateral = V3().subVectors(anchor, handMid).dot(rightV);
+  const mirror = lateral > 0;
+  mechSt.mirror = mirror;
+  mech.assist = document.getElementById('assist').checked ? 1.0 : 0.0;
+
+  startSwingMechanism(mirror ? hand0 : handL, anchor, mirror);
+  calibrateSpeedCurve(entry, mech.phase);
+  mechSt.grip = mech.grip;
+  mechSt.swingStartY = mechSt.root.y;
+  mechSt.swingTravel = 0; mechSt.peakSpeed = 0; mechSt.parabTravel = 0;
+
+  stopAllActions();
+  const act = mixer.clipAction(poseOnlyClip(swingClipObj));
+  act.setLoop(THREE.LoopRepeat);
+  act.reset().play();
+  act.paused = state.paused;
+  mechSt.act = act; mechSt.clip = swingClipObj; mechSt.clipName = swingClipObj.name;
+  mixer.update(0);
+  mechSt.phase = 'swing';
+  state.phase = 'swing'; state.cycle = (state.cycle||0)+1;
+  webFade = 1;
+  drawParabola();
+  fillMeas();
+}
+function stopAllActions(){ if(mixer) mixer.stopAllAction(); mechSt.act=null; mechSt.endAct=null; }
+
+let lastVariant=null;
+function pickVariantFromList(){
+  const avail = state.endsList.map((e,i)=>({e,i})).filter(x=>animations.find(a=>a.name===x.e[0]));
+  if (!avail.length) return null;
+  const sel = document.getElementById('endSel');
+  const selIdx = parseInt(sel.value,10);
+  const hit = avail.find(x=>x.i===selIdx);
+  const chosen = hit || avail[Math.floor(Math.random()*avail.length)];
+  lastVariant = chosen.e;
+  return chosen.e;
+}
+function endSwing(fullEnd){
+  mech.on = false;
+  const now = perfNow();
+  let endName=null, variant=null;
+  if (fullEnd){
+    variant = pickVariantFromList();
+    endName = variant ? variant[0] : state.endName;
+    mechSt.isFallingBack = !!(variant && variant[1] === 2);
+    if (variant && variant[2] === 1) mechSt.endMirror = !(mechSt.endMirror||false);
+    if (mechSt.isFallingBack) backPool = STYLE_DATA.map(e=>e.clip);  // consumed by the next pick
+  } else {
+    model.updateMatrixWorld(true);
+    const camF = V3(); cam.getWorldDirection(camF);
+    const rigQ = rigNode.getWorldQuaternion(new THREE.Quaternion());
+    const rootF = V3(0,0,1).applyQuaternion(rigQ);
+    endName = swingEndNatural(camF, rootF, mechSt.mirror);
+    endName = shippedClipName(endName) || (endName === 'SwingFail' ? 'SwingFailDown' : endName);
+    if (!animations.find(a=>a.name===endName)) endName = 'SwingFailMid';
+    mechSt.isFallingBack = false;
+  }
+  if (!animations.find(a=>a.name===endName)) endName = shippedClipName(endName) || state.endName || 'SwingEnd1';
+  state.endName = endName; setEndBadge();
+  state.traversalSpeed += 0.5;                 // Fuser.AddTraversalSpeed(0.5) per end (decompile)
+  mechSt.cooldownUntil = perfNow() + K.endCdAny;  // SwingEnd: swingCooldown = now + 0.7 (decompile)
+  // FinalForce release impulse (decompile) → ballistic
+  model.updateMatrixWorld(true);
+  const camF = V3(); cam.getWorldDirection(camF);
+  const rigQ = rigNode.getWorldQuaternion(new THREE.Quaternion());
+  const rootF = V3(0,0,1).applyQuaternion(rigQ);
+  const impulse = finalForce(camF, rootF, mechSt.lastBackTangent || V3(0,0,-1), mech.speed || 2);
+  state.lastImpulse = [impulse.x/state.psc, impulse.y/state.psc, impulse.z/state.psc];
+  mechSt.vel.copy(impulse); mechSt.vy = impulse.y;
+  // play the end clip (pose-only; the mechanic owns the root)
+  stopAllActions();
+  const eclip = animations.find(a=>a.name===endName);
+  const act = mixer.clipAction(poseOnlyClip(eclip));
+  act.setLoop(THREE.LoopOnce, 1); act.clampWhenFinished = true;
+  act.reset().play(); act.paused = state.paused;
+  mechSt.endAct = act; mechSt.endClip = eclip;
+  mechSt.phase = 'end'; mechSt.endName = endName;
+  mechSt.endWoosh = WOOSH[endName] || null;   // serialized SFX markers of the shipped clip
+  state.phase='end'; state.cyclesDone = state.cycle;
+  fillMeas();
+}
+function drawParabola(){
+  if (!mech.on){ parabolaLine.visible=false; return; }
+  parabolaLine.visible = document.getElementById('web').checked;
+  const start = V3().copy(mech.tetherPos).addScaledVector(mech.tetherFwd, mech.tetherLen);
+  const end = V3().copy(start).addScaledVector(mech.tetherFwd, -2*mech.tetherLen);
+  const down = mech.assist>0
+    ? V3().copy(mech.tetherUp).multiplyScalar(-1).lerp(V3(0,1,0), clamp01(mech.assist))
+    : V3().copy(mech.tetherUp).multiplyScalar(-1);
+  const pts = parabolaLine.geometry.attributes.position;
+  const tmp = V3();
+  for(let i=0;i<pts.count;i++){
+    parabola3D(start, end, down, mech.tetherLen, i/(pts.count-1), STAGED.groundHitY + K.groundOffset, K.groundMargin, K.softBlend, tmp);
+    pts.setXYZ(i, tmp.x, tmp.y, tmp.z);
+  }
+  pts.needsUpdate = true;
+}
+
+function mechFrame(dt){
+  const now = perfNow();
+  const groundedY = state.restRootY;
+  void groundedY;
+  switch(mechSt.phase){
+    case 'attach': {
+      if (state.paused) break;
+      mechSt.search += K.searchInc;
+      if (mechSt.search >= 1){ mechSt.search = 0; doAttach(); }
+      break;
+    }
+    case 'swing': {
+      if (state.paused || !mech.on) break;
+      const hand = gripHandWorld(mech.grip);
+      const inp = readInput();
+      // swingVelocity (decompile): |hand - previousFrame| / dt, both pre-move
+      mech.speed = mech.prevHand.distanceTo(hand)/Math.max(dt,1e-4);
+      mechSt.peakSpeed = Math.max(mechSt.peakSpeed, mech.speed);
+      const out = swingMechanism(hand, mechSt.vy, dt, inp.dir, inp.mag);
+      mech.prevHand.copy(hand);
+      mechSt.root.add(V3(out.dx, out.dy, out.dz));
+      mechSt.vy = out.dy/dt;
+      mechSt.swingTravel += Math.sqrt(out.dx*out.dx + out.dz*out.dz);
+      mechSt.lastBackTangent = out.back ? out.back.clone() : mechSt.lastBackTangent;
+      // apply root + facing (decompile: Move + Slerp(root, rot, swingLerp*7*dt))
+      worldGroup.position.copy(mechSt.root);
+      mechSt.rigQ.slerp(mech.rot, clamp01(mech.swingLerp*7*dt));
+      const reul = new THREE.Euler().setFromQuaternion(mechSt.rigQ, 'YXZ');
+      rigNode.rotation.y = reul.y + (state.yawFix||0);
+      model.updateMatrixWorld(true);
+      // stand-in for the CharacterController's ground collision (not decompiled)
+      const floorY = 0.45*state.psc;
+      if (mechSt.root.y < floorY){ mechSt.root.y = floorY; if (mechSt.vy < 0) mechSt.vy = 0; worldGroup.position.copy(mechSt.root); }
+      // auto-chain flag (decompile threshold incl. live TraversalSpeed skill term)
+      const skill01 = clamp01(state.traversalSpeed/3);
+      const thresh = K.skillBase + K.skillK*skill01;
+      if (!mech.fullEnd && mech.rev >= thresh){
+        mech.fullEnd = 1;
+        mech.graceEnd = now + K.graceCooldown;
+      }
+      // swap window (decompile: WebLine.SetMirror while rev ∈ serialized window)
+      if (state.entry.swap && mech.rev >= state.entry.win[0] && mech.rev <= state.entry.win[1]){
+        mechSt.grip = mechSt.mirror ? 'left' : 'right';
+        mech.grip = mechSt.grip;
+      }
+      // end conditions
+      if (mech.fullEnd && now >= mech.graceEnd) endSwing(true);
+      else if (releaseRequested) { releaseRequested=false; endSwing(false); }
+      break;
+    }
+    case 'end':
+    case 'falling': {
+      if (state.paused) break;
+      // ballistic (FinalForce impulse + the re-passed fall integrator, decompile-exact:
+      // FuserMovement.UpdateMovement: _gravity += dt·(−15)·GravitySpeedFallOff.Evaluate(TraversalSpeedNormalized);
+      // the decompile applies no speed cap to the fall — none is staged here either)
+      mechSt.vel.y += K.fallG * evalCurve(STAGED.fallCurve, clamp01(state.traversalSpeed/3)) * dt;
+      mechSt.root.addScaledVector(mechSt.vel, dt);
+      worldGroup.position.copy(mechSt.root);
+      mechSt.airTime += dt;
+      if (mechSt.phase==='end' && mechSt.endAct && mechSt.endAct.time >= mechSt.endClip.duration - 2e-2){
+        // the animator would now sit in Fall/Fall_Loop → falling context for PickRandomStyle
+        mechSt.phase='falling'; mechSt.falling=true; state.phase='falling';
+        const fallClip = animations.find(a=>a.name==='Fall_Loop') || animations.find(a=>a.name==='Fall');
+        if (fallClip){
+          stopAllActions();
+          const act = mixer.clipAction(poseOnlyClip(fallClip));
+          act.setLoop(THREE.LoopRepeat); act.reset().play(); act.paused = state.paused;
+          mechSt.endAct = act; mechSt.endClip = fallClip;
+          mixer.update(0);
+        }
+      }
+      // ground clamp (stand-in for CharacterController collision)
+      const floorY = 0.45*state.psc;
+      if (mechSt.root.y <= floorY){
+        mechSt.root.y = floorY;
+        mechSt.vel.y = 0;
+      }
+      // re-attach search runs airborne after the end cooldown (decompile attach branch)
+      if (perfNow() >= mechSt.cooldownUntil){
+        mechSt.search += K.searchInc;
+        if (mechSt.search >= 1){ mechSt.search = 0; doAttach(); }
+      }
+      break;
+    }
+  }
+  // web line rendering (mechanic) — extracted to drawWeb() so the FuserIK hand layer runs first
+}
+
+let fuserIK = null;
+let ikAimCheck = null;
+function ikUpdate(dt){
+  if (!fuserIK || !model || !state.ready) return;
+  const want = document.getElementById('handIk').checked;
+  const active = want && state.mode==='mechanic' && mechSt.phase==='swing' && mech.on;
+  // decompile UpdateIK: goal = playerPos + normalize(tether − playerPos) · 3.0 (root = controller.transform)
+  fuserIK.updateIK({
+    active,
+    grip: mech.grip,
+    playerPos: mechSt.root,
+    tetherPos: mech.tetherPos,
+    ikLerp: mech.ikLerp,          // the decompile's animatable swingIKLerp (ramped 5/s in SwingMechanism)
+    mirror: mechSt.mirror,
+  });
+  fuserIK.apply(model);
+}
+
+/* ---------- ManualHeadIK layer (FuserIK port, LateUpdate order) ---------------------------------------- */
+function headIkUpdate(dt){
+  if (!fuserIK || !model || !state.ready) return;
+  const want = document.getElementById('headIk').checked;
+  /* FuserController.LateUpdate gate: this page's contexts are Swinging(64)/Air — grounded
+     Locomotion(1)/Crouch(16) never occurs, so the gate correctly holds the layer at weight 0
+     here (that is the game's own behaviour while swinging: the head layer only stabilises the
+     grounded idle/crouch poses, which the zip page demonstrates). */
+  const swinging = state.mode==='mechanic'
+    ? (mechSt.phase==='swing' || mechSt.phase==='air' || mechSt.phase==='cooldown')
+    : (state.phase==='swing' || state.phase==='end');
+  const camDir = V3(); cam.getWorldDirection(camDir);
+  const res = fuserIK.manualHeadIK(dt, {
+    cutsceneMode: !want,                 // unchecked → the gate's cutscene branch (weight ramps to 0)
+    grounded: !swinging,
+    jumpHold: false,
+    hurting: false,
+    dontMove: false,
+    state: swinging ? 64 : 1,            // State.Swinging while on the web / in the air
+    locomotionStatePlaying: false,       // no idle locomotion state plays on this page
+    speedFloat: 0,
+    manualLook: { x: dragYawDelta, y: dragHeightDelta, z: 0 },
+    fallbackForward: camDir,
+  });
+  dragYawDelta = 0; dragHeightDelta = 0;
+  state.headIK = res;
+}
+function drawWeb(){
+  const targetFade = (mechSt.phase==='swing') ? 1 : 0;
+  webFade += (targetFade - webFade)*0.18;
+  if (mech.on && webFade > 0.02){
+    const hand = gripHandWorld(mech.grip);
+    const ng = mech.grip==='left' ? 'right' : 'left';
+    const hand2 = gripHandWorld(ng);
+    tetherGeo.setFromPoints([hand, mech.tetherPos]);
+    const off = V3().subVectors(mech.tetherPos, hand).cross(V3(0,1,0)).normalize().multiplyScalar(0.05);
+    subGeo.setFromPoints([hand2, mech.tetherPos.clone().add(off)]);
+    anchorMarker.position.copy(mech.tetherPos);
+    dropGeo.setFromPoints([mech.tetherPos.clone(), V3(mech.tetherPos.x, 0, mech.tetherPos.z)]);
+    dropLine.computeLineDistances();
+  }
+}
+/* live probe: grip-hand → tether distance + IK aim error (used by the pre-deploy check) */
+window.__ikProbe = () => {
+  if (!fuserIK || !model || !state.ready) return null;
+  model.updateMatrixWorld(true);
+  const side = mech.grip === 'left' ? 'L' : 'R';
+  const gb = mech.grip === 'left' ? bones.handL : bones.handR;
+  const h = gb.getWorldPosition(new THREE.Vector3());
+  return {
+    grip: mech.grip,
+    hand: [h.x, h.y, h.z],
+    tether: mech.tetherPos.toArray(),
+    dist: h.distanceTo(mech.tetherPos),
+    errDeg: fuserIK.aimErrorDeg(model, side, mech.tetherPos),
+    weights: { R: fuserIK.lastWeights.R, L: fuserIK.lastWeights.L },
+    headIK: state.headIK ? { lookWeight: state.headIK.lookWeight, fwdViewTimer: state.headIK.fwdViewTimer,
+      weightTarget: state.headIK.weightTarget, applied: state.headIK.applied } : null,
+  };
+};
+
+/* ---------- input (mechanic steering: the game's inputDir/inputMag) -------------------------- */
+const keysDown = {};
+addEventListener('keydown', e=>{ keysDown[e.code]=true; if(e.code==='Space'){ e.preventDefault(); bPlay.onclick(); } if(e.key==='r'||e.key==='R') doReset(); });
+addEventListener('keyup', e=>{ keysDown[e.code]=false; });
+function readInput(){
+  const f = (keysDown['KeyW']||keysDown['ArrowUp']?1:0) - (keysDown['KeyS']||keysDown['ArrowDown']?1:0);
+  const s = (keysDown['KeyD']||keysDown['ArrowRight']?1:0) - (keysDown['KeyA']||keysDown['ArrowLeft']?1:0);
+  if (!f && !s) return {dir:V3(0,0,1), mag:0};
+  const camF = V3(); cam.getWorldDirection(camF); camF.y=0; camF.normalize();
+  const camR = V3(1,0,0).applyQuaternion(cam.quaternion); camR.y=0; camR.normalize();
+  const dir = camF.multiplyScalar(f).addScaledVector(camR, s).normalize();
+  return {dir, mag:1};
+}
+
+/* ---------- captured mode (v19 port: real RootT arcs, full clips, travel offsets) ------------ */
+const travel = new THREE.Vector3();
+const phaseDX = {x:0, z:0};
+let yCarry = 0;
+let capSwingAct=null, capEndAct=null;
+function applyWorldOffset(){ worldGroup.position.set(travel.x + phaseDX.x, yCarry, travel.z + phaseDX.z); }
+function capLoadStyle(idx){
+  state.styleIdx=idx;
+  parabolaLine.visible=false;
+  const entry=STYLE_DATA[idx];
+  swingClipObj=animations.find(a=>a.name===entry.clip);
+  if(!swingClipObj){ loadEl.style.display='flex'; loadEl.textContent='clip '+entry.clip+' missing in GLB'; return; }
+  state.entry=entry; state.styleName=entry.clip; state.dur=swingClipObj.duration;
+  state.endsList=entry.ends;
+  state.endIdx=rebuildEndSel(entry, state.endName);
+  state.endName=entry.ends[state.endIdx][0];
+  endClipObj=animations.find(a=>a.name===state.endName);
+  setStyleBadge(); setEndBadge();
+  state.cycle=1; state.phase='swing'; state.t=0;
+  state.travelX=0; state.travelZ=0;
+  travel.set(0,0,0); phaseDX.x=0; phaseDX.z=0; yCarry=0;
+  stopAllActions();
+  // full clips (with the baked root-motion track) at the origin
+  worldGroup.position.set(0,0,0);
+  capSwingAct=mixer.clipAction(swingClipObj);
+  capSwingAct.setLoop(THREE.LoopOnce,1); capSwingAct.clampWhenFinished=true;
+  capSwingAct.reset().play(); capSwingAct.paused=true; mixer.update(0);
+  state.paused=true; setPlayLabel();
+  fitAnchor(entry, swingClipObj);
+  const e=analyzeEnd(endClipObj);
+  state.durEnd=e.dur; state.endTravel=e.travel;
+  model.updateMatrixWorld(true);
+  const rw=rigNode.getWorldPosition(new THREE.Vector3());
+  const hy=bones.hips.getWorldPosition(new THREE.Vector3()).y;
+  camTarget.set(rw.x, Math.max(0.6,hy), rw.z);
+  dist=7.0; applyCam();
+  fillMeas();
+  state.ready=true; window.__swingReady=true;
+  loadEl.style.display='none';
+}
+function analyzeEnd(clip){
+  const act=mixerProbe.clipAction(clip);
+  act.setLoop(THREE.LoopRepeat); act.reset().play();
+  sampling=true;
+  mixerProbe.setTime(0); model.updateMatrixWorld(true);
+  const r0=rigNode.getWorldPosition(_v).clone();
+  mixerProbe.setTime(Math.max(0, clip.duration-1e-3)); model.updateMatrixWorld(true);
+  const r1=rigNode.getWorldPosition(_v).clone();
+  sampling=false; act.stop();
+  mixer.update(0);
+  const d=new THREE.Vector3().subVectors(r1,r0);
+  return {dur:clip.duration, travel:Math.sqrt(d.x*d.x+d.z*d.z)/state.psc};
+}
+function capEnterEnd(){
+  const RE=rigWorldNow();
+  sampling=true;
+  const act=mixerProbe.clipAction(endClipObj);
+  act.setLoop(THREE.LoopRepeat); act.reset().play();
+  mixerProbe.setTime(0); model.updateMatrixWorld(true);
+  const R0=rigNode.getWorldPosition(_v).clone();
+  act.stop(); sampling=false;
+  phaseDX.x=RE.x-R0.x; phaseDX.z=RE.z-R0.z; yCarry=RE.y-R0.y;
+  applyWorldOffset();
+  stopAllActions();
+  capEndAct=mixer.clipAction(endClipObj);
+  capEndAct.setLoop(THREE.LoopOnce,1); capEndAct.clampWhenFinished=true;
+  capEndAct.reset().play(); capEndAct.paused=state.paused;
+  mixer.update(0);
+  state.phase='end'; state.tEnd=0;
+  fillMeas();
+}
+function capNextCycle(){
+  const RE2=rigWorldNow();
+  sampling=true;
+  const act=mixerProbe.clipAction(swingClipObj);
+  act.setLoop(THREE.LoopRepeat); act.reset().play();
+  mixerProbe.setTime(0); model.updateMatrixWorld(true);
+  const RS0=rigNode.getWorldPosition(_v).clone();
+  act.stop(); sampling=false;
+  travel.x += (RE2.x-RS0.x);
+  travel.z += (RE2.z-RS0.z);
+  phaseDX.x=0; phaseDX.z=0; yCarry=0;
+  applyWorldOffset();
+  state.travelX=travel.x/state.psc; state.travelZ=travel.z/state.psc;
+  stopAllActions();
+  capSwingAct.setLoop(THREE.LoopOnce,1); capSwingAct.clampWhenFinished=true;
+  capSwingAct.reset().play(); capSwingAct.paused=state.paused;
+  mixer.update(0);
+  state.cycle++; state.phase='swing'; state.t=0;
+  webFade=1;
+  fillMeas();
+}
+function rigWorldNow(){ model.updateMatrixWorld(true); return rigNode.getWorldPosition(new THREE.Vector3()); }
+
+/* ---------- style switching / reset ---------- */
+function loadStyle(sel){
+  const idx = (sel==='auto' || sel===undefined) ? 0 : parseInt(sel,10);
+  state.styleIdx = sel==='auto' ? 'auto' : idx;
+  state.traversalSpeed = 0;
+  state.cycle = 0; state.cyclesDone = 0;
+  mechSt.falling=false; mechSt.isFallingBack=false; mechSt.endMirror=false;
+  mechSt.root.set(0, state.restRootY||0.9, 0); mechSt.vel.set(0,0,0); mechSt.vy=0;
+  mechSt.search=0; mechSt.phase='attach'; state.phase='attach';
+  if (rigNode) mechSt.rigQ.copy(rigNode.quaternion);
+  mech.on=false;
+  travel.set(0,0,0); phaseDX.x=0; phaseDX.z=0; yCarry=0;
+  releaseRequested=false;
+  backPool=[];
+  stopAllActions();
+  trailClear();
+  if (state.mode==='mechanic'){
+    // stand-in pose: the selected style's first frame (pose-only)
+    const entry=STYLE_DATA[idx];
+    const clip=animations.find(a=>a.name===entry.clip);
+    const act=mixer.clipAction(poseOnlyClip(clip));
+    act.setLoop(THREE.LoopRepeat); act.reset().play(); act.paused=true;
+    mixer.update(0);
+    // fit once (dir/L + facing calibration), then hold the cache for doAttach
+    const keepRoot=worldGroup.position.clone();
+    worldGroup.position.set(0,0,0);
+    fitAnchor(entry, clip);
+    worldGroup.position.copy(keepRoot);
+    fitCache[entry.clip] = { dir: state.dir.clone(), L: state.L, yawFix: state.yawFix };
+    state.entry=entry; state.styleName=entry.clip; state.dur=clip.duration;
+    state.endsList=entry.ends;
+    state.endIdx=rebuildEndSel(entry, state.endName);
+    state.endName=entry.ends[state.endIdx][0];
+    endClipObj=animations.find(a=>a.name===state.endName);
+    setStyleBadge(); setEndBadge();
+    stopAllActions();
+    parabolaLine.visible=false;
+    model.updateMatrixWorld(true);
+    const rw=rigNode.getWorldPosition(new THREE.Vector3());
+    camTarget.set(rw.x, Math.max(0.6,rw.y), rw.z);
+    dist=7.0; applyCam();
+    state.ready=true; window.__swingReady=true;
+    loadEl.style.display='none';
+    fillMeas();
+  } else {
+    parabolaLine.visible=false;
+    capLoadStyle(idx);
+  }
+}
+function doReset(){ loadStyle(document.getElementById('styleSel').value); }
+
+/* ---------- measurements ---------- */
+function fmt(n, d=2){ return (typeof n==='number'&&isFinite(n))?n.toFixed(d):String(n); }
+function fillMeas(){
+  const m=state, rows=[];
+  if (m.mode==='mechanic'){
+    rows.push(['motion source', 'mechanic — StartSwingMechanism / SwingMechanism / Parabola3D (decompile port)',
+      'body path driven by the decompile formulas; clip root-motion track stripped in this mode']);
+    rows.push(['style / pick context', m.styleName+' · '+m.pickContext+' (PickRandomStyle port)',
+      'airborne → tiers 0+2 plain · falling → tiers 1+2, tier-2 as SwingN_Fall · tier-2 end variant → backswing pool']);
+    rows.push(['tether (staged anchor)', 'len '+fmt(mech.tetherLen/m.psc)+' m · anchor h '+fmt(mech.tetherPos.y/m.psc)+' m',
+      'game picks webPoint from level geometry; here staged from the clip grip fit (dir fit '+m.gripLike+')']);
+    rows.push(['phase accumulator (swingTime)', fmt(mech.phase,3)+'  (start '+fmt(mech.phase0,3)+', clamp ±1)',
+      'rate = 1.25 − 0.45·clamp01(tether/'+STAGED.maxSearchLength+') · ×swingSpeed 5 · ×speedMultiplier '+fmt(mech.speedMult)]);
+    rows.push(['progress (ReverseLerp → Swing float)', 'rev '+fmt(mech.rev,3)+' · Swing '+fmt(mech.swingFloat,3),
+      'auto-chain flag at rev ≥ 0.85 − 0.05·skill01 (now '+fmt(K.skillBase + K.skillK*clamp01(m.traversalSpeed/3),3)+') + 0.4 s grace']);
+    rows.push(['speed (swingVelocity)', fmt(mech.speed/m.psc)+' m/s  (peak '+fmt(mechSt.peakSpeed/m.psc)+')',
+      '|handΔ|/dt per the decompile; travel this swing '+fmt(mechSt.swingTravel/m.psc)+' m']);
+    rows.push(['steering / banking', 'yaw '+fmt(mech.bankYaw,1)+'° clamp ['+fmt(mech.bankMin,1)+', '+fmt(mech.bankMax,1)+']',
+      'turn = dot(dirYaw, input)·0.1·4·input · bank ±maxSwingAngle(45°) · roll = turn·45°']);
+    rows.push(['grip / mirror', mech.grip+' (SwingMirror '+(mechSt.mirror?'right':'left')+')'+(m.entry.swap?' · swap window rev '+m.entry.win.join('..'):''),
+      'game selects _rightHand/_leftHand by the SwingMirror bool; serialized swap window flips the web']);
+    rows.push(['release (FinalForce)', 'impulse ('+m.lastImpulse.map(v=>fmt(v)).join(', ')+') m/s',
+      'camAligned(dir)·speed, min launch fwd·20+up·25, 45 m/s cap, y·0.3, ×(Swing+0.1)·mult·3']);
+    rows.push(['hand-IK (FuserIK)', document.getElementById('handIk').checked?'on':'off (error-gated)',
+      'goal = player + dir·3.0 m (unreachable → full extension toward the web) · weights '+
+      fmt(fuserIK?fuserIK.lastWeights.R:0)+' R / '+fmt(fuserIK?fuserIK.lastWeights.L:0)+' L · aim error '+
+      (ikAimCheck ? fmt(ikAimCheck.noIK,1)+'° (anim) → '+fmt(ikAimCheck.ik,1)+'° (IK, '+ikAimCheck.N+' frames) — '+(ikAimCheck.improved?'improved, enabled':'not improved, gate kept it off') : '—')]);
+    rows.push(['chain state', 'cycles '+m.cycle+' · falling '+(mechSt.falling?'yes':'no')+' · '+mechSt.phase+' phase',
+      'end '+mechSt.endName+' → ballistic fall (g = −15·GravitySpeedFallOff, decompile-exact) → attach search 0.2/frame → next swing']);
+    const ew = (mechSt.endWoosh||[]);
+    const eClip = mechSt.endClip;
+    rows.push(['end clip SFX markers', ew.length ? ew.map(t=>fmt(t)).join(' / ')+' s' : '—',
+      'serialized m_Events on the shipped '+(mechSt.endName||'—')+' clip ('+(eClip?fmt(eClip.duration)+' s duration':'')+
+      ') — every marker is a GenericWoosh cue (restored-set re-extract); no audio ships here']);
+  } else {
+    rows.push(['motion source', 'captured root motion (v19 staging)', 'each clip’s real RootT with the v16 body-CoM formula; kept for comparison with the mechanic']);
+    rows.push(['style', m.styleName+' (config)', 'extracted clip, muscle curves via Fuser_RigAvatar']);
+    rows.push(['root travel per swing cycle', fmt(m.capturedTravel)+' m', 'real RootT start-X/Z-removed travel']);
+    rows.push(['SwingEnd chaining', (m.endName||'—')+' · '+fmt(m.durEnd)+' s · travel '+fmt(m.endTravel)+' m', 'per-config serialized list; XZ travel accumulates ('+fmt(m.travelX)+', '+fmt(m.travelZ)+') m']);
+  }
+  document.getElementById('meas').innerHTML = rows.map(r=>`<tr><td>${r[0]}</td><td class="v">${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+}
+
+/* ---------- controls ---------- */
+bPlay.onclick=()=>{
+  state.paused=!state.paused;
+  const act = state.mode==='mechanic' ? (mechSt.phase==='swing'?mechSt.act:(mechSt.endAct||mechSt.act)) : (state.phase==='end'?capEndAct:capSwingAct);
+  if(act) act.paused=state.paused;
+  setPlayLabel();
+};
+document.getElementById('bRelease').onclick=()=>{ if(state.mode==='mechanic' && mechSt.phase==='swing') releaseRequested=true; };
+document.getElementById('bReset').onclick=()=>{ doReset(); };
+document.getElementById('modeSel').onchange=e=>{
+  state.mode=e.target.value; setModeBadge();
+  loadStyle(document.getElementById('styleSel').value);
+};
+document.getElementById('assist').onchange=()=>{ mech.assist = document.getElementById('assist').checked ? 1.0 : 0.0; };
+document.getElementById('web').onchange=e=>{ webGroup.visible=e.target.checked; parabolaLine.visible=e.target.checked && mech.on; };
+document.getElementById('trail').onchange=e=>{ trailGroup.visible=e.target.checked; };
+document.getElementById('grid').onchange=e=>{ grid.visible=e.target.checked; };
+
+/* ---------- load ---------- */
+new GLTFLoader().load(GLB_URL, g=>{
+  model=g.scene;
+  worldGroup=new THREE.Group(); scene.add(worldGroup); worldGroup.add(model);
+  const bb=new THREE.Box3().setFromObject(model);
+  const size=bb.getSize(new THREE.Vector3()), bc=bb.getCenter(new THREE.Vector3());
+  const psc=1.7/Math.max(size.x,size.y,size.z,1e-9);
+  state.psc=psc;
+  model.scale.multiplyScalar(psc);
+  model.position.set(-bc.x*psc, -bb.min.y*psc, -bc.z*psc);
+  model.updateMatrixWorld(true);
+  mixer=new THREE.AnimationMixer(model);
+  mixerProbe=new THREE.AnimationMixer(model);
+  animations=g.animations;
+  buildShippedMap();   // restored-set name resolver (decompile 'SwingFail' → shipped 'Swingfail')
+  bones={
+    hips:findBone('Hips'),
+    handL:findBone('LeftHand'), handR:findBone('RightHand'),
+    armL:findBone('LeftArm'), armR:findBone('RightArm'),
+    foreL:findBone('LeftForeArm'), foreR:findBone('RightForeArm'),
+    shoulderL:findBone('LeftShoulder'), shoulderR:findBone('RightShoulder'),
+    spine:findBone('Spine'), spine1:findBone('Spine1'),
+  };
+  // FuserIK hand layer (decompile port) — UpperArm → ForeArm → Hand chains
+  fuserIK = new FuserIK({
+    R: { upper: bones.armR, fore: bones.foreR, hand: bones.handR },
+    L: { upper: bones.armL, fore: bones.foreL, hand: bones.handL },
+  });
+  rigNode=model.getObjectByName('FuserRig');
+  /* ManualHeadIK (FuserIK.Initialize port): headBone = GetBoneTransform(10) = avatar Chest
+     = mixamorig:Spine1; neckBone = GetBoneTransform(9) = avatar Spine = mixamorig:Spine. */
+  fuserIK.initHeadIK({
+    headBone: bones.spine1,
+    neckBone: bones.spine,
+    camera: cam,
+    transform: rigNode || model,
+  });
+  // rest root height (mechanic landing plane)
+  state.restRootY = rigNode ? rigNode.getWorldPosition(new THREE.Vector3()).y : 0.9;
+  mechSt.root.set(0, state.restRootY, 0);
+  mixer.addEventListener('finished', ()=>{
+    if(sampling) return;
+    if(state.mode==='captured'){
+      if(state.phase==='swing') capturedPending='end';
+      else if(state.phase==='end') capturedPending='cycle';
+    }
+  });
+  // style selector: auto (PickRandomStyle) + the 15 configs
+  const sSel=document.getElementById('styleSel');
+  const oAuto=document.createElement('option');
+  oAuto.value='auto'; oAuto.textContent='auto — PickRandomStyle (game)';
+  sSel.appendChild(oAuto);
+  STYLE_DATA.forEach((e,i)=>{
+    if(!animations.find(a=>a.name===e.clip)) return;
+    const o=document.createElement('option');
+    o.value=i;
+    o.textContent=e.clip+' — tier '+['air','falling','both'][e.st]+(e.swap?' — swap @'+e.win[0]:'');
+    sSel.appendChild(o);
+  });
+  sSel.value='auto';
+  sSel.onchange=()=>loadStyle(sSel.value);
+  // error-gated enable: sample the aim error over one swing cycle with IK off vs on
+  try {
+    const clip = animations.find(a=>a.name===STYLE_DATA[0].clip) || animations.find(a=>a.name==='Swing1');
+    if (clip){
+      const probe = mixerProbe.clipAction(clip);
+      probe.setLoop(THREE.LoopRepeat); probe.reset().play();
+      const keepRoot = worldGroup.position.clone();
+      worldGroup.position.set(0,0,0);
+      const tether = V3(1.6, 4.2, 2.6);   // staged sample anchor in front-right of the rig
+      ikAimCheck = fuserIK.sampleAimError(model, 'R', tether, ()=>mechSt.root, t=>{
+        mixerProbe.setTime(clip.duration*t);
+        mixerProbe.update(0);
+        model.updateMatrixWorld(true);
+      });
+      worldGroup.position.copy(keepRoot);
+      probe.stop(); mixerProbe.update(0);
+      if (ikAimCheck && !ikAimCheck.improved){
+        document.getElementById('handIk').checked = false;   // gate: only enable when error improves
+      }
+    }
+  } catch(e){ window.__errs.push('E: ikAimCheck '+e.message); }
+  const eSel=document.getElementById('endSel');
+  eSel.onchange=()=>{
+    state.endIdx=parseInt(eSel.value,10);
+    state.endName=state.endsList[state.endIdx][0];
+    setEndBadge(); fillMeas();
+  };
+  setModeBadge();
+  loadStyle(0);
+}, (p)=>{ if(p.total) loadEl.textContent='loading swing clips… '+((p.loaded/p.total*100)|0)+'%'; },
+(e)=>{ loadEl.textContent='ERROR loading GLB'; window.__errs.push('E: glb '+e); });
+
+/* ---------- frame loop ---------- */
+const clock=new THREE.Clock();
+const handW=new THREE.Vector3();
+function frame(){
+  requestAnimationFrame(frame);
+  const dt=Math.min(clock.getDelta(), 0.05);
+  if(state.mode==='captured' && capturedPending){
+    const p=capturedPending; capturedPending=null;
+    if(p==='end') capEnterEnd(); else capNextCycle();
+  }
+  if(mixer && !state.paused) mixer.update(dt);
+  if(model) model.updateMatrixWorld(true);
+
+  if(state.ready && state.mode==='mechanic'){
+    mechFrame(dt);
+    ikUpdate(dt);
+    headIkUpdate(dt);   // LateUpdate order: after OnAnimatorIK (hand layer)
+    drawWeb();
+    state.t = mechSt.act ? mechSt.act.time : 0;
+    state.tEnd = mechSt.endAct ? mechSt.endAct.time : 0;
+  } else if(state.ready){
+    state.t = capSwingAct ? capSwingAct.time : 0;
+    state.tEnd = capEndAct ? capEndAct.time : 0;
+    headIkUpdate(dt);   // LateUpdate order applies in captured mode too
+  }
+
+  if(model && rigNode && bones && state.ready){
+    const focus = state.mode==='mechanic' ? mechSt.root : rigNode.getWorldPosition(new THREE.Vector3());
+    bones.hips.getWorldPosition(_v);
+    camTarget.x += (focus.x-camTarget.x)*0.35;
+    camTarget.z += (focus.z-camTarget.z)*0.35;
+    // vertical: snap when the body jumps more than 2 m (attach lift / release drop), smooth otherwise
+    const ky = Math.abs(_v.y-camTarget.y) > 2 ? 0.8 : 0.35;
+    camTarget.y += (Math.max(0.6, _v.y)-camTarget.y)*ky;
+    applyCam();
+    grid.position.set(focus.x, 0, focus.z);
+    if(!state.paused) trailPush(_v.clone());
+
+    const swinging = state.mode==='mechanic' ? mechSt.phase==='swing' : state.phase==='swing';
+    const targetFade = swinging ? 1 : 0;
+    webFade += (targetFade-webFade)*0.18;
+    tetherMat.opacity=WEB_BASE.tether*webFade;
+    subMat.opacity=WEB_BASE.sub*webFade;
+    anchorMarker.material.opacity=WEB_BASE.marker*(0.35+0.65*webFade);
+    dropMat.opacity=WEB_BASE.drop*(0.35+0.65*webFade);
+    tether.visible=subTether.visible=webFade>0.02;
+
+    const swapTxt = state.entry.swap
+      ? 'swap window rev '+state.entry.win.join('..')+' · grip '+mech.grip
+      : 'no hand swap · grip '+mech.grip;
+    const phaseTxt = state.mode==='mechanic'
+      ? 'mechanic: '+mechSt.phase+(mechSt.phase==='swing'?' #'+state.cycle:'')+' · phase '+mech.phase.toFixed(3)+' · rev '+mech.rev.toFixed(3)+' · '+mech.speed.toFixed(1)+' m/s'
+      : (state.phase==='swing'
+        ? 'captured: swing #'+state.cycle+' · t='+state.t.toFixed(2)+'/'+state.dur.toFixed(2)+' s'
+        : 'captured: '+state.endName+' · t='+state.tEnd.toFixed(2)+'/'+state.durEnd.toFixed(2)+' s');
+    hud.textContent =
+      `motion: ${state.mode==='mechanic'?'StartSwingMechanism/Parabola3D (decompile)':'captured RootT (v19)'}\n`+
+      `style: ${state.styleName} (${state.pickContext}) · ${swapTxt}\n`+
+      phaseTxt+'\n'+
+      (state.mode==='mechanic'
+        ? `tether ${mech.tetherLen.toFixed(2)} m · anchor ${mech.tetherPos.y.toFixed(2)} m · bank ${mech.bankYaw.toFixed(1)}° · lerp ${mech.swingLerp.toFixed(2)}\n`
+        : '')+
+      `root: (${mechSt.root.x.toFixed(2)}, ${mechSt.root.y.toFixed(2)}, ${mechSt.root.z.toFixed(2)}) m · cycles ${state.cycle||0}\n`+
+      (mechSt.phase==='end' && mechSt.endWoosh && mechSt.endWoosh.length
+        ? `sfx markers: ${mechSt.endWoosh.map(t=>t.toFixed(2)).join(' / ')} s · t=${state.tEnd.toFixed(2)} s (serialized GenericWoosh cues)\n`
+        : '')+
+      `RECREATION — decompile-faithful mechanic, staged anchor, approximated curves`;
+    document.getElementById('tRead').textContent =
+      't = '+(swinging?state.t:state.tEnd).toFixed(2)+' s'
+      +(state.paused?'  (paused)':'  (playing)')+'  ·  '+mechSt.phase;
+  }
+  renderer.render(scene, cam);
+}
+resize(); frame();
+</script>
+</body>
+</html>

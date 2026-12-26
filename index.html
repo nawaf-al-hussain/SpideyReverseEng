@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Interactive 3D viewer for the assets reverse-engineered from Spider Fuser (R-USER Games) — the full 344-clip player animation set, 325 models with original materials, and playable swing/zip/glide/wall-crawl recreations.">
+<meta property="og:title" content="SpiderFuser Reverse Engineering — Model & Animation Viewer">
+<meta property="og:description" content="344 extracted animation clips, 325 models, and playable swing/zip/glide/wall-crawl recreations — all from the decrypted game bundles.">
+<meta property="og:image" content="https://nawaf-al-hussain.github.io/SpideyReverseEng/assets/verify/ref-unity-export.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1420'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23e6b422' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.2' fill='%23e6b422'/%3E%3C/svg%3E">
+<title>SpiderFuser Reverse Engineering — Model &amp; Animation Viewer</title>
+<style>
+  :root{
+    --bg:#0e1420; --panel:#151d2e; --panel2:#1b2537; --line:#26314a;
+    --text:#dfe6f3; --dim:#8fa0bd; --acc:#e6b422; --acc2:#4da3ff; --ok:#3ecf8e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+  a{color:var(--acc2);text-decoration:none}
+  header{padding:28px 22px 18px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#131b2b,#0e1420)}
+  h1{margin:0;font-size:24px;letter-spacing:.3px}
+  h1 .red{color:var(--acc)}
+  .sub{color:var(--dim);margin-top:6px;max-width:980px}
+  .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-width:0}
+  .stat b{font-size:17px}
+  .stat span{color:var(--dim);font-size:12px;margin-left:6px}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 18px}
+  section{padding:26px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:19px;margin:0 0 4px}
+  h2 .n{color:var(--acc);font-size:13px;vertical-align:middle;margin-right:8px;border:1px solid var(--acc);border-radius:6px;padding:1px 7px}
+  .hint{color:var(--dim);font-size:13px;margin:2px 0 14px}
+  .viewer{display:grid;grid-template-columns:1fr 330px;gap:14px}
+  @media(max-width:960px){.viewer{grid-template-columns:1fr}}
+  .canvas{position:relative;background:#101827;border:1px solid var(--line);border-radius:10px;overflow:hidden;min-height:540px}
+  canvas{display:block;width:100%;height:560px}
+  .hud{position:absolute;top:8px;left:10px;font:12px monospace;color:var(--dim);white-space:pre;pointer-events:none}
+  .badge{position:absolute;top:8px;right:10px;background:#0009;border:1px solid var(--line);border-radius:6px;padding:3px 8px;font-size:12px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:10px}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px}
+  button:hover{border-color:var(--acc)}
+  button.on{background:var(--acc);color:#141414;border-color:var(--acc);font-weight:600}
+  button.small{padding:4px 9px;font-size:12px}
+  input[type=search],select{background:#101827;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13px;width:100%}
+  input[type=range]{width:120px}
+  label.chk{display:flex;gap:6px;align-items:center;color:var(--dim);font-size:13px;cursor:pointer}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{padding:4px 10px;border:1px solid var(--line);border-radius:99px;font-size:12px;cursor:pointer;color:var(--dim)}
+  .chip:hover{border-color:var(--acc);color:var(--text)}
+  .chip.on{color:#141414;background:var(--acc);border-color:var(--acc);font-weight:600}
+  .clips{overflow-y:auto;height:280px;border:1px solid var(--line);border-radius:8px;background:#101827}
+  .clip{padding:7px 10px;border-bottom:1px solid #1a2438;cursor:pointer;display:flex;justify-content:space-between;gap:8px}
+  .clip:hover{background:#182338}
+  .clip.cur{background:#2a3a5c}
+  .clip .t{color:var(--dim);font-size:11px;white-space:nowrap}
+  .clip .bound{color:var(--ok);font-size:10px;border:1px solid var(--ok);border-radius:4px;padding:0 4px}
+  .suits{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px;max-height:150px;overflow:auto}
+  .suit{border:1px solid var(--line);border-radius:6px;overflow:hidden;cursor:pointer;background:#0b111d;padding:2px;text-align:center;font-size:9px;color:var(--dim)}
+  .suit img{width:100%;height:44px;object-fit:cover;display:block}
+  .suit.on{border-color:var(--acc)}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer}
+  .card:hover{border-color:var(--acc)}
+  .card b{display:block;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .card span{color:var(--dim);font-size:11px}
+  table{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  th,td{padding:7px 10px;border-bottom:1px solid #1a2438;text-align:left}
+  th{color:var(--dim);font-weight:600;background:#121a2b;position:sticky;top:0}
+  td a{cursor:pointer}
+  .note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;padding:12px 14px;color:var(--dim);font-size:13px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:900px){.cols{grid-template-columns:1fr}}
+  ul{margin:6px 0;padding-left:18px} li{margin:3px 0}
+  footer{padding:22px;color:var(--dim);font-size:12px;text-align:center}
+  #load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#101827cc;font-size:13px;color:var(--dim);z-index:2}
+  :focus-visible{outline:2px solid var(--acc2);outline-offset:1px}
+  body{overflow-wrap:anywhere}
+  html{scroll-behavior:smooth}
+  h1,h2{text-wrap:balance}
+  .stat b,.clip .t,td,th,#speedV{font-variant-numeric:tabular-nums}
+  @media(max-width:960px){
+    canvas{height:420px}
+    .canvas{min-height:0}
+    input[type=search],select{font-size:16px}
+    .clip{padding:10px}
+    button{padding:9px 13px}
+  }
+</style>
+</head>
+<body>
+<noscript><div style="margin:0;padding:12px 18px;background:#3a2b05;color:#e6b422;font-size:13px">This viewer needs JavaScript — the 3D scene, clip list and gallery are rendered client-side.</div></noscript>
+<header>
+  <div class="wrap">
+    <h1>SpiderFuser <span class="red">Reverse Engineering</span> — Model &amp; Animation Viewer</h1>
+    <div class="sub">Interactive showcase for the extracted assets of <b>Spider Fuser: Hero Simulator</b> (v2.05, Unity 6000.3.20f1).
+    Every model, texture and animation below comes straight from the game's decrypted bundles — humanoid muscle curves are converted to bone rotations by unity-asset-reader-animation's Avatar-based converter (matches Unity 6000.3 to ≤ 8e-7 rad), with the game's original skin weights untouched.</div>
+    <div class="stats">
+      <div class="stat"><b id="st-clips">–</b><span>animation clips playable</span></div>
+      <div class="stat"><b id="st-lib">482</b><span>clip library</span></div>
+      <div class="stat"><b id="st-bound">241</b><span>bound in FuserController</span></div>
+      <div class="stat"><b id="st-models">–</b><span>3D models</span></div>
+      <div class="stat"><b id="st-suits">–</b><span>suits that fit player UVs</span></div>
+      <div class="stat"><b>11 / 218</b><span>animator layers / states</span></div>
+      <div class="stat"><a href="./swing.html">swing preview ↗</a><span>recreation · the mechanic runs (StartSwingMechanism/Parabola3D) · 15 styles</span></div>
+      <div class="stat"><a href="./zip.html">zip-to-point preview ↗</a><span>recreation · UpdateAirZip/AirZipTo/ZipForce port · FuserIK hand layer + ManualHeadIK (LateUpdate)</span></div>
+      <div class="stat"><a href="./glide.html">glide preview ↗</a><span>recreation · FuserGlide.UpdateGlide/AirPushUp/SuddentStopGlide port · wings dissolve · updrafts</span></div>
+      <div class="stat"><a href="./crawl.html">wall crawl preview ↗</a><span>recreation · FuserWallCrawl.UpdateCrawl/HandleWallMovement/WallZipAction port · Crawl_Top/Off exits</span></div>
+      <div class="stat"><a href="https://github.com/nawaf-al-hussain/SpideyReverseEng" target="_blank">repo ↗</a></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<section id="viewer">
+  <h2><span class="n">1</span>Spider-Man — all animations, original materials</h2>
+  <div class="hint">Pick a clip from the list (grouped by the FuserController layer it is bound to), or search by name. Each mesh keeps its original Unity material: texture, _Color tint and tiling as authored. Only one suit texture shares the player mesh's UVs — the game swaps whole meshes for its other suits.</div>
+  <div class="hint"><b style="color:var(--text)">controls</b> — drag = orbit · wheel = zoom · <b style="color:var(--text)">space</b> = play/pause · <b style="color:var(--text)">← →</b> = prev/next clip · <b style="color:var(--text)">R</b> = reset view</div>
+  <div class="viewer">
+    <div class="canvas">
+      <canvas id="c" aria-label="3D viewer — drag to orbit, wheel to zoom"></canvas>
+      <div class="hud" id="hud">loading…</div>
+      <div class="badge" id="clipBadge">–</div>
+      <div id="load">loading model…</div>
+    </div>
+    <div class="panel">
+      <input type="search" id="q" aria-label="Search clips" placeholder="Search clips… (e.g. swing, jump, land)">
+      <div class="chips" id="cats"></div>
+      <div class="clips" id="clipList" aria-label="Clip list"></div>
+      <div class="row">
+        <button id="bPrev" class="small" title="Previous clip (←)">⟨ prev</button>
+        <button id="bPlay" title="Play/pause (space)">⏸ pause</button>
+        <button id="bNext" class="small" title="Next clip (→)">next ⟩</button>
+        <label class="chk"><input type="checkbox" id="loop" checked>loop</label>
+        <span style="color:var(--dim);font-size:12px">speed</span>
+        <input type="range" id="speed" aria-label="Playback speed" min="0.1" max="2.5" step="0.05" value="1">
+        <span id="speedV" style="color:var(--dim);font-size:12px">1.0×</span>
+      </div>
+      <div class="row">
+        <label class="chk"><input type="checkbox" id="skel">skeleton</label>
+        <label class="chk"><input type="checkbox" id="wire">wireframe</label>
+        <label class="chk"><input type="checkbox" id="grid" checked>grid</label>
+        <label class="chk"><input type="checkbox" id="rot">auto-rotate</label>
+        <label class="chk" title="Two-bone IK toward the clips' own IK goals — disabled: no clip passes the improvement gate (measured)"><input type="checkbox" id="ikon">IK (off — see note)</label>
+        <label class="chk" title="Play the clip without its root translation track (RootT)"><input type="checkbox" id="inplace">in place</label>
+        <button id="bReset" class="small">reset view</button>
+      </div>
+      <div style="color:var(--dim);font-size:11px">root motion = <code>RootT × avatar humanScale</code> treated as the body's centre of mass; the hips are placed so the posed body lands there with the body→hips offset rotated by <code>RootQ</code>; height stays absolute (never zeroed at the first frame) and only the starting X/Z is removed — validated against a Unity 6000.3.20f1 export of the same clips (hips 0.1–5 mm, feet within 2.5 cm of Unity ground truth). <i>Approximated:</i> root orientation withheld (applying RootQ as a root rotation misrotates the body 32–42° — measured); loop wraps snap the root back. IK: retested with goal rotation + ankle offset after v16 and re-confirmed in v27 from restored-bundle goals — the best goal tracking still carries 0.13–0.41 m clip-dependent offsets (Jump_High fits no frame), while the FK pose is already within 2.5 cm of Unity's own export: the pass ships <i>disabled</i> (before/after side views: <a href="./assets/verify/pair-Baton_Idle.jpg">idle</a> · <a href="./assets/verify/pair-Crouch_Land.jpg">crouch/land</a> · <a href="./assets/verify/pair-FlipF.jpg">flip</a> · <a href="./assets/verify/ref-unity-export.jpg">Unity reference</a>; re-confirmed v27 against goals re-extracted from the restored bundles — best arrangement still 0.22–1.37 m RMS, Jump_High fits no frame). Per-clip RM badges follow the restored-bundle curve census (v27): a clip is marked RM exactly when the game authored RootT/RootQ curves that move; the Fall/Glide/pose family carries constant RootT curves (body motion lives in the game's movement code), and 10 walk/pose variants author only some RootT axes (absent axes held constant).</div>
+      <div style="color:var(--dim);font-size:12px">Suit texture (<span id="suitCount">–</span>)</div>
+      <div class="suits" id="suits"></div>
+      <div style="color:var(--dim);font-size:11px" id="suitNote"></div>
+    </div>
+  </div>
+</section>
+
+<section id="models">
+  <h2><span class="n">2</span>Model gallery — shipped meshes (93 of 325 extracted)</h2>
+  <div class="hint">Click any model to load it into the viewer above. The gallery lists only meshes that actually ship: <b>93 of the 325</b> extracted meshes survived a workspace purge (90 with their real game textures embedded — recovered from the scene's Material/_MainTex bindings in <code>data.unity3d</code>); the other 232 are re-exportable from the decrypted bundles with the documented canonical chain. <code>data.json</code> carries the full accounting (<code>modelsTotal</code>/<code>modelsShipped</code>).</div>
+  <div class="row" style="margin-bottom:12px">
+    <div class="chips" id="mcats">
+      <div class="chip on" data-c="all">all</div>
+      <div class="chip" data-c="Characters">Characters</div>
+      <div class="chip" data-c="City">City</div>
+      <div class="chip" data-c="Props">Props</div>
+    </div>
+    <input type="search" id="mq" aria-label="Search models" placeholder="Search models…" style="max-width:280px">
+  </div>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section id="catalog">
+  <h2><span class="n">3</span>Animation catalog — the full clip library</h2>
+  <div class="hint"><span id="catCount"></span> character clips are playable in the viewer (click a row). Rows marked <i>non-character</i> animate UI canvases, foreign rigs (egg creature, iguana eye) or nothing — the exporter writes no channel for them on the player rig, so they have no play button.</div>
+  <div style="max-height:480px;overflow:auto;border:1px solid var(--line);border-radius:10px">
+    <table id="catTable"><thead><tr><th>clip</th><th>len</th><th>animator layer</th><th>state</th><th>bound</th><th>decode</th><th></th></tr></thead><tbody></tbody></table>
+  </div>
+</section>
+
+<section id="status">
+  <h2><span class="n">4</span>How the reconstruction works &amp; RE status</h2>
+  <div class="cols">
+    <div class="note">
+      <b style="color:var(--text)">Pose reconstruction pipeline</b>
+      <ul>
+        <li>482 AnimationClips were decrypted from the game's <code>.user</code> bundles (AES-128-CBC, keys recovered from serialized MonoBehaviours).</li>
+        <li>Humanoid clips store <i>muscle-space</i> curves. <code>unity-asset-reader-animation</code>'s sceneToGltf converts them to bone rotations through the game's own <code>Fuser_RigAvatar</code> (swing-twist axes, per-DOF limits, twist splitting) — the same conversion Unity performs, verified to ≤ 8e-7 rad against the editor on Unity 6000.3.</li>
+        <li>Geometry, skin weights and bind poses are exported as authored: no weight repair, no rotation offsets, no hand-tuned math. The one mechanical compatibility step: the shipped SkinnedMeshRenderer lists 9 NULL bone slots (dead Mixamo tip bones) which glTF cannot represent — they are compacted after verifying no vertex weight references them, so every vertex keeps exactly its original bones and weights.</li>
+        <li><b>Materials (v14):</b> every renderer keeps its original Unity material — texture, <code>_Color</code> tint and tiling/offset read straight from the game's materials (Advanced 0.66 grey tint, Glide 0.58, PizzaDeliveryProps 0.88; tiling identity on all three). The body-suit slot is tagged <code>suitSlot</code>: suit swaps replace only that slot, never the bag or wings. The custom toon/ramp shaders (fresnel, spec, ramp LUT) are approximated by glTF PBR.</li>
+        <li><b>Suits:</b> the game's 18 other shop suits are whole-mesh swaps — fingerprinting all 273 meshes with UV data shows none shares the player mesh's UV layout, so only the player's own atlas (AdvancedSuit) is offered as a texture swap. The other suit meshes are visible in the model gallery.</li>
+        <li><b>Body position (v16):</b> <code>RootT</code> is treated as the body's centre of mass in the avatar's normalized space and scaled by the Avatar's human scale (<code>m_Scale</code> = 1.10857). For every frame the rig root is placed so the hips land at <code>RootT × humanScale</code> plus the body→hips offset (from the Avatar's own T-pose skeleton) rotated by <code>RootQ</code>. Height is <b>never zeroed at the first frame</b> — a crouching clip starts at its true crouched height — and only the <b>starting X/Z is removed</b>, so ground clips stay put while jumps keep their true arc. Constants come only from the game's own Avatar object; the formula was validated against a ground-truth Unity 6000.3.20f1 export of shared clips: hips 0.1–5 mm RMS, planted feet within 2.5 cm of Unity's own result. Measured outcome: Crouch_Idle feet go from +0.29 m (floating) to −0.035 m; Baton_Idle from +0.077 m to −0.030 m (Unity itself: −0.011 m); FlipF arc peak +1.46 → +1.95 m. <i>Approximated:</i> a root <i>orientation</i> track is withheld — applying <code>RootQ</code> as a root rotation tilts the whole body 32–42° at frame 0 (measured against the Unity export), so body orientation stays muscle-driven; loop wraps snap the root back.</li>
+        <li><b>IK (stage 3 + v16 retest):</b> the clips' authored foot/hand IK goals (LeftFootT/Q, RightFootT/Q, LeftHandT/Q, RightHandT/Q — present in 289 clips) were extracted and compared against the Unity-faithful FK pose: first under 8 frame interpretations (0.26–0.39 m systematic error on ground clips), then — after the v16 body-position fix, with the goal <i>rotation</i> and the foot's <i>offset from the ankle</i> included as requested — against FK re-recorded from the fixed build. Every goal-rotation arrangement misplaces feet by 1.2–2.1 m (the goals' rotation convention cannot be validated against Unity's own export: 116–151° from the FK foot orientation); the best rotation-free tracking still carries 0.13–0.41 m clip-dependent offsets, and Jump_High's goals fit no frame at all. Meanwhile the FK pose itself now sits within 2.5 cm of Unity's own export on planted feet. The improvement gate fails on every clip, so the two-bone pass — implemented and measurable — ships <b>disabled</b>. Harness, goals and per-hypothesis numbers stay in the repo.</li>
+        <li><b>Swing logic (stage 4):</b> the game's signature swing is <i>kinematic</i> — the Ghidra decompile of <code>FuserSwing</code> confirms <code>StartSwingMechanism</code> is pure math (no rigidbody forces): a pendulum + <code>Parabola3D</code> arc whose heights come from serialized AnimationCurves, per-frame <code>SwingMechanism</code> steered by input, a two-line web rig (<code>tether</code>/<code>sub_tether</code>), and 15 <code>SwingAnimationData</code> style configs (hand swaps, SwingEnd variants). A web "game preview" is feasible: trajectory model, web line, 2,853 zip-point markers, style configs and ground-safety raycasts are all data-in-hand — the open-ended part is matching the input feel. The <b>recreation preview</b> is live at <a href="./swing.html">swing.html</a> and now <b>runs the mechanic itself</b>: StartSwingMechanism / per-frame SwingMechanism / Parabola3D / SwingEnd / FinalForce / PickRandomStyle ported statement-for-statement from the decompile with constants read out of libil2cpp.so rodata, steering the character through the real extracted swing clips (input WASD steering, ±45° bank clamp, per-config SwingEnd chains, tier-based style picks incl. SwingN_Fall). Still labelled a recreation: the three designer curves are runtime-assigned (absent from shipped data — shapes approximated), the web anchor is staged, and the animator state machine is not reproduced. The <b>zip-to-point preview</b> is live at <a href="./zip.html">zip.html</a>: <code>UpdateAirZip</code>/<code>AirZipTo</code> and the <code>&lt;ZipForce&gt;d__59</code> coroutine (MoveNext disassembled statement-for-statement) drive the grounded point-launch and airborne quick-zip paths with the extracted zip clips, and the <code>FuserIK.OnAnimatorIK</code> hand layer (goal = player + dir·3.0 m, weight += (target−weight)) reaches the web hand at the tether in both previews; the <code>FuserIK.ManualHeadIK</code> layer (LateUpdate 0xbde7dc → 0xbc28c8) is ported statement-for-statement too — head/torso stabilization (avatar Chest=Spine1 + Spine, smooth 5, clamps 60°/40°, ratios 0.3/0.7, lookWeight ramp 5/s, fwdViewTimer 3 s kill switch) whose grounded Locomotion/Crouch gate runs on the zip page's Idle poses and correctly holds at weight 0 while swinging. Full assessment in the staged report.</li>
+        <li><b>Glide + wall crawl mechanics (v24):</b> two more traversal mechanics now run as recreation previews — <a href="./glide.html">glide.html</a> (<code>FuserGlide.UpdateGlide</code> 0xbbe070 / <code>UpdateInputLogics</code> / <code>AirPushUp</code> / <code>SuddentStopGlide</code>, with the field offsets <code>downFall 0x1c · momentum 0x14 · _forceUp 0x30</code> decoded from the build metadata, the ctor defaults <code>pitchErrorFix 15 · minimumGlideHeight 5</code>, and the rodata literals <code>downFall += dt·1.1 · momentum += force·0.025 · clamp −2 · pitch −75° · speed 115</code>; layer 2 loop <code>Glide_New_slow/fast</code> blend, <code>GlideL/R</code> lean = |velocity.x|/30 from <code>AnimLayerControl</code>, layer 8 <code>Glide_Wind</code> overlay, <code>FuserWings</code> dissolve recreation) and <a href="./crawl.html">crawl.html</a> (<code>FuserWallCrawl.UpdateCrawl</code> 0xbd1114 / <code>CheckBeforeCrawling</code> / <code>UpdateCrawling</code> / <code>HandleWallMovement</code> / <code>WallZipAction</code> / <code>ExitWallCrawl</code> / <code>JumpOffWall</code> with the ctor defaults <code>CrawlSpeed 5 · RunSpeed 15 · rotationSmoothness 8 · topCheck 0.75 · bottomCheck 0.5 · checkLength 1</code>, the 0/0.5/1.0 speed weights, smooth ×1.6 run, blend lerp 7/8 per s, <code>SafeCheckZip + WebLine.StartGrapple</code> wall zap to <code>WallZapEnd</code>, <code>Crawl_Top/Crawl_Off</code> exits — and attach calls <code>FuserGlide.SuddentStopGlide</code>, so crawling cancels glide). Both pages stage the unrecoverable pieces (animator string literals, blend trees, wallZapCurve, wing mesh, level geometry) and are labelled recreations.</li>
+        <li><b>Ghidra re-pass on the swing steering (v25):</b> <code>StartSwingMechanism</code> (0xbcca30), <code>SwingMechanism</code> (0xbcd5f8) and <code>Parabola3D</code> (0xbcef7c) were re-decompiled fresh from <code>libil2cpp.so</code> with Ghidra 12.2 headless (43 methods incl. the previously-undecompiled <code>FuserMovement</code> and <code>GroundCheck</code> sets) and verified statement-for-statement against the swing page's port. Newly closed from the fresh decompiles, previously staged: the ground-safety floor <code>GroundCheck._hitPoint.y + 2 + 5</code> (soft-blended over 1 m — <code>GroundCheck.height</code> is the raycast distance, <code>_hitPoint</code> the raycast point, both confirmed from <code>UpdateDetector</code> 0xbde090), the attach clearance rule <code>tetherLength −= (8 − height)</code> when the clearance drops under 8 m, and the fall integrator <code>_gravity += dt·(−15)·GravitySpeedFallOff.Evaluate(Fuser.TraversalSpeedNormalized)</code> (<code>_gravity</code> at 0x58, <code>GravitySpeedFallOff</code> at 0x44 — the fall gravity was previously staged at −20; the decompile applies no fall speed cap). The four designer curves (<code>swingPathCurve/swingSpeedCurve/swingAnimationCurve/GravitySpeedFallOff</code>) are re-confirmed runtime-assigned and absent from shipped data (no serialized <code>FuserSwing</code>/<code>FuserMovement</code> instance in the bundle set; the ctors only set <code>JumpHoldStart</code> 0.3 / <code>PointLaunchForce</code> 60) — their shapes stay staged and disclosed. Fresh decompiles: <code>work/ghidra-repass/</code>.</li>
+        <li><b>RootT ordering re-derived from the restored-bundle scan (v27):</b> the full-set curve census (482 clips, 0 extraction failures, 295 with RootT / 299 with RootQ float curves) is now the single source for the per-clip root-motion classification. Cross-checked against the deployed build: <b>17 catalog clips were mislabeled <code>in-place</code> while playing animated root tracks</b> (Idle, CombatIdle, ChargeJump_Loop, FootStop_Loop, HoldingTrain_Idle, PizzaStart, BeanBag, Catapull_Hold, Armature_HandPlacement, WebShoot_L/Loop/R/Start, Seq3_C_2, Swing6, Swing10, SwingEnd2 — 10 formula-quality tracks, 7 package muscle-hips emissions; both authentic game data) and are relabeled RootT — the RM badges now match what actually plays (237 RootT / 48 in-place / 72 non-character). 43 further clips carry RootT curves that are <b>constant</b> in the bundles (Fall_Back/Front/BL/BR/L/R, Glide*, Fly*, SitLoop, Laying, Walk1/2, poses…) — their constant baked tracks reproduce the formula's output within 1.7–11 mm, i.e. the lying/sitting body height IS the clip's authored root data; the travel and fall motion for those states is driven by the game's movement code, not the clips. The 10 partial-axis clips (Thug_Walk_Bwd/Fwd/Lft/Rht, PauseFlip, Zombie_Walk, Zombie_Walk_2, Front_Zip_FallBack, SwingFailMid) author only some RootT axes — the baked tracks hold the absent axes constant (verified: Thug_Walk_Lft moves in Y only), matching the bake convention that an absent curve = no authored motion on that axis. Foot validation re-measured on the deployed build: Idle (relabeled) plants at −4…+2 mm, CombatIdle −42…−13 mm (the v16 accepted band, Unity itself −11 mm), Walk planted foot −12 mm with a 69 mm swing-foot arc, Land_F −4…+4 mm, SitLoop sits at hips 0.36 m with toes at 56 mm, Fall_Back lies at hips 11 mm with the authored feet-up flail pose, Glide_New_fast at toes 209 mm — no regression against the v16 measurements (Crouch_Idle −12…−22 mm, Baton_Idle −40…+7 mm, Land dip −9 mm). IK retest re-run with the foot/hand goals re-extracted fresh from the restored bundles through <code>clipCurves()</code> (22–66 keyframe times per clip, duplicate-name variants resolved by key count): the best body-anchored arrangement (H5) still carries 0.22–1.37 m RMS on ground clips, Jump_High fits no frame (16.4 m), predicted goal orientations sit 107–147° off the FK result — against an FK pose verified within 2.5 cm of Unity's own export the improvement gate fails on every clip and the two-bone pass ships <b>disabled</b>, now evidenced purely by approved-pipeline data. GLB byte-identical (a1407780); <code>data.json</code> carries per-clip <code>rootCurve</code>/<code>rootSource</code>/<code>rootNote</code> from the census. Side views of the constant-root family: <a href="./assets/verify/side-Fall_Back.png">fall</a> · <a href="./assets/verify/side-Glide_New_fast.png">glide</a> · <a href="./assets/verify/side-SitLoop.png">sit</a> · <a href="./assets/verify/side-Idle.png">idle</a>.</li>
+        <li><b>Restored-set re-validation of the SwingEnd chain (v26):</b> the decrypted <code>animation.unity3d</code> bundle was restored to the workspace (AES-128-CBC keys re-recovered from the APK's <code>Crypter_Properties</code> chain) and all 37 swing clips re-extracted fresh from it with <code>unity-asset-reader-animation</code>'s <code>clipCurves()</code> — <b>0 name drift</b> against the deployed GLB's swing set; the 15 per-config SwingEnd lists re-cross-checked against the field-exact re-parse (one embedded drift found and fixed: Swing7's serialized <code>SwingEnd9</code> mirror flag <code>tierB=1</code>); <code>SwingEnd11</code> re-confirmed absent from shipped data (95 of the 103 config→variant pairs playable); the clips' serialized <code>m_Events</code> (all <code>GenericWoosh</code> SFX cues) now surface as read-only timeline ticks on the <a href="./swing.html">swing page</a>; and the decompile's natural-end string <code>SwingFail</code> resolves to the shipped clip asset <code>Swingfail</code> (case-insensitive single match), so the real fail clip plays instead of the staged fallback.</li>
+        <li>344 character clips are packed into one GLB you can scrub above. 13 catalog rows are not character clips (UI canvas fades, an egg-creature rig, web-line props, a reptile-eye blendshape, one empty clip) and are listed as <i>non-character</i>.</li>
+      </ul>
+    </div>
+    <div class="note">
+      <b style="color:var(--text)">Reverse-engineering completeness</b>
+      <ul>
+        <li><b>Assets:</b> 625 textures, 254 audio, 326 meshes, 482 clips, 24 animator controllers, 26 videos — extracted, decrypted and converted for the web.</li>
+        <li><b>Logic:</b> 60,357 method symbols + full Ghidra decompile of the gameplay classes (FuserSwing, FuserController, FuserGlide, FuserZipMove…), the 11-layer/218-state player state machine mapped end to end.</li>
+        <li><b>Data:</b> suit shop, 46-NPC combat roster, difficulty tiers, challenges, world tunables — machine-readable in <code>port_data/</code>.</li>
+        <li><b>Verdict:</b> the RE work is complete enough to port — every gameplay system the web port needs is documented and machine-readable in the repo.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</div>
+<footer>
+  Research/educational showcase. Spider Fuser © R-USER Games — all extracted content belongs to its authors.
+  Built from <a href="https://github.com/nawaf-al-hussain/SpideyReverseEng">SpideyReverseEng</a>.
+</footer>
+
+<script>
+window.__errs=[];
+window.onerror=function(msg,src,line,col){ window.__errs.push('E: '+msg+' @'+line+':'+col); };
+window.addEventListener('unhandledrejection', e=>{ window.__errs.push('R: '+(e.reason&&e.reason.message||e.reason)); });
+</script>
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.js","srgb-linear":"./vendor/three.module.js","three/addons/loaders/GLTFLoader.js":"./vendor/GLTFLoader.js"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+async function mustJSON(path){
+  const r = await fetch(path);
+  if(!r.ok) throw new Error(path+' → HTTP '+r.status);
+  return r.json();
+}
+let DATA, SUITSDATA;
+try {
+  DATA = await mustJSON('./assets/data.json');
+  SUITSDATA = await mustJSON('./assets/suits.json');
+} catch(err){
+  const hud0=document.getElementById('hud'); if(hud0) hud0.textContent='failed to load site data — '+err.message;
+  const box=document.createElement('div'); box.className='note';
+  box.innerHTML='<b style="color:var(--text)">Site data failed to load.</b> '+String(err&&err.message||err).replace(/</g,'&lt;')+' — check the connection and reload the page.';
+  document.querySelector('.wrap').prepend(box);
+  throw err;
+}
+const SUITS = SUITSDATA.suits.map((s) => s.name);   // only textures whose own mesh shares the player's UV layout
+const EXCLUDED = SUITSDATA.excluded || [];
+document.getElementById('st-clips').textContent = DATA.bakedCount;
+document.getElementById('st-bound').textContent = DATA.boundCount;
+document.getElementById('st-models').textContent = DATA.models.length + ' / ' + (DATA.modelsTotal || DATA.models.length);
+document.getElementById('st-suits').textContent = SUITS.length;
+document.getElementById('catCount').textContent = DATA.bakedCount + ' of ' + DATA.clips.length;
+document.getElementById('suitCount').textContent = SUITS.length;
+
+/* ---------- three.js scene ---------- */
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x101827);
+const cam = new THREE.PerspectiveCamera(35, 1, 0.05, 200);
+const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(3,6,4); scene.add(key);
+const fill = new THREE.DirectionalLight(0x88aaff, 0.7); fill.position.set(-4,2,-3); scene.add(fill);
+scene.add(new THREE.AmbientLight(0xffffff, 1.15));
+let grid = new THREE.GridHelper(12, 24, 0x3a4a6a, 0x22304a); scene.add(grid);
+
+function resize(){ const r=canvas.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); cam.aspect=r.width/r.height; cam.updateProjectionMatrix(); }
+addEventListener('resize', resize);
+
+let model=null, mixer=null, actions={}, actionsIP={}, curAction=null, skel=null, meshList=[], playerMeshes=[], pendingSuit=null;
+let camTarget=new THREE.Vector3(0,1,0);
+const _rigPos=new THREE.Vector3();
+/* ---------- IK pass (stage 3) ----------
+   The clips carry authored IK goals (LeftFootT/Q, RightFootT/Q, LeftHandT/Q,
+   RightHandT/Q) that the muscle→bones converter leaves out. Goals are
+   root-relative avatar metres (verified: foot world y = RootT.y + goal.y ≈ 0
+   for planted feet). Applied here as an analytic two-bone pass where it
+   visibly improves the pose — approximated, Unity's solver differs. */
+let IK_DATA = null
+fetch('./assets/ik_goals.json').then((r) => r.ok ? r.json() : null).then((d) => { IK_DATA = d }).catch(() => { })
+const IK_CHAINS = [
+  ['LeftUpLeg', 'LeftLeg', 'LeftFoot'],
+  ['RightUpLeg', 'RightLeg', 'RightFoot'],
+  ['LeftArm', 'LeftForeArm', 'LeftHand'],
+  ['RightArm', 'RightForeArm', 'RightHand'],
+]
+let _ikBones = null
+function ikBone(n){
+  // GLB node names are sanitized ('mixamorigLeftUpLeg'); match by suffix
+  if (!_ikBones) { _ikBones = {}; model.traverse((o) => { if (!o.name) return; for (const c of ['LeftUpLeg','RightUpLeg','LeftLeg','RightLeg','LeftFoot','RightFoot','LeftArm','RightArm','LeftForeArm','RightForeArm','LeftHand','RightHand']) { if (o.name.endsWith(c) && !_ikBones[c]) _ikBones[c] = o } }) }
+  return _ikBones[n] || null
+}
+const _ikV = {}
+function ikVec(k){ return _ikV[k] || (_ikV[k] = new THREE.Vector3()) }
+function ikQuat(k){ return _ikV[k] || (_ikV[k] = new THREE.Quaternion()) }
+function ikMat(k){ return _ikV[k] || (_ikV[k] = new THREE.Matrix4()) }
+let ikLastError = null
+function sampleGoals(name, t){
+  const g = IK_DATA[name]
+  if (!g) return null
+  const ts = g.times
+  if (!ts.length) return null
+  let i = 0
+  while (i < ts.length - 1 && ts[i + 1] < t) i++
+  const i0 = Math.min(i, ts.length - 1), i1 = Math.min(i + 1, ts.length - 1)
+  const f = (ts[i1] > ts[i0]) ? Math.min(1, Math.max(0, (t - ts[i0]) / (ts[i1] - ts[i0]))) : 0
+  const mixP = (a, b) => (a && b) ? [a.p[0]+(b.p[0]-a.p[0])*f, a.p[1]+(b.p[1]-a.p[1])*f, a.p[2]+(b.p[2]-a.p[2])*f] : (a || b)
+  const mixQ = (a, b) => (a && b) ? [a.q[0]+(b.q[0]-a.q[0])*f, a.q[1]+(b.q[1]-a.q[1])*f, a.q[2]+(b.q[2]-a.q[2])*f, a.q[3]+(b.q[3]-a.q[3])*f] : (a || b)
+  const read = (arr, slot) => { const a = arr[i0 * 2 + slot], b = arr[i1 * 2 + slot]; if (!a && !b) return null; return { p: mixP(a, b), q: mixQ(a, b) } }
+  return { foot: [read(g.foot, 0), read(g.foot, 1)], hand: [read(g.hand, 0), read(g.hand, 1)] }
+}
+function twoBoneIK(nodes, goalPos, goalQuat, w, measureKey){
+  const [rootN, midN, endN] = nodes
+  if (!rootN || !midN || !endN) return
+  rootN.updateWorldMatrix(true, false); midN.updateWorldMatrix(true, false); endN.updateWorldMatrix(true, false)
+  const H = rootN.getWorldPosition(ikVec('H')).clone()
+  const K = midN.getWorldPosition(ikVec('K')).clone()
+  const E = endN.getWorldPosition(ikVec('E')).clone()
+  if (measureKey) ikLastError[measureKey + 'Before'] = E.distanceTo(goalPos)
+  const L1 = K.distanceTo(H), L2 = E.distanceTo(K)
+  if (L1 < 1e-6 || L2 < 1e-6) return
+  const G = ikVec('G').copy(goalPos)
+  const D = Math.max(1e-4, Math.min(G.distanceTo(H), (L1 + L2) * 0.9999))
+  // knee position K' in the current plane, law of cosines at the root joint
+  const dirHG = ikVec('dirHG').subVectors(G, H).normalize()
+  const dirHK = ikVec('dirHK').subVectors(K, H).normalize()
+  const axis = ikVec('axis').crossVectors(dirHG, dirHK)
+  if (axis.lengthSq() < 1e-10) return
+  axis.normalize()
+  const cosA = Math.max(-1, Math.min(1, (L1 * L1 + D * D - L2 * L2) / (2 * L1 * D)))
+  const angA = Math.acos(cosA)
+  const angCur = Math.acos(Math.max(-1, Math.min(1, dirHK.dot(dirHG))))
+  let delta = (angCur - angA) * w
+  // rotate dirHK toward dirHG: about axis = dirHG x dirHK, a NEGATIVE angle
+  // closes the angle (verified geometrically)
+  const q = ikQuat('q').setFromAxisAngle(axis, -delta)
+  const dirKnew = ikVec('dirKnew').copy(dirHK).applyQuaternion(q)
+  // apply minimal world rotation to the root node so its bone points along dirKnew
+  const rootWQ = rootN.getWorldQuaternion(ikQuat('rootWQ')).clone()
+  const boneAxis = ikVec('boneAxis')
+  // the bone's own axis in world space is dirHK (from H to K); rotate by the same delta q
+  const rootWQnew = ikQuat('rootWQnew').copy(q).multiply(rootWQ)
+  const parentQ = rootN.parent.getWorldQuaternion(ikQuat('parentQ'))
+  rootN.quaternion.copy(parentQ.clone().invert().multiply(rootWQnew))
+  midN.updateWorldMatrix(true, false); endN.updateWorldMatrix(true, false)
+  const K2 = midN.getWorldPosition(ikVec('K2')).clone()
+  const E2 = endN.getWorldPosition(ikVec('E2')).clone()
+  const dirOld = ikVec('dirOld').subVectors(E2, K2).normalize()
+  const dirNew = ikVec('dirNew').subVectors(G, K2)
+  const dn = dirNew.length()
+  if (dn > 1e-6) {
+    dirNew.normalize()
+    const midWQ = midN.getWorldQuaternion(ikQuat('midWQ')).clone()
+    const dq = ikQuat('dq').setFromUnitVectors(dirOld, dirNew)
+    const midWQnew = ikQuat('midWQnew').copy(dq).multiply(midWQ)
+    const midParentQ = midN.parent.getWorldQuaternion(ikQuat('midParentQ'))
+    midN.quaternion.copy(midParentQ.clone().invert().multiply(midWQnew))
+    endN.updateWorldMatrix(true, false)
+  }
+  // end-effector orientation toward the goal quaternion
+  if (goalQuat) {
+    endN.updateWorldMatrix(true, false)
+    const endWQ = endN.getWorldQuaternion(ikQuat('endWQ')).clone()
+    const qGoalW = ikQuat('qGoalW').copy(goalQuat)
+    const qBlend = ikQuat('qBlend').copy(endWQ).slerp(qGoalW, w)
+    const endParentQ = endN.parent.getWorldQuaternion(ikQuat('endParentQ'))
+    endN.quaternion.copy(endParentQ.clone().invert().multiply(qBlend))
+    endN.updateWorldMatrix(true, false)
+  }
+  if (measureKey) {
+    const E3 = endN.getWorldPosition(ikVec('E3'))
+    ikLastError[measureKey + 'After'] = E3.distanceTo(goalPos)
+  }
+}
+function applyIK(clipName, time){
+  ikLastError = {}
+  if (!IK_DATA || !IK_DATA[clipName] || !model || !model.visible) return
+  const rig = model.getObjectByName('FuserRig')
+  if (!rig) return
+  rig.updateWorldMatrix(true, false)
+  const rigWQ = rig.getWorldQuaternion(ikQuat('rigWQ')).clone()
+  const goals = sampleGoals(clipName, time)
+  if (!goals) return
+  const useHands = true, useFeet = true
+  goals.foot.forEach((g, i) => {
+    if (!g || !useFeet) return
+    const goalWorld = ikVec('gw' + i).set(g.p[0], g.p[1], g.p[2])
+    rig.localToWorld(goalWorld)  // goal is root-relative avatar metres
+    const qW = ikQuat('qgw' + i).set(g.q[0], g.q[1], g.q[2], g.q[3])
+    qW.premultiply(rigWQ)
+    twoBoneIK(IK_CHAINS[i].map(ikBone), goalWorld, qW, 1, i === 0 ? 'footL' : 'footR')
+  })
+  goals.hand.forEach((g, i) => {
+    if (!g || !useHands) return
+    const goalWorld = ikVec('ghw' + i).set(g.p[0], g.p[1], g.p[2])
+    rig.localToWorld(goalWorld)
+    const qW = ikQuat('qghw' + i).set(g.q[0], g.q[1], g.q[2], g.q[3])
+    qW.premultiply(rigWQ)
+    twoBoneIK(IK_CHAINS[i + 2].map(ikBone), goalWorld, qW, 1, i === 0 ? 'handL' : 'handR')
+  })
+}
+
+function frame(){ requestAnimationFrame(frame);
+  const dt=Math.min(clock.getDelta(),0.05);   // clock is read every frame so a paused span never accumulates
+  if(mixer && !paused) mixer.update(dt*speed);
+  if(mixer && curAction && document.getElementById('ikon').checked && IK_DATA && model && model.visible) applyIK(curAction.getClip().name, curAction.time);
+  // camera follows the rig root horizontally while a root-motion track plays —
+  // travel clips stay framed (the model itself is never re-centered: its
+  // motion is the point of root motion). Stationary clips keep the rest framing.
+  if(model && model.visible && curAction && curAction.getClip().tracks.some(t=>t.name==='FuserRig.position')){
+    const rig=model.getObjectByName('FuserRig'); if(rig){ rig.getWorldPosition(_rigPos); camTarget.x+=(_rigPos.x-camTarget.x)*0.12; camTarget.z+=(_rigPos.z-camTarget.z)*0.12; applyCam(); }
+  }
+  if(rotating && model) model.rotation.y += 0.004;
+  renderer.render(scene, cam); }
+const clock = new THREE.Clock();
+let paused=false, speed=1, rotating=false;
+resize(); frame();
+
+/* orbit-lite */
+let drag=false, px=0, py=0, dist=4.6, height=0.85, yaw=-Math.PI/2+0.45;   // the rig faces -X: this yaw looks at the face, not the pizza bag
+function applyCam(){ cam.position.set(camTarget.x + dist*Math.sin(yaw)*0.7, camTarget.y + height, camTarget.z + dist*Math.cos(yaw)*0.7); cam.lookAt(camTarget.x, camTarget.y+0.05, camTarget.z); }
+applyCam();
+canvas.addEventListener('pointerdown', e=>{drag=true; px=e.clientX; py=e.clientY;});
+addEventListener('pointerup', ()=>drag=false);
+addEventListener('pointermove', e=>{ if(!drag) return; yaw += (e.clientX-px)*0.008; height = Math.max(-0.5, Math.min(3.5, height + (e.clientY-py)*0.008)); px=e.clientX; py=e.clientY; applyCam(); });
+canvas.addEventListener('wheel', e=>{ dist = Math.max(1.2, Math.min(15, dist + e.deltaY*0.004)); applyCam(); }, {passive:true});
+function resetCam(){ camTarget.set(0,0.95,0); dist=4.6; height=0.85; yaw=-Math.PI/2+0.45; applyCam(); }
+document.getElementById('bReset').onclick = resetCam;
+addEventListener('keydown', e=>{
+  const tag=(e.target&&e.target.tagName)||'';
+  if(/INPUT|SELECT|TEXTAREA|BUTTON/.test(tag)) return;
+  if(e.code==='Space'){ e.preventDefault(); document.getElementById('bPlay').onclick(); }
+  else if(e.key==='ArrowRight'){ e.preventDefault(); step(1); }
+  else if(e.key==='ArrowLeft'){ e.preventDefault(); step(-1); }
+  else if(e.key==='r'||e.key==='R'){ resetCam(); }
+});
+
+/* ---------- player model + clips ---------- */
+const hud = document.getElementById('hud');
+const badge = document.getElementById('clipBadge');
+const loader = new GLTFLoader();
+let suitTexCache = {};
+const catalog = DATA.clips; // sorted by name
+const byName = {}; catalog.forEach(c=>byName[c.name]=c);
+
+const BUILD_TAG = 'v16-a1407780'; // sha256 prefix of the GLB; bump on every re-deploy
+const loadEl = document.getElementById('load');
+function loadPlayer(){
+  loadEl.style.display='flex';
+  loader.load('./assets/spiderman-animations.glb?v='+BUILD_TAG, g=>{
+    model = g.scene; scene.add(model);
+    // v13: the unity-asset-reader export keeps the rig's authored world placement
+    // (FuserRig rests at ~(298, 40.5, -773) inside the game's level hierarchy), so
+    // re-center and normalize it for the fixed showcase camera — the same framing
+    // the gallery applies to every model. Local bone transforms are untouched.
+    const bb=new THREE.Box3().setFromObject(model);
+    const size=bb.getSize(new THREE.Vector3()), bc=bb.getCenter(new THREE.Vector3());
+    const psc=1.7/Math.max(size.x,size.y,size.z,1e-9);
+    model.scale.multiplyScalar(psc);
+    model.position.set(-bc.x*psc, -bb.min.y*psc, -bc.z*psc);
+    mixer = new THREE.AnimationMixer(model);
+    mixer.addEventListener('finished', ()=>{ document.getElementById('bPlay').textContent='▶ play'; });   // keep the button in sync after a one-shot clip ends
+    g.animations.forEach(a=>{
+      actions[a.name]=mixer.clipAction(a);
+      // "in place" variant: the same clip without the rig-root translation track
+      const hasRM = a.tracks.some(t=>t.name==='FuserRig.position');
+      if (hasRM){ const ip=a.clone(); ip.tracks=a.tracks.filter(t=>t.name!=='FuserRig.position'); actionsIP[a.name]=mixer.clipAction(ip); }
+    });
+    model.traverse(o=>{ if(o.isMesh) meshList.push(o); });
+    playerMeshes = meshList.slice();
+    hud.textContent = `mesh ok — ${g.animations.length} clips, ${meshList.length} meshes · build ${BUILD_TAG}`;
+    resetCam();
+    buildClipList();
+    buildCatalog();
+    playClip(firstPlayable());
+    loadEl.style.display='none';
+    if(pendingSuit){ applySuit(pendingSuit); pendingSuit=null; }
+  }, (p)=>{ if(p.total){ const pc=(p.loaded/p.total*100)|0; hud.textContent = `loading model ${pc}%`; loadEl.textContent = `loading model — ${pc}%`; } },
+  (e)=>{ hud.textContent = 'ERROR loading model'; loadEl.innerHTML = '<div style="text-align:center">model failed to load<br><button id="bRetry" class="small" style="margin-top:8px">retry</button></div>'; const rb=document.getElementById('bRetry'); if(rb) rb.onclick = ()=>{ loadEl.textContent='loading model…'; loadPlayer(); }; });
+}
+function firstPlayable(){ const c = catalog.find(c=>actions[c.name] && c.name==='Idle') || catalog.find(c=>actions[c.name] && /^idle/i.test(c.name)) || catalog.find(c=>actions[c.name] && /idle/i.test(c.name)) || catalog.find(c=>actions[c.name]); return c ? c.name : null; }
+
+/* clip list UI */
+let curCat='all', curQ='';
+const CATS=[['all','all'],['Locomotion','locomotion'],['Air','air'],['Combat','combat'],['Swing','swing'],['Glide','glide'],['WallCrawl','wall'],['Water','water'],['Additive','additive'],['Wind','wind'],['Cutscene','cutscene'],['Poses','poses'],['Other','other']];
+const catsEl=document.getElementById('cats');
+CATS.forEach(([id,label],i)=>{ const d=document.createElement('div'); d.className='chip'+(i===0?' on':''); d.textContent=label; d.dataset.c=id;
+  d.onclick=()=>{ curCat=id; [...catsEl.children].forEach(x=>x.classList.toggle('on', x===d)); buildClipList(); }; catsEl.appendChild(d); });
+
+const listEl=document.getElementById('clipList');
+function buildClipList(){
+  listEl.innerHTML='';
+  const q=curQ.toLowerCase();
+  const items = catalog.filter(c=>actions[c.name])
+    .filter(c=>curCat==='all' || c.layerName===curCat)
+    .filter(c=>!q || c.name.toLowerCase().includes(q));
+  items.forEach(c=>{
+    const d=document.createElement('div'); d.className='clip'; d.dataset.n=c.name;
+    const b=document.createElement('div'); b.textContent=c.name;
+    const t=document.createElement('div'); t.className='t';
+    t.innerHTML = `${c.duration.toFixed(2)}s ${c.bound?'<span class="bound">bound</span>':''}${c.rootMotion==='RootT'?' <span class="bound" style="color:var(--acc2);border-color:var(--acc2)">RM</span>':''}`;
+    d.appendChild(b); d.appendChild(t);
+    d.onclick=()=>playClip(c.name);
+    listEl.appendChild(d);
+  });
+  if(!items.length) listEl.innerHTML='<div class="clip"><div style="color:var(--dim)">no match</div></div>';
+}
+document.getElementById('q').oninput=e=>{curQ=e.target.value; buildClipList();};
+
+const badgeEl=badge;
+function playClip(name){
+  if(!name) return;
+  const inPlace = document.getElementById('inplace').checked;
+  const action = (inPlace ? (actionsIP[name] || actions[name]) : actions[name]);
+  if(!action) return;
+  if(curAction) curAction.stop();
+  curAction = action; curAction.reset();
+  curAction.setLoop(document.getElementById('loop').checked ? THREE.LoopRepeat : THREE.LoopOnce);
+  curAction.timeScale = speed; curAction.play();
+  paused=false; document.getElementById('bPlay').textContent='⏸ pause';
+  const meta=byName[name]||{};
+  const rm = meta.rootMotion==='RootT' && !inPlace;
+  badgeEl.textContent = name + (meta.layerName? ` · ${meta.layerName}${meta.state? ' / '+meta.state:''}` : '') + (rm ? ' · RM' : '');
+  [...listEl.children].forEach(el=>el.classList.toggle('cur', el.dataset.n===name));
+  const cur=[...listEl.children].find(el=>el.dataset.n===name);
+  if(cur) cur.scrollIntoView({block:'nearest'});
+}
+document.getElementById('bPlay').onclick=()=>{ if(!curAction) return; paused=!paused; curAction.paused=paused; document.getElementById('bPlay').textContent=paused?'▶ play':'⏸ pause'; };
+function step(dir){ const items=[...listEl.children].filter(el=>actions[el.dataset.n]); const i=items.findIndex(el=>el.dataset.n===(curAction?curAction.getClip().name:'')); const nx=items[(i+dir+items.length)%items.length]; if(nx) playClip(nx.dataset.n); }
+document.getElementById('bNext').onclick=()=>step(1);
+document.getElementById('bPrev').onclick=()=>step(-1);
+document.getElementById('speed').oninput=e=>{ speed=+e.target.value; document.getElementById('speedV').textContent=speed.toFixed(2)+'×'; if(curAction) curAction.timeScale=speed; };
+document.getElementById('loop').onchange=e=>{ if(curAction) curAction.setLoop(e.target.checked?THREE.LoopRepeat:THREE.LoopOnce); };   // live — no restart
+document.getElementById('inplace').onchange=()=>{ if(curAction){ const n=curAction.getClip().name; const t=curAction.time; playClip(n); curAction.time=Math.min(t, curAction.getClip().duration-0.001); mixer.update(0); } };
+
+/* display toggles */
+document.getElementById('skel').onchange=e=>{ if(e.target.checked && !skel){ skel=new THREE.SkeletonHelper(model); scene.add(skel);} if(!e.target.checked && skel){ scene.remove(skel); skel=null; } };
+document.getElementById('wire').onchange=e=>{ meshList.forEach(m=>{ (Array.isArray(m.material)?m.material:[m.material]).forEach(mm=>mm.wireframe=e.target.checked); }); };
+document.getElementById('grid').onchange=e=>{ grid.visible=e.target.checked; };
+document.getElementById('rot').onchange=e=>{ rotating=e.target.checked; };
+
+/* suit swap — only the material slot the game's own suit system may replace
+   (glTF material extras.suitSlot = the body-suit 'Advanced' material; three's
+   GLTFLoader maps glTF extras to material.userData). Bag, wings and gallery
+   models keep their own materials. Swapped textures load with flipY=false and
+   sRGB, matching the glTF convention of the embedded atlas. */
+const suitsEl=document.getElementById('suits');
+let curSuit=SUITS[0];
+const texLoader=new THREE.TextureLoader();
+function applySuit(name){
+  curSuit=name;
+  if(!model){ pendingSuit=name; [...suitsEl.children].forEach(el=>el.classList.toggle('on', el.dataset.s===name)); return 0; }   // model still loading — remember and apply on load
+  const path='./assets/suits/'+name+'.png';
+  const tex = suitTexCache[name] || (suitTexCache[name]=texLoader.load(path, t=>{ t.colorSpace=THREE.SRGBColorSpace; t.flipY=false; t.needsUpdate=true; }));
+  tex.colorSpace=THREE.SRGBColorSpace; tex.flipY=false;
+  let n=0;
+  model && model.traverse(o=>{ if(o.isMesh && o.material && o.material.userData && o.material.userData.suitSlot){ o.material.map=tex; o.material.needsUpdate=true; n++; } });
+  [...suitsEl.children].forEach(el=>el.classList.toggle('on', el.dataset.s===name));
+  return n;
+}
+SUITS.forEach(s=>{
+  const d=document.createElement('div'); d.className='suit'+(s===curSuit?' on':''); d.dataset.s=s;
+  const img=document.createElement('img'); img.loading='lazy'; img.alt=s+' suit texture'; img.src='./assets/suits/'+s+'.png';
+  d.appendChild(img); const cap=document.createElement('div'); cap.textContent=s.replace(/_.*$/,''); d.appendChild(cap);
+  d.onclick=()=>applySuit(s);
+  suitsEl.appendChild(d);
+});
+document.getElementById('suitNote').textContent =
+  EXCLUDED.length + ' other suit textures excluded: in the game every shop suit is a whole-mesh swap with its own UV layout (verified across all 273 meshes in the bundles) — forcing them onto this mesh would mispaint the suit. Bag and wings keep their own materials.';
+
+/* ---------- gallery ---------- */
+let curMCat='all', curMQ='';
+const galEl=document.getElementById('gallery');
+document.querySelectorAll('#mcats .chip').forEach(d=>d.onclick=()=>{ curMCat=d.dataset.c; document.querySelectorAll('#mcats .chip').forEach(x=>x.classList.toggle('on',x===d)); buildGallery(); });
+document.getElementById('mq').oninput=e=>{curMQ=e.target.value.toLowerCase(); buildGallery();};
+let curModel=null;
+function buildGallery(){
+  galEl.innerHTML='';
+  DATA.models.filter(m=>curMCat==='all'||m.cat===curMCat).filter(m=>!curMQ||m.name.toLowerCase().includes(curMQ))
+  .forEach(m=>{
+    const d=document.createElement('div'); d.className='card';
+    d.innerHTML=`<b>${m.name}</b><span>${m.cat} · ${m.kb} KB${m.tex?` · ${m.tex}`:' · procedural'}</span>`;
+    d.onclick=()=>loadModelFile(m);
+    galEl.appendChild(d);
+  });
+}
+function loadModelFile(m){
+  if(curModel){ scene.remove(curModel); curModel=null; }
+  if(mixer){ mixer.stopAllAction(); }
+  if(model) model.visible=false;
+  if(skel) skel.visible=false;                    // skeleton lines belong to the player rig, not the gallery model
+  const wireOn = document.getElementById('wire').checked;
+  loader.load(m.file, g=>{
+    curModel=g.scene; scene.add(curModel);
+    // center & frame
+    const bb=new THREE.Box3().setFromObject(curModel);
+    const size=bb.getSize(new THREE.Vector3()), c=bb.getCenter(new THREE.Vector3());
+    const sc=1.6/Math.max(size.x,size.y,size.z,1e-9); curModel.scale.setScalar(sc);
+    curModel.position.set(-c.x*sc, -bb.min.y*sc, -c.z*sc);
+    const h=Math.max(size.y*sc, 0.05);
+    camTarget.set(0, 0.55*h, 0); dist=Math.max(2.5, 2.6*Math.max(size.x,size.z)*sc); applyCam();
+    badgeEl.textContent=m.name+' · '+m.kb+' KB';
+    curModel.traverse(o=>{ if(o.isMesh){ o.material = o.material.clone(); meshList.push(o); (Array.isArray(o.material)?o.material:[o.material]).forEach(mm=>mm.wireframe=wireOn); } });
+  }, (p)=>{ if(p.total && p.loaded<p.total) badgeEl.textContent = 'loading '+m.name+' — '+((p.loaded/p.total*100)|0)+'%'; }, ()=>{ badgeEl.textContent='failed to load '+m.name; });
+}
+/* returning to the player: clicking a clip re-shows the player */
+const _origPlay=playClip;
+playClip=function(name){ if(model) model.visible=true; if(curModel){ scene.remove(curModel); curModel=null; } meshList=playerMeshes.slice(); if(skel) skel.visible=true; _origPlay(name); };
+
+buildGallery();
+loadPlayer();
+
+/* ---------- catalog table ---------- */
+function buildCatalog(){
+  const tb=document.querySelector('#catTable tbody');
+  tb.innerHTML='';
+  DATA.clips.forEach(c=>{
+    const tr=document.createElement('tr');
+    tr.innerHTML=`<td>${c.name}</td><td>${c.duration.toFixed(2)}s</td>`+
+      `<td>${c.layerName||'–'}</td><td>${c.state||'–'}</td>`+
+      `<td>${c.bound?'✔':''}</td><td>${c.quality==='ik'?'IK + muscle':(c.quality==='uar'?'muscle→bones (Avatar)':(c.quality==='non-character'?'<i>non-character</i>':(c.quality||'muscle')))}</td>`;
+    const td=document.createElement('td');
+    if(actions[c.name]){
+      const b=document.createElement('button'); b.className='small'; b.textContent='▶ play';
+      b.onclick=()=>{ playClip(c.name); document.getElementById('viewer').scrollIntoView({behavior:'smooth'}); };
+      td.appendChild(b);
+    }
+    tr.appendChild(td);
+    tb.appendChild(tr);
+  });
+}
+buildCatalog();
+/* expose for automation/tests */
+Object.assign(window, { playClip, applySuit, loadModelFile, __data: DATA,
+  __getMeshes:()=>meshList, __getModel:()=>model, __scene:scene, __getMixer:()=>mixer,
+  __renderer:renderer, __cam:cam, __curActionRef:()=>curAction, __getActions:()=>({ full: actions, inPlace: actionsIP }),
+  __setCam:(y,h,d)=>{ yaw=y; height=h; dist=d; applyCam(); },
+  __ikLastError:()=>ikLastError, __applyIK:(n,t)=>applyIK(n,t), __ikReady:()=>!!IK_DATA });
+</script>
+</body>
+</html>
