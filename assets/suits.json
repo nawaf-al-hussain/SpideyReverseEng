@@ -1,0 +1,88 @@
+{
+ "reference": {
+  "playerMesh": "Spider Fuser (2998 verts, material Advanced)",
+  "evidence": "All 273 meshes with UV0 data in the game bundles were fingerprinted; only the player mesh shares its own UV layout. Each shop suit is a whole-mesh swap with its own UV layout (DummyFuser 11067 verts, JacksonFuser 6018, HomeMade 7007, Zapster 7305, ...)."
+ },
+ "suits": [
+  {
+   "name": "AdvancedSuit",
+   "normalMap": "AdvancedSuit_N",
+   "uvFit": 1.0,
+   "default": true
+  }
+ ],
+ "excluded": [
+  {
+   "name": "AgentFuser_D",
+   "reason": "no player-UV mesh \u2014 authored for another rig; forcing it onto the player mispaints the suit"
+  },
+  {
+   "name": "BaggyFit_AtlasD",
+   "reason": "shop suit \"Hood Fuser\" is a whole-mesh swap (its own mesh + UVs); texture does not fit the player mesh"
+  },
+  {
+   "name": "DamagedSuit",
+   "reason": "no player-UV mesh \u2014 authored for another rig; forcing it onto the player mispaints the suit"
+  },
+  {
+   "name": "DummyFuser_F",
+   "reason": "shop suit \"Dummy Fuser\": its own mesh has 11067 verts and a different UV layout"
+  },
+  {
+   "name": "FuserClaus_D",
+   "reason": "shop suit \"Fuser Claus\": its own mesh (\"Fuser Claus\", 4507 verts) has a different UV layout"
+  },
+  {
+   "name": "HighBolt_D",
+   "reason": "shop suit \"High Bolt\": its own mesh (3167 verts) has a different UV layout"
+  },
+  {
+   "name": "Homemade_D",
+   "reason": "shop suit \"HomeMade\": its own mesh (7007 verts) has a different UV layout"
+  },
+  {
+   "name": "JackoFuser_D",
+   "reason": "shop suit \"Jack O'Fuser\": its own mesh has a different UV layout"
+  },
+  {
+   "name": "JacksonFuser",
+   "reason": "shop suit \"Jackson Fuser\": its own mesh (6018 verts) has a different UV layout"
+  },
+  {
+   "name": "Mr.Fuser_D",
+   "reason": "shop suit \"Mr.Fuser\": its own mesh (12044 verts) has a different UV layout"
+  },
+  {
+   "name": "MutatedBody",
+   "reason": "no player-UV mesh \u2014 authored for another rig; forcing it onto the player mispaints the suit"
+  },
+  {
+   "name": "PolyFuser",
+   "reason": "shop suit \"Poly Fuser\": its own mesh has a different UV layout"
+  },
+  {
+   "name": "PrototypeSuit",
+   "reason": "no player-UV mesh \u2014 authored for another rig; forcing it onto the player mispaints the suit"
+  },
+  {
+   "name": "ShockWave_D",
+   "reason": "shop suit \"ShockWave\": its own mesh has a different UV layout"
+  },
+  {
+   "name": "SpectacularFuser",
+   "reason": "shop suit \"Spectacular Fuser\": its own mesh has a different UV layout"
+  },
+  {
+   "name": "Spikey_D",
+   "reason": "shop suit \"Spikey\": its own mesh (8837 verts) has a different UV layout"
+  },
+  {
+   "name": "Undies",
+   "reason": "shop suit \"Underwear\": its own mesh (\"Undies_Fuser\", 5763 verts) has a different UV layout"
+  },
+  {
+   "name": "Zapster_D",
+   "reason": "shop suit \"Zapster\": its own mesh (7305 verts) has a different UV layout"
+  }
+ ]
+}

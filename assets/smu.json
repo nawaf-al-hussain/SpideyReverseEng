@@ -1,0 +1,1133 @@
+{
+ "generated": "smu pack staged from Spider-Man Unlimited - Models.zip (100 models, Models Resource rips, Clown001 biped rigs)",
+ "counts": {
+  "Playable Characters": 64,
+  "Spider-Man Variants": 36
+ },
+ "models": [
+  {
+   "name": "Adriana _Ana_ Soria",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Adriana_Ana_Soria/",
+   "dae": "Ana Soria.dae",
+   "tex": "Adriana_Soria_D.png",
+   "kb": 2257,
+   "files": [
+    "Adriana_Soria_D.png"
+   ]
+  },
+  {
+   "name": "Agent Anti-Venom",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Agent_Anti-Venom/",
+   "dae": "Agent Anti-Venom.dae",
+   "tex": "Agent_Anti_Venom_D.png",
+   "kb": 1824,
+   "files": [
+    "Agent_Anti_Venom_D.png"
+   ]
+  },
+  {
+   "name": "Agent Venom",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Agent_Venom/",
+   "dae": "Agent Venom.dae",
+   "tex": "Spiderman_AgentV_D.png",
+   "kb": 1946,
+   "files": [
+    "Spiderman_AgentV_D.png"
+   ]
+  },
+  {
+   "name": "Agent Venom (Flash Thompson Unmasked)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Agent_Venom_Flash_Thompson_Unmasked/",
+   "dae": "Agent Venom (Flash Thompson Unmasked).dae",
+   "tex": "FlashThompson_unmasked_D.png",
+   "kb": 2106,
+   "files": [
+    "FlashThompson_unmasked_D.png"
+   ]
+  },
+  {
+   "name": "Agony (Spider-Man)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Agony_Spider-Man/",
+   "dae": "Agony.dae",
+   "tex": "Agony_D.png",
+   "kb": 1816,
+   "files": [
+    "Agony_D.png"
+   ]
+  },
+  {
+   "name": "Alistair Smythe",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Alistair_Smythe/",
+   "dae": "Alistair Smythe.dae",
+   "tex": "Alistaire_Smythe_D.png",
+   "kb": 1858,
+   "files": [
+    "Alistaire_Smythe_D.png"
+   ]
+  },
+  {
+   "name": "All-New Agent Venom",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/All-New_Agent_Venom/",
+   "dae": "All-New Agent Venom.dae",
+   "tex": "All_new_agent_venom_D.png",
+   "kb": 1798,
+   "files": [
+    "All_new_agent_venom_D.png"
+   ]
+  },
+  {
+   "name": "Anansi the Spider God",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Anansi_the_Spider_God/",
+   "dae": "Anansi the Spider God.dae",
+   "tex": "SpidermanGod_D.png",
+   "kb": 1873,
+   "files": [
+    "SpidermanGod_D.png"
+   ]
+  },
+  {
+   "name": "Ancient Venom",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Ancient_Venom/",
+   "dae": "Ancient Venom.dae",
+   "tex": "AncientVenom_D.png",
+   "kb": 2180,
+   "files": [
+    "AncientVenom_D.png"
+   ]
+  },
+  {
+   "name": "Annie Parker",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Annie_Parker/",
+   "dae": "Annie Parker.dae",
+   "tex": "AnnieParker_D.png",
+   "kb": 968,
+   "files": [
+    "AnnieParker_D.png"
+   ]
+  },
+  {
+   "name": "Anti-Venom",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Anti-Venom/",
+   "dae": "Anti-Venom.dae",
+   "tex": "Anti_venom_D_alpha.png",
+   "kb": 3892,
+   "files": [
+    "Anti_venom_D.png",
+    "Anti_venom_D_alpha.png"
+   ]
+  },
+  {
+   "name": "Arachno-Man",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Arachno-Man/",
+   "dae": "Arachno-Man.dae",
+   "tex": "ArachnoMan_D.png",
+   "kb": 1516,
+   "files": [
+    "ArachnoMan_D.png"
+   ]
+  },
+  {
+   "name": "Arana",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Arana/",
+   "dae": "Ara\u00f1a.dae",
+   "tex": "Arana_gymnast_D.png",
+   "kb": 2207,
+   "files": [
+    "Arana_gymnast_D.png"
+   ]
+  },
+  {
+   "name": "Baal",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Baal/",
+   "dae": "Baal.dae",
+   "tex": "Baal_D.png",
+   "kb": 1348,
+   "files": [
+    "Baal_D.png"
+   ]
+  },
+  {
+   "name": "Betty Brant (Spider-Girl)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Betty_Brant_Spider-Girl/",
+   "dae": "Betty Brant (Spider-Girl).dae",
+   "tex": "BettyBrant_D_alpha.png",
+   "kb": 3614,
+   "files": [
+    "BettyBrant_D.png",
+    "BettyBrant_D_alpha.png"
+   ]
+  },
+  {
+   "name": "Black Cat",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Black_Cat/",
+   "dae": "Black Cat.dae",
+   "tex": "BlackCat_D.png",
+   "kb": 1765,
+   "files": [
+    "BlackCat_D.png"
+   ]
+  },
+  {
+   "name": "Black Cat (Inkling)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Black_Cat_Inkling/",
+   "dae": "Black Cat (Inkling).dae",
+   "tex": "BlackCatVenom_D.png",
+   "kb": 1931,
+   "files": [
+    "BlackCatVenom_D.png"
+   ]
+  },
+  {
+   "name": "Black Suit Kraven",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Black_Suit_Kraven/",
+   "dae": "Black Suit Kraven.dae",
+   "tex": "Kraven_D.png",
+   "kb": 1777,
+   "files": [
+    "Kraven_D.png"
+   ]
+  },
+  {
+   "name": "Black Suit Spider-Girl",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Black_Suit_Spider-Girl/",
+   "dae": "Black Suit Spider-Girl.dae",
+   "tex": "BlackSuit_SpiderGirl_D.png",
+   "kb": 1223,
+   "files": [
+    "BlackSuit_SpiderGirl_D.png"
+   ]
+  },
+  {
+   "name": "Black Suit Swiney-Girl",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Black_Suit_Swiney-Girl/",
+   "dae": "Black Suit Swiney-Girl.dae",
+   "tex": "Black_Suit_Swiney_Girl_D.png",
+   "kb": 557,
+   "files": [
+    "Black_Suit_Swiney_Girl_D.png"
+   ]
+  },
+  {
+   "name": "Black Tarantula",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Black_Tarantula/",
+   "dae": "Black Tarantula.dae",
+   "tex": "Black_Tarantula_D.png",
+   "kb": 1561,
+   "files": [
+    "Black_Tarantula_D.png"
+   ]
+  },
+  {
+   "name": "Blood Spider",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Blood_Spider/",
+   "dae": "Blood Spider.dae",
+   "tex": "SpidermanBlood_D.png",
+   "kb": 1738,
+   "files": [
+    "SpidermanBlood_D.png"
+   ]
+  },
+  {
+   "name": "Blood Spider (Modern)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Blood_Spider_Modern/",
+   "dae": "Blood Spider (Modern).dae",
+   "tex": "MichaelBingham_D.png",
+   "kb": 1797,
+   "files": [
+    "MichaelBingham_D.png"
+   ]
+  },
+  {
+   "name": "Bombshell",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Bombshell/",
+   "dae": "Bombshell.dae",
+   "tex": "Lana_Baumgartner_D.png",
+   "kb": 1782,
+   "files": [
+    "Lana_Baumgartner_D.png"
+   ]
+  },
+  {
+   "name": "Buzz",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Buzz/",
+   "dae": "Buzz.dae",
+   "tex": "Buzz_D.png",
+   "kb": 1683,
+   "files": [
+    "Buzz_D.png"
+   ]
+  },
+  {
+   "name": "Carlie Cooper (Spider Island)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Carlie_Cooper_Spider_Island/",
+   "dae": "Carlie Cooper (Spider Island).dae",
+   "tex": "CarlieSpiderIsland_D.png",
+   "kb": 1834,
+   "files": [
+    "CarlieSpiderIsland_D.png"
+   ]
+  },
+  {
+   "name": "Carnage",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Carnage/",
+   "dae": "Carnage.dae",
+   "tex": "Carnage_D.png",
+   "kb": 1185,
+   "files": [
+    "Carnage_D.png"
+   ]
+  },
+  {
+   "name": "Carnage (Venomverse)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Carnage_Venomverse/",
+   "dae": "Carnage (Venomverse).dae",
+   "tex": "Venom_verse_carnage_D.png",
+   "kb": 2077,
+   "files": [
+    "Venom_verse_carnage_D.png"
+   ]
+  },
+  {
+   "name": "Classic Spider-Woman",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Classic_Spider-Woman/",
+   "dae": "Classic Spider-Woman.dae",
+   "tex": "SpiderWoman_D.png",
+   "kb": 1566,
+   "files": [
+    "SpiderWomanWings_D_alpha.png",
+    "SpiderWoman_D.png"
+   ]
+  },
+  {
+   "name": "Cyber Scarlet Spider",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Cyber_Scarlet_Spider/",
+   "dae": "Cyber Scarlet Spider.dae",
+   "tex": "Spiderman_ScarletJoe_D.png",
+   "kb": 1582,
+   "files": [
+    "Spiderman_ScarletJoe_D.png"
+   ]
+  },
+  {
+   "name": "Dead Aim",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Dead_Aim/",
+   "dae": "Dead Aim.dae",
+   "tex": "DeadAim_D.png",
+   "kb": 1829,
+   "files": [
+    "DeadAim_D.png"
+   ]
+  },
+  {
+   "name": "Deathstorm",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Deathstorm/",
+   "dae": "Deathstorm.dae",
+   "tex": "GabrielGant_D_alpha.png",
+   "kb": 3826,
+   "files": [
+    "GabrielGant_D.png",
+    "GabrielGant_D_alpha.png"
+   ]
+  },
+  {
+   "name": "Devil Spider II",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Devil_Spider_II/",
+   "dae": "Devil Spider Ii.dae",
+   "tex": "DevilSpider_D.png",
+   "kb": 1458,
+   "files": [
+    "DevilSpider_D.png"
+   ]
+  },
+  {
+   "name": "Exoskeleton Arana",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Exoskeleton_Arana/",
+   "dae": "Exoskeleton Ara\u00f1a.dae",
+   "tex": "Arana_D.png",
+   "kb": 1909,
+   "files": [
+    "Arana_D.png"
+   ]
+  },
+  {
+   "name": "Ezekiel",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Ezekiel/",
+   "dae": "Ezekiel.dae",
+   "tex": "Ezekiel_D.png",
+   "kb": 1678,
+   "files": [
+    "Ezekiel_D.png"
+   ]
+  },
+  {
+   "name": "Father Spider",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Father_Spider/",
+   "dae": "Father Spider.dae",
+   "tex": "FatherSpider_D.png",
+   "kb": 1727,
+   "files": [
+    "FatherSpider_D.png"
+   ]
+  },
+  {
+   "name": "Flipside",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Flipside/",
+   "dae": "Flipside.dae",
+   "tex": "Flipside_D.png",
+   "kb": 1680,
+   "files": [
+    "Flipside_D.png"
+   ]
+  },
+  {
+   "name": "Guardian (Spider-Clone)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Guardian_Spider-Clone/",
+   "dae": "Guardian (Spider-Clone).dae",
+   "tex": "Guardian_D.png",
+   "kb": 1875,
+   "files": [
+    "Guardian_D.png"
+   ]
+  },
+  {
+   "name": "Gwenom",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Gwenom/",
+   "dae": "Gwenom.dae",
+   "tex": "Gwenom_D_alpha.png",
+   "kb": 3258,
+   "files": [
+    "Gwenom_D.png",
+    "Gwenom_D_alpha.png"
+   ]
+  },
+  {
+   "name": "Hammerhead (Inkling)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Hammerhead_Inkling/",
+   "dae": "Hammerhead (Inkling).dae",
+   "tex": "hummerhead_D.png",
+   "kb": 1464,
+   "files": [
+    "hummerhead_D.png"
+   ]
+  },
+  {
+   "name": "Helix (Rafael Carago)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Helix_Rafael_Carago/",
+   "dae": "Helix (Rafael Carago).dae",
+   "tex": "Rafael_Carago_D.png",
+   "kb": 1872,
+   "files": [
+    "Rafael_Carago_D.png"
+   ]
+  },
+  {
+   "name": "Hunter Arana (Anya Corazon)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Hunter_Arana_Anya_Corazon/",
+   "dae": "Hunter Ara\u00f1a (Anya Corazon).dae",
+   "tex": "HunterArana_D.png",
+   "kb": 1525,
+   "files": [
+    "HunterArana_D.png"
+   ]
+  },
+  {
+   "name": "Ichor",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Ichor/",
+   "dae": "Ichor.dae",
+   "tex": "Ichor_D.png",
+   "kb": 2040,
+   "files": [
+    "Ichor_D.png"
+   ]
+  },
+  {
+   "name": "Iguana",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Iguana/",
+   "dae": "Iguana.dae",
+   "tex": "Iguana_D.png",
+   "kb": 2153,
+   "files": [
+    "Iguana_D.png"
+   ]
+  },
+  {
+   "name": "J. Jonah Jameson",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/J_Jonah_Jameson/",
+   "dae": "J. Jonah Jameson.dae",
+   "tex": "Jonah_Mutant_D.png",
+   "kb": 1688,
+   "files": [
+    "Jonah_Mutant_D.png"
+   ]
+  },
+  {
+   "name": "Jessica Drew",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Jessica_Drew/",
+   "dae": "Jessica Drew.dae",
+   "tex": "Jessica_Drew_D_alpha.png",
+   "kb": 3209,
+   "files": [
+    "Jessica_Drew_D.png",
+    "Jessica_Drew_D_alpha.png"
+   ]
+  },
+  {
+   "name": "Knull",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Knull/",
+   "dae": "Knull.dae",
+   "tex": "Knull_D_alpha.png",
+   "kb": 4559,
+   "files": [
+    "Knull_D.png",
+    "Knull_D_alpha.png"
+   ]
+  },
+  {
+   "name": "Lady Spider",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Lady_Spider/",
+   "dae": "Lady Spider.dae",
+   "tex": "SpidergirlSteamPunk_D.png",
+   "kb": 1955,
+   "files": [
+    "SpidergirlSteamPunk_D.png"
+   ]
+  },
+  {
+   "name": "Lasher",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Lasher/",
+   "dae": "Lasher.dae",
+   "tex": "Lasher_D.png",
+   "kb": 1455,
+   "files": [
+    "Lasher_D.png"
+   ]
+  },
+  {
+   "name": "Lasher (Cell-12)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Lasher_Cell-12/",
+   "dae": "Lasher (Cell-12).dae",
+   "tex": "Lasher_Cell_D.png",
+   "kb": 1817,
+   "files": [
+    "Lasher_Cell_D.png"
+   ]
+  },
+  {
+   "name": "Little Venom",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Little_Venom/",
+   "dae": "Little Venom.dae",
+   "tex": "Small_ed_brook_D.png",
+   "kb": 1582,
+   "files": [
+    "Small_ed_brook_D.png"
+   ]
+  },
+  {
+   "name": "Mac Gargan (Inkling)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Mac_Gargan_Inkling/",
+   "dae": "Mac Gargan (Inkling).dae",
+   "tex": "Mac_Gargan_D.png",
+   "kb": 1941,
+   "files": [
+    "Mac_Gargan_D.png"
+   ]
+  },
+  {
+   "name": "Madame Web",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Madame_Web/",
+   "dae": "Madame Web.dae",
+   "tex": "MadamWeb_D.png",
+   "kb": 1459,
+   "files": [
+    "MadamWeb_D.png"
+   ]
+  },
+  {
+   "name": "Mangaverse Black Cat",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Mangaverse_Black_Cat/",
+   "dae": "Mangaverse Black Cat.dae",
+   "tex": "Mangaverse_Black_Cat_D_alpha.png",
+   "kb": 3656,
+   "files": [
+    "Mangaverse_Black_Cat_D.png",
+    "Mangaverse_Black_Cat_D_alpha.png"
+   ]
+  },
+  {
+   "name": "Mangaverse Spider-Woman",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Mangaverse_Spider-Woman/",
+   "dae": "Mangaverse Spider-Woman.dae",
+   "tex": "MangaverseGirl_D.png",
+   "kb": 2120,
+   "files": [
+    "MangaverseGirl_D.png"
+   ]
+  },
+  {
+   "name": "Mania",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Mania/",
+   "dae": "Mania.dae",
+   "tex": "Mania_D.png",
+   "kb": 1975,
+   "files": [
+    "Mania_D.png"
+   ]
+  },
+  {
+   "name": "Maniac (Lee Price)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Maniac_Lee_Price/",
+   "dae": "Maniac (Lee Price).dae",
+   "tex": "Maniac_D.png",
+   "kb": 1764,
+   "files": [
+    "Maniac_D.png"
+   ]
+  },
+  {
+   "name": "Mary Jane (Spider Island)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Mary_Jane_Spider_Island/",
+   "dae": "Mary Jane (Spider Island).dae",
+   "tex": "MJ_Sexy_D.png",
+   "kb": 1498,
+   "files": [
+    "MJ_Sexy_D.png"
+   ]
+  },
+  {
+   "name": "Mary Jane In A Regent Power Suit",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Mary_Jane_In_A_Regent_Power_Suit/",
+   "dae": "Mary Jane In A Regent Power Suit.dae",
+   "tex": "MJ_Regent_Power_Suit_D.png",
+   "kb": 2337,
+   "files": [
+    "MJ_Regent_Power_Suit_D.png"
+   ]
+  },
+  {
+   "name": "Spider-Gwen",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Spider-Gwen/",
+   "dae": "spidergwen.dae",
+   "tex": "SpidermanGwen_N.png",
+   "kb": 1466,
+   "files": [
+    "SpidermanGwen_D.png",
+    "SpidermanGwen_N.png",
+    "shadowRamp_gwen.png"
+   ]
+  },
+  {
+   "name": "Spider-Gwen (Gwen Stacy Unmasked)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Spider-Gwen_Gwen_Stacy_Unmasked/",
+   "dae": "spidergwen2.dae",
+   "tex": "GwenStacy_unmasked_ShadowRamp.png",
+   "kb": 1311,
+   "files": [
+    "GwenStacy_unmasked_D.png",
+    "GwenStacy_unmasked_N.png",
+    "GwenStacy_unmasked_ShadowRamp.png"
+   ]
+  },
+  {
+   "name": "Spider-Ham",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Spider-Ham/",
+   "dae": "spiderham.dae",
+   "tex": "SpiderHam_shadowRamp.png",
+   "kb": 1086,
+   "files": [
+    "SpiderHam_D.png",
+    "SpiderHam_N.png",
+    "SpiderHam_shadowRamp.png"
+   ]
+  },
+  {
+   "name": "Spider-Man (Homecoming)",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Spider-Man_Homecoming/",
+   "dae": "spidermanhomecoming.dae",
+   "tex": "SpiderManHomecoming_ShadowRamp.png",
+   "kb": 1636,
+   "files": [
+    "SpiderManHomecoming_D.png",
+    "SpiderManHomecoming_N.png",
+    "SpiderManHomecoming_ShadowRamp.png"
+   ]
+  },
+  {
+   "name": "Spider-Venom",
+   "cat": "Playable Characters",
+   "dir": "assets/smu_models/Spider-Venom/",
+   "dae": "spidervenom.dae",
+   "tex": "SpiderVenom_shadowRamp.png",
+   "kb": 1272,
+   "files": [
+    "SpiderVenom_D.png",
+    "SpiderVenom_N.png",
+    "SpiderVenom_shadowRamp.png"
+   ]
+  },
+  {
+   "name": "1602 Spider-Man (Native American _ Peter Parquagh)",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/1602_Spider-Man_Native_American_Peter_Parquagh/",
+   "dae": "1602 Spider-Man.dae",
+   "tex": "Native_american_D.png",
+   "kb": 1989,
+   "files": [
+    "Native_american_D.png"
+   ]
+  },
+  {
+   "name": "Agent Nine (Peter Parker)",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Agent_Nine_Peter_Parker/",
+   "dae": "Agent Nine.dae",
+   "tex": "Agent_nine_D.png",
+   "kb": 1962,
+   "files": [
+    "Agent_nine_D.png"
+   ]
+  },
+  {
+   "name": "Ai Apaec (Spider-Man)",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Ai_Apaec_Spider-Man/",
+   "dae": "Ai Apaec.dae",
+   "tex": "AiApaec_D.png",
+   "kb": 1918,
+   "files": [
+    "AiApaec_D.png"
+   ]
+  },
+  {
+   "name": "All-New Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/All-New_Spider-Man/",
+   "dae": "All-New Spider-Man.dae",
+   "tex": "spiderman_newdesign_D_alpha.png",
+   "kb": 2123,
+   "files": [
+    "spiderman_newdesign_D.png",
+    "spiderman_newdesign_D_alpha.png"
+   ]
+  },
+  {
+   "name": "All-New Spider-Man 2099",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/All-New_Spider-Man_2099/",
+   "dae": "All-New Spider-Man 2099.dae",
+   "tex": "2099_New_D.png",
+   "kb": 1960,
+   "files": [
+    "2099_New_D.png"
+   ]
+  },
+  {
+   "name": "Assassin Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Assassin_Spider-Man/",
+   "dae": "Assassin Spider-Man.dae",
+   "tex": "SpidermanMerc_D.png",
+   "kb": 1302,
+   "files": [
+    "SpidermanMerc_D.png"
+   ]
+  },
+  {
+   "name": "Battle-Damaged Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Battle-Damaged_Spider-Man/",
+   "dae": "Battle-Damaged Spider-Man.dae",
+   "tex": "SpidermanBattleDamaged_D.png",
+   "kb": 1946,
+   "files": [
+    "SpidermanBattleDamaged_D.png"
+   ]
+  },
+  {
+   "name": "Big Time Spider-Man (Sonic)",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Big_Time_Spider-Man_Sonic/",
+   "dae": "Big Time Spider-Man (Sonic).dae",
+   "tex": "SpidermanStealth_Red_D.png",
+   "kb": 1381,
+   "files": [
+    "SpidermanStealth_Red_D.png"
+   ]
+  },
+  {
+   "name": "Big Time Spider-Man (Stealth)",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Big_Time_Spider-Man_Stealth/",
+   "dae": "Big Time Spider-Man (Stealth).dae",
+   "tex": "SpidermanStealth_D.png",
+   "kb": 1389,
+   "files": [
+    "SpidermanStealth_D.png"
+   ]
+  },
+  {
+   "name": "Black Suit Spider-Man (2018)",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Black_Suit_Spider-Man_2018/",
+   "dae": "Black Suit Spider-Man (2018).dae",
+   "tex": "Symbiote_2018_D_wings_alpha.png",
+   "kb": 1556,
+   "files": [
+    "Symbiote_2018_D.png",
+    "Symbiote_2018_D_wings_alpha.png"
+   ]
+  },
+  {
+   "name": "Bullet Points Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Bullet_Points_Spider-Man/",
+   "dae": "Bullet Points Spider-Man.dae",
+   "tex": "SpidermanBulletPoints_D.png",
+   "kb": 1353,
+   "files": [
+    "SpidermanBulletPoints_D.png"
+   ]
+  },
+  {
+   "name": "Bulletproof Spider-Armor",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Bulletproof_Spider-Armor/",
+   "dae": "Bulletproof Spider-Armor.dae",
+   "tex": "SpidermanNewArmor_D.png",
+   "kb": 1818,
+   "files": [
+    "SpidermanNewArmor_D.png"
+   ]
+  },
+  {
+   "name": "Captain Spider",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Captain_Spider/",
+   "dae": "Captain Spider.dae",
+   "tex": "Spiderman_Captain_D_alpha.png",
+   "kb": 4125,
+   "files": [
+    "Spiderman_Captain_D.png",
+    "Spiderman_Captain_D_alpha.png"
+   ]
+  },
+  {
+   "name": "Classic Superior Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Classic_Superior_Spider-Man/",
+   "dae": "Classic Superior Spider-Man.dae",
+   "tex": "SpidermanSuperiorB_D.png",
+   "kb": 1369,
+   "files": [
+    "SpidermanSuperiorB_D.png"
+   ]
+  },
+  {
+   "name": "Clone Hunter Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Clone_Hunter_Spider-Man/",
+   "dae": "Clone Hunter Spider-Man.dae",
+   "tex": "SpidermanQuickChange_D.png",
+   "kb": 1583,
+   "files": [
+    "SpidermanQuickChange_D.png"
+   ]
+  },
+  {
+   "name": "Cosmic Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Cosmic_Spider-Man/",
+   "dae": "Cosmic Spider-Man.dae",
+   "tex": "SpidermanCosmic_D.png",
+   "kb": 1324,
+   "files": [
+    "SpidermanCosmic_D.png"
+   ]
+  },
+  {
+   "name": "Cyborg Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Cyborg_Spider-Man/",
+   "dae": "Cyborg Spider-Man.dae",
+   "tex": "Spiderman_Cyborg_D.png",
+   "kb": 1944,
+   "files": [
+    "Spiderman_Cyborg_D.png"
+   ]
+  },
+  {
+   "name": "Dormammuverse Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Dormammuverse_Spider-Man/",
+   "dae": "Dormammuverse Spider-Man.dae",
+   "tex": "Dorma_D.png",
+   "kb": 1899,
+   "files": [
+    "Dorma_D.png"
+   ]
+  },
+  {
+   "name": "Dr. Aikman Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Dr_Aikman_Spider-Man/",
+   "dae": "Dr. Aikman Spider-Man.dae",
+   "tex": "Spiderman_Aikman_D.png",
+   "kb": 1643,
+   "files": [
+    "Spiderman_Aikman_D.png"
+   ]
+  },
+  {
+   "name": "Dusk",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Dusk/",
+   "dae": "Dusk.dae",
+   "tex": "Black_Char_body.png",
+   "kb": 402,
+   "files": [
+    "Black_Char.png",
+    "Black_Char_body.png"
+   ]
+  },
+  {
+   "name": "Earth X Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Earth_X_Spider-Man/",
+   "dae": "Earth X Spider-Man.dae",
+   "tex": "SpiderEarthX_D.png",
+   "kb": 1561,
+   "files": [
+    "SpiderEarthX_D.png"
+   ]
+  },
+  {
+   "name": "Electro-Proof Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Electro-Proof_Spider-Man/",
+   "dae": "Electro-Proof Spider-Man.dae",
+   "tex": "SpidermanElectroProof_D.png",
+   "kb": 1540,
+   "files": [
+    "SpidermanElectroProof_D.png"
+   ]
+  },
+  {
+   "name": "Ends of the Earth Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Ends_of_the_Earth_Spider-Man/",
+   "dae": "Ends of the Earth Spider-Man.dae",
+   "tex": "SpidermanEOE_D.png",
+   "kb": 1816,
+   "files": [
+    "SpidermanEOE_D.png"
+   ]
+  },
+  {
+   "name": "Fear Itself Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Fear_Itself_Spider-Man/",
+   "dae": "Fear Itself Spider-Man.dae",
+   "tex": "FearItself_D.png",
+   "kb": 2111,
+   "files": [
+    "FearItself_D.png"
+   ]
+  },
+  {
+   "name": "Future Foundation Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Future_Foundation_Spider-Man/",
+   "dae": "Future Foundation Spider-Man.dae",
+   "tex": "SpidermanFan4_D.png",
+   "kb": 1182,
+   "files": [
+    "SpidermanFan4_D.png"
+   ]
+  },
+  {
+   "name": "Ghost Spider",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Ghost_Spider/",
+   "dae": "Ghost Spider.dae",
+   "tex": "SpidermanGhost_D.png",
+   "kb": 1545,
+   "files": [
+    "SpidermanGhost_D.png"
+   ]
+  },
+  {
+   "name": "Hornet",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Hornet/",
+   "dae": "Hornet.dae",
+   "tex": "SpidermanHornet_D.png",
+   "kb": 1646,
+   "files": [
+    "SpidermanHornet_D.png"
+   ]
+  },
+  {
+   "name": "House of M Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/House_of_M_Spider-Man/",
+   "dae": "House of M Spider-Man.dae",
+   "tex": "SpidermanHouseM_D.png",
+   "kb": 1581,
+   "files": [
+    "SpidermanHouseM_D.png"
+   ]
+  },
+  {
+   "name": "Iron Spider",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Iron_Spider/",
+   "dae": "Iron Spider.dae",
+   "tex": "SpidermanIron_D.png",
+   "kb": 1418,
+   "files": [
+    "SpidermanIron_D.png"
+   ]
+  },
+  {
+   "name": "Iron Spider (Infinity War)",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Iron_Spider_Infinity_War/",
+   "dae": "Iron Spider (Infinity War).dae",
+   "tex": "IronSpiderNew_light.png",
+   "kb": 5260,
+   "files": [
+    "IronSpiderNew_D.png",
+    "IronSpiderNew_light.png"
+   ]
+  },
+  {
+   "name": "Iron Spider -- Battle Mode (Infinity War)",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Iron_Spider_--_Battle_Mode_Infinity_War/",
+   "dae": "Iron Spider -- Battle Mode (Infinity War).dae",
+   "tex": "IronSpiderNew_light.png",
+   "kb": 2138,
+   "files": [
+    "IronSpiderNewWithTentackles_D.png",
+    "IronSpiderNew_light.png"
+   ]
+  },
+  {
+   "name": "Kung Fu Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Kung_Fu_Spider-Man/",
+   "dae": "Kung Fu Spider-Man.dae",
+   "tex": "Kung_FU_D.png",
+   "kb": 1539,
+   "files": [
+    "Kung_FU_D.png"
+   ]
+  },
+  {
+   "name": "Last Stand Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Last_Stand_Spider-Man/",
+   "dae": "Last Stand Spider-Man.dae",
+   "tex": "SpidermanLastStand_D.png",
+   "kb": 1532,
+   "files": [
+    "SpidermanLastStand_D.png"
+   ]
+  },
+  {
+   "name": "Lizard-Spider",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Lizard-Spider/",
+   "dae": "Lizard-Spider.dae",
+   "tex": "lizard_D.png",
+   "kb": 1826,
+   "files": [
+    "lizard_D.png"
+   ]
+  },
+  {
+   "name": "Mace",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Mace/",
+   "dae": "Mace.dae",
+   "tex": "Mace_D.png",
+   "kb": 1759,
+   "files": [
+    "Mace_D.png"
+   ]
+  },
+  {
+   "name": "Mangaverse Spider-Man",
+   "cat": "Spider-Man Variants",
+   "dir": "assets/smu_models/Mangaverse_Spider-Man/",
+   "dae": "Mangaverse Spider-Man.dae",
+   "tex": "SpidermanManga_D.png",
+   "kb": 1664,
+   "files": [
+    "SpidermanManga_D.png"
+   ]
+  }
+ ]
+}
