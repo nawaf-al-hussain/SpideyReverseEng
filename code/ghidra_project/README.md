@@ -18,7 +18,88 @@ ChallengeCheckpoint, DamageProp, ObjectiveData and the GUPS/ProtectedPlayerPrefs
 save wrappers. Call sites inside the bodies are annotated with the recovered
 method names (`il2cpp_Class__Method`), so the logic reads without the binary.
 
+## Second export batch (2027-01-01) — 230 methods, 34 classes
+
+Every `Fuser*` class the first batch had not exported, produced with Route A
+below. Directories for nested classes are name-sanitized
+(`FuserCombat.<DashToEnemy>d__35` → `FuserCombat._DashToEnemy_d_35`).
+
+| Directory | Methods | Role |
+| --- | --- | --- |
+| `FuserMovement` | 19 | **The ground/air movement model** — `UpdateMovement` (speed selection Jog/Sprint/Swim by state, rotation, the animator `Speed`/`Lean` parameters, landing), `Jump`/`SmallJump`/`SuddenJump`/`JumpReset`/`JumpHoldReset`, `UpdateForce`, `UpdateAir`, `UpdateFallTimer`, `UpdateOverall`, `SetGravity`, the `Force*` family |
+| `Fuser` | 16 | The player state holder (`get_Current`, `Update`, `FixedUpdate`, `AddTraversalSpeed`, `CheckCrashFall`, `TakeDamage`, the animation-name properties) |
+| `FuserCombat` (+ 4 state machines) | 40 | `UpdateCombat`, `DashToEnemy`, `HitStop`, `PerformFinisher`, `GetHit*`, `EnterCombatMode` |
+| `FuserZipToPoint` (+ `ZipHand`, `ZipSpin`) | 24 | The zip-to-point mechanism (`UpdateMechanism`, `GetZipPoint`, `StartZipPoint`, `CrouchMovePosition`) |
+| `FuserInterations` (+ 3 state machines) | 33 | `CheckVault`, `CheckCornerDive`, `UpdateCatapull` |
+| `FuserSkills` | 19 | The upgrade table (`JumpMultipler`, `CombatPower`, skill values) |
+| `FuserIK`, `FuserGrapplePoint`, `FuserHitTarget`, `FuserPoseLerp`, `FuserSFX`, `FuserTalk`, `FuserTracker`, `FuserWings` (+ `DissolveGlide`), `FuserBlink`, `FuserWindBlow`, `FuserZipMove.MovePath`, `Fuser.Colors` | 51 | Support classes |
+| `FuserController.<_EnemyPullsMe>d__68`, `FuserGlide.<<UpdateInputLogics>g__WingMesh|18_0>d` / `.<>c`, `FuserSwing.<ZipForce>d__59`, `FuserWallCrawl.<WallZipAction>d__23` | 28 | The coroutine/state-machine bodies of first-batch classes |
+
+Provenance of the binary: `com.rusergames.spiderfuser` v2.05 XAPK (APKPure,
+apkeep 1.1.0), `config.armeabi_v7a.apk` → `lib/armeabi-v7a/libil2cpp.so`,
+46,231,872 bytes, SHA-256
+`1328df4a7ea2f0e2ac8d993c7a234e8a57ba3917095a005c7ef16403f3a76e07`
+(the same size the first batch records).
+
 ## Reproducing the export
+
+### Route A — the un-analyzed import (completes in ~2 minutes on 2 CPUs)
+
+Full auto-analysis of this binary does not finish on a small machine (it
+times out after an hour, and in a 2-CPU sandbox it stalls outright). The
+second export batch (below) was produced without ever running it: import with
+`-noanalysis`, import the symbol map as labels, create functions only where
+they are needed (the targets and their direct callees), then decompile.
+
+Prerequisites: Ghidra 11.3.1 (or newer), JDK 21 (`JAVA_HOME`), the APK's
+`lib/armeabi-v7a/libil2cpp.so`, and `code/il2cpp_dump/il2cppdumper/`
+(`script.json`, `dump.cs`).
+
+```bash
+export JAVA_HOME=/path/to/jdk-21
+GH=/path/to/ghidra_11.3.1_PUBLIC/support/analyzeHeadless
+SP=$(pwd)/scripts/ghidra
+IN=/tmp/ghidra-in; mkdir -p $IN /tmp/ghidra-out
+
+# inputs: the 135,941-method label file + the targets (every Fuser* class not
+# yet under decompiled/; 0xADDR<TAB>Class<TAB>Method)
+python3 -I scripts/ghidra/ghidra_inputs.py \
+    code/il2cpp_dump/il2cppdumper/script.json code/ghidra_project/decompiled $IN
+
+$GH /tmp/ghidra-proj SpideyRE -import libil2cpp.so -noanalysis              # ~10 s
+$GH /tmp/ghidra-proj SpideyRE -process libil2cpp.so -noanalysis -scriptPath $SP \
+    -postScript ImportIl2CppSymbols.java $IN/ghidra_symbols_full.txt      # labels
+$GH /tmp/ghidra-proj SpideyRE -process libil2cpp.so -noanalysis -scriptPath $SP \
+    -postScript CreateCalleeFunctions.java $IN/ghidra_targets.txt 1        # callees + pool floats
+$GH /tmp/ghidra-proj SpideyRE -process libil2cpp.so -noanalysis -scriptPath $SP \
+    -postScript ExportGameplayDecomp.java $IN/ghidra_targets.txt /tmp/ghidra-out
+
+# resolve float literals, metadata slots (MethodInfo / TypeInfo / string
+# literals) and field names against the Il2CppDumper tables
+python3 -I scripts/ghidra/annotate_decomp.py /tmp/ghidra-out libil2cpp.so \
+    code/il2cpp_dump/il2cppdumper/script.json code/il2cpp_dump/il2cppdumper/dump.cs
+```
+
+Run the steps as separate invocations (see the note below). Why each step
+matters on an un-analyzed program:
+
+- **`ImportIl2CppSymbols.java`** — labels alone render call sites
+  inconsistently (`func_0x...` for most callees).
+- **`CreateCalleeFunctions.java`** — creates a function at every direct callee
+  of the targets (bounded depth; the bounded counterpart of
+  `CreateMissingFunctions.java`, which does all 135,941 addresses) so every
+  call site reads as the managed method, and types the ARM literal pools
+  (`vldr.32 sN,[pc,#imm]` / `ldr rX,[0xPOOL]`) so constants print as floats
+  instead of `_UNK_...`. Ghidra's ARM SLEIGH creates no Reference object for
+  literal-pool loads on an un-analyzed program, so the script parses the
+  operand text.
+- **`annotate_decomp.py`** — the PIC pairs (`_UNK_pool + PC`) resolve to a
+  pointer to the metadata-usage slot (one more indirection in this build);
+  `*that` is the slot Il2CppDumper lists. The script also maps
+  `param_1 + 0xNN` to the class's field names and prepends a field legend for
+  the class plus `Fuser` and `FuserController`.
+
+### Route B — the original export (772 gameplay methods)
 
 Prerequisites: Ghidra 12.2, JDK 25 (`JAVA_HOME`), and the
 `ghidra_symbols_full.txt` + `ghidra_targets.txt` inputs (generated from
