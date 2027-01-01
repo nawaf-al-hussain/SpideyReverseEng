@@ -141,3 +141,13 @@ pulls the arcs tighter.
 from the `data.json` catalog). The locomotion blend-tree thresholds are not in
 the exported tables; the lab blends by matching the clips' measured gait
 speeds to the body's real ground speed (labeled recreation in the code).
+
+## Re-reading UpdateFallTimer (fv-68)
+
+The first port of `UpdateFallTimer` missed three things that the decompile states plainly once the literal pool is read:
+
+- the `Fall` bool is **written here** (`Animator.SetBool("Fall", cVar13)` at the end of the function): `cVar13 = roll ? 1 : Fuser.isFallingBack`, where `roll` (`uVar11`) is `true` when the character is airborne without the Fall bool, within 15 m of the ground (`GroundCheck.height < 15`) and `fallTimer` has counted down past `-0.4` (`fRam00bd9b64`); otherwise it is `!grounded && Fall`.
+- `FallBack` is a **float** parameter eased toward `1.0` when falling backward, else toward `0.0` (`fRam00bd9b68`), at `6 × dt`.
+- `Fuser.isFalling` is not "in the Fall state": `FuserController::AnimLayerControl` sets it from `!isGrounded && isTagPlayingAbs("Air", 1)` (the tag slot `0x2b1f018` resolves to `"Air"` through the other annotated exports; `"WindAdd"` is `0x2b1eff4`). With that, the timer's two blocks are coherent: a plain fall counts down only near the ground.
+
+`GroundCheck.height` is the distance **down** to the ground. `OnAnimatorMove` applies root motion only for combat moves and special modes, so locomotion is moved by `FuserMovement` alone and the clips play at 1× (no `Animator.speed` write exists in the player classes).
