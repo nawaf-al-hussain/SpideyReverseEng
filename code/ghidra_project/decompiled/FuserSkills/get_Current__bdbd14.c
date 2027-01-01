@@ -107,8 +107,6 @@
 //   FuserController+0xac  previousSwingingState
 //   FuserController+0xad  groundOnce
 
-
-
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 il2cpp_FuserSkills__get_Current(void)

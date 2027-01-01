@@ -35,6 +35,12 @@ below. Directories for nested classes are name-sanitized
 | `FuserIK`, `FuserGrapplePoint`, `FuserHitTarget`, `FuserPoseLerp`, `FuserSFX`, `FuserTalk`, `FuserTracker`, `FuserWings` (+ `DissolveGlide`), `FuserBlink`, `FuserWindBlow`, `FuserZipMove.MovePath`, `Fuser.Colors` | 51 | Support classes |
 | `FuserController.<_EnemyPullsMe>d__68`, `FuserGlide.<<UpdateInputLogics>g__WingMesh|18_0>d` / `.<>c`, `FuserSwing.<ZipForce>d__59`, `FuserWallCrawl.<WallZipAction>d__23` | 28 | The coroutine/state-machine bodies of first-batch classes |
 
+A follow-up batch the same day added the input semantics and the ground
+probe (28 methods): `InputManager` (`Run`, `Jump`, `Jump_State`, `Zip`,
+`LStick`…), `GroundCheck` (`UpdateDetector`), `FuserSkills`
+(`JumpMultipler`), `CamControl` (the reset family). The readable
+reconstruction of the movement model is `docs/animations/FuserMovement.md`.
+
 Provenance of the binary: `com.rusergames.spiderfuser` v2.05 XAPK (APKPure,
 apkeep 1.1.0), `config.armeabi_v7a.apk` → `lib/armeabi-v7a/libil2cpp.so`,
 46,231,872 bytes, SHA-256

@@ -107,16 +107,14 @@
 //   FuserController+0xac  previousSwingingState
 //   FuserController+0xad  groundOnce
 
-
-
 undefined4 il2cpp_FuserSkills__JumpMultipler(int param_1)
 
 {
   uint uVar1;
   int iVar2;
   
-  iVar2 = *(int *)(param_1 + 0x48) /* this->_jumpMultiplier */ /* this->_jumpMultiplier */;
-  uVar1 = *(uint *)(param_1 + 0x20) /* this->PowerJump */ /* this->PowerJump */;
+  iVar2 = *(int *)(param_1 + 0x48) /* this->_jumpMultiplier */;
+  uVar1 = *(uint *)(param_1 + 0x20) /* this->PowerJump */;
   if (iVar2 == 0) {
     thunk_FUN_00a84e44();
   }
