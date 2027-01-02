@@ -98,9 +98,13 @@ exported for the lab by `scripts/export_swing.py`):
   `SwingCutL/R` when the camera-to-player facing dot ≥ -0.35, else
   `SwingFail` (< 0.75) or `SwingFailMid`; looking back → `SwingFailBack`
   unless `camUp · camFwd < -0.5` → `SwingFailMid`; cooldowns 1.3 s (full) / 0.7 s.
-- `UpdateWallCrash(run)`: skipped while quick-zipping, in a swing end without
-  run, point-launching, in `SwingEnd`, already crashed, mid-transition on
-  animator layer 1, or inside `_overallCooldown`; a 1 m ray from
+- `UpdateWallCrash(run)`: checked ONLY while quick-zipping (`isQuickZip` =
+  an "AirZip"-tagged state playing on layer 1 with the incoming state not
+  "Air"-tagged, mirrored in `AnimLayerControl`), in a swing end without run,
+  after a point launch, or in the `SwingEnd` state — i.e. swinging or zipping
+  into a facade; never on a plain fall (read the nested `if`s carefully: the
+  `return` sits in the innermost block). Then skipped when already crashed,
+  mid-transition on animator layer 1, or inside `_overallCooldown`; a 1 m ray from
   `position + up` along forward on the wall-crawl mask → `Play("WallCrash")`,
   `rotation = LookRotation(-normal)`, force zeroed, `_gravity = 0`,
   traversal speed 0, `isWallCrash`, cooldown 1.0 s. The chain is
@@ -129,6 +133,41 @@ exported for the lab by `scripts/export_swing.py`):
 - `FuserZipPoints`: all 2,853 components sit in scene `level2`
   (`lab-assets/city/zip-points-level2.json` holds their 8,509 points in the
   FuserVerse repo); `level1` — the block the lab loads — has none.
+
+- `FuserZipToPoint` (serialized on the controller: `Radius` 1 ·
+  `MaxDistance` 70 · `_pointJumpForce` 40 · `_CornerIdleCooldown` 5 ·
+  `layerMask` 2113): `UpdateZipPoint(input)` casts a sphere from the camera,
+  reads `FuserZipPoints` off the hit (`GetZipPoint`), checks the line of sight
+  (`HitCapsule.ForceCheck`), shows `Minimap.SetPointCrosshair`, and starts on
+  input. `StartZipPoint(point)`: `_lastSavedPosition = position`, the yaw-only
+  rotation toward the point (`LookRotation` → euler → positive → y only),
+  `_moverSpeed = min(1.6, |point − position| / 20)`, glide stopped, state 8
+  (ZipPoint), `ResetZipTries`, `StartCoroutine(ZipHand(ZipPointAnimation))`
+  where the animation is `ZipFallBack` (falling back, or falling in
+  `SwingEnd`), `ZipFall`, `ZipStand` (grounded) or `ZipAir`. The
+  `<ZipHand>d__25` coroutine: `CrossFadeInFixedTime(anim, 0.03)`, wait 0.1 s →
+  `StartGrapple` (hand by `InverseTransformPoint(point).x`), wait 0.3 s →
+  `StopAndCreateFake`, `_zipMove = 1`, speed lines on, position re-saved,
+  `movement.force = 0`. `UpdateMechanism(dirX, dirZ, stickMag, jump)` in
+  state 8: rotation `Lerp(rotation, saved, dt × 15)`; `_mover += dt /
+  _moverSpeed × 1.5`; `position = Lerp(saved, point, clamp01(_mover))`;
+  `SetFloat("Swing", _mover)`; past 0.5 `_pointLaunch` mirrors
+  `Fuser.isJumpingAnim`; at 1: a `FuserZipMove` path → `ZipSpin`; else a
+  point launch (state 2, `_gravity = _pointJumpForce`, `force = forward ×
+  _pointJumpForce`, tracker 5) or `SetPositionForced(point)`,
+  `CrossFadeInFixedTime("CornerSit")`, `_CornerIdleTimer = 0`, state 0x10
+  (CornerIdle). In state 0x10 the timer counts while the stick is still and
+  `CornerSitLoop` fades in after `_CornerIdleCooldown`; the perch turns to
+  the camera yaw; `CrouchMovePosition` moves along the roof with the stick.
+- `FuserMovement::WaterSurf(isInWater)`: `_waterSurfForce` moves toward 0 at
+  4/s; out of water `_waterOnce` resets (particles off, `Surf` false) and a
+  grounded character drops the force; in water `f = min(10, |force| / 2.5)`
+  (5 in `SwingEnd`), and with `f ≥ 0.5` the `FuserSkills.WaterSurf` skill
+  sets `_waterSurfForce = f × 5` and `surf = true`; below 3 the surf ends;
+  `WindAdd = clamp(0.35 + force / 15, 0, 1.5)`, `Surf` bool, speed lines
+  `min(1, force / 15) × 0.5`. `UpdateForce` moves the character by
+  `forward × _waterSurfForce`. The water layer (6) is an override layer with a
+  `WaterSurf` blend tree on the `Surf` bool.
 
 Other traversal: `Glide` (FuserController layer 2), wall crawl (`wallCrawl`,
 layer 5), water surf (layer 6), plus `ChallengeCheckpoint` (203 instances —
