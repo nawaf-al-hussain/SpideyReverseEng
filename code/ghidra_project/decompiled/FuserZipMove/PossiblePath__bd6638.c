@@ -120,7 +120,7 @@ int il2cpp_FuserZipMove__PossiblePath(int param_1,float param_2,float param_3,fl
     uVar4 = uVar4 + 1;
     fVar5 = *(float *)(iVar3 + 0x3c) * param_3 + *(float *)(iVar3 + 0x38) * param_2 +
             *(float *)(iVar3 + 0x40) * param_4;
-    if (fVar6 < fVar5) {
+    if (fVar5 != fVar6 && fVar5 < fVar6 == (NAN(fVar5) || NAN(fVar6))) {
       iVar1 = iVar3;
       fVar6 = fVar5;
     }

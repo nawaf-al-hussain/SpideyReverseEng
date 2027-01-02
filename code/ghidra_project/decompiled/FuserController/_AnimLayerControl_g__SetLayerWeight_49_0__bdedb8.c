@@ -137,8 +137,10 @@ void il2cpp_FuserController___AnimLayerControl_g__SetLayerWeight_49_0
   undefined4 unaff_r4;
   undefined4 unaff_r5;
   int iVar2;
-  int iVar3;
-  float fVar4;
+  char *pcVar3;
+  int iVar4;
+  float fVar5;
+  float fVar6;
   
   iVar2 = *(int *)(param_1 + 0x10) /* this->anim */;
   if (iVar2 == 0) {
@@ -149,25 +151,25 @@ void il2cpp_FuserController___AnimLayerControl_g__SetLayerWeight_49_0
   else {
     fVar1 = (float)il2cpp_UnityEngine_Animator__GetLayerWeight(iVar2,param_2,0);
   }
-  fVar4 = param_4;
-  if (param_3 - fVar1 < 0.0) {
-    fVar4 = -param_4;
+  fVar5 = param_3 - fVar1;
+  fVar6 = param_4;
+  if (fVar5 < 0.0 != NAN(fVar5)) {
+    fVar6 = -param_4;
   }
-  if (param_4 < ABS(param_3 - fVar1)) {
-    param_3 = fVar1 + fVar4;
+  if (param_4 < ABS(fVar5)) {
+    param_3 = fVar1 + fVar6;
   }
-  if (*(char *)(_UNK_02608ecc + 0x2608e4c /* -> 0x02c25639 */) == '\0') {
-    FUN_00a4122c(*(undefined4 *)(&UNK_02608e60 + _UNK_02608ed0 /* 0x0053fd00 */));
-    return;
+  pcVar3 = (char *)(_UNK_02608ecc + 0x2608e4c /* -> 0x02c25639 */);
+  if (*pcVar3 == '\0') {
+    FUN_00a4122c(*(undefined4 *)(_UNK_02608ed0 + 0x2608e60 /* -> 0x02b38b60: MethodInfo Method$UnityEngine.Object.MarshalledUnityObject.MarshalNotNull<Animator>() */),param_2,param_3,0,unaff_r4,unaff_r5);
+    *pcVar3 = '\x01';
   }
   if (iVar2 == 0) {
     thunk_FUN_00a84e44();
-    return;
   }
-  iVar3 = *(int *)(iVar2 + 8);
-  if (iVar3 == 0) {
-    il2cpp_UnityEngine_Bindings_ThrowHelper__ThrowNullReferenceException
-              (iVar2,0,param_3,0,unaff_r4,unaff_r5);
+  iVar4 = *(int *)(iVar2 + 8);
+  if (iVar4 == 0) {
+    il2cpp_UnityEngine_Bindings_ThrowHelper__ThrowNullReferenceException(iVar2,0);
   }
   UNRECOVERED_JUMPTABLE = *(code **)(_UNK_02608ed4 + 0x2608e98 /* -> 0x02c25680 */);
   if (UNRECOVERED_JUMPTABLE == (code *)0x0) {
@@ -176,7 +178,7 @@ void il2cpp_FuserController___AnimLayerControl_g__SetLayerWeight_49_0
   }
                     /* WARNING: Could not recover jumptable at 0x02608ec8. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)(iVar3,param_2,param_3);
+  (*UNRECOVERED_JUMPTABLE)(iVar4,param_2,param_3);
   return;
 }
 

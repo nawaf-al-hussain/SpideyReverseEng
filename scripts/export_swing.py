@@ -17,7 +17,17 @@ import UnityPy
 controller, bundle, out = sys.argv[1:4]
 c = json.load(open(controller))
 sw = c['swing']
-keys = lambda cv: [{'time': k['time'], 'value': k['value'], 'inSlope': k['inSlope'], 'outSlope': k['outSlope']} for k in cv['m_Curve']]
+# Unity evaluates a curve segment as a cubic Bezier whose control points are
+# offset by the tangents scaled by the key weights (1/3 when unweighted), so the
+# weights travel with the keys
+def keys(cv):
+    out = []
+    for k in cv['m_Curve']:
+        d = {'time': k['time'], 'value': k['value'], 'inSlope': k['inSlope'], 'outSlope': k['outSlope']}
+        if k.get('weightedMode'):
+            d['weightedMode'] = k['weightedMode']; d['inWeight'] = k['inWeight']; d['outWeight'] = k['outWeight']
+        out.append(d)
+    return out
 
 env = UnityPy.load(bundle)
 # the bundle carries no typetrees: generate them from the Il2CppDumper dummy DLLs

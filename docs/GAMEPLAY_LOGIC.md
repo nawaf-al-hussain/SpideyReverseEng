@@ -169,6 +169,116 @@ exported for the lab by `scripts/export_swing.py`):
   `forward × _waterSurfForce`. The water layer (6) is an override layer with a
   `WaterSurf` blend tree on the `Surf` bool.
 
+### Camera — `CamControl` (20 methods exported this pass)
+
+`CamControl::LateUpdate` (0xb15b4c), read verbatim:
+
+1. `DynamicFOV.Update(dt)` (a `ValuePulseModifier`, lerpSpeed 15).
+2. Unless `_cutscene` / `_dontRotate`: `pitch += RStick.y × sensitive × _optionSensitivity`,
+   `yaw += RStick.x × the same` (`sensitive` = 1.0 serialized; the stick is read per frame).
+3. `ParallelTarget == null` → `_parallelFOV = Lerp(_parallelFOV, 0, dt × 3)`;
+   otherwise `_parallelFOV = clamp01(dot(normalize(target.pos − cam.pos), cam.forward)) × 10`.
+4. `rotation = Slerp(rotation, FromEulerRad(pitch + swingPitch, yaw, roll), dt × 10)`.
+5. `position = OrbitPosition()`: `_phoneOffset = Lerp(…, 0.8 [0.0 with the pause menu], dt × 5)`;
+   `pivot = fuser.position + originOffset`; `pos = pivot − forward × (offset.z + DynamicFOV × 0.025)
+   + right × min(offset.x, _phoneOffset) + up × (offset.y − DynamicFOV × 0.025)`;
+   `AdvCamCollision.CameraCollision(collision, out hit, fuser.pos + up × originOffset.y, pos, cam)`
+   and `pos = Lerp(pos, hit, clamp01(_smoothCollider))`; a cutscene blend at `_cutsceneLerp += dt × 2`.
+6. `_smoothFOV = Lerp(_smoothFOV, UpdateFOV(), dt × 8)`; `_smoothCollider = Lerp(…, ignoreColliders ? 0 : 1, dt × 4)`;
+   `_optionFOVLerp = Lerp(…, Fuser+0x51 ? 0 : _optionFOV, unscaledDt × 8)`;
+   `fov = _optionFOVLerp + _smoothFOV + DynamicFOV.value`.
+7. `UpdateCameraProperties(state)`, `UpdateOriginOffset(state)`, `pitch = PitchLock(state)`.
+
+`UpdateFOV`: `_velFOV = Lerp(_velFOV, FuserController.Velocity, dt × 7)`;
+`fov = properties.fov + _velFOV × fovVelocityMultiplier`; `+ animator.GetFloat(<unresolved>) × −3`
+while `isJumpHold`; `+ _parallelFOV`. `FuserController.Velocity` (0xbdee94) is
+`clamp01(GetFloat("Swing")) × 7 + 3` while Swinging (state 0x40), otherwise
+`min(|characterController.velocity|, movement+0x14)`.
+
+`PitchLock`: state 0x80 → [−75, 89], state 4 (WallCrawling) → [−65, 65], else
+`pitchClamp` (−75/75); the lower bound is 0 while `isInWater`.
+
+`AutoCenter(axis, strength, extra)` returns `dot × strength × (−10 for yaw, −20 for pitch)`:
+yaw axis = `cam.right · (Euler(0, rootYaw + extra, 0) × <Vector3 static +0x48>)` (the slot is
+unresolved; a horizontal direction is the only candidate); pitch axis =
+`cam.up · normalize(cam.up + clamp(extra) × root.forward)`. Callers subtract it
+from the yaw (`yaw −= AutoCenter(0, s, 0)`) or add it to the pitch.
+
+`UpdateCameraProperties(state)` (0xb16a14, ~900 compact lines) — head rules:
+`isZapTop` → `pitch += AutoCenter(1, 0.2, 0.4)`; state `"Crawl_Top"` playing (abs, layer 1) →
+`(1, 0.2, 0.3)`; `isInWater && GetBool("Surf")` → `yaw −= AutoCenter(0, 0.1, 0)`;
+`interiorMode` → profile index 13 ("Room"), `isInWater` → index 9 ("Swim").
+State branches (profile indices in `properties[]`: Movement 0, Swing 1, Air 2, Wall Crawling 3,
+Fall 4, Cit 5, Slingshot 6, Car Chasing 7, Combat 8, Swim 9, AirTrick 10, Glide 11, ZipToPoint 12, Room 13):
+- **Air (2)**: profile Air; `isFalling && !isSwingEnd && !(pitch < 20)` → profile Fall and `pitch += dt × 45`.
+- **WallCrawling (4)**: pitch keeps to a band derived from `pitch / −75` (0.6 … 1.7 on `properties+0x10`),
+  `pitch += … × −60`, `yaw −= AutoCenter(0, 1, 0)` and `(0, speed × 0.2, 0)` (not ported).
+- **ZipToPoint (8)**: profile ZipToPoint with `fov = additionalValues[0]` (45) when
+  `clamp01(1 − _smoothCollider) ≤ 0.05` else `[1]` (30); while clear of geometry
+  `pitch = Lerp(pitch, 3, dt × 6)`, `yaw += dt×6 × wrap180(fuser.eulerAngles.y − 5 − yaw)`;
+  otherwise the pitch/yaw follow the character's eulerAngles at that rate; `LerpProperties` rates 4/4.
+- **Crouch (0x10)** (the corner idle): profile Cit, rates 1/1.
+- **Swinging (0x40)**: `UpdateSwingAngle(GetFloat("Swing"))`, profile Swing, `yaw −= AutoCenter(0, 0.1, 0)`,
+  `roll` target = `clamp(fuser.eulerAngles.z / 3, ±20)`, rates 3/6.
+- **Gliding (0x80)**, **Combat (0x20)**, **Interaction (0x100)**: glide / combat / slingshot framing (not ported).
+Tail (fall-through states): `pitch += k × camAnimation pitch`, `yaw −= AutoCenter(0, strength, 0)`
+(strength 0 for Locomotion — no ground auto-center), `roll = Lerp(roll, target, dt × 7)`,
+`LerpProperties(dt, current, target, offsetRate 0.4, fovRate 2.0)`, and outside 0x40
+`swingPitch = Lerp(swingPitch, 0, dt × 1.5)`.
+
+`UpdateSwingAngle(t)`: `Swing.offset.y = Lerp(add[0], add[1], t)` (−0.2 → −0.8),
+`pitch = Lerp(pitch, 15, dt × 4)`, `Swing.fov = Lerp(add[2], add[3], t)` (50 → 70),
+`swingPitch = Lerp(swingPitch, t × wrap180(fuser.eulerAngles.x − 65) + 30, dt × 8)`.
+`UpdateOriginOffset(state)`: target `up × 1.8` (+ `up × 1.8` in water; Air + falling + `!isSwingEnd`:
+`up × 2.3 + cam.forward.y × 1.5` at 3/s — an SIMD xz term is unresolved; WallCrawling uses the camera
+forward × −2; 0x80 `up × 1`), rate 2/s, plus `down × fuser+0x74`.
+`LerpProperties(dt, cur, target, offsetRate, fovRate)`: offset at `dt × offsetRate`, fov and multiplier at `dt × fovRate`.
+`CamControl` serialized (level2 37687): pitchClamp −75/75, sensitive 1.0, collision method 3 / factorPI 0.1 / mask 4215,
+DynamicFOV lerpSpeed 15, 14 profiles. The DynamicFOV pulses the zip code raises:
+`AddInOutEvent(−10, 1.5, "Zip To Crouch", 0.3)` and `AddInOutEvent(20.5, 1.2, "Point Launch", 0.15)`.
+`ValuePulseModifier.Update`: the active events' values sum and `TotalValue = Lerp(TotalValue, sum, clamp01(lerpSpeed × dt))`
+(a snap at lerpSpeed ≥ 30); `PulseEvent.Update` is not in the exported set.
+
+### Speed lines — `SpeedLines` (0xc291f8)
+
+`Weight` is written by gameplay (the zip spin sets 0.5, the point launch 1.0; the falling value is
+`|movement._gravity| × 0.03` clamped to 1). `Update`: `_currentWeight = Lerp(_currentWeight, Weight, dt × 7)`,
+`Weight = Lerp(Weight, 0, dt × 1.25)`, the particle transform `Rotate(_rotationAxis × 10, dt)`,
+`vignette(CanvasGroup).alpha = _currentWeight`, `emission.rateOverTime = Round(_currentWeight × 200)`.
+The serialized instance (level2 41344): `_particleSystem` 34184, `vignette` 36700, `Weight` 0.
+The particle prefab, the shader and the vignette sprite are not extracted.
+
+### Water effects — `WaterParticle` / `WaterManager`
+
+`SetParticle(true)`: `_Foam.Clear(); Play(); audioSource.pitch = Random(0.9, 1.1); audioSource.Play()`
+(and the `_WaterSplash` UnityEvent); `SetParticle(false)`: `_Foam.Stop()`.
+`SetJetParticle(true)`: `_JetFoam.Clear(); Play(); audioSource.volume = _initalSprayVolume; Play()`;
+`(false)`: `_JetFoam.Stop(); _sprayFade = true` — `FixedUpdate` fades the volume to 0, then stops the source.
+`UpdatePosition(p)` moves the whole effect. `WaterManager` (level2 37134): `_y` 32.42, `particleOffset` 0.15,
+`waterParticlePrefab` (14296: `_Foam` 10905, `_WaterSplash` 11092, `_JetFoam` 10925). The AudioSource
+components are built-in types (not in the MonoBehaviour dump), so which clip sits on which source is
+inferred from the extracted clip names: `Waterlapping`, `WaterSpray`, `WaterDive`.
+
+### Zip-move paths — `FuserZipMove` / `<ZipSpin>d__26`
+
+`FuserZipMove` (level2: 55 instances) holds `MovePath[]` with local `A`, `B`, `WebAttach`, `UI`;
+`MovePath.Initialize(parent)` transforms them to world space and sets `Dir = normalize(B − A)`;
+`PossiblePath(dir)` returns the path with the largest `Dir · dir` above 0.5. 50 of the 55 use one
+4-way pattern (A→B 7.5 m along ±x / ±z, 5.5 m below the zip point; `WebAttach` 0.15 above A,
+`UI` 1.05 above A); the other 5 use 2-path patterns. `level1` (the lab's block) has none.
+`UpdateZipPoint`: after the SphereCast picks a `FuserZipPoints` point, `GetComponent<FuserZipMove>()`
+on the hit → `CurrentActiveMovePath = PossiblePath(camera.forward)`; a path must have a clear line to
+its `A` (`HitCapsule.ForceCheck`), then `_lastSavedPointB = path.B` and the minimap crosshair uses `path.UI`.
+`UpdateMechanism` arrival (`_mover > 1`): with a `CurrentActiveMovePath` → `isZipSpin = 1`,
+`CrossFadeInFixedTime("ZipSpin", 0.1)`, `StartCoroutine(ZipSpin())`; otherwise the point launch
+(`_pointLaunch`: State Air, `Play("Point_Jump")`, `movement.force = forward × movement+0x2c`, `+0x58 = +0x28`,
+"Point Launch" pulse, `SpeedLines.Weight = 1`) or the corner sit ("Zip To Crouch" pulse).
+`<ZipSpin>d__26`: `_ra = hips.rotation`, `_rb = FromEulerRad(0, MakePositive(ToEulerRad(LookRotation(B − A))).y, 0)`,
+`camControl.ignoreColliders = 1`, `SpeedLines.Weight = 0.5`, `DynamicFOV.ClearAll()`; per frame while
+`_t < 1 && isZipSpin`: `hips.position = Lerp(_lastSavedPoint, B, _t)`,
+`hips.rotation = Lerp(_ra, _rb, clamp01(_t × 10))`, `_t += dt × 0.9`; end: State Air,
+`ignoreColliders = 0`, `movement.force = hips.forward × 15`, `movement+0x58 = 1`, `WaitForSeconds(1)`.
+
 Other traversal: `Glide` (FuserController layer 2), wall crawl (`wallCrawl`,
 layer 5), water surf (layer 6), plus `ChallengeCheckpoint` (203 instances —
 timed challenges with `OnCheckpointReached` events and material color states
