@@ -1,6 +1,94 @@
 // GameAnalyticsSDK_Wrapper_GA_Wrapper::EndSession
 // ELF VA: 0xb807b4  (Ghidra address 0xb907b4, image base 0x10000)
 // exported by scripts/ghidra/ExportGameplayDecomp.java (Ghidra headless)
+// annotated by scripts/ghidra/annotate_decomp.py (float literals, metadata slots, field names)
+// ---- field legend (GameAnalyticsSDK_Wrapper_GA_Wrapper) ----
+//   Fuser+0x0  _current
+//   Fuser+0x10  State
+//   Fuser+0x14  cutsceneMode
+//   Fuser+0x15  interiorMode
+//   Fuser+0x16  forceNoCustomLighting
+//   Fuser+0x17  missionMode
+//   Fuser+0x18  isDead
+//   Fuser+0x19  dontMove
+//   Fuser+0x1c  health
+//   Fuser+0x20  isInWater
+//   Fuser+0x21  isGrounded
+//   Fuser+0x22  isJumpHold
+//   Fuser+0x23  isJumping
+//   Fuser+0x24  isJumpingAnim
+//   Fuser+0x25  isCornerDive
+//   Fuser+0x26  isAir
+//   Fuser+0x27  isRolling
+//   Fuser+0x28  forceRoll
+//   Fuser+0x2c  swingAssist
+//   Fuser+0x30  isSwinging
+//   Fuser+0x31  isSwingEnd
+//   Fuser+0x32  isQuickZip
+//   Fuser+0x34  TraversalSpeed
+//   Fuser+0x38  TraversalSpeedNormalized
+//   Fuser+0x3c  TraversalSpeedLimit
+//   Fuser+0x40  isCrawlOff
+//   Fuser+0x41  isWallZap
+//   Fuser+0x42  isZapTop
+//   Fuser+0x43  isSlingHold
+//   Fuser+0x44  isVaulting
+//   Fuser+0x45  isFalling
+//   Fuser+0x46  isFallingBack
+//   Fuser+0x48  fallTimer
+//   Fuser+0x4c  isDiving
+//   Fuser+0x4d  isWallCrash
+//   Fuser+0x4e  isPointLaunch
+//   Fuser+0x4f  isZipSpin
+//   Fuser+0x50  isFighting
+//   Fuser+0x51  isPerfomingFinisher
+//   Fuser+0x52  isDodging
+//   Fuser+0x54  lastDodged
+//   Fuser+0x58  isHurting
+//   Fuser+0x59  insideCombatZone
+//   Fuser+0x5a  markCombatZone
+//   Fuser+0x5c  comboCooldown
+//   Fuser+0x60  currentCombo
+//   Fuser+0x64  showInterationIcon
+//   Fuser+0x68  onPlayerDeath
+//   Fuser+0x6c  _deadOnce
+//   Fuser+0x70  _healthBuffer
+//   FuserController+0x10  anim
+//   FuserController+0x14  characterController
+//   FuserController+0x18  webLine
+//   FuserController+0x1c  cam
+//   FuserController+0x20  camControl
+//   FuserController+0x24  minimap
+//   FuserController+0x28  suit
+//   FuserController+0x2c  root
+//   FuserController+0x30  movement
+//   FuserController+0x34  inverseKinematics
+//   FuserController+0x38  glide
+//   FuserController+0x3c  interations
+//   FuserController+0x40  wallCrawl
+//   FuserController+0x44  zipToPoint
+//   FuserController+0x48  combat
+//   FuserController+0x4c  groundCheckHeight
+//   FuserController+0x50  ground
+//   FuserController+0x54  grappleSearch
+//   FuserController+0x58  swing
+//   FuserController+0x5c  _rootUpdate
+//   FuserController+0x60  _rootRotation
+//   FuserController+0x70  _rootOffset
+//   FuserController+0x74  _rootOffsetLerp
+//   FuserController+0x78  _overallCooldown
+//   FuserController+0x7c  _speedLines
+//   FuserController+0x80  sfx
+//   FuserController+0x84  _hips
+//   FuserController+0x88  _rightHand
+//   FuserController+0x8c  _leftHand
+//   FuserController+0x90  _skills
+//   FuserController+0x94  _blink
+//   FuserController+0x98  _hitCapsule
+//   FuserController+0x9c  _waterManager
+//   FuserController+0xa0  _lastPlatformPos
+//   FuserController+0xac  previousSwingingState
+//   FuserController+0xad  groundOnce
 
 /* WARNING: Removing unreachable block (ram,0x025fef28) */
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
@@ -29,32 +117,32 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__EndSession(void)
   undefined4 uStack_24;
   undefined4 uStack_18;
   
-  pcVar9 = (char *)(_UNK_00b9085c + 0xb907c4);
+  pcVar9 = (char *)(_UNK_00b9085c + 0xb907c4 /* -> 0x02c1ed29 */);
   if (*pcVar9 == '\0') {
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b90860 + 0xb907d8));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b90864 + 0xb907e4));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b90868 + 0xb907f0));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b90860 + 0xb907d8 /* -> 0x02b1d2c4: UnityEngine.Debug_TypeInfo (UnityEngine_Debug_c*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b90864 + 0xb907e4 /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b90868 + 0xb907f0 /* -> 0x02b1e780: string "Manual session handling is not enabled. \nPlease check the "Use manual session handling" option in the "Advanced" section of the Settings object." */));
     *pcVar9 = '\x01';
   }
   iVar2 = il2cpp_GameAnalyticsSDK_State_GAState__IsManualSessionHandlingEnabled();
   if (iVar2 != 0) {
-    if (*(int *)(**(int **)(_UNK_00b9086c + 0xb90810) + 0x74) == 0) {
+    if (*(int *)(**(int **)(_UNK_00b9086c + 0xb90810 /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */) + 0x74) == 0) {
       thunk_FUN_00a98308();
     }
-    pcVar9 = (char *)(_UNK_00b8ec00 + 0xb8eb10);
+    pcVar9 = (char *)(_UNK_00b8ec00 + 0xb8eb10 /* -> 0x02c1ed09 */);
     if (*pcVar9 == '\0') {
-      FUN_00a4122c(*(undefined4 *)(_UNK_00b8ec04 + 0xb8eb24));
-      FUN_00a4122c(*(undefined4 *)(_UNK_00b8ec08 + 0xb8eb30));
-      FUN_00a4122c(*(undefined4 *)(_UNK_00b8ec0c + 0xb8eb3c));
+      FUN_00a4122c(*(undefined4 *)(_UNK_00b8ec04 + 0xb8eb24 /* -> 0x02b1e6d8: MethodInfo Method$System.Array.Empty<object>() */));
+      FUN_00a4122c(*(undefined4 *)(_UNK_00b8ec08 + 0xb8eb30 /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */));
+      FUN_00a4122c(*(undefined4 *)(_UNK_00b8ec0c + 0xb8eb3c /* -> 0x02b1e72c: string "endSession" */));
       *pcVar9 = '\x01';
     }
-    piVar8 = *(int **)(_UNK_00b8ec10 + 0xb8eb50);
+    piVar8 = *(int **)(_UNK_00b8ec10 + 0xb8eb50 /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */);
     iVar2 = *piVar8;
     if (*(int *)(iVar2 + 0x74) == 0) {
       thunk_FUN_00a98308();
       iVar2 = *piVar8;
     }
-    iVar10 = **(int **)(_UNK_00b8ec14 + 0xb8eb70);
+    iVar10 = **(int **)(_UNK_00b8ec14 + 0xb8eb70 /* -> 0x02b1e6d8: MethodInfo Method$System.Array.Empty<object>() */);
     iVar1 = *(int *)(iVar10 + 0x1c);
     iVar2 = **(int **)(iVar2 + 0x5c);
     if (iVar1 == 0) {
@@ -83,11 +171,11 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__EndSession(void)
     uStack_18 = unaff_r4;
     uVar3 = il2cpp_UnityEngine_AndroidJNIHelper__GetMethodID
                       (*(undefined4 *)(*(int *)(iVar2 + 0xc) + 0xc),
-                       **(undefined4 **)(_UNK_00b8ec18 + 0xb8ebf4),iVar1,1);
+                       **(undefined4 **)(_UNK_00b8ec18 + 0xb8ebf4 /* -> 0x02b1e72c: string "endSession" */),iVar1,1);
     uStack_24 = uStack_18;
-    iStack_2c = **(int **)(_UNK_025fefec + 0x25fee14);
-    if (*(char *)(_UNK_025fefe8 + 0x25fee0c) == '\0') {
-      FUN_00a4122c(*(undefined4 *)(&UNK_025fee34 + _UNK_025feff0));
+    iStack_2c = **(int **)(_UNK_025fefec + 0x25fee14 /* -> 0x02b20eb4 */);
+    if (*(char *)(_UNK_025fefe8 + 0x25fee0c /* -> 0x02c2555f */) == '\0') {
+      FUN_00a4122c(*(undefined4 *)(&UNK_025fee34 + _UNK_025feff0 /* 0x00549b60 */));
       return;
     }
     if (iVar1 != 0) {
@@ -129,36 +217,36 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__EndSession(void)
     iVar2 = *(int *)((uint)&pppppuStack_38 | 4);
     uStack_39 = 0 < iVar2;
     if (0 < iVar2) {
-      pcVar5 = *(code **)(_UNK_025feffc + 0x25feef8);
+      pcVar5 = *(code **)(_UNK_025feffc + 0x25feef8 /* -> 0x02c25278 */);
       if (pcVar5 == (code *)0x0) {
-        pcVar5 = (code *)FUN_00a411e8(_UNK_025ff000 + 0x25fef08);
-        *(code **)(_UNK_025ff004 + 0x25fef18) = pcVar5;
+        pcVar5 = (code *)FUN_00a411e8(_UNK_025ff000 + 0x25fef08 /* -> 0x004ae237 */);
+        *(code **)(_UNK_025ff004 + 0x25fef18 /* -> 0x02c25278 */) = pcVar5;
       }
       (*pcVar5)(0);
     }
-    if (**(int **)(_UNK_025ff008 + 0x25fef40) == iStack_2c) {
+    if (**(int **)(_UNK_025ff008 + 0x25fef40 /* -> 0x02b20eb4 */) == iStack_2c) {
       return;
     }
     __stack_chk_fail();
     return;
   }
-  if (*(int *)(**(int **)(_UNK_00b90870 + 0xb90834) + 0x74) == 0) {
+  if (*(int *)(**(int **)(_UNK_00b90870 + 0xb90834 /* -> 0x02b1d2c4: UnityEngine.Debug_TypeInfo (UnityEngine_Debug_c*) */) + 0x74) == 0) {
     thunk_FUN_00a98308();
   }
-  uVar3 = **(undefined4 **)(_UNK_00b90874 + 0xb90854);
-  if (*(char *)(_UNK_02627430 + 0x2627324) == '\0') {
-    FUN_00a4122c(*(undefined4 *)(&UNK_02627338 + _UNK_02627434),0);
+  uVar3 = **(undefined4 **)(_UNK_00b90874 + 0xb90854 /* -> 0x02b1e780: string "Manual session handling is not enabled. \nPlease check the "Use manual session handling" option in the "Advanced" section of the Settings object." */);
+  if (*(char *)(_UNK_02627430 + 0x2627324 /* -> 0x02c25c84 */) == '\0') {
+    FUN_00a4122c(*(undefined4 *)(&UNK_02627338 + _UNK_02627434 /* 0x00505f8c */),0);
     return;
   }
-  if (*(int *)(**(int **)(_UNK_0262743c + 0x2627358) + 0x74) == 0) {
+  if (*(int *)(**(int **)(_UNK_0262743c + 0x2627358 /* -> 0x02b1d2c4: UnityEngine.Debug_TypeInfo (UnityEngine_Debug_c*) */) + 0x74) == 0) {
     thunk_FUN_00a98308();
     return;
   }
-  if (*(char *)(_UNK_02627440 + 0x2627374) == '\0') {
-    FUN_00a4122c(*(undefined4 *)(&UNK_02627388 + _UNK_02627444));
+  if (*(char *)(_UNK_02627440 + 0x2627374 /* -> 0x02c24ba0 */) == '\0') {
+    FUN_00a4122c(*(undefined4 *)(&UNK_02627388 + _UNK_02627444 /* 0x00505f3c */));
     return;
   }
-  iVar2 = **(int **)(_UNK_0262743c + 0x2627358);
+  iVar2 = **(int **)(_UNK_0262743c + 0x2627358 /* -> 0x02b1d2c4: UnityEngine.Debug_TypeInfo (UnityEngine_Debug_c*) */);
   if (*(int *)(iVar2 + 0x74) == 0) {
     thunk_FUN_00a98308();
     return;
@@ -173,7 +261,7 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__EndSession(void)
   if (uVar6 != 0) {
     piVar7 = (int *)(*(int *)(iVar2 + 0x58) + 4);
     do {
-      if (piVar7[-1] == **(int **)(_UNK_02627448 + 0x26273cc)) {
+      if (piVar7[-1] == **(int **)(_UNK_02627448 + 0x26273cc /* -> 0x02b363f8: UnityEngine.ILogger_TypeInfo (UnityEngine_ILogger_c*) */)) {
         puVar4 = (undefined4 *)(iVar2 + *piVar7 * 8 + 0xd8);
         goto LAB_02627414;
       }
@@ -181,7 +269,7 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__EndSession(void)
       piVar7 = piVar7 + 2;
     } while (uVar6 != 0);
   }
-  puVar4 = (undefined4 *)FUN_00a7b0a8(piVar8,**(int **)(_UNK_02627448 + 0x26273cc),3);
+  puVar4 = (undefined4 *)FUN_00a7b0a8(piVar8,**(int **)(_UNK_02627448 + 0x26273cc /* -> 0x02b363f8: UnityEngine.ILogger_TypeInfo (UnityEngine_ILogger_c*) */),3);
 LAB_02627414:
                     /* WARNING: Could not recover jumptable at 0x0262742c. Too many branches */
                     /* WARNING: Treating indirect jump as call */

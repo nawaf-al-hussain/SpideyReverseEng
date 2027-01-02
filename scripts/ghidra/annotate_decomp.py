@@ -141,6 +141,8 @@ for path in sorted(glob.glob(os.path.join(export_dir, '**', '*.c'), recursive=Tr
         head = text[:text.index(marker)].rstrip('\n')
         body = text[text.index('// ---- field legend'):]
         body = body[body.index('\n\n'):] if '\n\n' in body else body
+        # drop the previous pass's comments, or the patterns re-match inside them
+        body = re.sub(r' /\*.*?\*/', '', body)
     out = head + '\n' + marker + ' (float literals, metadata slots, field names)\n' + legend(cls) + '\n' + annotate(body, cls)
     open(path, 'w', encoding='utf-8').write(out)
     n_files += 1

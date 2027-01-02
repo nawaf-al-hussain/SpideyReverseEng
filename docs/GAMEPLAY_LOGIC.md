@@ -69,6 +69,67 @@ groundMargin/softBlend…) and clamps `t` to [0,1] before evaluating.
 - `Parabola3D(start, end, down, height, t, roadHeight, groundMargin,
   softBlend)` — the flight arc math
 
+**[D, fv-69 read]** The swing, crash and zip bodies were read method by method
+(compact view: `scripts/ghidra/decomp_compact.py <file.c>` strips the il2cpp
+null-check scaffolding; every file under `code/ghidra_project/decompiled/` is
+now annotated by `scripts/ghidra/annotate_decomp.py`, which is idempotent on
+re-runs). What the decompile fixes, with the serialized values of the
+FuserController instance (`assets/monobehaviours/FuserController/37858.json`,
+exported for the lab by `scripts/export_swing.py`):
+
+- `StartSwingMechanism`: `tetherLength = |anchor - player|`,
+  `groundSafeCastHeight = 0.35 × length`, the assist (`swingAssist` 0.75)
+  blends start/end toward the sub-tether and lifts `down` toward world up; a
+  ground within `swingGroundSafe` (3.5) shortens the tether by the gap;
+  `swingAnimMultiplier = clamp(2 × length, 1, 2)`; the phase starts at
+  `dot(normalize(anchor - player), tether.forward)`.
+- `SwingMechanism`: the rate is `(1.25 - 0.45 × min(1, length / maxSearchLength))`
+  × `swingSpeedCurve(previous frame's "Swing" float)` × `swingSpeed` ×
+  `swingSpeedMultiplier` (0.9 + TraversalSpeedNormalized × 0.6); the position is
+  `Parabola3D` with `roadHeight = ground + 2` and a soft floor within 1 m of it;
+  the move is the (p - player) vector lerped by `swingLerp` (→ 1 at 0.25/s) with
+  gravity folded into y; the rotation slerps at `swingLerp × 7`; steering turns
+  the bank yaw by `dot × 0.1 × 4 × stick` (half into yaw, × 45° into roll),
+  clamped to ±75° around the start yaw; the "Swing" animator float is
+  `swingAnimationCurve(ReverseLerp(startNormal, 0.55, (1 - 2t) × 0.5))`.
+- `UpdateSwing`: a full end when `0.85 + clamp01(TraversalSpeed / 3) × (-0.05) < t`
+  (cooldown +0.4 s); grounded with assist ≤ 0.2 → Normal + `Roll_Land`; the
+  hand-swap window comes from the style's `SwapTime`; `SwingEnd` picks
+  `SwingCutL/R` when the camera-to-player facing dot ≥ -0.35, else
+  `SwingFail` (< 0.75) or `SwingFailMid`; looking back → `SwingFailBack`
+  unless `camUp · camFwd < -0.5` → `SwingFailMid`; cooldowns 1.3 s (full) / 0.7 s.
+- `UpdateWallCrash(run)`: skipped while quick-zipping, in a swing end without
+  run, point-launching, in `SwingEnd`, already crashed, mid-transition on
+  animator layer 1, or inside `_overallCooldown`; a 1 m ray from
+  `position + up` along forward on the wall-crawl mask → `Play("WallCrash")`,
+  `rotation = LookRotation(-normal)`, force zeroed, `_gravity = 0`,
+  traversal speed 0, `isWallCrash`, cooldown 1.0 s. The chain is
+  `WallCrash → WallCrashFall → WallCrashFalling` (tag Fall, speed 0.1; →
+  `Fall_Loop` above Speed 0.3). `Fuser::CheckCrashFall` (current state
+  `WallCrashFalling`, next not `Null_Air`) makes `FuserMovement` release the
+  air layer and land in a roll (`landTrigger` + `rollLand`).
+- `UpdateAirZip` + `<ZipForce>d__59::MoveNext` (the coroutine lives under
+  `FuserSwing._ZipForce_d_59/`): `InputManager.Zip()` (jump double-tapped
+  within 0.5 s) with the skill's zip level > 0, state Air, not
+  point-launching, ground further than `airZipHeight` (2); the point is
+  `FuserGrapplePoint.WebAttachPoint(grappleSearch, transform, 0.35, 1)`;
+  `SwingMirror = InverseTransformPoint(point).x > 0`; `CrossFadeInFixedTime(
+  AirZipAnimation, 0.2)` where the animation is `Front_Zip_FallBack` /
+  `Front_Zip_Fall` / `Front_Zip` by fall state; then 0.2 s → web line
+  (`StartGrapple`), `landTrigger = 1`, `forceRoll = 1`, `zipTries++`; 0.2 s →
+  `force = (TraversalSpeedNormalized × 0.5 + 1) × (forward × airZipForce × m
+  + up × airZipHeight) × ZipVelocity` with m = 1 for a zip jump (one per
+  airtime at skill level 1, two at level 2) else 0.75, `_gravity =
+  airZipJumpForce` (6) for a zip jump, `AddTraversalSpeed(2.5)`, speed lines
+  on; `WaitUntil` the active web line's progress ≥ 0.98 → crossfade (0.1 s),
+  web off, speed lines off; `WaitUntil(!IsInTransition(1))` → web off,
+  `fallTimer = 0`. Serialized: `airZipForce` 65, `airZipHeight` 2. The
+  `ZipVelocity` body truncates at a `System.Math` call in the export (visible
+  literal 1.5).
+- `FuserZipPoints`: all 2,853 components sit in scene `level2`
+  (`lab-assets/city/zip-points-level2.json` holds their 8,509 points in the
+  FuserVerse repo); `level1` — the block the lab loads — has none.
+
 Other traversal: `Glide` (FuserController layer 2), wall crawl (`wallCrawl`,
 layer 5), water surf (layer 6), plus `ChallengeCheckpoint` (203 instances —
 timed challenges with `OnCheckpointReached` events and material color states

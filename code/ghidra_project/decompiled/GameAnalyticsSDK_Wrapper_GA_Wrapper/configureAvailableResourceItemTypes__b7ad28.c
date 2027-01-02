@@ -1,6 +1,94 @@
 // GameAnalyticsSDK_Wrapper_GA_Wrapper::configureAvailableResourceItemTypes
 // ELF VA: 0xb7ad28  (Ghidra address 0xb8ad28, image base 0x10000)
 // exported by scripts/ghidra/ExportGameplayDecomp.java (Ghidra headless)
+// annotated by scripts/ghidra/annotate_decomp.py (float literals, metadata slots, field names)
+// ---- field legend (GameAnalyticsSDK_Wrapper_GA_Wrapper) ----
+//   Fuser+0x0  _current
+//   Fuser+0x10  State
+//   Fuser+0x14  cutsceneMode
+//   Fuser+0x15  interiorMode
+//   Fuser+0x16  forceNoCustomLighting
+//   Fuser+0x17  missionMode
+//   Fuser+0x18  isDead
+//   Fuser+0x19  dontMove
+//   Fuser+0x1c  health
+//   Fuser+0x20  isInWater
+//   Fuser+0x21  isGrounded
+//   Fuser+0x22  isJumpHold
+//   Fuser+0x23  isJumping
+//   Fuser+0x24  isJumpingAnim
+//   Fuser+0x25  isCornerDive
+//   Fuser+0x26  isAir
+//   Fuser+0x27  isRolling
+//   Fuser+0x28  forceRoll
+//   Fuser+0x2c  swingAssist
+//   Fuser+0x30  isSwinging
+//   Fuser+0x31  isSwingEnd
+//   Fuser+0x32  isQuickZip
+//   Fuser+0x34  TraversalSpeed
+//   Fuser+0x38  TraversalSpeedNormalized
+//   Fuser+0x3c  TraversalSpeedLimit
+//   Fuser+0x40  isCrawlOff
+//   Fuser+0x41  isWallZap
+//   Fuser+0x42  isZapTop
+//   Fuser+0x43  isSlingHold
+//   Fuser+0x44  isVaulting
+//   Fuser+0x45  isFalling
+//   Fuser+0x46  isFallingBack
+//   Fuser+0x48  fallTimer
+//   Fuser+0x4c  isDiving
+//   Fuser+0x4d  isWallCrash
+//   Fuser+0x4e  isPointLaunch
+//   Fuser+0x4f  isZipSpin
+//   Fuser+0x50  isFighting
+//   Fuser+0x51  isPerfomingFinisher
+//   Fuser+0x52  isDodging
+//   Fuser+0x54  lastDodged
+//   Fuser+0x58  isHurting
+//   Fuser+0x59  insideCombatZone
+//   Fuser+0x5a  markCombatZone
+//   Fuser+0x5c  comboCooldown
+//   Fuser+0x60  currentCombo
+//   Fuser+0x64  showInterationIcon
+//   Fuser+0x68  onPlayerDeath
+//   Fuser+0x6c  _deadOnce
+//   Fuser+0x70  _healthBuffer
+//   FuserController+0x10  anim
+//   FuserController+0x14  characterController
+//   FuserController+0x18  webLine
+//   FuserController+0x1c  cam
+//   FuserController+0x20  camControl
+//   FuserController+0x24  minimap
+//   FuserController+0x28  suit
+//   FuserController+0x2c  root
+//   FuserController+0x30  movement
+//   FuserController+0x34  inverseKinematics
+//   FuserController+0x38  glide
+//   FuserController+0x3c  interations
+//   FuserController+0x40  wallCrawl
+//   FuserController+0x44  zipToPoint
+//   FuserController+0x48  combat
+//   FuserController+0x4c  groundCheckHeight
+//   FuserController+0x50  ground
+//   FuserController+0x54  grappleSearch
+//   FuserController+0x58  swing
+//   FuserController+0x5c  _rootUpdate
+//   FuserController+0x60  _rootRotation
+//   FuserController+0x70  _rootOffset
+//   FuserController+0x74  _rootOffsetLerp
+//   FuserController+0x78  _overallCooldown
+//   FuserController+0x7c  _speedLines
+//   FuserController+0x80  sfx
+//   FuserController+0x84  _hips
+//   FuserController+0x88  _rightHand
+//   FuserController+0x8c  _leftHand
+//   FuserController+0x90  _skills
+//   FuserController+0x94  _blink
+//   FuserController+0x98  _hitCapsule
+//   FuserController+0x9c  _waterManager
+//   FuserController+0xa0  _lastPlatformPos
+//   FuserController+0xac  previousSwingingState
+//   FuserController+0xad  groundOnce
 
 /* WARNING: Removing unreachable block (ram,0x00b8b048) */
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
@@ -21,31 +109,31 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__configureAvailableResourceItemT
   undefined4 *puVar11;
   int *piVar12;
   
-  pcVar8 = (char *)(_UNK_00b8b1b8 + 0xb8ad40);
+  pcVar8 = (char *)(_UNK_00b8b1b8 + 0xb8ad40 /* -> 0x02c1eced */);
   if (*pcVar8 == '\0') {
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1bc + 0xb8ad54));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1c0 + 0xb8ad60));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1c4 + 0xb8ad6c));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1c8 + 0xb8ad78));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1cc + 0xb8ad84));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1d0 + 0xb8ad90));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1d4 + 0xb8ad9c));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1d8 + 0xb8ada8));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1dc + 0xb8adb4));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1bc + 0xb8ad54 /* -> 0x02b1e698: System.Collections.ArrayList_TypeInfo (System_Collections_ArrayList_c*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1c0 + 0xb8ad60 /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1c4 + 0xb8ad6c /* -> 0x02b1dbbc: System.IDisposable_TypeInfo (System_IDisposable_c*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1c8 + 0xb8ad78 /* -> 0x02b1e69c: System.Collections.Generic.IEnumerable<object>_TypeInfo (System_Collections_Generic_IEnumerable_object__c*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1cc + 0xb8ad84 /* -> 0x02b1e6a0: System.Collections.Generic.IEnumerator<object>_TypeInfo (System_Collections_Generic_IEnumerator_object__c*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1d0 + 0xb8ad90 /* -> 0x02b1e4a8: System.Collections.IEnumerator_TypeInfo (System_Collections_IEnumerator_c*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1d4 + 0xb8ad9c /* -> 0x02b1e6a4: System.Collections.Generic.IList<object>_TypeInfo (System_Collections_Generic_IList_object__c*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1d8 + 0xb8ada8 /* -> 0x02b1df6c: object[]_TypeInfo (Il2CppClass*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8b1dc + 0xb8adb4 /* -> 0x02b1e6b8: string "configureAvailableResourceItemTypes" */));
     *pcVar8 = '\x01';
   }
   uVar9 = 0;
   if (param_1 != 0) {
     uVar9 = il2cpp_GameAnalyticsSDK_Utilities_GA_MiniJSON_Parser__Parse(param_1);
   }
-  piVar1 = (int *)thunk_FUN_00a7e24c(**(undefined4 **)(_UNK_00b8b1e0 + 0xb8ade4));
+  piVar1 = (int *)thunk_FUN_00a7e24c(**(undefined4 **)(_UNK_00b8b1e0 + 0xb8ade4 /* -> 0x02b1e698: System.Collections.ArrayList_TypeInfo (System_Collections_ArrayList_c*) */));
   il2cpp_System_Collections_ArrayList___ctor(piVar1,0);
-  puVar11 = *(undefined4 **)(_UNK_00b8b1e4 + 0xb8ae04);
+  puVar11 = *(undefined4 **)(_UNK_00b8b1e4 + 0xb8ae04 /* -> 0x02b1e6a4: System.Collections.Generic.IList<object>_TypeInfo (System_Collections_Generic_IList_object__c*) */);
   iVar2 = thunk_FUN_00a7e138(uVar9,*puVar11);
   if (iVar2 == 0) {
     thunk_FUN_00a84e44();
   }
-  iVar10 = **(int **)(_UNK_00b8b1e8 + 0xb8ae20);
+  iVar10 = **(int **)(_UNK_00b8b1e8 + 0xb8ae20 /* -> 0x02b1e69c: System.Collections.Generic.IEnumerable<object>_TypeInfo (System_Collections_Generic_IEnumerable_object__c*) */);
   piVar3 = (int *)thunk_FUN_00a7e138(uVar9,*puVar11);
   iVar2 = *piVar3;
   uVar5 = (uint)*(ushort *)(iVar2 + 0xb6);
@@ -63,8 +151,8 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__configureAvailableResourceItemT
   puVar11 = (undefined4 *)FUN_00a7b0a8(piVar3,iVar10,0);
 LAB_00b8ae80:
   piVar3 = (int *)(*(code *)*puVar11)(piVar3,puVar11[1]);
-  piVar6 = *(int **)(_UNK_00b8b1ec + 0xb8aeb0);
-  piVar12 = *(int **)(_UNK_00b8b1f0 + 0xb8aeb8);
+  piVar6 = *(int **)(_UNK_00b8b1ec + 0xb8aeb0 /* -> 0x02b1e4a8: System.Collections.IEnumerator_TypeInfo (System_Collections_IEnumerator_c*) */);
+  piVar12 = *(int **)(_UNK_00b8b1f0 + 0xb8aeb8 /* -> 0x02b1e6a0: System.Collections.Generic.IEnumerator<object>_TypeInfo (System_Collections_Generic_IEnumerator_object__c*) */);
   do {
     if (piVar3 == (int *)0x0) {
       thunk_FUN_00a84e44();
@@ -116,7 +204,7 @@ LAB_00b8af8c:
     if (uVar5 != 0) {
       piVar6 = (int *)(*(int *)(iVar2 + 0x58) + 4);
       do {
-        if (piVar6[-1] == **(int **)(_UNK_00b8b1f4 + 0xb8afe8)) {
+        if (piVar6[-1] == **(int **)(_UNK_00b8b1f4 + 0xb8afe8 /* -> 0x02b1dbbc: System.IDisposable_TypeInfo (System_IDisposable_c*) */)) {
           puVar11 = (undefined4 *)(iVar2 + *piVar6 * 8 + 0xc0);
           goto LAB_00b8b030;
         }
@@ -124,20 +212,20 @@ LAB_00b8af8c:
         piVar6 = piVar6 + 2;
       } while (uVar5 != 0);
     }
-    puVar11 = (undefined4 *)FUN_00a7b0a8(piVar3,**(int **)(_UNK_00b8b1f4 + 0xb8afe8),0);
+    puVar11 = (undefined4 *)FUN_00a7b0a8(piVar3,**(int **)(_UNK_00b8b1f4 + 0xb8afe8 /* -> 0x02b1dbbc: System.IDisposable_TypeInfo (System_IDisposable_c*) */),0);
 LAB_00b8b030:
     (*(code *)*puVar11)(piVar3,puVar11[1]);
   }
-  piVar3 = *(int **)(_UNK_00b8b1f8 + 0xb8b05c);
+  piVar3 = *(int **)(_UNK_00b8b1f8 + 0xb8b05c /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */);
   iVar2 = *piVar3;
   if (*(int *)(iVar2 + 0x74) == 0) {
     thunk_FUN_00a98308();
     iVar2 = *piVar3;
   }
   iVar10 = **(int **)(iVar2 + 0x5c);
-  piVar3 = (int *)thunk_FUN_00a7d340(**(undefined4 **)(_UNK_00b8b1fc + 0xb8b080),1);
-  iVar2 = *(int *)(*(int *)(_UNK_00b8b200 + 0xb8b09c) + 0x48);
-  if (*(int *)(*(int *)(*(int *)(_UNK_00b8b200 + 0xb8b09c) + 0x70) + 0x74) == 0) {
+  piVar3 = (int *)thunk_FUN_00a7d340(**(undefined4 **)(_UNK_00b8b1fc + 0xb8b080 /* -> 0x02b1df6c: object[]_TypeInfo (Il2CppClass*) */),1);
+  iVar2 = *(int *)(*(int *)(_UNK_00b8b200 + 0xb8b09c /* -> 0x02b1d400 */) + 0x48);
+  if (*(int *)(*(int *)(*(int *)(_UNK_00b8b200 + 0xb8b09c /* -> 0x02b1d400 */) + 0x70) + 0x74) == 0) {
     thunk_FUN_00a98308();
   }
   uVar9 = il2cpp_System_Type__GetTypeFromHandle(iVar2 + 0x10,0);
@@ -162,7 +250,7 @@ LAB_00b8b030:
     thunk_FUN_00a84e44();
   }
   il2cpp_UnityEngine_AndroidJavaObject__CallStatic
-            (iVar10,**(undefined4 **)(_UNK_00b8b204 + 0xb8b164),piVar3,0);
+            (iVar10,**(undefined4 **)(_UNK_00b8b204 + 0xb8b164 /* -> 0x02b1e6b8: string "configureAvailableResourceItemTypes" */),piVar3,0);
   return;
 }
 

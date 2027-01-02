@@ -1,6 +1,94 @@
 // GUPS_AntiCheat_Protected_Storage_Prefs_ProtectedPlayerPrefs::Get
 // ELF VA: 0x1c2faf4  (Ghidra address 0x1c3faf4, image base 0x10000)
 // exported by scripts/ghidra/ExportGameplayDecomp.java (Ghidra headless)
+// annotated by scripts/ghidra/annotate_decomp.py (float literals, metadata slots, field names)
+// ---- field legend (GUPS_AntiCheat_Protected_Storage_Prefs_ProtectedPlayerPrefs) ----
+//   Fuser+0x0  _current
+//   Fuser+0x10  State
+//   Fuser+0x14  cutsceneMode
+//   Fuser+0x15  interiorMode
+//   Fuser+0x16  forceNoCustomLighting
+//   Fuser+0x17  missionMode
+//   Fuser+0x18  isDead
+//   Fuser+0x19  dontMove
+//   Fuser+0x1c  health
+//   Fuser+0x20  isInWater
+//   Fuser+0x21  isGrounded
+//   Fuser+0x22  isJumpHold
+//   Fuser+0x23  isJumping
+//   Fuser+0x24  isJumpingAnim
+//   Fuser+0x25  isCornerDive
+//   Fuser+0x26  isAir
+//   Fuser+0x27  isRolling
+//   Fuser+0x28  forceRoll
+//   Fuser+0x2c  swingAssist
+//   Fuser+0x30  isSwinging
+//   Fuser+0x31  isSwingEnd
+//   Fuser+0x32  isQuickZip
+//   Fuser+0x34  TraversalSpeed
+//   Fuser+0x38  TraversalSpeedNormalized
+//   Fuser+0x3c  TraversalSpeedLimit
+//   Fuser+0x40  isCrawlOff
+//   Fuser+0x41  isWallZap
+//   Fuser+0x42  isZapTop
+//   Fuser+0x43  isSlingHold
+//   Fuser+0x44  isVaulting
+//   Fuser+0x45  isFalling
+//   Fuser+0x46  isFallingBack
+//   Fuser+0x48  fallTimer
+//   Fuser+0x4c  isDiving
+//   Fuser+0x4d  isWallCrash
+//   Fuser+0x4e  isPointLaunch
+//   Fuser+0x4f  isZipSpin
+//   Fuser+0x50  isFighting
+//   Fuser+0x51  isPerfomingFinisher
+//   Fuser+0x52  isDodging
+//   Fuser+0x54  lastDodged
+//   Fuser+0x58  isHurting
+//   Fuser+0x59  insideCombatZone
+//   Fuser+0x5a  markCombatZone
+//   Fuser+0x5c  comboCooldown
+//   Fuser+0x60  currentCombo
+//   Fuser+0x64  showInterationIcon
+//   Fuser+0x68  onPlayerDeath
+//   Fuser+0x6c  _deadOnce
+//   Fuser+0x70  _healthBuffer
+//   FuserController+0x10  anim
+//   FuserController+0x14  characterController
+//   FuserController+0x18  webLine
+//   FuserController+0x1c  cam
+//   FuserController+0x20  camControl
+//   FuserController+0x24  minimap
+//   FuserController+0x28  suit
+//   FuserController+0x2c  root
+//   FuserController+0x30  movement
+//   FuserController+0x34  inverseKinematics
+//   FuserController+0x38  glide
+//   FuserController+0x3c  interations
+//   FuserController+0x40  wallCrawl
+//   FuserController+0x44  zipToPoint
+//   FuserController+0x48  combat
+//   FuserController+0x4c  groundCheckHeight
+//   FuserController+0x50  ground
+//   FuserController+0x54  grappleSearch
+//   FuserController+0x58  swing
+//   FuserController+0x5c  _rootUpdate
+//   FuserController+0x60  _rootRotation
+//   FuserController+0x70  _rootOffset
+//   FuserController+0x74  _rootOffsetLerp
+//   FuserController+0x78  _overallCooldown
+//   FuserController+0x7c  _speedLines
+//   FuserController+0x80  sfx
+//   FuserController+0x84  _hips
+//   FuserController+0x88  _rightHand
+//   FuserController+0x8c  _leftHand
+//   FuserController+0x90  _skills
+//   FuserController+0x94  _blink
+//   FuserController+0x98  _hitCapsule
+//   FuserController+0x9c  _waterManager
+//   FuserController+0xa0  _lastPlatformPos
+//   FuserController+0xac  previousSwingingState
+//   FuserController+0xad  groundOnce
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -50,16 +138,16 @@ int il2cpp_GUPS_AntiCheat_Protected_Storage_Prefs_ProtectedPlayerPrefs__Get
     iVar11 = 0;
     iVar3 = il2cpp_System_Type__get_IsValueType(param_1,0);
     if (iVar3 != 0) {
-      if (*(char *)(_UNK_01e335f8 + 0x1e33490) == '\0') {
-        iVar3 = FUN_00a4122c(*(undefined4 *)(&UNK_01e334a4 + _UNK_01e335fc));
+      if (*(char *)(_UNK_01e335f8 + 0x1e33490 /* -> 0x02c21ec0 */) == '\0') {
+        iVar3 = FUN_00a4122c(*(undefined4 *)(&UNK_01e334a4 + _UNK_01e335fc /* 0x00cfdc1c */));
         return iVar3;
       }
       if (param_1 == (int *)0x0) {
-        iVar3 = thunk_FUN_00aa1508(*(undefined4 *)(&UNK_01e33554 + _UNK_01e33604));
+        iVar3 = thunk_FUN_00aa1508(*(undefined4 *)(&UNK_01e33554 + _UNK_01e33604 /* 0x00cfaef0 */));
         return iVar3;
       }
       piVar6 = (int *)(**(code **)(*param_1 + 0x1b0))(param_1,*(undefined4 *)(*param_1 + 0x1b4));
-      iVar3 = **(int **)(_UNK_01e33600 + 0x1e334e0);
+      iVar3 = **(int **)(_UNK_01e33600 + 0x1e334e0 /* -> 0x02b210c0: System.RuntimeType_TypeInfo (System_RuntimeType_c*) */);
       piVar5 = (int *)0x0;
       if (piVar6 != (int *)0x0) {
         if ((uint)*(byte *)(iVar3 + 0xb8) <= (uint)*(byte *)(*piVar6 + 0xb8)) {
@@ -74,7 +162,7 @@ int il2cpp_GUPS_AntiCheat_Protected_Storage_Prefs_ProtectedPlayerPrefs__Get
         return iVar3;
       }
       if (piVar5 == (int *)0x0) {
-        iVar3 = thunk_FUN_00aa1508(*(undefined4 *)(&UNK_01e3359c + _UNK_01e33610));
+        iVar3 = thunk_FUN_00aa1508(*(undefined4 *)(&UNK_01e3359c + _UNK_01e33610 /* 0x00d0158c */));
         return iVar3;
       }
       uStack_28 = 1;
@@ -180,18 +268,18 @@ LAB_01c3fe94:
       *(int **)((int)puVar13 + -0x10) = piVar5;
       *(int **)((int)puVar13 + -0x14) = piVar6;
       *(undefined4 *)((int)puVar13 + -0x18) = uVar2;
-      if (*(char *)(_UNK_01c40808 + 0x1c3ff20) == '\0') {
-        iVar3 = FUN_00a4122c(*(undefined4 *)(&UNK_01c3ff34 + _UNK_01c4080c));
+      if (*(char *)(_UNK_01c40808 + 0x1c3ff20 /* -> 0x02c2109f */) == '\0') {
+        iVar3 = FUN_00a4122c(*(undefined4 *)(&UNK_01c3ff34 + _UNK_01c4080c /* 0x00ef25b0 */));
         return iVar3;
       }
-      iVar3 = *(int *)(_UNK_01c40844 + 0x1c3ffe4);
+      iVar3 = *(int *)(_UNK_01c40844 + 0x1c3ffe4 /* -> 0x02b1d400 */);
       if (*(int *)(*(int *)(iVar3 + 0x70) + 0x74) == 0) {
         iVar3 = thunk_FUN_00a98308();
         return iVar3;
       }
       iVar11 = il2cpp_System_Type__op_Equality(piVar9,0,0);
       if (iVar11 != 0) {
-        iVar3 = thunk_FUN_00aa1508(*(undefined4 *)(&UNK_01c40740 + _UNK_01c40880));
+        iVar3 = thunk_FUN_00aa1508(*(undefined4 *)(&UNK_01c40740 + _UNK_01c40880 /* 0x00eedd04 */));
         return iVar3;
       }
       if (*(int *)(*(int *)(iVar3 + 0x70) + 0x74) == 0) {
@@ -207,7 +295,7 @@ LAB_01c3fe94:
           return iVar3;
         }
         uVar2 = il2cpp_System_Type__GetTypeFromHandle
-                          (**(undefined4 **)(_UNK_01c40848 + 0x1c40060),0);
+                          (**(undefined4 **)(_UNK_01c40848 + 0x1c40060 /* -> 0x02b224e4: byte[]_var (Il2CppType*) */),0);
         iVar11 = il2cpp_System_Type__op_Equality(piVar9,uVar2,0);
         iVar12 = 1;
         if (iVar11 == 0) {
@@ -291,7 +379,7 @@ LAB_01c3fe94:
                               return iVar3;
                             }
                             uVar2 = il2cpp_System_Type__GetTypeFromHandle
-                                              (**(undefined4 **)(_UNK_01c4084c + 0x1c4030c),0);
+                                              (**(undefined4 **)(_UNK_01c4084c + 0x1c4030c /* -> 0x02b224ec: System.Decimal_var (Il2CppType*) */),0);
                             iVar11 = il2cpp_System_Type__op_Equality(piVar9,uVar2,0);
                             iVar12 = 0xb;
                             if (iVar11 == 0) {
@@ -318,7 +406,7 @@ LAB_01c3fe94:
                                     return iVar3;
                                   }
                                   uVar2 = il2cpp_System_Type__GetTypeFromHandle
-                                                    (**(undefined4 **)(_UNK_01c40850 + 0x1c403dc),0)
+                                                    (**(undefined4 **)(_UNK_01c40850 + 0x1c403dc /* -> 0x02b216fc: UnityEngine.Color_var (Il2CppType*) */),0)
                                   ;
                                   iVar11 = il2cpp_System_Type__op_Equality(piVar9,uVar2,0);
                                   iVar12 = 0xe;
@@ -328,7 +416,7 @@ LAB_01c3fe94:
                                       return iVar3;
                                     }
                                     uVar2 = il2cpp_System_Type__GetTypeFromHandle
-                                                      (**(undefined4 **)(_UNK_01c40854 + 0x1c40424),
+                                                      (**(undefined4 **)(_UNK_01c40854 + 0x1c40424 /* -> 0x02b224e8: UnityEngine.Color32_var (Il2CppType*) */),
                                                        0);
                                     iVar11 = il2cpp_System_Type__op_Equality(piVar9,uVar2,0);
                                     iVar12 = 0xf;
@@ -339,7 +427,7 @@ LAB_01c3fe94:
                                       }
                                       uVar2 = il2cpp_System_Type__GetTypeFromHandle
                                                         (**(undefined4 **)
-                                                           (_UNK_01c40858 + 0x1c4046c),0);
+                                                           (_UNK_01c40858 + 0x1c4046c /* -> 0x02b22508: UnityEngine.Vector2_var (Il2CppType*) */),0);
                                       iVar11 = il2cpp_System_Type__op_Equality(piVar9,uVar2,0);
                                       iVar12 = 0x10;
                                       if (iVar11 == 0) {
@@ -349,7 +437,7 @@ LAB_01c3fe94:
                                         }
                                         uVar2 = il2cpp_System_Type__GetTypeFromHandle
                                                           (**(undefined4 **)
-                                                             (_UNK_01c4085c + 0x1c404b4),0);
+                                                             (_UNK_01c4085c + 0x1c404b4 /* -> 0x02b22504: UnityEngine.Vector2Int_var (Il2CppType*) */),0);
                                         iVar11 = il2cpp_System_Type__op_Equality(piVar9,uVar2,0);
                                         iVar12 = 0x11;
                                         if (iVar11 == 0) {
@@ -359,7 +447,7 @@ LAB_01c3fe94:
                                           }
                                           uVar2 = il2cpp_System_Type__GetTypeFromHandle
                                                             (**(undefined4 **)
-                                                               (_UNK_01c40860 + 0x1c404fc),0);
+                                                               (_UNK_01c40860 + 0x1c404fc /* -> 0x02b22510: UnityEngine.Vector3_var (Il2CppType*) */),0);
                                           iVar11 = il2cpp_System_Type__op_Equality(piVar9,uVar2,0);
                                           iVar12 = 0x12;
                                           if (iVar11 == 0) {
@@ -369,7 +457,7 @@ LAB_01c3fe94:
                                             }
                                             uVar2 = il2cpp_System_Type__GetTypeFromHandle
                                                               (**(undefined4 **)
-                                                                 (_UNK_01c40864 + 0x1c40544),0);
+                                                                 (_UNK_01c40864 + 0x1c40544 /* -> 0x02b2250c: UnityEngine.Vector3Int_var (Il2CppType*) */),0);
                                             iVar11 = il2cpp_System_Type__op_Equality(piVar9,uVar2,0)
                                             ;
                                             iVar12 = 0x13;
@@ -380,7 +468,7 @@ LAB_01c3fe94:
                                               }
                                               uVar2 = il2cpp_System_Type__GetTypeFromHandle
                                                                 (**(undefined4 **)
-                                                                   (_UNK_01c40868 + 0x1c4058c),0);
+                                                                   (_UNK_01c40868 + 0x1c4058c /* -> 0x02b22514: UnityEngine.Vector4_var (Il2CppType*) */),0);
                                               iVar11 = il2cpp_System_Type__op_Equality
                                                                  (piVar9,uVar2,0);
                                               iVar12 = 0x14;
@@ -391,7 +479,7 @@ LAB_01c3fe94:
                                                 }
                                                 uVar2 = il2cpp_System_Type__GetTypeFromHandle
                                                                   (**(undefined4 **)
-                                                                     (_UNK_01c4086c + 0x1c405d4),0);
+                                                                     (_UNK_01c4086c + 0x1c405d4 /* -> 0x02b224f8: UnityEngine.Quaternion_var (Il2CppType*) */),0);
                                                 iVar11 = il2cpp_System_Type__op_Equality
                                                                    (piVar9,uVar2,0);
                                                 iVar12 = 0x15;
@@ -403,7 +491,7 @@ LAB_01c3fe94:
                                                   }
                                                   uVar2 = il2cpp_System_Type__GetTypeFromHandle
                                                                     (**(undefined4 **)
-                                                                       (_UNK_01c40870 + 0x1c4061c),0
+                                                                       (_UNK_01c40870 + 0x1c4061c /* -> 0x02b22500: UnityEngine.Rect_var (Il2CppType*) */),0
                                                                     );
                                                   iVar11 = il2cpp_System_Type__op_Equality
                                                                      (piVar9,uVar2,0);
@@ -416,7 +504,7 @@ LAB_01c3fe94:
                                                     }
                                                     uVar2 = il2cpp_System_Type__GetTypeFromHandle
                                                                       (**(undefined4 **)
-                                                                         (_UNK_01c40874 + 0x1c40664)
+                                                                         (_UNK_01c40874 + 0x1c40664 /* -> 0x02b224f4: UnityEngine.Plane_var (Il2CppType*) */)
                                                                        ,0);
                                                     iVar11 = il2cpp_System_Type__op_Equality
                                                                        (piVar9,uVar2,0);
@@ -429,7 +517,7 @@ LAB_01c3fe94:
                                                       }
                                                       uVar2 = il2cpp_System_Type__GetTypeFromHandle
                                                                         (**(undefined4 **)
-                                                                           (_UNK_01c40878 +
+                                                                           (_UNK_01c40878 /* 0x00ef1e50 */ +
                                                                            0x1c406ac),0);
                                                       iVar11 = il2cpp_System_Type__op_Equality
                                                                          (piVar9,uVar2,0);
@@ -443,7 +531,7 @@ LAB_01c3fe94:
                                                         uVar2 = 
                                                   il2cpp_System_Type__GetTypeFromHandle
                                                             (**(undefined4 **)
-                                                               (_UNK_01c4087c + 0x1c406f4),0);
+                                                               (_UNK_01c4087c + 0x1c406f4 /* -> 0x02b224f0: UnityEngine.Matrix4x4_var (Il2CppType*) */),0);
                                                   iVar3 = il2cpp_System_Type__op_Equality
                                                                     (piVar9,uVar2,0);
                                                   iVar12 = 0x19;
@@ -454,7 +542,7 @@ LAB_01c3fe94:
                                                                        (*piVar9 + 0x194));
                                                     iVar3 = thunk_FUN_00aa1508(*(undefined4 *)
                                                                                 (&UNK_01c407ac +
-                                                                                _UNK_01c4088c));
+                                                                                _UNK_01c4088c /* 0x00ef1cdc */));
                                                     return iVar3;
                                                   }
                                                   }

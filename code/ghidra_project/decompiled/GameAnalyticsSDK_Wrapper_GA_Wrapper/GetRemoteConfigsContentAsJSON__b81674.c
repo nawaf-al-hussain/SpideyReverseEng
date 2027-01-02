@@ -1,6 +1,94 @@
 // GameAnalyticsSDK_Wrapper_GA_Wrapper::GetRemoteConfigsContentAsJSON
 // ELF VA: 0xb81674  (Ghidra address 0xb91674, image base 0x10000)
 // exported by scripts/ghidra/ExportGameplayDecomp.java (Ghidra headless)
+// annotated by scripts/ghidra/annotate_decomp.py (float literals, metadata slots, field names)
+// ---- field legend (GameAnalyticsSDK_Wrapper_GA_Wrapper) ----
+//   Fuser+0x0  _current
+//   Fuser+0x10  State
+//   Fuser+0x14  cutsceneMode
+//   Fuser+0x15  interiorMode
+//   Fuser+0x16  forceNoCustomLighting
+//   Fuser+0x17  missionMode
+//   Fuser+0x18  isDead
+//   Fuser+0x19  dontMove
+//   Fuser+0x1c  health
+//   Fuser+0x20  isInWater
+//   Fuser+0x21  isGrounded
+//   Fuser+0x22  isJumpHold
+//   Fuser+0x23  isJumping
+//   Fuser+0x24  isJumpingAnim
+//   Fuser+0x25  isCornerDive
+//   Fuser+0x26  isAir
+//   Fuser+0x27  isRolling
+//   Fuser+0x28  forceRoll
+//   Fuser+0x2c  swingAssist
+//   Fuser+0x30  isSwinging
+//   Fuser+0x31  isSwingEnd
+//   Fuser+0x32  isQuickZip
+//   Fuser+0x34  TraversalSpeed
+//   Fuser+0x38  TraversalSpeedNormalized
+//   Fuser+0x3c  TraversalSpeedLimit
+//   Fuser+0x40  isCrawlOff
+//   Fuser+0x41  isWallZap
+//   Fuser+0x42  isZapTop
+//   Fuser+0x43  isSlingHold
+//   Fuser+0x44  isVaulting
+//   Fuser+0x45  isFalling
+//   Fuser+0x46  isFallingBack
+//   Fuser+0x48  fallTimer
+//   Fuser+0x4c  isDiving
+//   Fuser+0x4d  isWallCrash
+//   Fuser+0x4e  isPointLaunch
+//   Fuser+0x4f  isZipSpin
+//   Fuser+0x50  isFighting
+//   Fuser+0x51  isPerfomingFinisher
+//   Fuser+0x52  isDodging
+//   Fuser+0x54  lastDodged
+//   Fuser+0x58  isHurting
+//   Fuser+0x59  insideCombatZone
+//   Fuser+0x5a  markCombatZone
+//   Fuser+0x5c  comboCooldown
+//   Fuser+0x60  currentCombo
+//   Fuser+0x64  showInterationIcon
+//   Fuser+0x68  onPlayerDeath
+//   Fuser+0x6c  _deadOnce
+//   Fuser+0x70  _healthBuffer
+//   FuserController+0x10  anim
+//   FuserController+0x14  characterController
+//   FuserController+0x18  webLine
+//   FuserController+0x1c  cam
+//   FuserController+0x20  camControl
+//   FuserController+0x24  minimap
+//   FuserController+0x28  suit
+//   FuserController+0x2c  root
+//   FuserController+0x30  movement
+//   FuserController+0x34  inverseKinematics
+//   FuserController+0x38  glide
+//   FuserController+0x3c  interations
+//   FuserController+0x40  wallCrawl
+//   FuserController+0x44  zipToPoint
+//   FuserController+0x48  combat
+//   FuserController+0x4c  groundCheckHeight
+//   FuserController+0x50  ground
+//   FuserController+0x54  grappleSearch
+//   FuserController+0x58  swing
+//   FuserController+0x5c  _rootUpdate
+//   FuserController+0x60  _rootRotation
+//   FuserController+0x70  _rootOffset
+//   FuserController+0x74  _rootOffsetLerp
+//   FuserController+0x78  _overallCooldown
+//   FuserController+0x7c  _speedLines
+//   FuserController+0x80  sfx
+//   FuserController+0x84  _hips
+//   FuserController+0x88  _rightHand
+//   FuserController+0x8c  _leftHand
+//   FuserController+0x90  _skills
+//   FuserController+0x94  _blink
+//   FuserController+0x98  _hitCapsule
+//   FuserController+0x9c  _waterManager
+//   FuserController+0xa0  _lastPlatformPos
+//   FuserController+0xac  previousSwingingState
+//   FuserController+0xad  groundOnce
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -27,37 +115,37 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
   int iStack_2c;
   undefined4 uStack_20;
   
-  pcVar9 = (char *)(_UNK_00b916c4 + 0xb91684);
+  pcVar9 = (char *)(_UNK_00b916c4 + 0xb91684 /* -> 0x02c1ed3f */);
   if (*pcVar9 == '\0') {
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b916c8 + 0xb91698));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b916c8 + 0xb91698 /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */));
     *pcVar9 = '\x01';
   }
-  if (*(int *)(**(int **)(_UNK_00b916cc + 0xb916ac) + 0x74) == 0) {
+  if (*(int *)(**(int **)(_UNK_00b916cc + 0xb916ac /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */) + 0x74) == 0) {
     thunk_FUN_00a98308();
   }
-  pcVar9 = (char *)(_UNK_00b91668 + 0xb91628);
+  pcVar9 = (char *)(_UNK_00b91668 + 0xb91628 /* -> 0x02c1ed3e */);
   if (*pcVar9 == '\0') {
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b9166c + 0xb9163c));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b9166c + 0xb9163c /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */));
     *pcVar9 = '\x01';
   }
-  if (*(int *)(**(int **)(_UNK_00b91670 + 0xb91650) + 0x74) == 0) {
+  if (*(int *)(**(int **)(_UNK_00b91670 + 0xb91650 /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */) + 0x74) == 0) {
     thunk_FUN_00a98308();
   }
-  pcVar9 = (char *)(_UNK_00b8effc + 0xb8eef8);
+  pcVar9 = (char *)(_UNK_00b8effc + 0xb8eef8 /* -> 0x02c1ed0c */);
   if (*pcVar9 == '\0') {
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8f000 + 0xb8ef0c));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8f004 + 0xb8ef18));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8f008 + 0xb8ef24));
-    FUN_00a4122c(*(undefined4 *)(_UNK_00b8f00c + 0xb8ef30));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8f000 + 0xb8ef0c /* -> 0x02b1e730: MethodInfo Method$UnityEngine.AndroidJavaObject.CallStatic<string>() */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8f004 + 0xb8ef18 /* -> 0x02b1e6d8: MethodInfo Method$System.Array.Empty<object>() */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8f008 + 0xb8ef24 /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */));
+    FUN_00a4122c(*(undefined4 *)(_UNK_00b8f00c + 0xb8ef30 /* -> 0x02b1e740: string "getRemoteConfigsContentAsString" */));
     *pcVar9 = '\x01';
   }
-  piVar8 = *(int **)(_UNK_00b8f010 + 0xb8ef44);
+  piVar8 = *(int **)(_UNK_00b8f010 + 0xb8ef44 /* -> 0x02b1e668: GameAnalyticsSDK.Wrapper.GA_Wrapper_TypeInfo (GameAnalyticsSDK_Wrapper_GA_Wrapper_c*) */);
   iVar3 = *piVar8;
   if (*(int *)(iVar3 + 0x74) == 0) {
     thunk_FUN_00a98308();
     iVar3 = *piVar8;
   }
-  iVar10 = **(int **)(_UNK_00b8f014 + 0xb8ef64);
+  iVar10 = **(int **)(_UNK_00b8f014 + 0xb8ef64 /* -> 0x02b1e6d8: MethodInfo Method$System.Array.Empty<object>() */);
   iVar4 = *(int *)(iVar10 + 0x1c);
   iVar3 = **(int **)(iVar3 + 0x5c);
   if (iVar4 == 0) {
@@ -79,10 +167,10 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
   if (iVar3 == 0) {
     thunk_FUN_00a84e44();
   }
-  uVar6 = **(undefined4 **)(_UNK_00b8f01c + 0xb8eff0);
-  piVar8 = *(int **)(**(int **)(_UNK_00b8f018 + 0xb8efe4) + 0x1c);
+  uVar6 = **(undefined4 **)(_UNK_00b8f01c + 0xb8eff0 /* -> 0x02b1e740: string "getRemoteConfigsContentAsString" */);
+  piVar8 = *(int **)(**(int **)(_UNK_00b8f018 + 0xb8efe4 /* -> 0x02b1e730: MethodInfo Method$UnityEngine.AndroidJavaObject.CallStatic<string>() */) + 0x1c);
   if (piVar8 == (int *)0x0) {
-    FUN_00a7ad34(**(int **)(_UNK_00b8f018 + 0xb8efe4));
+    FUN_00a7ad34(**(int **)(_UNK_00b8f018 + 0xb8efe4 /* -> 0x02b1e730: MethodInfo Method$UnityEngine.AndroidJavaObject.CallStatic<string>() */));
     return;
   }
   iVar10 = *piVar8;
@@ -95,10 +183,10 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
   aiStack_48[0] = il2cpp_UnityEngine_AndroidJNIHelper__GetMethodID_object_(uVar5,uVar6,iVar4,1);
   iVar10 = *(int *)(*(int *)(iVar10 + 0x1c) + 4);
   piVar8 = aiStack_48;
-  iStack_2c = **(int **)(_UNK_00cdf0a8 + 0xcde10c);
+  iStack_2c = **(int **)(_UNK_00cdf0a8 + 0xcde10c /* -> 0x02b20eb4 */);
   aiStack_48[1] = iVar3;
   if (*(int *)(iVar10 + 0x1c) == 0) {
-    FUN_00a4122c(*(undefined4 *)(&UNK_00cde12c + _UNK_00cdf0ac));
+    FUN_00a4122c(*(undefined4 *)(&UNK_00cde12c + _UNK_00cdf0ac /* 0x01e52fac */));
     return;
   }
   if (iVar4 != 0) {
@@ -121,14 +209,14 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
   }
   il2cpp_UnityEngine_AndroidJNI__PushLocalFrame(uVar12 + 1,0);
   il2cpp_UnityEngine_AndroidJNIHelper__CreateJNIArgArray(iVar4,piVar11,uVar12,0);
-  iVar3 = *(int *)(_UNK_00cdf0d0 + 0xcde218);
+  iVar3 = *(int *)(_UNK_00cdf0d0 + 0xcde218 /* -> 0x02b1d400 */);
   uStack_34 = 0;
   if (*(int *)(*(int *)(iVar3 + 0x70) + 0x74) == 0) {
     thunk_FUN_00a98308();
     return;
   }
   uVar6 = il2cpp_System_Type__GetTypeFromHandle(**(undefined4 **)(iVar10 + 0x1c),0);
-  piVar8 = *(int **)(_UNK_00cdf0d4 + 0xcde250);
+  piVar8 = *(int **)(_UNK_00cdf0d4 + 0xcde250 /* -> 0x02b210e4: UnityEngine.AndroidReflection_TypeInfo (UnityEngine_AndroidReflection_c*) */);
   if (*(int *)(*piVar8 + 0x74) == 0) {
     thunk_FUN_00a98308();
     return;
@@ -149,7 +237,7 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
         return;
       }
       uVar6 = il2cpp_System_Type__GetTypeFromHandle(**(undefined4 **)(iVar10 + 0x1c),0);
-      uVar5 = il2cpp_System_Type__GetTypeFromHandle(**(undefined4 **)(_UNK_00cdf0e0 + 0xcde55c),0);
+      uVar5 = il2cpp_System_Type__GetTypeFromHandle(**(undefined4 **)(_UNK_00cdf0e0 + 0xcde55c /* -> 0x02b210d8: UnityEngine.AndroidJavaClass_var (Il2CppType*) */),0);
       iVar4 = il2cpp_System_Type__op_Equality(uVar6,uVar5,0);
       if (iVar4 == 0) {
         if (*(int *)(*(int *)(iVar3 + 0x70) + 0x74) == 0) {
@@ -157,7 +245,7 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
           return;
         }
         uVar6 = il2cpp_System_Type__GetTypeFromHandle(**(undefined4 **)(iVar10 + 0x1c),0);
-        uVar5 = il2cpp_System_Type__GetTypeFromHandle(**(undefined4 **)(_UNK_00cdf0e8 + 0xcde784),0)
+        uVar5 = il2cpp_System_Type__GetTypeFromHandle(**(undefined4 **)(_UNK_00cdf0e8 + 0xcde784 /* -> 0x02b210dc: UnityEngine.AndroidJavaObject_var (Il2CppType*) */),0)
         ;
         iVar4 = il2cpp_System_Type__op_Equality(uVar6,uVar5,0);
         if (iVar4 == 0) {
@@ -179,10 +267,10 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
             }
             iVar3 = il2cpp_System_Type__GetTypeFromHandle(**(undefined4 **)(iVar10 + 0x1c),0);
             if (iVar3 == 0) {
-              thunk_FUN_00aa1508(*(undefined4 *)(&UNK_00cdee48 + _UNK_00cdf0f4));
+              thunk_FUN_00aa1508(*(undefined4 *)(&UNK_00cdee48 + _UNK_00cdf0f4 /* 0x01e522ac */));
               return;
             }
-            thunk_FUN_00aa1508(*(undefined4 *)(&UNK_00cdee60 + _UNK_00cdf0f0));
+            thunk_FUN_00aa1508(*(undefined4 *)(&UNK_00cdee60 + _UNK_00cdf0f0 /* 0x01e52294 */));
             return;
           }
           uVar6 = il2cpp_UnityEngine_GlobalJavaObjectRef__op_Implicit
@@ -202,7 +290,7 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
           iVar3 = il2cpp_UnityEngine_AndroidJNISafe__CallStaticObjectMethod
                             (uVar6,iVar3,piVar11,uVar12);
           if (iVar3 != 0) {
-            thunk_FUN_00a7e24c(**(undefined4 **)(_UNK_00cdf0ec + 0xcde7e8));
+            thunk_FUN_00a7e24c(**(undefined4 **)(_UNK_00cdf0ec + 0xcde7e8 /* -> 0x02b210e0: UnityEngine.AndroidJavaObject_TypeInfo (UnityEngine_AndroidJavaObject_c*) */));
             return;
           }
         }
@@ -215,7 +303,7 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
         iVar3 = il2cpp_UnityEngine_AndroidJNISafe__CallStaticObjectMethod
                           (uVar6,iVar3,piVar11,uVar12);
         if (iVar3 != 0) {
-          thunk_FUN_00a7e24c(**(undefined4 **)(_UNK_00cdf0e4 + 0xcde5c0));
+          thunk_FUN_00a7e24c(**(undefined4 **)(_UNK_00cdf0e4 + 0xcde5c0 /* -> 0x02b1e6d0: UnityEngine.AndroidJavaClass_TypeInfo (UnityEngine_AndroidJavaClass_c*) */));
           return;
         }
       }
@@ -414,11 +502,11 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
           }
         }
         else {
-          if (*(int *)(**(int **)(_UNK_00cdf0d8 + 0xcde68c) + 0x74) == 0) {
+          if (*(int *)(**(int **)(_UNK_00cdf0d8 + 0xcde68c /* -> 0x02b1d2c4: UnityEngine.Debug_TypeInfo (UnityEngine_Debug_c*) */) + 0x74) == 0) {
             thunk_FUN_00a98308();
             return;
           }
-          il2cpp_UnityEngine_Debug__LogWarning(**(undefined4 **)(_UNK_00cdf0dc + 0xcde6a8),0);
+          il2cpp_UnityEngine_Debug__LogWarning(**(undefined4 **)(_UNK_00cdf0dc + 0xcde6a8 /* -> 0x02b210f0: string "Return type <Byte> for Java method call is obsolete, use return type <SByte> instead" */),0);
           uVar6 = il2cpp_UnityEngine_GlobalJavaObjectRef__op_Implicit
                             (*(undefined4 *)(aiStack_48[1] + 0xc),0);
           iVar4 = aiStack_48[0];
@@ -478,7 +566,7 @@ void il2cpp_GameAnalyticsSDK_Wrapper_GA_Wrapper__GetRemoteConfigsContentAsJSON(v
     }
   }
   il2cpp_UnityEngine_AndroidJNI__PopLocalFrame(0,0);
-  if (**(int **)(_UNK_00cdf100 + 0xcdea10) == iStack_2c) {
+  if (**(int **)(_UNK_00cdf100 + 0xcdea10 /* -> 0x02b20eb4 */) == iStack_2c) {
     return;
   }
   __stack_chk_fail(iStack_2c);
