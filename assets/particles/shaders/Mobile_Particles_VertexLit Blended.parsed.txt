@@ -1,0 +1,21 @@
+Shader "Mobile/Particles/VertexLit Blended" {
+Properties {
+  _EmisColor (Emissive Color) default [0.20000000298023224, 0.20000000298023224, 0.20000000298023224, 0.0]
+  _MainTex (Particle Texture) default [0.0, 0.0, 0.0, 0.0]
+}
+SubShader 0 { tags SerializedTagMap(tags=[('IGNOREPROJECTOR', 'true'), ('PreviewType', 'Plane'), ('QUEUE', 'Transparent'), ('RenderType', 'Transparent')])
+  Pass 0 { tags SerializedTagMap(tags=[])
+    rtBlend0 = {"blendOp": 0.0, "blendOpAlpha": 0.0, "colMask": 15.0, "destBlend": 10.0, "destBlendAlpha": 10.0, "srcBlend": 5.0, "srcBlendAlpha": 5.0, "__weakref__": "None"}
+    rtBlend1 = {"blendOp": 0.0, "blendOpAlpha": 0.0, "colMask": 15.0, "destBlend": 0.0, "destBlendAlpha": 0.0, "srcBlend": 1.0, "srcBlendAlpha": 1.0, "__weakref__": "None"}
+    zTest = 4.0
+    zWrite = 0.0
+    culling = 0.0
+    alphaToMask = 0.0
+    zClip = 1.0
+    offsetFactor = 0.0
+    offsetUnits = 0.0
+    gpuProgramID = 1514
+    m_LOD = 0
+  }
+}
+}

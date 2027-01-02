@@ -39,6 +39,7 @@ data = {
     'fovLerpSpeed': c['DynamicFOV']['lerpSpeed'],
     'dynamicFovPulseEvents': c['DynamicFOV'].get('pulseEvents') or [],
     'collision': c['collision'],
+    'finisherDrive': c.get('_finisherDrive'),   # CamControl._finisherDrive (Vector2): the finisher yaw / pitch drive
     'currentProperties': {'fov': c['currentProperties']['fov']},
     'profiles': profiles,
     'swingCurve': keys(c['SwingCurve']),

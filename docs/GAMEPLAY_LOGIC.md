@@ -34,6 +34,16 @@ driving IK per animator layer and `AnimLayerControl()` toggling layer weights.
 `SetCooldown(_cooldown)`/`SetPositionForced`/`SetRotationForced` are used by
 cutscenes and teleports (`GameManager.TeleportToWaypoint`).
 
+`Fuser.state` (the `State` field every camera / movement branch tests, from the
+enum table in the il2cpp dump): Locomotion 1, Air 2, WallCrawling 4, ZipToPoint 8,
+Crouch (the corner idle) 0x10, Combat 0x20, Swinging 0x40, Gliding 0x80,
+Interaction 0x100. **The swing end is not a state**: `FuserSwing::UpdateSwing`'s
+full end sets `State = 2` (Air), `WebLine.StopAndCreateFake()` and
+`animator.Play(SwingEnd(…), layer 1)`; `Fuser.isSwingEnd` mirrors that clip
+(`isNamePlayingAbs`), and the Air camera's fall drift is skipped while it plays.
+The glider is the 0x80 state (`FuserGlide` Mode 2, `WindAdd = 1`; `UpdateMovement`
+returns early for 0x40 / 0x80).
+
 ### Web swinging — `FuserSwing` (20 methods / 46 fields)
 
 The signature mechanic, implemented as a pendulum + parabola model:
@@ -94,8 +104,10 @@ exported for the lab by `scripts/export_swing.py`):
   `swingAnimationCurve(ReverseLerp(startNormal, 0.55, (1 - 2t) × 0.5))`.
 - `UpdateSwing`: a full end when `0.85 + clamp01(TraversalSpeed / 3) × (-0.05) < t`
   (cooldown +0.4 s); grounded with assist ≤ 0.2 → Normal + `Roll_Land`; the
-  hand-swap window comes from the style's `SwapTime`; `SwingEnd` picks
-  `SwingCutL/R` when the camera-to-player facing dot ≥ -0.35, else
+  hand-swap window comes from the style's `SwapTime`; the full end sets
+  `State = 2` (Air), `WebLine.StopAndCreateFake()` and
+  `animator.Play(SwingEnd(fullEnd), 1)` (`isSwingEnd` mirrors the clip);
+  `SwingEnd` picks `SwingCutL/R` when the camera-to-player facing dot ≥ -0.35, else
   `SwingFail` (< 0.75) or `SwingFailMid`; looking back → `SwingFailBack`
   unless `camUp · camFwd < -0.5` → `SwingFailMid`; cooldowns 1.3 s (full) / 0.7 s.
 - `UpdateWallCrash(run)`: checked ONLY while quick-zipping (`isQuickZip` =
@@ -193,14 +205,15 @@ exported for the lab by `scripts/export_swing.py`):
 `fov = properties.fov + _velFOV × fovVelocityMultiplier`; `+ animator.GetFloat(<unresolved>) × −3`
 while `isJumpHold`; `+ _parallelFOV`. `FuserController.Velocity` (0xbdee94) is
 `clamp01(GetFloat("Swing")) × 7 + 3` while Swinging (state 0x40), otherwise
-`min(|characterController.velocity|, movement+0x14)`.
+`min(|characterController.velocity|, movement+0x14)` — the cap is `FuserMovement.SprintSpeed` (9.0).
 
 `PitchLock`: state 0x80 → [−75, 89], state 4 (WallCrawling) → [−65, 65], else
 `pitchClamp` (−75/75); the lower bound is 0 while `isInWater`.
 
 `AutoCenter(axis, strength, extra)` returns `dot × strength × (−10 for yaw, −20 for pitch)`:
-yaw axis = `cam.right · (Euler(0, rootYaw + extra, 0) × <Vector3 static +0x48>)` (the slot is
-unresolved; a horizontal direction is the only candidate); pitch axis =
+yaw axis = `cam.right · (Euler(0, rootYaw + extra, 0) × Vector3.forwardVector)` (the statics slot
++0x48 is `forwardVector` — Vector3's laid-out statics are zero +0x0, one +0xc, up +0x18, down +0x24,
+left +0x30, right +0x3c, forward +0x48); pitch axis =
 `cam.up · normalize(cam.up + clamp(extra) × root.forward)`. Callers subtract it
 from the yaw (`yaw −= AutoCenter(0, s, 0)`) or add it to the pitch.
 
@@ -211,8 +224,12 @@ from the yaw (`yaw −= AutoCenter(0, s, 0)`) or add it to the pitch.
 State branches (profile indices in `properties[]`: Movement 0, Swing 1, Air 2, Wall Crawling 3,
 Fall 4, Cit 5, Slingshot 6, Car Chasing 7, Combat 8, Swim 9, AirTrick 10, Glide 11, ZipToPoint 12, Room 13):
 - **Air (2)**: profile Air; `isFalling && !isSwingEnd && !(pitch < 20)` → profile Fall and `pitch += dt × 45`.
-- **WallCrawling (4)**: pitch keeps to a band derived from `pitch / −75` (0.6 … 1.7 on `properties+0x10`),
-  `pitch += … × −60`, `yaw −= AutoCenter(0, 1, 0)` and `(0, speed × 0.2, 0)` (not ported).
+- **WallCrawling (4)**: profile Wall Crawling with `offset.y = 0.6 + clamp01(pitch / −75) × 1.1`
+  (0.6 … 1.7); while `Speed < 0.75 && |Lean| < 0.3`: `pitch += dt × −45` inside [−60, 55];
+  while `wallCrawl.crawlOnce` (+0x59): `offset.y = 1.2`, `pitch += dt × −60` with the floor
+  `clamp01(grappleSearch.maxSearchLength / 10) × −75 + 15` (= −60 at the serialized 75) and
+  `yaw −= AutoCenter(0, 1, 0)`; while `Speed < 0.6`: `yaw −= AutoCenter(0, Speed × 0.2, 0)`;
+  `LerpProperties` rates 3/3.
 - **ZipToPoint (8)**: profile ZipToPoint with `fov = additionalValues[0]` (45) when
   `clamp01(1 − _smoothCollider) ≤ 0.05` else `[1]` (30); while clear of geometry
   `pitch = Lerp(pitch, 3, dt × 6)`, `yaw += dt×6 × wrap180(fuser.eulerAngles.y − 5 − yaw)`;
@@ -220,7 +237,22 @@ Fall 4, Cit 5, Slingshot 6, Car Chasing 7, Combat 8, Swim 9, AirTrick 10, Glide 
 - **Crouch (0x10)** (the corner idle): profile Cit, rates 1/1.
 - **Swinging (0x40)**: `UpdateSwingAngle(GetFloat("Swing"))`, profile Swing, `yaw −= AutoCenter(0, 0.1, 0)`,
   `roll` target = `clamp(fuser.eulerAngles.z / 3, ±20)`, rates 3/6.
-- **Gliding (0x80)**, **Combat (0x20)**, **Interaction (0x100)**: glide / combat / slingshot framing (not ported).
+- **Gliding (0x80)**: profile Glide with `fov = Lerp(50, 70, clamp01(glide.X_OFFSET (+0x18)))`;
+  while `isTagPlaying("Glide_Start", 2) && !isNamePlayingAbs("Glide", 2)`: `fov += 15`, the pitch
+  target is the body's `eulerAngles.x + 35`, yaw auto-center 0.1; otherwise the target is
+  `eulerAngles.x + 18`, auto-center 0.05; `pitch = Lerp(pitch, target, dt × 1.5)`;
+  `SpeedLines.Weight = X_OFFSET`; camAnimation pitch 0.5; rates 0.4/2.
+- **Combat (0x20)**: profile Combat, `additionalValues` [7, 5, 45, 35, −0.5, −0.7] =
+  [offset.z, offset.z finisher, fov, fov finisher, offset.y, offset.y finisher]. While not
+  performing a finisher, with `combat.attackingNPC` (+0x5c) set and `isFighting`: the yaw moves to
+  the target direction's `euler.y` at `dt × 3` and the pitch to its `euler.x + 15` at `dt × 1.5`
+  (`Helper.Angles` 0xb2b29c = `ToEulerRad` + `MakePositive` of a `LookRotation`). While finishing:
+  `yaw += dt × _finisherDrive.x`, `pitch = min(0, pitch + dt × _finisherDrive.y)` (serialized
+  (0, 0)) and `_dontRotate = true` (the stick is ignored). Rates 4/4.
+- **Interaction (0x100)** while `isSlingHold`: profile Slingshot, `additionalValues`
+  [35, 55, 3.7, 2.5]: `fov = Lerp(35, 55, k)`, `offset.z = Lerp(3.7, 2.5, k)` with
+  `k = clamp01(ReverseLerp(0.5, 1.5, isJumpHold's timer))`; `yaw −= AutoCenter(0, 0.2, 15)`;
+  `pitch = Lerp(pitch, −5, dt × 1.5)`; rates 4/4.
 Tail (fall-through states): `pitch += k × camAnimation pitch`, `yaw −= AutoCenter(0, strength, 0)`
 (strength 0 for Locomotion — no ground auto-center), `roll = Lerp(roll, target, dt × 7)`,
 `LerpProperties(dt, current, target, offsetRate 0.4, fovRate 2.0)`, and outside 0x40
@@ -237,7 +269,13 @@ forward × −2; 0x80 `up × 1`), rate 2/s, plus `down × fuser+0x74`.
 DynamicFOV lerpSpeed 15, 14 profiles. The DynamicFOV pulses the zip code raises:
 `AddInOutEvent(−10, 1.5, "Zip To Crouch", 0.3)` and `AddInOutEvent(20.5, 1.2, "Point Launch", 0.15)`.
 `ValuePulseModifier.Update`: the active events' values sum and `TotalValue = Lerp(TotalValue, sum, clamp01(lerpSpeed × dt))`
-(a snap at lerpSpeed ≥ 30); `PulseEvent.Update` is not in the exported set.
+(a snap at lerpSpeed ≥ 30); events are removed once `timeLeft ≤ 0 && done`.
+`PulseEvent.Update(dt)` (0xb4b08c): `if (!done) { timeLeft −= dt; value = amplitude × curve.Evaluate(clamp01(1 − timeLeft / duration)) }`
+— the event holds its end value after the duration until the modifier drops it.
+`AddInOutEvent(amplitude, duration, name, outTime)` builds `EaseInOut(0, 0, 1, ·)` with
+`AddKey(outTime, 1)`: keys (0, 0), (outTime, 1), (1, 1), zero tangents — so a Point Launch pulse
+(20.5, 1.2 s, out 0.15) rises to 20.5 by 0.18 s, holds to 1.2 s, and the TotalValue then eases back
+at the modifier's 15/s.
 
 ### Speed lines — `SpeedLines` (0xc291f8)
 
@@ -278,6 +316,91 @@ its `A` (`HitCapsule.ForceCheck`), then `_lastSavedPointB = path.B` and the mini
 `_t < 1 && isZipSpin`: `hips.position = Lerp(_lastSavedPoint, B, _t)`,
 `hips.rotation = Lerp(_ra, _rb, clamp01(_t × 10))`, `_t += dt × 0.9`; end: State Air,
 `ignoreColliders = 0`, `movement.force = hips.forward × 15`, `movement+0x58 = 1`, `WaitForSeconds(1)`.
+
+### The camera collision — `AdvCamCollision` (0xb1313c, exported this pass)
+
+`CameraCollision(out Vector3, AdvCamCollision this, Vector3 from, Vector3 to, Camera cam)` with the
+serialized `method` 3 / `factorPI` 0.1 / mask 4215:
+
+1. `dir = normalize(to − from)`, `dist = |to − from|`; `SphereCast(from, radius = factorPI, dir, out hit,
+   dist, mask, QueryTriggerInteraction.Collide)` — a hit with `distance ≤ dist` pulls `to` to
+   `from + dir × hit.distance` (the sphere's centre when it touches: `factorPI` short of a wall met head-on).
+2. For every method ≠ 0: `near = cam.nearClipPlane`, `A = near × tan(cam.fieldOfView / factorPI)`,
+   `B = A / cam.aspect`; `FrustumPoints(p, A, B, near)` (0xb14e58) returns the four points
+   `p ± right × A ± up × B − forward × near` (`right` gets the unscaled value, `up` the /aspect one);
+   `FrustumPoints(to)` and `FrustumPoints(from)` give four corner pairs, each `Linecast`ed on the mask
+   (`QueryTriggerInteraction.UseGlobal`), and the nearest hit under the centre distance pulls `to` to
+   `from + dir × hitDistance`. A `Mathf.Min(near, A, B)` is computed and never read. As serialized
+   (`factorPI` 0.1, `fieldOfView` in degrees fed to `tanf` as radians) `tan(fov / 0.1)` is ≈ −0.04 for
+   fov 60, so A ≈ −1.3 cm and B ≈ −2 cm: the corner lines are the centre line shifted `near` forward,
+   and the pass is practically a no-op — the intended formula was evidently `fov_rad / 2`.
+3. A final `Linecast(from, to, mask)`: on a hit, `to = hit.point − upVector × (B × dot(upVector, normal))
+   − cam.right × (A × dot(cam.right, normal))` (the statics slot the decompile reads at +0x18 is
+   `Vector3.upVector`; the dots are raw, not clamped); `colliding` (+0x15) is this last cast's result —
+   false after a sphere-cast pull (the line then ends `factorPI` short of the surface).
+   The `debug` flag (+0x14) only draws the casts.
+
+### The FOV pulses — `ValuePulseModifier.PulseEvent` (exported this pass)
+
+`PulseEvent(amplitude, duration, curve, name)`: fields `+0xc amplitude`, `+0x10 duration`, `+0x14 curve`,
+`+0x18 done`, `+0x1c timeLeft` (initially duration), `+0x20 value`.
+`Update(dt)`: `if (!done) { timeLeft −= dt; t = clamp01(1 − timeLeft / duration); value = amplitude × curve.Evaluate(t) }`.
+`IsAlive` = `timeLeft > 0 || done`. `ValuePulseModifier.Update` (read in the previous pass): every event updates,
+the values sum, an event with `timeLeft ≤ 0 && !done` is removed, and `TotalValue = Lerp(TotalValue, sum,
+clamp01(lerpSpeed × dt))` (a snap at lerpSpeed ≥ 30). `AddInOutEvent(amplitude, duration, name, outTime)`
+builds `curve = AnimationCurve.EaseInOut(0, 0, 1, ·)` + `AddKey(outTime, 1)` — a smooth step up to 1 at
+`outTime` (normalized over the duration), flat to 1: the "out" of the pulse is the modifier's own lerp once the
+event is removed. The two the zip code raises: `AddInOutEvent(−10, 1.5, "Zip To Crouch", 0.3)` and
+`AddInOutEvent(20.5, 1.2, "Point Launch", 0.15)`.
+
+### The look input — `InputManager::RStick` (0xc4a510, exported this pass)
+
+On a mobile platform the right half of the screen is the look area: for every touch with
+`position.x > Screen.width / 2`, `x = −deltaPosition.x / 3.5`, `y = deltaPosition.y / 3`; otherwise
+(non-mobile) `x = GetAxis("Mouse X") × 5`, `y = GetAxis("Mouse Y") × −5`; a stored offset
+(`+0x18`, `+0x1c`) is added. `CamControl::LateUpdate` multiplies the stick by `sensitive × _optionSensitivity`
+(the runtime option value is not in the dump).
+
+### The water and speed-line particle systems (exported this pass)
+
+`scripts/export_particles.py` dumps the four systems the lab's ports drive
+(`assets/particles/particles.json`, the textures beside it, the shaders under `shaders/`):
+
+| System | Object | Renderer | Material / shader | Key values |
+| --- | --- | --- | --- | --- |
+| `WaterParticle._Foam` | sharedassets2 10905 "Foam" | horizontal billboard (2), lengthScale 2 | "Foam" — Legacy Shaders/Particles/Additive (Soft), `Liquid02` 256² | 200 max, world space, life 1 s, speed 0, size 5–10, rotation 0–2π, colour white α 0.5, emission 2/s + 1/m, size over life 0.49 → 1, α 0 → 1 (9 %) → 1 (75 %) → 0 |
+| `WaterParticle._JetFoam` | 10925 "JetFoam" | stretched billboard (1), lengthScale −2 | "Splash" — Additive (Soft), `Liquid01_tiled` 128² (UV tiles) | 100 max, local space, life 0.2 s, speed 0.6, size 0.3 × (0 → 2), cone 10°, 20/s, α 1 → 0 |
+| `WaterParticle._WaterSplash` | 11092 "WaterSplash" | billboard (0) | "SplashMaterial" — Legacy Shaders/Particles/Additive, `LDR_LLL1_25` 64², `_BumpAmt` 800, `_ColorStrength` 0.2 | 15 max, 3 s, non-looping, bursts at 0 / 0.05 / 0.1 s, life 1.5–2 s, speed 1–2, size 1–2, gravity 0.05, colour (0.1, 0.1, 0.1), cone 15° |
+| `SpeedLines._particleSystem` | level2 34184 "SpeedParticles" | stretched billboard (1), lengthScale 12 | none (Unity's default particle sprite) | 100 max, local space, life 0.2 s, speed 700, size 50, cone 35°, 200/s, α 0 → 1 (25 %) → 1 (75 %) → 0 |
+
+`SpeedLines.vignette` (36700) is the CanvasGroup of the "Vignette" child — a UI image with the
+`Vignette` sprite (256 × 128, a white edge glow in its alpha channel). The water and speed-line effects
+use Unity's stock particle shaders; no custom shader is involved.
+
+The shaders themselves (`scripts/inspect_particle_shaders.py` → `shaders/<name>.parsed.txt` and
+`shader_states.json`: every shader with "Particles" in its name — properties, tags and the per-pass
+render state; `scripts/extract_shader_programs.py` → `shaders/<name>.programs.txt`: the compiled
+programs of the three the materials use, from the blob's platform-9 segment — the platform-18 segment
+fails to unpack in UnityPy 1.26):
+
+- **Legacy Shaders/Particles/Additive (Soft)** (Foam, Splash): `Blend One OneMinusSrcColor`
+  (srcBlend 1, destBlend 6), `ColorMask RGB`, `Cull Off`, `ZWrite Off`, `ZTest LEqual`; properties
+  `_MainTex`, `_InvFade` (Soft Particles Factor 1.0). Fragment: `col = tex × vertexColor;
+  out.rgb = col.a × col.rgb; out.a = col.a` — a premultiplied soft additive: the surface is brightened
+  by the texture's colour scaled by its alpha and the particle alpha, and dimmed by
+  `(1 − tex.rgb × vcol.rgb)`. (With `Liquid02` — a grey noise in RGB, the foam shape in alpha — the
+  alpha term is what gives the quads their shape.)
+- **Legacy Shaders/Particles/Additive** (SplashMaterial): `Blend SrcAlpha One`, `ColorMask RGB`, same
+  cull / depth state; properties `_TintColor` (white on the material), `_MainTex`, `_InvFade` 1.607.
+  Fragment: `out.rgb = 2 × vertexColor × _TintColor × tex` — the additive with Unity's ×2.
+  `_BumpAmt` / `_ColorStrength` are saved on the material but not properties of this shader (left over
+  from another one).
+- **R-USER Games/SpiderFuser/Particles/Additive**: the same program as the legacy Additive with
+  `_InvFade` dropped; `Mobile/Particles/Additive`, `Mobile/Particles/Alpha Blended`,
+  `Mobile/Particles/VertexLit Blended` and the studio's `Particles/Snow` / `Particles/Rain` shaders
+  are dumped beside them (not used by the four systems above). `WaterManager::LateUpdate`: the player's
+particle object follows `FuserController._hips.position` with `y = ParticleY(pos)` (the water height of the
+region the position falls in) and takes the player's rotation.
 
 Other traversal: `Glide` (FuserController layer 2), wall crawl (`wallCrawl`,
 layer 5), water surf (layer 6), plus `ChallengeCheckpoint` (203 instances —

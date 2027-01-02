@@ -1222,3 +1222,12 @@ FuserZipMove	ctor	0xbd6984	code/ghidra_project/decompiled/FuserZipMove/ctor__bd6
 FuserController	ctor	0xbdff44	code/ghidra_project/decompiled/FuserController/ctor__bdff44.c
 FuserController	_AnimLayerControl_g	0xbdedb8	code/ghidra_project/decompiled/FuserController/_AnimLayerControl_g__SetLayerWeight_49_0__bdedb8.c
 FuserZipPoints	ctor	0xbd6a8c	code/ghidra_project/decompiled/FuserZipPoints/ctor__bd6a8c.c
+Helper	Angles_b2b29c	0xb2b29c	code/ghidra_project/decompiled/Helper/Angles_b2b29c__b2b29c.c
+Helper	Normalize_b2b1fc	0xb2b1fc	code/ghidra_project/decompiled/Helper/Normalize_b2b1fc__b2b1fc.c
+Utilities	ExactEulerAngles	0xb488f0	code/ghidra_project/decompiled/Utilities/ExactEulerAngles__b488f0.c
+ValuePulseModifier.PulseEvent	Update	0xb4b08c	code/ghidra_project/decompiled/ValuePulseModifier.PulseEvent/Update__b4b08c.c
+ValuePulseModifier.PulseEvent	IsAlive	0xb4b11c	code/ghidra_project/decompiled/ValuePulseModifier.PulseEvent/IsAlive__b4b11c.c
+ValuePulseModifier.PulseEvent	get_CurrentValue	0xb4b1e8	code/ghidra_project/decompiled/ValuePulseModifier.PulseEvent/get_CurrentValue__b4b1e8.c
+ValuePulseModifier.PulseEvent	_ctor	0xb4ad48	code/ghidra_project/decompiled/ValuePulseModifier.PulseEvent/_ctor__b4ad48.c
+AdvCamCollision	FrustumPoints	0xb14e58	code/ghidra_project/decompiled/AdvCamCollision/FrustumPoints__b14e58.c
+AdvCamCollision	CameraCollision	0xb1313c	code/ghidra_project/decompiled/AdvCamCollision/CameraCollision__b1313c.c

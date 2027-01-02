@@ -1,0 +1,1502 @@
+{
+ "Legacy Shaders/Particles/Alpha Blended": {
+  "pathId": 94,
+  "file": "sharedassets0.assets",
+  "name": "Legacy Shaders/Particles/Alpha Blended",
+  "subShaders": [
+   {
+    "tags": "SerializedTagMap(tags=[('IGNOREPROJECTOR', 'true'), ('PreviewType', 'Plane'), ('QUEUE', 'Transparent'), ('RenderType', 'Transparent')])",
+    "passes": [
+     {
+      "type": 0,
+      "name": "",
+      "alphaToMask": 0.0,
+      "conservative": 0.0,
+      "culling": 0.0,
+      "fogColor": {
+       "name": "unity_FogColor",
+       "w": 0.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "__weakref__": "None"
+      },
+      "fogDensity": 0.0,
+      "fogEnd": 0.0,
+      "fogMode": -1,
+      "fogStart": 0.0,
+      "gpuProgramID": 12660,
+      "lighting": false,
+      "m_LOD": 0,
+      "m_Name": "",
+      "m_Tags": {
+       "tags": [
+        [
+         "IGNOREPROJECTOR",
+         "true"
+        ],
+        [
+         "PreviewType",
+         "Plane"
+        ],
+        [
+         "QUEUE",
+         "Transparent"
+        ],
+        [
+         "RenderType",
+         "Transparent"
+        ]
+       ],
+       "__weakref__": "None"
+      },
+      "offsetFactor": 0.0,
+      "offsetUnits": 0.0,
+      "rtBlend0": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 14.0,
+       "destBlend": 10.0,
+       "destBlendAlpha": 10.0,
+       "srcBlend": 5.0,
+       "srcBlendAlpha": 5.0,
+       "__weakref__": "None"
+      },
+      "rtBlend1": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend2": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend3": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend4": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend5": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend6": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend7": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtSeparateBlend": false,
+      "stencilOp": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpBack": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpFront": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilReadMask": 255.0,
+      "stencilRef": 0.0,
+      "stencilWriteMask": 255.0,
+      "zClip": 1.0,
+      "zTest": 4.0,
+      "zWrite": 0.0,
+      "tags": "SerializedTagMap(tags=[])"
+     }
+    ]
+   }
+  ],
+  "export_error": "unpack_from requires a buffer of at least 5044 bytes for unpacking 4 bytes at offset 5040 (actual buffer size is 5040)"
+ },
+ "Legacy Shaders/Particles/Additive": {
+  "pathId": 675,
+  "file": "sharedassets2.assets",
+  "name": "Legacy Shaders/Particles/Additive",
+  "subShaders": [
+   {
+    "tags": "SerializedTagMap(tags=[('IGNOREPROJECTOR', 'true'), ('PreviewType', 'Plane'), ('QUEUE', 'Transparent'), ('RenderType', 'Transparent')])",
+    "passes": [
+     {
+      "type": 0,
+      "name": "",
+      "alphaToMask": 0.0,
+      "conservative": 0.0,
+      "culling": 0.0,
+      "fogColor": {
+       "name": "unity_FogColor",
+       "w": 0.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "__weakref__": "None"
+      },
+      "fogDensity": 0.0,
+      "fogEnd": 0.0,
+      "fogMode": -1,
+      "fogStart": 0.0,
+      "gpuProgramID": 32118,
+      "lighting": false,
+      "m_LOD": 0,
+      "m_Name": "",
+      "m_Tags": {
+       "tags": [
+        [
+         "IGNOREPROJECTOR",
+         "true"
+        ],
+        [
+         "PreviewType",
+         "Plane"
+        ],
+        [
+         "QUEUE",
+         "Transparent"
+        ],
+        [
+         "RenderType",
+         "Transparent"
+        ]
+       ],
+       "__weakref__": "None"
+      },
+      "offsetFactor": 0.0,
+      "offsetUnits": 0.0,
+      "rtBlend0": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 14.0,
+       "destBlend": 1.0,
+       "destBlendAlpha": 1.0,
+       "srcBlend": 5.0,
+       "srcBlendAlpha": 5.0,
+       "__weakref__": "None"
+      },
+      "rtBlend1": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend2": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend3": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend4": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend5": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend6": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend7": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtSeparateBlend": false,
+      "stencilOp": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpBack": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpFront": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilReadMask": 255.0,
+      "stencilRef": 0.0,
+      "stencilWriteMask": 255.0,
+      "zClip": 1.0,
+      "zTest": 4.0,
+      "zWrite": 0.0,
+      "tags": "SerializedTagMap(tags=[])"
+     }
+    ]
+   }
+  ],
+  "export_error": "unpack_from requires a buffer of at least 5168 bytes for unpacking 4 bytes at offset 5164 (actual buffer size is 5164)"
+ },
+ "Legacy Shaders/Particles/Additive (Soft)": {
+  "pathId": 676,
+  "file": "sharedassets2.assets",
+  "name": "Legacy Shaders/Particles/Additive (Soft)",
+  "subShaders": [
+   {
+    "tags": "SerializedTagMap(tags=[('IGNOREPROJECTOR', 'true'), ('PreviewType', 'Plane'), ('QUEUE', 'Transparent'), ('RenderType', 'Transparent')])",
+    "passes": [
+     {
+      "type": 0,
+      "name": "",
+      "alphaToMask": 0.0,
+      "conservative": 0.0,
+      "culling": 0.0,
+      "fogColor": {
+       "name": "unity_FogColor",
+       "w": 0.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "__weakref__": "None"
+      },
+      "fogDensity": 0.0,
+      "fogEnd": 0.0,
+      "fogMode": -1,
+      "fogStart": 0.0,
+      "gpuProgramID": 1869,
+      "lighting": false,
+      "m_LOD": 0,
+      "m_Name": "",
+      "m_Tags": {
+       "tags": [
+        [
+         "IGNOREPROJECTOR",
+         "true"
+        ],
+        [
+         "PreviewType",
+         "Plane"
+        ],
+        [
+         "QUEUE",
+         "Transparent"
+        ],
+        [
+         "RenderType",
+         "Transparent"
+        ]
+       ],
+       "__weakref__": "None"
+      },
+      "offsetFactor": 0.0,
+      "offsetUnits": 0.0,
+      "rtBlend0": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 14.0,
+       "destBlend": 6.0,
+       "destBlendAlpha": 6.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend1": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend2": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend3": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend4": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend5": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend6": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend7": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtSeparateBlend": false,
+      "stencilOp": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpBack": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpFront": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilReadMask": 255.0,
+      "stencilRef": 0.0,
+      "stencilWriteMask": 255.0,
+      "zClip": 1.0,
+      "zTest": 4.0,
+      "zWrite": 0.0,
+      "tags": "SerializedTagMap(tags=[])"
+     }
+    ]
+   }
+  ],
+  "export_error": "unpack_from requires a buffer of at least 4812 bytes for unpacking 4 bytes at offset 4808 (actual buffer size is 4808)"
+ },
+ "Mobile/Particles/Alpha Blended": {
+  "pathId": 679,
+  "file": "sharedassets2.assets",
+  "name": "Mobile/Particles/Alpha Blended",
+  "subShaders": [
+   {
+    "tags": "SerializedTagMap(tags=[('IGNOREPROJECTOR', 'true'), ('PreviewType', 'Plane'), ('QUEUE', 'Transparent'), ('RenderType', 'Transparent')])",
+    "passes": [
+     {
+      "type": 0,
+      "name": "",
+      "alphaToMask": 0.0,
+      "conservative": 0.0,
+      "culling": 0.0,
+      "fogColor": {
+       "name": "<noninit>",
+       "w": 0.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "__weakref__": "None"
+      },
+      "fogDensity": 0.0,
+      "fogEnd": 0.0,
+      "fogMode": 0,
+      "fogStart": 0.0,
+      "gpuProgramID": 10119,
+      "lighting": false,
+      "m_LOD": 0,
+      "m_Name": "",
+      "m_Tags": {
+       "tags": [
+        [
+         "IGNOREPROJECTOR",
+         "true"
+        ],
+        [
+         "PreviewType",
+         "Plane"
+        ],
+        [
+         "QUEUE",
+         "Transparent"
+        ],
+        [
+         "RenderType",
+         "Transparent"
+        ]
+       ],
+       "__weakref__": "None"
+      },
+      "offsetFactor": 0.0,
+      "offsetUnits": 0.0,
+      "rtBlend0": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 10.0,
+       "destBlendAlpha": 10.0,
+       "srcBlend": 5.0,
+       "srcBlendAlpha": 5.0,
+       "__weakref__": "None"
+      },
+      "rtBlend1": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend2": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend3": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend4": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend5": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend6": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend7": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtSeparateBlend": false,
+      "stencilOp": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpBack": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpFront": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilReadMask": 255.0,
+      "stencilRef": 0.0,
+      "stencilWriteMask": 255.0,
+      "zClip": 1.0,
+      "zTest": 4.0,
+      "zWrite": 0.0,
+      "tags": "SerializedTagMap(tags=[])"
+     }
+    ]
+   }
+  ],
+  "export_len": 540
+ },
+ "Mobile/Particles/VertexLit Blended": {
+  "pathId": 680,
+  "file": "sharedassets2.assets",
+  "name": "Mobile/Particles/VertexLit Blended",
+  "subShaders": [
+   {
+    "tags": "SerializedTagMap(tags=[('IGNOREPROJECTOR', 'true'), ('PreviewType', 'Plane'), ('QUEUE', 'Transparent'), ('RenderType', 'Transparent')])",
+    "passes": [
+     {
+      "type": 0,
+      "name": "",
+      "alphaToMask": 0.0,
+      "conservative": 0.0,
+      "culling": 0.0,
+      "fogColor": {
+       "name": "<noninit>",
+       "w": 0.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "__weakref__": "None"
+      },
+      "fogDensity": 0.0,
+      "fogEnd": 0.0,
+      "fogMode": 0,
+      "fogStart": 0.0,
+      "gpuProgramID": 1514,
+      "lighting": false,
+      "m_LOD": 0,
+      "m_Name": "",
+      "m_Tags": {
+       "tags": [
+        [
+         "IGNOREPROJECTOR",
+         "true"
+        ],
+        [
+         "LIGHTMODE",
+         "Vertex"
+        ],
+        [
+         "PreviewType",
+         "Plane"
+        ],
+        [
+         "QUEUE",
+         "Transparent"
+        ],
+        [
+         "RenderType",
+         "Transparent"
+        ]
+       ],
+       "__weakref__": "None"
+      },
+      "offsetFactor": 0.0,
+      "offsetUnits": 0.0,
+      "rtBlend0": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 10.0,
+       "destBlendAlpha": 10.0,
+       "srcBlend": 5.0,
+       "srcBlendAlpha": 5.0,
+       "__weakref__": "None"
+      },
+      "rtBlend1": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend2": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend3": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend4": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend5": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend6": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend7": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtSeparateBlend": false,
+      "stencilOp": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpBack": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpFront": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilReadMask": 255.0,
+      "stencilRef": 0.0,
+      "stencilWriteMask": 255.0,
+      "zClip": 1.0,
+      "zTest": 4.0,
+      "zWrite": 0.0,
+      "tags": "SerializedTagMap(tags=[])"
+     }
+    ]
+   }
+  ],
+  "export_len": 622
+ },
+ "R-USER Games/SpiderFuser/Particles/Snow": {
+  "pathId": 689,
+  "file": "sharedassets2.assets",
+  "name": "R-USER Games/SpiderFuser/Particles/Snow",
+  "subShaders": [
+   {
+    "tags": "SerializedTagMap(tags=[('QUEUE', 'Transparent'), ('RenderType', 'Transparent')])",
+    "passes": [
+     {
+      "type": 0,
+      "name": "",
+      "alphaToMask": 0.0,
+      "conservative": 0.0,
+      "culling": 0.0,
+      "fogColor": {
+       "name": "unity_FogColor",
+       "w": 0.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "__weakref__": "None"
+      },
+      "fogDensity": 0.0,
+      "fogEnd": 0.0,
+      "fogMode": -1,
+      "fogStart": 0.0,
+      "gpuProgramID": 20112,
+      "lighting": false,
+      "m_LOD": 0,
+      "m_Name": "",
+      "m_Tags": {
+       "tags": [
+        [
+         "QUEUE",
+         "Transparent"
+        ],
+        [
+         "RenderType",
+         "Transparent"
+        ]
+       ],
+       "__weakref__": "None"
+      },
+      "offsetFactor": 0.0,
+      "offsetUnits": 0.0,
+      "rtBlend0": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 1.0,
+       "destBlendAlpha": 1.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend1": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend2": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend3": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend4": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend5": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend6": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend7": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtSeparateBlend": false,
+      "stencilOp": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpBack": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpFront": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilReadMask": 255.0,
+      "stencilRef": 0.0,
+      "stencilWriteMask": 255.0,
+      "zClip": 1.0,
+      "zTest": 4.0,
+      "zWrite": 0.0,
+      "tags": "SerializedTagMap(tags=[])"
+     }
+    ]
+   }
+  ],
+  "export_error": "unpack_from requires a buffer of at least 4524 bytes for unpacking 4 bytes at offset 4520 (actual buffer size is 4520)"
+ },
+ "R-USER Games/SpiderFuser/Particles/Additive": {
+  "pathId": 701,
+  "file": "sharedassets2.assets",
+  "name": "R-USER Games/SpiderFuser/Particles/Additive",
+  "subShaders": [
+   {
+    "tags": "SerializedTagMap(tags=[('IGNOREPROJECTOR', 'true'), ('PreviewType', 'Plane'), ('QUEUE', 'Transparent'), ('RenderType', 'Transparent')])",
+    "passes": [
+     {
+      "type": 0,
+      "name": "",
+      "alphaToMask": 0.0,
+      "conservative": 0.0,
+      "culling": 0.0,
+      "fogColor": {
+       "name": "unity_FogColor",
+       "w": 0.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "__weakref__": "None"
+      },
+      "fogDensity": 0.0,
+      "fogEnd": 0.0,
+      "fogMode": -1,
+      "fogStart": 0.0,
+      "gpuProgramID": 48736,
+      "lighting": false,
+      "m_LOD": 0,
+      "m_Name": "",
+      "m_Tags": {
+       "tags": [
+        [
+         "IGNOREPROJECTOR",
+         "true"
+        ],
+        [
+         "PreviewType",
+         "Plane"
+        ],
+        [
+         "QUEUE",
+         "Transparent"
+        ],
+        [
+         "RenderType",
+         "Transparent"
+        ]
+       ],
+       "__weakref__": "None"
+      },
+      "offsetFactor": 0.0,
+      "offsetUnits": 0.0,
+      "rtBlend0": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 14.0,
+       "destBlend": 1.0,
+       "destBlendAlpha": 1.0,
+       "srcBlend": 5.0,
+       "srcBlendAlpha": 5.0,
+       "__weakref__": "None"
+      },
+      "rtBlend1": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend2": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend3": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend4": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend5": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend6": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend7": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtSeparateBlend": false,
+      "stencilOp": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpBack": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpFront": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilReadMask": 255.0,
+      "stencilRef": 0.0,
+      "stencilWriteMask": 255.0,
+      "zClip": 1.0,
+      "zTest": 4.0,
+      "zWrite": 0.0,
+      "tags": "SerializedTagMap(tags=[])"
+     }
+    ]
+   }
+  ],
+  "export_len": 607
+ },
+ "R-USER Games/SpiderFuser/Particles/Rain": {
+  "pathId": 704,
+  "file": "sharedassets2.assets",
+  "name": "R-USER Games/SpiderFuser/Particles/Rain",
+  "subShaders": [
+   {
+    "tags": "SerializedTagMap(tags=[('QUEUE', 'Transparent'), ('RenderType', 'Transparent')])",
+    "passes": [
+     {
+      "type": 0,
+      "name": "",
+      "alphaToMask": 0.0,
+      "conservative": 0.0,
+      "culling": 0.0,
+      "fogColor": {
+       "name": "unity_FogColor",
+       "w": 0.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "__weakref__": "None"
+      },
+      "fogDensity": 0.0,
+      "fogEnd": 0.0,
+      "fogMode": -1,
+      "fogStart": 0.0,
+      "gpuProgramID": 19752,
+      "lighting": false,
+      "m_LOD": 0,
+      "m_Name": "",
+      "m_Tags": {
+       "tags": [
+        [
+         "QUEUE",
+         "Transparent"
+        ],
+        [
+         "RenderType",
+         "Transparent"
+        ]
+       ],
+       "__weakref__": "None"
+      },
+      "offsetFactor": 0.0,
+      "offsetUnits": 0.0,
+      "rtBlend0": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 10.0,
+       "destBlendAlpha": 10.0,
+       "srcBlend": 5.0,
+       "srcBlendAlpha": 5.0,
+       "__weakref__": "None"
+      },
+      "rtBlend1": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend2": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend3": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend4": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend5": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend6": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend7": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtSeparateBlend": false,
+      "stencilOp": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpBack": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpFront": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilReadMask": 255.0,
+      "stencilRef": 0.0,
+      "stencilWriteMask": 255.0,
+      "zClip": 1.0,
+      "zTest": 4.0,
+      "zWrite": 0.0,
+      "tags": "SerializedTagMap(tags=[])"
+     }
+    ]
+   }
+  ],
+  "export_error": "unpack_from requires a buffer of at least 4688 bytes for unpacking 4 bytes at offset 4684 (actual buffer size is 4684)"
+ },
+ "Mobile/Particles/Additive": {
+  "pathId": 119,
+  "file": "resources.assets",
+  "name": "Mobile/Particles/Additive",
+  "subShaders": [
+   {
+    "tags": "SerializedTagMap(tags=[('IGNOREPROJECTOR', 'true'), ('PreviewType', 'Plane'), ('QUEUE', 'Transparent'), ('RenderType', 'Transparent')])",
+    "passes": [
+     {
+      "type": 0,
+      "name": "",
+      "alphaToMask": 0.0,
+      "conservative": 0.0,
+      "culling": 0.0,
+      "fogColor": {
+       "name": "<noninit>",
+       "w": 0.0,
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "__weakref__": "None"
+      },
+      "fogDensity": 0.0,
+      "fogEnd": 0.0,
+      "fogMode": 0,
+      "fogStart": 0.0,
+      "gpuProgramID": 10119,
+      "lighting": false,
+      "m_LOD": 0,
+      "m_Name": "",
+      "m_Tags": {
+       "tags": [
+        [
+         "IGNOREPROJECTOR",
+         "true"
+        ],
+        [
+         "PreviewType",
+         "Plane"
+        ],
+        [
+         "QUEUE",
+         "Transparent"
+        ],
+        [
+         "RenderType",
+         "Transparent"
+        ]
+       ],
+       "__weakref__": "None"
+      },
+      "offsetFactor": 0.0,
+      "offsetUnits": 0.0,
+      "rtBlend0": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 1.0,
+       "destBlendAlpha": 1.0,
+       "srcBlend": 5.0,
+       "srcBlendAlpha": 5.0,
+       "__weakref__": "None"
+      },
+      "rtBlend1": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend2": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend3": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend4": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend5": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend6": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtBlend7": {
+       "blendOp": 0.0,
+       "blendOpAlpha": 0.0,
+       "colMask": 15.0,
+       "destBlend": 0.0,
+       "destBlendAlpha": 0.0,
+       "srcBlend": 1.0,
+       "srcBlendAlpha": 1.0,
+       "__weakref__": "None"
+      },
+      "rtSeparateBlend": false,
+      "stencilOp": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpBack": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilOpFront": {
+       "comp": 8.0,
+       "fail": 0.0,
+       "pass_": 0.0,
+       "zFail": 0.0,
+       "__weakref__": "None"
+      },
+      "stencilReadMask": 255.0,
+      "stencilRef": 0.0,
+      "stencilWriteMask": 255.0,
+      "zClip": 1.0,
+      "zTest": 4.0,
+      "zWrite": 0.0,
+      "tags": "SerializedTagMap(tags=[])"
+     }
+    ]
+   }
+  ],
+  "export_len": 535
+ }
+}
