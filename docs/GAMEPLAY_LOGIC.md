@@ -34,6 +34,17 @@ driving IK per animator layer and `AnimLayerControl()` toggling layer weights.
 `SetCooldown(_cooldown)`/`SetPositionForced`/`SetRotationForced` are used by
 cutscenes and teleports (`GameManager.TeleportToWaypoint`).
 
+**The ground locomotion tree and `SetMoonwalk`.** Layer 0's `Locomotion` state is a
+`Speed` blend (0 Idle, 1 → a `Custom1` sub-blend, 2 Sprint) whose sub-blend picks `Walk` at
+`Custom1` 0 and `MoonWalk` at 1. `FuserController::SetMoonwalk(enable)` (0xbdfa50) is the only
+writer found in the exported set: `anim.SetFloat("Custom1", enable ? 1 : 0)` — a hard toggle,
+not a lean. Its call site is not decompiled; the stick pointing behind the body (playing the
+moonwalk while `RotateTowards` pivots the body toward the stick) is the inferred condition.
+`UpdateMovement` itself only writes `Speed` (`MoveTowards(run ? 2·mag : mag, 4·dt)`) and `Lean`
+(the lateral component of the move in body space, lerped at 4/s) and turns the body with
+`Transform.RotateTowards(LookRotation(moveDir), 300°/s grounded, 200 in the air, 100 swimming)` —
+always toward the move direction, including the backward stick.
+
 `Fuser.state` (the `State` field every camera / movement branch tests, from the
 enum table in the il2cpp dump): Locomotion 1, Air 2, WallCrawling 4, ZipToPoint 8,
 Crouch (the corner idle) 0x10, Combat 0x20, Swinging 0x40, Gliding 0x80,
